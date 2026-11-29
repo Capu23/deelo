@@ -22,4 +22,3 @@ data/promos-cencosud.json
 data/frutas-verduras.json
 data/historial/2*.json
 firestore.rules
-_headers
