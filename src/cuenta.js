@@ -160,6 +160,7 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
     primera = false;
     if (!u) {
       window.deeloCuenta = null;
+      if (window.deeloPlan) window.deeloPlan.set(null);
       btn.classList.remove('in');
       btn.textContent = 'Ingresar';
       if (dlg.open) render();
@@ -173,6 +174,8 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
       if (snap.exists() && snap.data().perfil) window.deelo && window.deelo.aplicar(snap.data());
       else if (window.deelo) { const d = window.deelo.estado(); await F.setDoc(ref(u), { perfil: d.perfil, gasto: d.gasto, actualizado: F.serverTimestamp() }); }
     } catch (e) { /* sin conexión a la base: se sigue usando lo local */ }
+    // Plan pago (planes/{uid}): lo escribe el servidor de cobro; la página solo lo lee.
+    try { const pl = await F.getDoc(F.doc(F.db, 'planes', u.uid)); if (window.deeloPlan) window.deeloPlan.set(pl.exists() ? pl.data() : null); } catch (e) {}
     window.deeloCuenta = { guardar };
     if (dlg.open) render();
   });

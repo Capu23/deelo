@@ -206,6 +206,50 @@ body.conLista{overflow:hidden}
 .lEj b{color:var(--green-text)}
 .lSups{font-weight:700;font-size:15px;color:var(--ink);line-height:1.5}
 .lTodas{display:inline-block;margin-top:8px;font-size:13.5px;font-weight:600;color:var(--green-text)}
+/* ---------- planes ---------- */
+.plHead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px}
+.plHead p{color:var(--ink2);font-size:14px;margin-top:4px;max-width:52ch}
+.plCiclo{display:inline-flex;background:var(--sunk);border:1px solid var(--rule);border-radius:999px;padding:3px}
+.plCiclo button{border:0;background:none;border-radius:999px;padding:7px 14px;font-weight:600;font-size:13px;color:var(--ink2);cursor:pointer;white-space:nowrap}
+.plCiclo button[aria-pressed="true"]{background:var(--navy);color:var(--on-navy)}
+.plCiclo small{font-weight:700;color:var(--green-text);margin-left:4px}
+.plCiclo button[aria-pressed="true"] small{color:var(--brand-green)}
+.plGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;align-items:stretch}
+.plan{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:12px;min-width:0;position:relative}
+.plan.dest{border:1.5px solid var(--navy)}
+.plan .badge{position:absolute;top:-11px;left:16px;background:var(--navy);color:var(--on-navy);font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:3px 10px}
+.plan .badge.soon{background:var(--sunk);color:var(--ink2);border:1px solid var(--rule)}
+.plan h3{font-size:18px;font-weight:700;letter-spacing:-.01em}
+.plan .para{color:var(--ink2);font-size:13px;min-height:2.9em}
+.plan .precio{display:flex;align-items:baseline;gap:4px}
+.plan .precio b{font-size:30px;font-weight:700;letter-spacing:-.02em}
+.plan .precio span{color:var(--ink3);font-size:13px}
+.plan .eq{color:var(--green-text);font-size:12.5px;font-weight:600;min-height:1.2em;margin-top:-8px}
+.plan ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:13.5px;flex:1}
+.plan li{display:grid;grid-template-columns:18px 1fr;gap:8px;align-items:start}
+.plan li::before{content:"";width:16px;height:16px;margin-top:2px;border-radius:50%;background:var(--green-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%230f8f5b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.plan li.no{color:var(--ink3)}
+.plan li.no::before{background:var(--sunk) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 8h6' stroke='%238b93a5' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.plan .btn{width:100%;justify-content:center;text-align:center}
+.plan .btn[disabled]{opacity:.55;cursor:not-allowed}
+.plTablaWrap{overflow-x:auto;border:1px solid var(--rule);border-radius:var(--r)}
+.plTabla{border-collapse:collapse;width:100%;min-width:560px;font-size:13.5px}
+.plTabla th:first-child,.plTabla td:first-child{position:sticky;left:0;z-index:1;background:var(--paper);width:38%;min-width:170px;box-shadow:1px 0 0 var(--rule)}
+.plTabla thead th:first-child{background:var(--sunk)}
+@media (max-width:640px){.plTabla{min-width:0;font-size:12px;table-layout:fixed}.plTabla th,.plTabla td{padding:9px 6px}.plTabla th:first-child,.plTabla td:first-child{position:static;width:40%;min-width:0;box-shadow:none;padding-left:10px}.plTabla thead th{font-size:12px}}
+.plTabla th,.plTabla td{padding:11px 14px;border-bottom:1px solid var(--rule);text-align:center;vertical-align:middle}
+.plTabla th:first-child,.plTabla td:first-child{text-align:left;color:var(--ink)}
+.plTabla thead th{background:var(--sunk);font-size:13px;font-weight:700}
+.plTabla tbody tr:last-child td{border-bottom:0}
+.plTabla .si{color:var(--green-text);font-weight:700}
+.plTabla .nn{color:var(--ink3)}
+.plNota{color:var(--ink3);font-size:12.5px}
+.plFaq{display:grid;gap:8px}
+.plFaq details{border:1px solid var(--rule);border-radius:var(--r-sm);padding:12px 14px;background:var(--paper)}
+.plFaq summary{font-weight:600;cursor:pointer;font-size:14px}
+.plFaq p{color:var(--ink2);font-size:13.5px;margin-top:8px}
+.plEstado{background:var(--green-soft);border-radius:var(--r-sm);padding:12px 14px;font-size:14px;color:var(--ink)}
+.plEstado a{color:var(--green-text);font-weight:600}
 .lSups small{display:block;font-weight:400;font-size:13px;color:var(--ink3);margin-top:4px}
 .lFaq{width:100%;text-align:left;display:flex;flex-direction:column;gap:8px}
 .lFaq h2{text-align:center;margin-bottom:4px}
@@ -651,7 +695,7 @@ details.others[open] summary{margin-bottom:10px}
       <button data-go="precios">Precios</button>
       <button data-go="carrito">Carrito<span class="cbadge" data-cbadge hidden></span></button>
       <div class="masWrap"><button class="masBtn" type="button" data-mas="mDesk" aria-haspopup="true" aria-expanded="false">Más<svg class="ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-        <div class="masMenu" id="mDesk" hidden><button data-go="tarjetas">Mi billetera</button><button data-go="todas">Todas las promos</button><button data-tour="1">Cómo usar deelo</button><button data-share="deelo">Compartir deelo</button><button data-faq="1">Preguntas frecuentes</button><button data-comentar="1">Contanos qué mejorar</button></div></div>
+        <div class="masMenu" id="mDesk" hidden><button data-go="tarjetas">Mi billetera</button><button data-go="planes">Planes</button><button data-go="todas">Todas las promos</button><button data-tour="1">Cómo usar deelo</button><button data-share="deelo">Compartir deelo</button><button data-faq="1">Preguntas frecuentes</button><button data-comentar="1">Contanos qué mejorar</button></div></div>
     </nav>
     <div class="topRight">
       <button class="profileBtn" id="profileBtn" data-go="tarjetas"></button>
@@ -754,6 +798,28 @@ details.others[open] summary{margin-bottom:10px}
     <div class="groups" id="allGroups"></div>
   </main>
 
+  <!-- ===== PLANES ===== -->
+  <main id="view-planes" class="col" style="gap:22px" hidden>
+    <div class="plHead">
+      <div><h2>Planes</h2><p>Empezá gratis con lo esencial. Con Plus y Pro, deelo trabaja por vos: sin límites, con avisos y herramientas para toda la casa.</p></div>
+      <div class="plCiclo" role="group" aria-label="Forma de pago"><button data-ciclo="mes" aria-pressed="true">Mensual</button><button data-ciclo="anio" aria-pressed="false">Anual<small>2 meses gratis</small></button></div>
+    </div>
+    <p class="plEstado" id="plEstado"></p>
+    <div class="plGrid" id="plGrid"></div>
+    <div class="col" style="gap:10px">
+      <h3 style="font-size:16px">Compará los planes</h3>
+      <div class="plTablaWrap"><table class="plTabla" id="plTabla"></table></div>
+    </div>
+    <div class="plFaq">
+      <h3 style="font-size:16px">Preguntas frecuentes</h3>
+      <details><summary>¿Qué pasa después del 31 de diciembre?</summary><p>Unos días antes te avisamos. Desde el 1 de enero seguís con el plan Gratis, o elegís Plus o Pro si te sirven.</p></details>
+      <details><summary>¿Cómo se va a pagar?</summary><p>Con Mercado Pago: tarjeta de crédito, débito o dinero en cuenta. Se renueva solo cada mes o cada año.</p></details>
+      <details><summary>¿Puedo cancelar cuando quiera?</summary><p>Sí, desde tu cuenta y sin llamar a nadie. Seguís con el plan hasta que termine el período que pagaste.</p></details>
+      <details><summary>¿deelo cobra comisión a los súper o bancos?</summary><p>No. deelo no está afiliado a ningún súper, banco ni billetera: los planes son lo que lo mantiene independiente.</p></details>
+    </div>
+    <p class="plNota">Precios en pesos argentinos, con impuestos incluidos. Todavía no se cobra nada.</p>
+  </main>
+
   <footer class="foot" id="foot"></footer>
 </div>
 
@@ -791,7 +857,7 @@ details.others[open] summary{margin-bottom:10px}
   <button data-go="carrito"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1l1.6-6.8H6.2"/></svg><span class="cbadge" data-cbadge hidden></span></span>Carrito</button>
   <button type="button" data-mas="mBottom" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="19" cy="12" r="1.6" fill="currentColor"/></svg>Más</button>
 </nav>
-<div class="masMenu abajo" id="mBottom" hidden><button data-go="tarjetas">Mi billetera</button><button data-go="todas">Todas las promos</button><button data-tour="1">Cómo usar deelo</button><button data-share="deelo">Compartir deelo</button><button data-faq="1">Preguntas frecuentes</button><button data-comentar="1">Contanos qué mejorar</button></div>
+<div class="masMenu abajo" id="mBottom" hidden><button data-go="tarjetas">Mi billetera</button><button data-go="planes">Planes</button><button data-go="todas">Todas las promos</button><button data-tour="1">Cómo usar deelo</button><button data-share="deelo">Compartir deelo</button><button data-faq="1">Preguntas frecuentes</button><button data-comentar="1">Contanos qué mejorar</button></div>
 
 <script id="promo-data" type="application/json">
 {
@@ -2795,7 +2861,7 @@ details.others[open] summary{margin-bottom:10px}
       const listasN = Array.isArray(P.listas) ? P.listas.length : 0, carritoN = Array.isArray(P.carrito) ? P.carrito.length : 0;
       const login = window.deeloLogin || 'sin_cuenta';
       ga('set', 'user_properties', {
-        login, cant_supers: String(P.supers && P.supers.length ? P.supers.length : 0), cant_billeteras: String(ents.length),
+        login, plan: window.deeloPlan ? window.deeloPlan.actual() : '', cant_supers: String(P.supers && P.supers.length ? P.supers.length : 0), cant_billeteras: String(ents.length),
         jubilado: P.jubilado ? 'si' : 'no', tiene_listas: listasN ? 'si' : 'no', configurado: hasProfile() ? 'si' : 'no'
       });
       const sem = iso(mondayOf(TODAY)), firma = [login, sups.join(','), ents.join(','), P.jubilado ? 1 : 0, listasN, carritoN].join('|');
@@ -3030,7 +3096,7 @@ details.others[open] summary{margin-bottom:10px}
     if(t.dataset.jub) P.jubilado = t.checked;
     else if(t.dataset.online) P.online = t.checked;
     else if(t.dataset.tj){ const e = P.ents[t.dataset.ent] || (P.ents[t.dataset.ent] = {cards:[]}); e.cards = t.checked ? [...new Set([...(e.cards||[]), t.dataset.tj])] : (e.cards||[]).filter(x => x !== t.dataset.tj); }
-    else if(t.dataset.ent){ if(t.checked) P.ents[t.dataset.ent] = {cards: D.entidades[t.dataset.ent].t === 'banco' ? ['debito'] : []}; else delete P.ents[t.dataset.ent]; }
+    else if(t.dataset.ent){ if(t.checked && Object.keys(P.ents).length >= lim().ents){ t.checked = false; avisoLimite('ents'); return; } if(t.checked) P.ents[t.dataset.ent] = {cards: D.entidades[t.dataset.ent].t === 'banco' ? ['debito'] : []}; else delete P.ents[t.dataset.ent]; }
     save(); renderEnts(); renderAll();
     const again = document.getElementById(t.id); if(again) again.focus();
   });
@@ -3228,7 +3294,7 @@ details.others[open] summary{margin-bottom:10px}
     document.getElementById('vsItems').innerHTML = otros.length ? otros.map(fila).join('') : '<li class="vacio">No hay similares en tus súper.</li>';
     document.getElementById('vsNota').textContent = (hasProfile() ? 'Precio más bajo con tus tarjetas en tus súper' : 'Precio de lista más bajo en tus súper') + '. −/+ es cuánto menos o más pagás que por tu producto; * cuando el tamaño es distinto, se calcula como si fuera del mismo tamaño que el tuyo. Similares: mismo tipo y variante, y tamaño a ±15%.';
   }
-  function abrirVs(e){ vsBase = e; const pv = PX && PX.productos.find(x => x.e === e); evento('vs-similares', pv ? {item_id: e, item_name: pv.n.slice(0, 100), categoria: pv.c || ''} : {}); document.getElementById('vsVer').hidden = false; document.body.classList.add('conLista'); pintarVs(); document.getElementById('vsVer').scrollTop = 0; }
+  function abrirVs(e){ if(!puedeVs(e)){ avisoLimite('vs'); return; } vsBase = e; const pv = PX && PX.productos.find(x => x.e === e); evento('vs-similares', pv ? {item_id: e, item_name: pv.n.slice(0, 100), categoria: pv.c || ''} : {}); document.getElementById('vsVer').hidden = false; document.body.classList.add('conLista'); pintarVs(); document.getElementById('vsVer').scrollTop = 0; }
   function cerrarVs(){ vsBase = null; document.getElementById('vsVer').hidden = true; if(document.getElementById('lsVer').hidden) document.body.classList.remove('conLista'); }
   document.getElementById('vsCerrar').addEventListener('click', cerrarVs);
   document.addEventListener('keydown', ev => { if(ev.key === 'Escape' && vsBase) cerrarVs(); });
@@ -3259,7 +3325,7 @@ details.others[open] summary{margin-bottom:10px}
     const c = cart(), it = c.find(x => x.e === e);
     if(q <= 0) P.carrito = c.filter(x => x.e !== e);
     else if(it) it.q = Math.min(q, 99);
-    else { c.push({e, q: 1, n: nombre || ''}); const pa = PX && PX.productos.find(x => x.e === e); medir('add_to_cart', {items: [{item_id: e, item_name: (nombre || '').slice(0, 100), item_category: (pa && pa.c) || ''}]}); }
+    else { if(c.length >= lim().carrito){ avisoLimite('carrito'); return; } c.push({e, q: 1, n: nombre || ''}); const pa = PX && PX.productos.find(x => x.e === e); medir('add_to_cart', {items: [{item_id: e, item_name: (nombre || '').slice(0, 100), item_category: (pa && pa.c) || ''}]}); }
     save(); pintarBadge();
   }
   function pintarBadge(){
@@ -3423,7 +3489,7 @@ details.others[open] summary{margin-bottom:10px}
     const L = listas(), id = b.dataset.id, l = L.find(x => x.id === id), t = b.dataset.ls;
     if(t === 'ver' && l){ abrirLista(l.id); return; }
     if(t === 'compartir'){ const a = L.find(x => x.id === P.listaActual); compartirLista(a ? a.n : 'Mi compra', copiaCarrito()); return; }
-    if(t === 'nueva'){ lsForm = true; lsConf = null; renderListas(); return; }
+    if(t === 'nueva'){ if(L.length >= lim().listas){ avisoLimite('listas'); return; } lsForm = true; lsConf = null; renderListas(); return; }
     if(t === 'cancelar'){ lsForm = false; renderListas(); return; }
     if(t === 'actualizar'){ const a = L.find(x => x.id === P.listaActual); if(a){ a.items = copiaCarrito(); a.f = iso(TODAY); save(); lsAviso('Lista actualizada'); } return; }
     if(t === 'cargar' && l){
@@ -3439,6 +3505,7 @@ details.others[open] summary{margin-bottom:10px}
   document.getElementById('cxListas').addEventListener('submit', ev => {
     ev.preventDefault();
     const L = listas(), n = (document.getElementById('lsNombre').value || '').trim().slice(0, 40) || `Lista ${L.length + 1}`;
+    if(L.length >= lim().listas){ lsForm = false; renderListas(); avisoLimite('listas'); return; }
     const l = {id: Date.now().toString(36), n, items: copiaCarrito(), f: iso(TODAY)};
     L.unshift(l); P.listaActual = l.id; lsForm = false; save(); evento('lista-guardada'); lsAviso('Lista guardada');
   });
@@ -3491,6 +3558,7 @@ details.others[open] summary{margin-bottom:10px}
   const linkLista = (n, items) => DEELO_URL + '?ref=lista#lista=' + encodeURIComponent(n.slice(0, 40)) + '|' + items.slice(0, MAX_COMP).map(x => x.e + '.' + x.q).join(',');
   function compartirLista(n, items){
     if(!items.length) return;
+    if(!lim().compartirLista){ avisoLimite('compartirLista'); return; }
     const nom = x => { const p = PX && PX.productos.find(y => y.e === x.e); return (p && p.n) || x.n || ''; };
     const lineas = items.slice(0, 12).map(x => `• ${x.q} × ${nom(x)}`).join('\n') + (items.length > 12 ? `\n… y ${items.length - 12} más` : '');
     compartir('lista', `Compartir "${n}"`, `Te paso mi lista "${n}" (${items.length} ${items.length === 1 ? 'producto' : 'productos'}):\n${lineas}\n\nAbrila en deelo y fijate en qué súper te conviene:`, linkLista(n, items),
@@ -3537,6 +3605,7 @@ details.others[open] summary{margin-bottom:10px}
   }
   function guardarRecibida(){
     if(!recibida) return;
+    if(listas().length >= lim().listas){ cerrarSh(); avisoLimite('listas'); return; }
     const l = {id: Date.now().toString(36), n: recibida.n, items: recibida.items.map(x => ({...x})), f: iso(TODAY)};
     listas().unshift(l); recibida.id = l.id;
     // Si el carrito está vacío, la lista queda cargada para ver directo en qué súper conviene.
@@ -3561,6 +3630,104 @@ details.others[open] summary{margin-bottom:10px}
     return h.slice(1);
   }
 
+  // ---------- planes: Gratis, Plus y Pro ----------
+  // El plan de cada cuenta lo guarda el servidor de cobro en planes/{uid} (la página solo lo lee; ver cuenta.js).
+  // Lanzamiento: Pro gratis para todos hasta PROMO_PRO_HASTA. Para probar: ?plan=gratis|plus|pro (y ?plan=real para volver).
+  const PROMO_PRO_HASTA = '2026-12-31';
+  const INF = Infinity;
+  const LIM = {
+    gratis: {ents: 3, carrito: 15, vs: 3, listas: 1, modoLista: false, compartirLista: false, aviso: false, alertas: 0, historial: false, topes: false, familia: false, escanear: false, semana: false, anticipo: false, resumen: false},
+    plus:   {ents: INF, carrito: INF, vs: 15, listas: 5, modoLista: true, compartirLista: true, aviso: true, alertas: 10, historial: false, topes: false, familia: false, escanear: false, semana: false, anticipo: false, resumen: false},
+    pro:    {ents: INF, carrito: INF, vs: INF, listas: INF, modoLista: true, compartirLista: true, aviso: true, alertas: INF, historial: true, topes: true, familia: true, escanear: true, semana: true, anticipo: true, resumen: true},
+  };
+  const NOMBRE_PLAN = {gratis: 'Gratis', plus: 'Plus', pro: 'Pro'};
+  let planCuenta = null; // {plan, hasta} que manda cuenta.js al iniciar sesión
+  (function(){ const q = new URLSearchParams(location.search).get('plan'); if(q === 'real') store.set('deelo-plan-prueba', null); else if(q && LIM[q]) store.set('deelo-plan-prueba', q); })();
+  const enPromo = () => iso(TODAY) <= PROMO_PRO_HASTA;
+  const planPrueba = () => { const p = store.get('deelo-plan-prueba', null); return LIM[p] ? p : null; };
+  function miPlan(){
+    if(planPrueba()) return planPrueba();
+    if(enPromo()) return 'pro';
+    if(planCuenta && LIM[planCuenta.plan] && (!planCuenta.hasta || planCuenta.hasta >= iso(TODAY))) return planCuenta.plan;
+    return 'gratis';
+  }
+  const lim = () => LIM[miPlan()];
+  window.deeloPlan = { set(d){ planCuenta = d || null; if(!document.getElementById('view-planes').hidden) renderPlanes(); medirPerfilLuego(); }, actual: miPlan };
+
+  // Aviso al llegar a un límite: qué plan lo incluye y botón a Planes.
+  const AVISO_LIM = {
+    ents: ['Sumá todos tus bancos y billeteras', 'Con el plan Gratis podés tener hasta 3. Con Plus o Pro, todos los que uses.', 'plus'],
+    carrito: ['Tu carrito llegó a 15 productos', 'Con Plus o Pro el carrito no tiene límite.', 'plus'],
+    vs: ['Ya usaste tus VS similares de la semana', 'El plan Gratis incluye 3 por semana (vuelven el lunes). Plus tiene 15 y Pro, ilimitados.', 'plus'],
+    listas: ['Llegaste al máximo de listas guardadas', 'Gratis guarda 1 lista y Plus, 5. Con Pro, todas las que quieras.', 'plus'],
+    modoLista: ['El modo lista del súper es de Plus y Pro', 'Abrí tu lista a pantalla completa y tildá los productos mientras comprás.', 'plus'],
+    compartirLista: ['Compartir listas es de Plus y Pro', 'Mandá tu lista por WhatsApp para que otro la vea y la guarde.', 'plus'],
+  };
+  function avisoLimite(k){
+    const a = AVISO_LIM[k] || ['Esta función es de otro plan', '', 'plus'];
+    evento('limite-plan', {limite: k, plan: miPlan()});
+    abrirSh(`<h2 id="shTit">${esc(a[0])}</h2><p>${esc(a[1])}</p><div class="shBtns"><button class="btn green" type="button" data-plan-ver>Ver planes</button><button class="btn ghost" type="button" data-shcerrar>Ahora no</button></div>`);
+  }
+  shBody.addEventListener('click', ev => { if(ev.target.closest('[data-plan-ver]')){ cerrarSh(); show('planes'); } });
+  // VS similares: cuenta productos distintos por semana (lunes a domingo), en este dispositivo.
+  function puedeVs(e){
+    const L = lim().vs; if(L === INF) return true;
+    const sem = iso(mondayOf(TODAY)); let c = store.get('deelo-vs-semana', null);
+    if(!c || c.sem !== sem) c = {sem, e: []};
+    if(c.e.includes(e)) return true;
+    if(c.e.length >= L) return false;
+    c.e.push(e); store.set('deelo-vs-semana', c); return true;
+  }
+
+  // Pestaña Planes
+  const PLANES = [
+    {k: 'gratis', n: 'Gratis', para: 'Lo esencial para pagar menos en el súper.', m: 0, items: ['Mi semana: el mejor descuento de cada día con tus tarjetas', 'Precios de +8.000 productos con tus descuentos', 'Carrito de hasta 15 productos: dónde conviene comprar', 'Hasta 3 bancos y billeteras', 'VS similares: 3 por semana', '1 lista guardada']},
+    {k: 'plus', n: 'Plus', para: 'Sin límites y con avisos de cuándo conviene.', m: 2000, items: ['Todo lo de Gratis, sin límites de billetera ni carrito', 'VS similares: 15 por semana', '5 listas guardadas, modo lista del súper y compartir listas', 'Aviso del día por mail', 'Alertas de baja de precio (hasta 10 productos)']},
+    {k: 'pro', n: 'Pro', para: 'Todo deelo, para vos y tu casa.', m: 7000, dest: 'Lanzamiento', items: ['Todo lo de Plus, sin límites', 'Historial de precios: subió o bajó', 'Control de topes de tus tarjetas y las de tu casa', 'Familia: hasta 5 personas con lista compartida y quién conviene que pague', 'Escaneá el código de barras en el súper y compará al instante', 'Semana ideal: qué comprar, dónde y qué día', 'Promos antes que nadie y resumen del mes']},
+  ];
+  const PL_TABLA = [
+    ['Mi semana, Todas las promos y Precios con tus descuentos', 1, 1, 1],
+    ['Sucursal más cercana y compartir deelo', 1, 1, 1],
+    ['Bancos y billeteras', 'Hasta 3', 'Ilimitados', 'Ilimitados'],
+    ['Carrito', 'Hasta 15 productos', 'Ilimitado', 'Ilimitado'],
+    ['VS similares', '3 por semana', '15 por semana', 'Ilimitado'],
+    ['Listas guardadas', '1', '5', 'Ilimitadas'],
+    ['Modo lista del súper y compartir listas', 0, 1, 1],
+    ['Aviso del día por mail', 0, 1, 1],
+    ['Alertas de baja de precio', 0, 'Hasta 10', 'Ilimitadas'],
+    ['Historial de precios', 0, 0, 1],
+    ['Control de topes (tuyos y de tu casa)', 0, 0, 1],
+    ['Familia: hasta 5 personas y quién conviene que pague', 0, 0, 1],
+    ['Escanear el código de barras', 0, 0, 1],
+    ['Semana ideal', 0, 0, 1],
+    ['Promos antes que nadie y resumen del mes', 0, 0, 1],
+  ];
+  let plCiclo = 'mes';
+  const plPrecio = m => plCiclo === 'mes' ? m : m * 10;
+  function renderPlanes(){
+    const yo = miPlan();
+    document.getElementById('plEstado').innerHTML = planPrueba()
+      ? `<b>Modo prueba:</b> estás viendo deelo con el plan ${NOMBRE_PLAN[yo]}. <a href="?plan=real">Volver a tu plan</a>`
+      : enPromo() ? `🎉 <b>Lanzamiento: tenés Pro gratis hasta el 31/12.</b> Probá todo deelo. Desde enero elegís el plan que más te sirva.`
+      : `Tu plan: <b>${NOMBRE_PLAN[yo]}</b>`;
+    document.querySelectorAll('[data-ciclo]').forEach(b => b.setAttribute('aria-pressed', b.dataset.ciclo === plCiclo));
+    document.getElementById('plGrid').innerHTML = PLANES.map(p => {
+      const es = p.k === yo;
+      return `<article class="plan${p.dest ? ' dest' : ''}">
+        ${p.dest ? `<span class="badge">${esc(p.dest)}</span>` : ''}
+        <h3>${esc(p.n)}</h3><p class="para">${esc(p.para)}</p>
+        <div class="precio"><b>${p.m ? fmt(plPrecio(p.m)) : '$0'}</b><span>${p.m ? '/' + (plCiclo === 'mes' ? 'mes' : 'año') : ''}</span></div>
+        <div class="eq">${p.m && plCiclo === 'anio' ? `Equivale a ${fmt(Math.round(p.m * 10 / 12))} por mes` : ''}</div>
+        <ul>${p.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul>
+        ${es ? '<button class="btn green" disabled>Tu plan</button>' : p.m ? `<button class="btn ghost" disabled title="El cobro arranca en enero">Desde enero</button>` : '<button class="btn ghost" disabled>Incluido</button>'}
+      </article>`;
+    }).join('');
+    const cel = v => v === 1 ? '<span class="si" aria-label="Incluido">✓</span>' : v === 0 ? '<span class="nn" aria-label="No incluido">—</span>' : esc(v);
+    document.getElementById('plTabla').innerHTML = `<thead><tr><th scope="col">Incluye</th>${PLANES.map(p => `<th scope="col">${esc(p.n)}<br><span class="muted" style="font-weight:500">${p.m ? fmt(plPrecio(p.m)) + '<br>' + (plCiclo === 'mes' ? 'por mes' : 'por año') : '$0'}</span></th>`).join('')}</tr></thead>
+      <tbody>${PL_TABLA.map(([t, ...v]) => `<tr><td>${esc(t)}</td>${v.map(x => `<td>${cel(x)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+  }
+  document.getElementById('view-planes').addEventListener('click', ev => { const c = ev.target.closest('[data-ciclo]'); if(c){ plCiclo = c.dataset.ciclo; renderPlanes(); } });
+
   // Lista del súper: se abre una lista guardada a pantalla completa y se van tildando los productos.
   // Lo tildado se guarda en la lista (l.ok), así no se pierde si se bloquea el celular.
   let lsVerId = null, lsWake = null;
@@ -3578,6 +3745,7 @@ details.others[open] summary{margin-bottom:10px}
     }).join('');
   }
   async function abrirLista(id){
+    if(!lim().modoLista){ avisoLimite('modoLista'); return; }
     lsVerId = id; evento('lista-modo-super'); if(!PX) await cargarPrecios().catch(() => {});
     document.getElementById('lsVer').hidden = false; document.body.classList.add('conLista'); pintarLista();
     try{ if(navigator.wakeLock) lsWake = await navigator.wakeLock.request('screen'); }catch(e){} // pantalla prendida mientras comprás
@@ -3617,15 +3785,16 @@ details.others[open] summary{margin-bottom:10px}
   }
 
   // ---------- navegación ----------
-  const VIEWS = ['hoy','precios','carrito','tarjetas','todas'];
+  const VIEWS = ['hoy','precios','carrito','tarjetas','todas','planes'];
   function show(v){
     if(!VIEWS.includes(v)) v = 'hoy';
     VIEWS.forEach(x => document.getElementById('view-'+x).hidden = x !== v);
     document.body.dataset.vista = v;
     if(v === 'precios') renderPrecios();
     if(v === 'carrito') renderCarrito();
+    if(v === 'planes') renderPlanes();
     document.querySelectorAll('.deskNav button, .bottomNav button, .masMenu button').forEach(b => b.setAttribute('aria-current', b.dataset.go === v ? 'page' : 'false'));
-    document.querySelectorAll('[data-mas]').forEach(b => b.setAttribute('aria-current', ['tarjetas','todas'].includes(v) ? 'page' : 'false'));
+    document.querySelectorAll('[data-mas]').forEach(b => b.setAttribute('aria-current', ['tarjetas','todas','planes'].includes(v) ? 'page' : 'false'));
     cerrarMas();
     if(location.hash.slice(1) !== v){ try{ history.replaceState(null, '', '#' + v); }catch(e){} }
     medir('page_view', {page_title: 'deelo · ' + v, page_location: location.origin + location.pathname + '#' + v});
