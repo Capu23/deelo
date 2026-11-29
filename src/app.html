@@ -104,6 +104,11 @@ body.conLista{overflow:hidden}
 .hsBtn .baja,.hsHoy .baja{color:var(--green-text)}.hsBtn .sube,.hsHoy .sube{color:#c2410c}
 .hsBtn .pro{background:var(--navy);color:var(--on-navy);border-radius:6px;padding:1px 6px;font-size:11px}
 .hsHoy{display:flex;flex-direction:column;gap:2px}.hsHoy b{font-size:30px;font-weight:700;letter-spacing:-.02em}.hsHoy span{font-size:13.5px;font-weight:600}
+.hsTabs{align-self:flex-start}
+.hsTabla{display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:var(--r-sm);overflow:hidden}
+.hsFila{display:grid;grid-template-columns:1fr auto 64px;gap:10px;align-items:center;padding:9px 12px;border-top:1px solid var(--rule);font-size:14px}
+.hsFila:first-child{border-top:0}.hsFila .w{display:flex;align-items:center;gap:8px}.hsFila b{font-variant-numeric:tabular-nums}
+.hsFila > span:last-child{text-align:right;font-weight:600;font-size:13px}.hsFila .baja{color:var(--green-text)}.hsFila .sube{color:#c2410c}
 .hsChart{width:100%;height:auto;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r-sm)}
 .hsEje{display:flex;justify-content:space-between;font-size:12px;color:var(--ink3);margin-top:-8px}
 .hsStats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
@@ -3202,7 +3207,6 @@ details.others[open] summary{margin-bottom:10px}
     return best;
   }
   function renderPrecios(){
-    if(lim().historial && !HIS && !hisCargando) cargarHis().then(d => { if(d && !document.getElementById('view-precios').hidden) renderPrecios(); });
     const sub = document.getElementById('pxSub');
     if(!PX){ cargarPrecios(); return; }
     if(!pxDay) pxDay = new Date(sel);
@@ -3752,54 +3756,59 @@ details.others[open] summary{margin-bottom:10px}
   document.getElementById('view-planes').addEventListener('click', ev => { const c = ev.target.closest('[data-ciclo]'); if(c){ plCiclo = c.dataset.ciclo; renderPlanes(); } });
 
   // ---------- historial de precios (plan Pro) ----------
-  // data/historial-resumen.json: por producto, el precio de lista promedio entre los súper en cada actualización
-  // (sin ofertas ni descuentos): muestra cuánto sube o baja de verdad, como una inflación por producto.
-  let HIS = null, hisCargando = null;
-  const cargarHis = () => hisCargando || (hisCargando = fetch('data/historial-resumen.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).then(d => { HIS = d && d.fechas ? d : null; return HIS; }).catch(() => null));
-  // Serie del producto: [{f: fecha, v: precio}] solo con las fechas que tienen precio.
-  const serieHis = e => { const a = HIS && HIS.p[e]; return a ? a.map((v, i) => ({f: HIS.fechas[i], v})).filter(x => x.v > 0) : []; };
-  function tendencia(e){
-    const s = serieHis(e); if(s.length < 2) return null;
-    const pct = (s[s.length - 1].v - s[0].v) / s[0].v * 100;
-    return {pct, desde: s[0].f};
-  }
-  // Botón del historial en cada producto de Precios (al lado de VS similares).
+  // data/historial/p/NN.json: por producto y por súper, el precio de lista (sin ofertas ni descuentos) de cada semana
+  // (una foto por semana, los lunes). Se baja solo el archivo del producto que se abre (NN = 2 últimos dígitos del EAN).
+  const HIS = {}, MESES_C = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  let hisVista = 'semana', hisE = null;
+  const cargarHis = g => HIS[g] || (HIS[g] = fetch(`data/historial/p/${g}.json`, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null));
   function hsBtnHTML(p){
     if(String(p.e).startsWith('fv-')) return '';
-    let det = '';
-    if(!lim().historial) det = '<span class="pro">Pro</span>';
-    else if(HIS){ const t = tendencia(p.e); det = t && Math.abs(t.pct) >= 1 ? `<span class="${t.pct < 0 ? 'baja' : 'sube'}">${t.pct < 0 ? '↓' : '↑'} ${Math.abs(Math.round(t.pct))}%</span>` : '<span>=</span>'; }
-    return `<button class="vsBtn hsBtn" data-hs="${esc(p.e)}" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>Historial ${det}</button>`;
+    return `<button class="vsBtn hsBtn" data-hs="${esc(p.e)}" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>Historial ${lim().historial ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-left:auto;color:var(--ink3)"><path d="m9 6 6 6-6 6"/></svg>' : '<span class="pro">Pro</span>'}</button>`;
   }
-  // Gráfico simple: precio de lista promedio en cada actualización.
-  function graficoHis(s){
-    const W = 320, H = 120, pad = 8, vals = s.map(x => x.v), mn = Math.min(...vals), mx = Math.max(...vals), rango = mx - mn || mx * 0.1 || 1;
-    const X = i => s.length === 1 ? W / 2 : pad + i * (W - pad * 2) / (s.length - 1), Y = v => pad + (mx - v) / rango * (H - pad * 2);
-    const pts = s.map((x, i) => `${X(i).toFixed(1)},${Y(x.v).toFixed(1)}`).join(' ');
-    return `<svg class="hsChart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Precio de lista promedio en cada actualización">
-      <polyline points="${pts}" fill="none" stroke="var(--navy)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-      ${s.map((x, i) => `<circle cx="${X(i).toFixed(1)}" cy="${Y(x.v).toFixed(1)}" r="${i === s.length - 1 ? 4.5 : 3}" fill="${i === s.length - 1 ? 'var(--navy)' : 'var(--paper)'}" stroke="var(--navy)" stroke-width="2"><title>${fechaCorta(x.f)}: ${fmt(x.v)}</title></circle>`).join('')}
+  // Puntos por súper según la vista: semanal (cada lunes) o mensual (el último precio de cada mes).
+  function puntosHis(d, e){
+    const fechas = d.fechas, prod = d.p[e] || {};
+    let cols; // [{lab, idx}] índices de fechas que se muestran
+    if(hisVista === 'semana') cols = fechas.map((f, i) => ({lab: fechaCorta(f), f, idx: [i]}));
+    else { const m = {}; fechas.forEach((f, i) => (m[f.slice(0, 7)] ||= []).push(i)); cols = Object.entries(m).map(([k, idx]) => ({lab: MESES_C[+k.slice(5) - 1] + ' ' + k.slice(2, 4), f: k, idx})); }
+    const series = Object.entries(prod).filter(([s]) => D.supers[s] && miSuper(s)).map(([s, arr]) => ({s, v: cols.map(c => { for(let k = c.idx.length - 1; k >= 0; k--) if(arr[c.idx[k]] > 0) return arr[c.idx[k]]; return 0; })})).filter(x => x.v.some(Boolean));
+    return {cols, series};
+  }
+  function graficoHis(cols, series){
+    const W = 320, H = 150, pl = 6, pr = 6, pt = 10, pb = 10, vals = series.flatMap(x => x.v.filter(Boolean)), mn = Math.min(...vals), mx = Math.max(...vals), r = mx - mn || mx * 0.1 || 1;
+    const X = i => cols.length === 1 ? W / 2 : pl + i * (W - pl - pr) / (cols.length - 1), Y = v => pt + (mx + r * 0.05 - v) / (r * 1.1) * (H - pt - pb);
+    const linea = x => { const pts = x.v.map((v, i) => v ? `${X(i).toFixed(1)},${Y(v).toFixed(1)}` : null); const segs = []; let cur = []; pts.forEach(p => { if(p) cur.push(p); else if(cur.length){ segs.push(cur); cur = []; } }); if(cur.length) segs.push(cur); return segs.map(sg => `<polyline points="${sg.join(' ')}" fill="none" stroke="${D.supers[x.s].c}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`).join(''); };
+    return `<svg class="hsChart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Precio de lista por súper">
+      ${series.map(x => linea(x) + x.v.map((v, i) => v ? `<circle cx="${X(i).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="3.2" fill="${D.supers[x.s].c}"><title>${esc(D.supers[x.s].n)} · ${cols[i].lab}: ${fmt(v)}</title></circle>` : '').join('')).join('')}
     </svg>`;
+  }
+  function pintarHis(d){
+    const {cols, series} = puntosHis(d, hisE), body = document.getElementById('hsBody');
+    const tabs = `<div class="mineTog hsTabs" role="group" aria-label="Ver evolución"><button data-hv="semana" aria-pressed="${hisVista === 'semana'}">Semanal</button><button data-hv="mes" aria-pressed="${hisVista === 'mes'}">Mensual</button></div>`;
+    if(!series.length){ body.innerHTML = tabs + '<p class="muted">Todavía no tenemos historial de este producto en tus súper.</p>'; return; }
+    const filas = series.map(x => { const v = x.v.filter(Boolean), ult = v[v.length - 1], pri = v[0], pct = (ult - pri) / pri * 100; return {s: x.s, ult, pri, pct, n: v.length}; }).sort((a, b) => a.ult - b.ult);
+    const desde = cols[0].lab;
+    body.innerHTML = `${tabs}
+      ${graficoHis(cols, series)}
+      <div class="hsEje"${cols.length === 1 ? ' style="justify-content:center"' : ''}><span>${esc(cols[0].lab)}</span>${cols.length > 2 ? `<span>${esc(cols[Math.floor(cols.length / 2)].lab)}</span>` : ''}${cols.length > 1 ? `<span>${esc(cols[cols.length - 1].lab)}</span>` : ''}</div>
+      <div class="hsTabla">${filas.map(f => `<div class="hsFila"><span class="w">${sbadge(f.s)}<span>${esc(D.supers[f.s].n)}</span></span><b>${fmt(f.ult)}</b><span class="${f.n < 2 || Math.abs(f.pct) < 0.5 ? 'muted' : f.pct > 0 ? 'sube' : 'baja'}">${f.n < 2 ? '—' : Math.abs(f.pct) < 0.5 ? '=' : (f.pct > 0 ? '↑ ' : '↓ ') + Math.abs(f.pct).toLocaleString('es-AR', {maximumFractionDigits: 1}) + '%'}</span></div>`).join('')}</div>
+      <p class="muted" style="font-size:12.5px">Precio de lista online de cada súper, sin ofertas ni descuentos de bancos: muestra cuánto sube el producto de verdad. La variación es desde ${esc(desde)}. ${hisVista === 'semana' ? 'Se toma todos los lunes.' : 'Cada mes muestra el último precio del mes.'}${cols.length < 2 ? ` Por ahora hay datos de ${hisVista === 'semana' ? 'una sola semana' : 'un solo mes'}: el historial se completa con el tiempo.` : ''}</p>`;
   }
   async function abrirHis(e){
     if(!lim().historial){ avisoLimite('historial'); return; }
     const p = PX && PX.productos.find(x => x.e === e); if(!p) return;
+    hisE = e;
     document.getElementById('hsTit').textContent = p.n;
     document.getElementById('hsBody').innerHTML = '<p class="muted">Cargando historial…</p>';
     document.getElementById('hsVer').hidden = false; document.body.classList.add('conLista');
     evento('historial', {item_id: e});
-    await cargarHis();
-    const s = serieHis(e);
-    if(!s.length){ document.getElementById('hsBody').innerHTML = '<p class="muted">Todavía no tenemos historial de este producto.</p>'; return; }
-    const ult = s[s.length - 1], mn = s.reduce((a, b) => b.v < a.v ? b : a), mx = s.reduce((a, b) => b.v > a.v ? b : a), t = tendencia(e);
-    document.getElementById('hsBody').innerHTML = `
-      <div class="hsHoy"><span class="muted">Precio de lista promedio hoy</span><b>${fmt(ult.v)}</b>${t && Math.abs(t.pct) >= 1 ? `<span class="${t.pct < 0 ? 'baja' : 'sube'}">${t.pct < 0 ? 'Bajó' : 'Subió'} ${Math.abs(Math.round(t.pct))}% desde el ${fechaCorta(t.desde)}</span>` : s.length > 1 ? `<span class="muted">Sin cambios desde el ${fechaCorta(s[0].f)}</span>` : ''}</div>
-      ${graficoHis(s)}
-      <div class="hsEje"><span>${fechaCorta(s[0].f)}</span><span>${fechaCorta(ult.f)}</span></div>
-      ${s.length > 1 ? `<div class="hsStats"><span>Más bajo<b>${fmt(mn.v)}</b><small>${fechaCorta(mn.f)}</small></span><span>Más alto<b>${fmt(mx.v)}</b><small>${fechaCorta(mx.f)}</small></span></div>` : ''}
-      <p class="muted" style="font-size:12.5px">Precio de lista online, promedio entre los súper que lo venden (Coto, Jumbo, Disco, Vea, Carrefour y Día), sin ofertas del súper ni descuentos de bancos: muestra cuánto sube el producto de verdad. Se toma en cada actualización (lunes y miércoles) desde el 26/11/2026.</p>`;
+    const d = await cargarHis(String(e).slice(-2).padStart(2, '0'));
+    if(hisE !== e) return;
+    if(!d){ document.getElementById('hsBody').innerHTML = '<p class="muted">No pudimos cargar el historial. Probá de nuevo en un rato.</p>'; return; }
+    pintarHis(d);
   }
-  function cerrarHis(){ document.getElementById('hsVer').hidden = true; if(document.getElementById('lsVer').hidden && document.getElementById('vsVer').hidden) document.body.classList.remove('conLista'); }
+  document.getElementById('hsBody').addEventListener('click', async ev => { const b = ev.target.closest('[data-hv]'); if(!b || !hisE) return; hisVista = b.dataset.hv; pintarHis(await cargarHis(String(hisE).slice(-2).padStart(2, '0'))); });
+  function cerrarHis(){ hisE = null; document.getElementById('hsVer').hidden = true; if(document.getElementById('lsVer').hidden && document.getElementById('vsVer').hidden) document.body.classList.remove('conLista'); }
   document.addEventListener('click', ev => { const b = ev.target.closest('[data-hs]'); if(b) abrirHis(b.dataset.hs); });
   document.getElementById('hsCerrar').addEventListener('click', cerrarHis);
   document.addEventListener('keydown', ev => { if(ev.key === 'Escape' && !document.getElementById('hsVer').hidden) cerrarHis(); });
