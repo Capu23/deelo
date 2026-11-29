@@ -94,13 +94,22 @@ if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
 
   // Historial: una foto chica por semana en data/historial/AAAA-MM-DD.json, base para "subió/bajó",
   // alertas de precio y el plan Plus. Por producto, el precio de cada súper en el orden de `supers` (0 = sin precio).
-  // Se guarda el precio del súper (con su oferta si la hay), sin descuentos de bancos.
+  // Se guarda el precio de lista de cada súper (sin ofertas del súper ni descuentos de bancos): sirve para medir
+  // cuánto suben los precios de verdad (inflación), sin que una oferta de una semana lo distorsione.
   const supsH = Object.keys(data.supers);
-  const hist = { fecha: data.actualizado, supers: supsH, p: {} };
-  for (const x of out) hist.p[x.e] = supsH.map(s => (x.p[s] ? Math.round(x.p[s][0] * 100) / 100 : 0));
-  fs.mkdirSync(path.join(ROOT, 'data/historial'), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, 'data/historial', data.actualizado + '.json'), JSON.stringify(hist));
-  console.log('historial guardado:', 'data/historial/' + data.actualizado + '.json', Object.keys(hist.p).length, 'productos');
+  const hist = { fecha: data.actualizado, tipo: 'lista', supers: supsH, p: {} };
+  for (const x of out) hist.p[x.e] = supsH.map(s => { const v = x.p[s]; return v ? Math.round((v[1] > 0 ? v[1] : v[0]) * 100) / 100 : 0; });
+  // Una foto por semana, de lunes a lunes: se guarda en la actualización del lunes. Si el lunes falló, la del
+  // miércoles cubre esa semana (así no queda un hueco). Las demás actualizaciones no tocan el historial.
+  const dirH = path.join(ROOT, 'data/historial');
+  fs.mkdirSync(dirH, { recursive: true });
+  const dF = new Date(data.actualizado + 'T12:00:00Z'), dow = (dF.getUTCDay() + 6) % 7; // 0 = lunes
+  const lunesSem = new Date(dF - dow * 864e5).toISOString().slice(0, 10);
+  const yaHay = fs.readdirSync(dirH).some(f => /^\d{4}-\d\d-\d\d\.json$/.test(f) && f.slice(0, 10) >= lunesSem && f.slice(0, 10) <= data.actualizado);
+  if (dow === 0 || !yaHay) {
+    fs.writeFileSync(path.join(dirH, data.actualizado + '.json'), JSON.stringify(hist));
+    console.log('historial guardado:', 'data/historial/' + data.actualizado + '.json', Object.keys(hist.p).length, 'productos');
+  } else console.log('historial: esta semana ya tiene foto (se guarda los lunes)');
   console.log('productos con precio en 2+ súper:', out.length, '/', canasta.length);
   console.log('precios absurdos descartados:', descartados);
   console.log('precios viejos sin stock sacados:', viejosSinStock);
