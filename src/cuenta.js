@@ -5,7 +5,8 @@ const firebaseConfig = {
   projectId: "deelo-6e0e9",
   storageBucket: "deelo-6e0e9.firebasestorage.app",
   messagingSenderId: "670030404709",
-  appId: "1:670030404709:web:068a90d261baf82669ba8c"
+  appId: "1:670030404709:web:068a90d261baf82669ba8c",
+  measurementId: "G-K91SZSCVKH"
 };
 const V = '10.12.2';
 const $ = id => document.getElementById(id);
@@ -60,6 +61,12 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
     crear: (mail, pass) => A.createUserWithEmailAndPassword(A.a, mail, pass),
     reset: mail => A.sendPasswordResetEmail(A.a, mail),
   };
+  // Comentarios ("Contanos qué mejorar"): se guardan en la colección comentarios (solo se pueden crear, no leer).
+  window.deeloComentar = d => F.addDoc(F.collection(F.db, 'comentarios'), {
+    tipo: ['idea', 'error', 'otro'].includes(d.tipo) ? d.tipo : 'otro',
+    texto: String(d.texto || '').slice(0, 1500), contacto: String(d.contacto || '').slice(0, 120), vista: String(d.vista || '').slice(0, 20),
+    uid: user ? user.uid : null, fecha: F.serverTimestamp(),
+  });
   window.dispatchEvent(new CustomEvent('deelo:auth-listo'));
   btn.addEventListener('click', () => { borrarPaso = 0; render(); dlg.showModal(); });
 
@@ -138,10 +145,19 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
   }
 
   A.getRedirectResult(A.a).catch(() => {});
+  let primera = true;
   A.onAuthStateChanged(A.a, async u => {
+    const antes = user;
     user = u;
     window.deeloSesion = !!u;
-    window.dispatchEvent(new CustomEvent('deelo:sesion', { detail: { sesion: !!u } }));
+    // Para medir: cómo entró (Google o mail) y si acaba de ingresar o crear la cuenta (sin datos personales).
+    const metodo = u ? ((u.providerData || []).some(p => p.providerId === 'google.com') ? 'google' : 'mail') : 'sin_cuenta';
+    window.dispatchEvent(new CustomEvent('deelo:sesion', { detail: { sesion: !!u, metodo } }));
+    if (u && !antes && !primera && window.deeloEvento) {
+      const m = u.metadata || {}, nuevo = m.creationTime && m.lastSignInTime && Math.abs(Date.parse(m.lastSignInTime) - Date.parse(m.creationTime)) < 120000;
+      window.deeloEvento(nuevo ? 'sign_up' : 'login', { method: metodo });
+    }
+    primera = false;
     if (!u) {
       window.deeloCuenta = null;
       btn.classList.remove('in');

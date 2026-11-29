@@ -19,6 +19,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'Poppins',system
 .logo{display:inline-flex;align-items:center;gap:9px;text-decoration:none}
 .logo svg{width:46px;height:34px}
 .logo span{font-family:'Fredoka','Poppins',sans-serif;font-weight:600;font-size:32px;color:var(--brand-navy)}
+.logo .beta{align-self:center;transform:translateY(-8px);font-family:'Poppins',system-ui,sans-serif;font-size:13px;font-weight:500;line-height:1;color:var(--ink2)}
 h1{font-size:28px;line-height:1.2;margin:28px 0 8px;letter-spacing:-.02em}
 h2{font-size:19px;margin:0 0 6px}
 p,li{color:var(--ink2);max-width:65ch}
@@ -32,16 +33,16 @@ small{color:var(--ink2)}
 </head>
 <body>
 <div class="wrap">
-  <a class="logo" href="/" aria-label="deelo, inicio">
+  <a class="logo" href="/" aria-label="deelo beta, inicio">
     <svg viewBox="0 0 66 48" aria-hidden="true"><rect x="18" y="3" width="40" height="22" rx="3.5" transform="rotate(-7 38 14)" fill="var(--brand-navy)"/><rect x="4" y="14" width="32" height="22" rx="3.5" fill="var(--bg)" stroke="var(--brand-green)" stroke-width="3.6"/><rect x="8.5" y="21" width="9" height="5" rx="1" fill="var(--brand-navy)"/><rect x="22" y="21" width="32" height="23" rx="3.5" fill="var(--bg)" stroke="var(--brand-green)" stroke-width="3.6"/><path d="M30.5 32.5l5 4.5 9-9" fill="none" stroke="var(--brand-green)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <span>deelo</span>
+    <span>deelo</span><span class="beta">(Beta)</span>
   </a>
   <h1>Cómo funciona deelo</h1>
   <p>deelo junta las promociones bancarias y de billeteras de los supermercados de la Ciudad de Buenos Aires y te muestra cuáles podés usar con tus bancos y tarjetas, qué día y cuánto te ahorrás.</p>
 
   <section>
     <h2>De dónde salen las promos</h2>
-    <p>Todos los lunes leemos las listas de descuentos que publica cada supermercado en su sitio oficial (Coto, Jumbo, Disco, Vea, Carrefour y Día). Esas promos aparecen con la marca <b>✓ Oficial</b>. Algunas, como las de ChangoMás, salen de notas de prensa o de sitios de bancos: esas aparecen como <b>Confirmar en app</b> o <b>Verificar</b>.</p>
+    <p>Todos los lunes leemos las listas de descuentos que publica cada supermercado en su sitio oficial (Coto, Jumbo, Disco, Vea, Carrefour y Día). Esas promos aparecen con la marca <b>✓ Oficial</b>. Algunas salen de notas de prensa o de sitios de bancos: esas aparecen como <b>Confirmar en app</b> o <b>Verificar</b>.</p>
     <p>El ahorro que mostramos es una estimación para una compra. Los topes semanales o mensuales se comparten entre compras, y cada banco puede tener condiciones propias.</p>
   </section>
 
@@ -53,10 +54,13 @@ small{color:var(--ink2)}
 
   <section>
     <h2>Privacidad</h2>
-    <p><b>Sin cuenta:</b> los bancos, tarjetas y el monto que elegís se guardan solo en tu navegador (almacenamiento local). No salen de tu dispositivo y podés borrarlos desde "Mis tarjetas".</p>
+    <p><b>Sin cuenta:</b> los bancos, tarjetas y el monto que elegís se guardan solo en tu navegador (almacenamiento local). No salen de tu dispositivo y podés borrarlos desde "Mi billetera".</p>
     <p><b>Con cuenta (opcional):</b> si ingresás con Google o con tu mail, guardamos tu mail, tu nombre (si usás Google) y tus preferencias de deelo (bancos, tarjetas, si sos jubilado o comprás online, y el monto de compra) para que las veas en todos tus dispositivos. Usamos Firebase, un servicio de Google, para el inicio de sesión y para guardar esos datos. No los vendemos ni los compartimos con supermercados, bancos ni anunciantes.</p>
     <p>Podés borrar tu cuenta y todos tus datos cuando quieras desde "Mi cuenta" → "Borrar mi cuenta". También podés pedir acceso, corrección o eliminación de tus datos según la Ley 25.326 de Protección de Datos Personales. La Agencia de Acceso a la Información Pública es el órgano de control de esa ley.</p>
-    <p>El sitio se sirve desde GitHub Pages y usa tipografías de Google Fonts: esos proveedores pueden registrar datos técnicos de la conexión, como la dirección IP. No usamos cookies de publicidad ni seguimos a las personas entre sitios. Para saber cuánta gente usa deelo contamos visitas con GoatCounter, que no usa cookies ni guarda datos personales: solo registra la página vista, el sitio de origen, el país y el tipo de dispositivo, de forma agregada.</p>
+    <p>El sitio se sirve desde GitHub Pages y usa tipografías de Google Fonts: esos proveedores pueden registrar datos técnicos de la conexión, como la dirección IP. No usamos cookies de publicidad ni seguimos a las personas entre sitios.</p>
+    <p><b>Ubicación:</b> si tocás "Ver la sucursal más cercana", el navegador te pide permiso para usar tu ubicación. La usamos solo en tu dispositivo para calcular la distancia a cada sucursal: se guarda redondeada (unos 100 m) en tu navegador y no se envía a deelo ni a nadie. Las sucursales salen de OpenStreetMap (© colaboradores de OpenStreetMap, licencia ODbL).</p>
+    <p><b>Comentarios:</b> si nos escribís desde "Contanos qué mejorar", guardamos tu mensaje y, solo si lo dejás, tu mail para responderte. No lo usamos para nada más.</p>
+    <p><b>Estadísticas de uso:</b> para mejorar deelo medimos cómo se usa con GoatCounter (sin cookies, solo totales) y con Google Analytics, que usa cookies propias de este sitio. Registramos, sin tu mail ni tu nombre: las secciones que visitás, si usás deelo con cuenta (Google o mail) o sin cuenta, qué súper, bancos y billeteras elegiste, qué productos buscás, comparás o agregás al carrito, y si guardás o compartís listas. Desactivamos las funciones de publicidad y de seguimiento entre sitios de Google Analytics. Podés bloquear estas estadísticas con tu navegador o un bloqueador de contenido sin que deelo deje de funcionar.</p>
   </section>
 
   <a class="back" href="/">← Volver a deelo</a>
