@@ -2,7 +2,9 @@
 // prueba tal cual, sin build. El acceso se cierra con Cloudflare Access (solo mails autorizados).
 // deelo.ar sigue saliendo de GitHub Pages y no usa este archivo.
 {
-  "name": "deelo-prueba",
+  "name": "deelo-testing",
+  "workers_dev": true,
+  "preview_urls": false,
   "compatibility_date": "2025-11-01",
   "assets": {
     "directory": ".",
