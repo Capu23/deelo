@@ -3710,7 +3710,7 @@ details.others[open] summary{margin-bottom:10px}
     listas: ['Llegaste al máximo de listas guardadas', 'Gratis guarda 1 lista y Plus, 5. Con Pro, todas las que quieras.', 'plus'],
     modoLista: ['El modo lista del súper es de Plus y Pro', 'Abrí tu lista a pantalla completa y tildá los productos mientras comprás.', 'plus'],
     compartirLista: ['Compartir listas es de Plus y Pro', 'Mandá tu lista por WhatsApp para que otro la vea y la guarde.', 'plus'],
-    historial: ['El historial de precios es del plan Pro', 'Mirá si un producto subió o bajó, y cuál fue su precio más bajo y más alto.', 'pro'],
+    historial: ['El historial de precios es del plan Pro', 'Mirá cuánto subió cada producto, con su precio de lista sin ofertas ni descuentos.', 'pro'],
   };
   function avisoLimite(k){
     const a = AVISO_LIM[k] || ['Esta función es de otro plan', '', 'plus'];
@@ -3778,7 +3778,8 @@ details.others[open] summary{margin-bottom:10px}
   document.getElementById('view-planes').addEventListener('click', ev => { const c = ev.target.closest('[data-ciclo]'); if(c){ plCiclo = c.dataset.ciclo; renderPlanes(); } });
 
   // ---------- historial de precios (plan Pro) ----------
-  // data/historial-resumen.json: por producto, el precio más bajo entre todos los súper en cada actualización.
+  // data/historial-resumen.json: por producto, el precio de lista promedio entre los súper en cada actualización
+  // (sin ofertas ni descuentos): muestra cuánto sube o baja de verdad, como una inflación por producto.
   let HIS = null, hisCargando = null;
   const cargarHis = () => hisCargando || (hisCargando = fetch('data/historial-resumen.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).then(d => { HIS = d && d.fechas ? d : null; return HIS; }).catch(() => null));
   // Serie del producto: [{f: fecha, v: precio}] solo con las fechas que tienen precio.
@@ -3796,14 +3797,14 @@ details.others[open] summary{margin-bottom:10px}
     else if(HIS){ const t = tendencia(p.e); det = t && Math.abs(t.pct) >= 1 ? `<span class="${t.pct < 0 ? 'baja' : 'sube'}">${t.pct < 0 ? '↓' : '↑'} ${Math.abs(Math.round(t.pct))}%</span>` : '<span>=</span>'; }
     return `<button class="vsBtn hsBtn" data-hs="${esc(p.e)}" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>Historial ${det}</button>`;
   }
-  // Gráfico simple: precio más bajo en cada actualización.
+  // Gráfico simple: precio de lista promedio en cada actualización.
   function graficoHis(s){
     const W = 320, H = 120, pad = 8, vals = s.map(x => x.v), mn = Math.min(...vals), mx = Math.max(...vals), rango = mx - mn || mx * 0.1 || 1;
     const X = i => s.length === 1 ? W / 2 : pad + i * (W - pad * 2) / (s.length - 1), Y = v => pad + (mx - v) / rango * (H - pad * 2);
     const pts = s.map((x, i) => `${X(i).toFixed(1)},${Y(x.v).toFixed(1)}`).join(' ');
-    return `<svg class="hsChart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Precio más bajo en cada actualización">
-      <polyline points="${pts}" fill="none" stroke="var(--green)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-      ${s.map((x, i) => `<circle cx="${X(i).toFixed(1)}" cy="${Y(x.v).toFixed(1)}" r="${i === s.length - 1 ? 4.5 : 3}" fill="${i === s.length - 1 ? 'var(--green)' : 'var(--paper)'}" stroke="var(--green)" stroke-width="2"><title>${fechaCorta(x.f)}: ${fmt(x.v)}</title></circle>`).join('')}
+    return `<svg class="hsChart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Precio de lista promedio en cada actualización">
+      <polyline points="${pts}" fill="none" stroke="var(--navy)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+      ${s.map((x, i) => `<circle cx="${X(i).toFixed(1)}" cy="${Y(x.v).toFixed(1)}" r="${i === s.length - 1 ? 4.5 : 3}" fill="${i === s.length - 1 ? 'var(--navy)' : 'var(--paper)'}" stroke="var(--navy)" stroke-width="2"><title>${fechaCorta(x.f)}: ${fmt(x.v)}</title></circle>`).join('')}
     </svg>`;
   }
   async function abrirHis(e){
@@ -3818,11 +3819,11 @@ details.others[open] summary{margin-bottom:10px}
     if(!s.length){ document.getElementById('hsBody').innerHTML = '<p class="muted">Todavía no tenemos historial de este producto.</p>'; return; }
     const ult = s[s.length - 1], mn = s.reduce((a, b) => b.v < a.v ? b : a), mx = s.reduce((a, b) => b.v > a.v ? b : a), t = tendencia(e);
     document.getElementById('hsBody').innerHTML = `
-      <div class="hsHoy"><span class="muted">Precio más bajo hoy entre los súper</span><b>${fmt(ult.v)}</b>${t && Math.abs(t.pct) >= 1 ? `<span class="${t.pct < 0 ? 'baja' : 'sube'}">${t.pct < 0 ? 'Bajó' : 'Subió'} ${Math.abs(Math.round(t.pct))}% desde el ${fechaCorta(t.desde)}</span>` : s.length > 1 ? `<span class="muted">Sin cambios desde el ${fechaCorta(s[0].f)}</span>` : ''}</div>
+      <div class="hsHoy"><span class="muted">Precio de lista promedio hoy</span><b>${fmt(ult.v)}</b>${t && Math.abs(t.pct) >= 1 ? `<span class="${t.pct < 0 ? 'baja' : 'sube'}">${t.pct < 0 ? 'Bajó' : 'Subió'} ${Math.abs(Math.round(t.pct))}% desde el ${fechaCorta(t.desde)}</span>` : s.length > 1 ? `<span class="muted">Sin cambios desde el ${fechaCorta(s[0].f)}</span>` : ''}</div>
       ${graficoHis(s)}
       <div class="hsEje"><span>${fechaCorta(s[0].f)}</span><span>${fechaCorta(ult.f)}</span></div>
       ${s.length > 1 ? `<div class="hsStats"><span>Más bajo<b>${fmt(mn.v)}</b><small>${fechaCorta(mn.f)}</small></span><span>Más alto<b>${fmt(mx.v)}</b><small>${fechaCorta(mx.f)}</small></span></div>` : ''}
-      <p class="muted" style="font-size:12.5px">Precio online más bajo entre Coto, Jumbo, Disco, Vea, Carrefour y Día en cada actualización (lunes y miércoles), sin descuentos de bancos. Empezamos a guardarlo el 26/11/2026: el historial se completa con cada actualización.</p>`;
+      <p class="muted" style="font-size:12.5px">Precio de lista online, promedio entre los súper que lo venden (Coto, Jumbo, Disco, Vea, Carrefour y Día), sin ofertas del súper ni descuentos de bancos: muestra cuánto sube el producto de verdad. Se toma en cada actualización (lunes y miércoles) desde el 26/11/2026.</p>`;
   }
   function cerrarHis(){ document.getElementById('hsVer').hidden = true; if(document.getElementById('lsVer').hidden && document.getElementById('vsVer').hidden) document.body.classList.remove('conLista'); }
   document.addEventListener('click', ev => { const b = ev.target.closest('[data-hs]'); if(b) abrirHis(b.dataset.hs); });
