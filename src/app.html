@@ -545,6 +545,10 @@ details.others[open] summary{margin-bottom:10px}
 .legend span{display:inline-flex;align-items:center;gap:5px}
 .legend i{width:8px;height:8px;border-radius:50%;display:inline-block}
 
+.pruebaBar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;background:#fff4d6;color:#5c4200;border-bottom:1px solid #f0d48a;font-size:12.5px;padding:7px max(16px,env(safe-area-inset-right,0px)) 7px max(16px,env(safe-area-inset-left,0px))}
+.pruebaPl{display:flex;align-items:center;gap:4px;margin-left:auto}
+.pruebaPl button{border:1px solid #e3c36a;background:#fff;color:#5c4200;border-radius:999px;padding:2px 9px;font:inherit;font-weight:600;cursor:pointer}
+.pruebaPl button[aria-pressed="true"]{background:#5c4200;color:#fff4d6;border-color:#5c4200}
 .foot{font-size:12px;color:var(--ink3);display:flex;flex-direction:column;gap:6px;padding-top:6px;border-top:1px solid var(--rule)}
 @media (prefers-reduced-motion:no-preference){.day,.cp,.btn,.tog,.ent{transition:background .15s,border-color .15s,box-shadow .15s,transform .15s}.day:active,.btn:active{transform:scale(.97)}}
 </style>
@@ -2774,7 +2778,8 @@ details.others[open] summary{margin-bottom:10px}
   // Mide cómo se usa deelo: con qué cuenta se entra, qué súper y billeteras se eligen, qué se busca y compara,
   // listas y carritos. No se mandan mails, nombres ni datos de tarjetas. Sin GA_ID no se carga nada.
   // El ID sale de Firebase → Configuración del proyecto → Integraciones → Google Analytics (G-XXXXXXXXXX).
-  var GA_ID = 'G-K91SZSCVKH';
+  // Solo en deelo.ar: en el ambiente de prueba no se mide nada.
+  var GA_ID = /(^|\.)deelo\.ar$/.test(location.hostname) ? 'G-K91SZSCVKH' : '';
   function ga(){ if(!GA_ID) return; window.dataLayer = window.dataLayer || []; window.dataLayer.push(arguments); }
   if(GA_ID){
     const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID; document.head.appendChild(s);
@@ -3659,6 +3664,17 @@ details.others[open] summary{margin-bottom:10px}
 
   function renderAll(){ renderChrome(); renderWeek(); renderAllTable(); if(PX) renderPrecios(); pintarBadge(); if(!document.getElementById('view-carrito').hidden) renderCarrito(); }
   renderEnts(); renderAll();
+  // ---------- ambiente de prueba ----------
+  // Fuera de deelo.ar (el ambiente de prueba privado) se muestra un aviso arriba y, si están los planes,
+  // un selector para probar la app con cada plan. En deelo.ar no aparece nada.
+  if(!/(^|\.)deelo\.ar$/.test(location.hostname)){
+    const bar = document.createElement('div'); bar.className = 'pruebaBar'; bar.setAttribute('role', 'note');
+    const planes = window.deeloPlan ? [['', 'Real'], ['gratis', 'Gratis'], ['plus', 'Plus'], ['pro', 'Pro']] : [];
+    let cur = ''; try{ cur = JSON.parse(localStorage.getItem('deelo-plan-prueba')) || ''; }catch(e){}
+    bar.innerHTML = `<b>Ambiente de prueba</b><span>Los cambios se ven acá antes que en deelo.ar.</span>${planes.length ? `<span class="pruebaPl">Plan: ${planes.map(([k, n]) => `<button type="button" data-pplan="${k}" aria-pressed="${cur === k}">${n}</button>`).join('')}</span>` : ''}`;
+    document.body.prepend(bar);
+    bar.addEventListener('click', ev => { const b = ev.target.closest('[data-pplan]'); if(!b) return; try{ if(b.dataset.pplan) localStorage.setItem('deelo-plan-prueba', JSON.stringify(b.dataset.pplan)); else localStorage.removeItem('deelo-plan-prueba'); }catch(e){} location.reload(); });
+  }
   window.deelo = {
     estado: () => ({perfil:P, gasto}),
     aplicar(d){

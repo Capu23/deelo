@@ -1,0 +1,4 @@
+# Solo lo usa Cloudflare Pages (ambiente de prueba privado): que Google no lo indexe.
+# GitHub Pages (deelo.ar) ignora este archivo.
+/*
+  X-Robots-Tag: noindex, nofollow
