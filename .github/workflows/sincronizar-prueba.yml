@@ -1,0 +1,48 @@
+# Copia los datos del día a día (promos, precios, Coto, sucursales, historial) de deelo.ar (main) al ambiente de
+# prueba (rama prueba), así la prueba siempre tiene datos reales y al día. Solo copia datos: el código de la app en
+# prueba no se toca. Corre después de cada actualización de datos, una vez por día por las dudas, y a mano.
+name: "deelo: datos a prueba"
+
+on:
+  workflow_run:
+    workflows: ["deelo: actualizar promos", "deelo: promos de fin de semana", "deelo: catálogo de Coto", "deelo: sucursales"]
+    types: [completed]
+  schedule:
+    - cron: "37 2 * * *"   # todos los días 2:37 UTC = 23:37 en Argentina
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deelo-prueba
+  cancel-in-progress: false
+
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: prueba
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Copiar datos de main y rearmar la página
+        run: |
+          git config user.name "deelo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch -q origin main prueba
+            git reset -q --hard origin/prueba
+            git checkout origin/main -- data
+            node scraper/build.js > /dev/null
+            git add -A data src/app.html index.html descuentos promos sitemap.xml
+            if git diff --cached --quiet; then echo "Prueba ya tiene los datos de deelo.ar."; exit 0; fi
+            git commit -q -m "prueba: datos de deelo.ar $(date -u +%Y-%m-%d)"
+            if git push -q origin HEAD:prueba; then echo "Datos copiados a prueba."; exit 0; fi
+            echo "El push falló (intento $i): reintento."; sleep 10
+          done
+          exit 1
