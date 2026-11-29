@@ -1,0 +1,11 @@
+// Ambiente de prueba en Cloudflare (Workers con archivos estáticos). Solo lo usa Cloudflare: publica la rama
+// prueba tal cual, sin build. El acceso se cierra con Cloudflare Access (solo mails autorizados).
+// deelo.ar sigue saliendo de GitHub Pages y no usa este archivo.
+{
+  "name": "deelo-prueba",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}

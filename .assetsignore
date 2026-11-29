@@ -1,0 +1,23 @@
+# Lo que Cloudflare NO publica en el ambiente de prueba (código interno y archivos de trabajo).
+.git
+.github
+node_modules
+scraper
+scripts
+wrangler.jsonc
+.assetsignore
+.gitignore
+.gitattributes
+README.md
+CNAME
+data/catalogo-crudo.json
+data/oficial.json
+data/extras.json
+data/canasta.json
+data/catalogo.json
+data/coto-catalogo.json
+data/coto-ofertas.json
+data/skus-cencosud.json
+data/promos-cencosud.json
+data/frutas-verduras.json
+data/historial/2*.json
