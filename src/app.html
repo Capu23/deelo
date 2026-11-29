@@ -95,6 +95,20 @@ body.conLista{overflow:hidden}
 .vsBtn span{margin-left:auto;font-size:12px;color:var(--ink3);font-weight:600}
 .vsBtn svg{width:16px;height:16px;color:var(--ink3)}
 .vsBtn:hover{background:var(--sunk)}
+.pxPie{display:flex;border-top:1px solid var(--rule)}
+.pxPie:empty{display:none}
+.pxPie .vsBtn{border-top:0;flex:1;min-width:0}
+.pxPie .vsBtn + .vsBtn{border-left:1px solid var(--rule)}
+.hsBtn{gap:7px}.hsBtn svg{color:var(--green-text)}
+.hsBtn span{margin-left:auto}
+.hsBtn .baja,.hsHoy .baja{color:var(--green-text)}.hsBtn .sube,.hsHoy .sube{color:#c2410c}
+.hsBtn .pro{background:var(--navy);color:var(--on-navy);border-radius:6px;padding:1px 6px;font-size:11px}
+.hsHoy{display:flex;flex-direction:column;gap:2px}.hsHoy b{font-size:30px;font-weight:700;letter-spacing:-.02em}.hsHoy span{font-size:13.5px;font-weight:600}
+.hsChart{width:100%;height:auto;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r-sm)}
+.hsEje{display:flex;justify-content:space-between;font-size:12px;color:var(--ink3);margin-top:-8px}
+.hsStats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hsStats span{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r-sm);padding:10px 12px;font-size:12.5px;color:var(--ink2)}
+.hsStats b{font-size:18px;color:var(--ink)}.hsStats small{color:var(--ink3)}
 .vsTag{background:var(--navy);color:var(--on-navy);border-radius:7px;padding:1px 8px;font-size:17px;margin-right:4px}
 .vsList{list-style:none;margin:0;padding:0;border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;background:var(--paper)}
 .vsList li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px}
@@ -839,6 +853,13 @@ details.others[open] summary{margin-bottom:10px}
     <div class="vsFijo"><ul class="vsList" id="vsBase"></ul><p class="vsCmp">Similares, del más barato al más caro por kilo o litro</p></div>
     <ul class="vsList" id="vsItems"></ul>
     <p class="muted" style="font-size:12px" id="vsNota"></p>
+  </div>
+</section>
+
+<section class="lsVer" id="hsVer" hidden role="dialog" aria-modal="true" aria-labelledby="hsTit">
+  <div class="lsVerIn">
+    <header class="lsVerHead"><div class="col" style="gap:2px;min-width:0"><span class="muted" style="font-size:12.5px;font-weight:600">Historial de precios</span><h2 id="hsTit"></h2></div><button class="btn ghost sm" id="hsCerrar" type="button">Cerrar</button></header>
+    <div class="col" style="gap:14px" id="hsBody"></div>
   </div>
 </section>
 
@@ -3181,6 +3202,7 @@ details.others[open] summary{margin-bottom:10px}
     return best;
   }
   function renderPrecios(){
+    if(lim().historial && !HIS && !hisCargando) cargarHis().then(d => { if(d && !document.getElementById('view-precios').hidden) renderPrecios(); });
     const sub = document.getElementById('pxSub');
     if(!PX){ cargarPrecios(); return; }
     if(!pxDay) pxDay = new Date(sel);
@@ -3232,7 +3254,7 @@ details.others[open] summary{margin-bottom:10px}
           <span class="w">${sbadge(x.s)}<span>${esc(D.supers[x.s].n)}${x === best ? '<span class="tag">Más barato</span>' : ''}<span class="why${x.pr || x.lista ? '' : ' off'}"${x.via ? ` title="Con ${esc(x.via.map(b => D.entidades[b].n).join(', '))}"` : ''}>${!x.disp ? '' : (x.pr ? `−${x.pr.pct}% con ${esc(entName(x.pr))}` : x.lista ? `Oferta del súper −${Math.floor((1 - x.precio / x.lista) * 100 + 0.05)}%${x.pierde ? ` · mejor que tu −${x.pierde.pct}%` : ''}` : '') || (x.m ? '' : hasProfile() ? 'Sin descuento' : '')}</span>${x.disp && x.m ? `<span class="why multi">${esc(x.m.t)}: ${fmt(x.m.u)} c/u${/^llevando/i.test(x.m.t) ? '' : ' llevando ' + x.m.n}${x.m.h ? ` · hasta el ${Number(x.m.h.slice(8))}/${Number(x.m.h.slice(5,7))}` : ''}</span>` : ''}</span></span>
           <span class="pr"><b>${fmt(x.fin)}</b>${x.pr || x.lista ? `<s>${fmt(x.lista || x.precio)}</s>` : ''}</span></a>`;
       return `<article class="prod"><div class="ph">${p.i ? `<img src="${esc(p.i.replace(/(\/ids\/\d+)\//, '$1-120-120/'))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span class="ni"><b>${esc(p.n)}</b><small>${esc(p.c)}</small></span><span class="phR">${ahorro >= 1 ? `<span class="save" title="En ${esc(D.supers[best.s].n)}: ${fmt(orig)} → ${fmt(best.fin)}">Ahorrás<br><b>${fmt(ahorro)}</b></span>` : ''}${qtyCtrl(p.e)}</span></div>
-        ${fs.slice(0, pxCuantos || fs.length).map(row).join('')}${(() => { const n = similares(p).length; return n ? `<button class="vsBtn" data-vs="${esc(p.e)}" type="button"><b>VS</b> similares <span>${n}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>` : ''; })()}</article>`;
+        ${fs.slice(0, pxCuantos || fs.length).map(row).join('')}<div class="pxPie">${(() => { const n = similares(p).length; return n ? `<button class="vsBtn" data-vs="${esc(p.e)}" type="button"><b>VS</b> similares <span>${n}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>` : ''; })()}${hsBtnHTML(p)}</div></article>`;
     }).join('') : (!q.length && !pxCat && Object.keys(PX.supers).filter(miSuper).length < 2 ? `<div class="empty">Para comparar, marcá al menos 2 súper en <button class="linkBtn" data-go="tarjetas">Mi billetera</button>, o buscá un producto.</div>` : `<div class="empty">No encontramos ese producto. Probá con otra palabra, por ejemplo la marca.</div>`));
   }
   // Filtros de Precios: se muestran u ocultan con un botón; se recuerda la elección en este dispositivo.
@@ -3662,6 +3684,7 @@ details.others[open] summary{margin-bottom:10px}
     listas: ['Llegaste al máximo de listas guardadas', 'Gratis guarda 1 lista y Plus, 5. Con Pro, todas las que quieras.', 'plus'],
     modoLista: ['El modo lista del súper es de Plus y Pro', 'Abrí tu lista a pantalla completa y tildá los productos mientras comprás.', 'plus'],
     compartirLista: ['Compartir listas es de Plus y Pro', 'Mandá tu lista por WhatsApp para que otro la vea y la guarde.', 'plus'],
+    historial: ['El historial de precios es del plan Pro', 'Mirá si un producto subió o bajó, y cuál fue su precio más bajo y más alto.', 'pro'],
   };
   function avisoLimite(k){
     const a = AVISO_LIM[k] || ['Esta función es de otro plan', '', 'plus'];
@@ -3727,6 +3750,58 @@ details.others[open] summary{margin-bottom:10px}
       <tbody>${PL_TABLA.map(([t, ...v]) => `<tr><td>${esc(t)}</td>${v.map(x => `<td>${cel(x)}</td>`).join('')}</tr>`).join('')}</tbody>`;
   }
   document.getElementById('view-planes').addEventListener('click', ev => { const c = ev.target.closest('[data-ciclo]'); if(c){ plCiclo = c.dataset.ciclo; renderPlanes(); } });
+
+  // ---------- historial de precios (plan Pro) ----------
+  // data/historial-resumen.json: por producto, el precio más bajo entre todos los súper en cada actualización.
+  let HIS = null, hisCargando = null;
+  const cargarHis = () => hisCargando || (hisCargando = fetch('data/historial-resumen.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).then(d => { HIS = d && d.fechas ? d : null; return HIS; }).catch(() => null));
+  // Serie del producto: [{f: fecha, v: precio}] solo con las fechas que tienen precio.
+  const serieHis = e => { const a = HIS && HIS.p[e]; return a ? a.map((v, i) => ({f: HIS.fechas[i], v})).filter(x => x.v > 0) : []; };
+  function tendencia(e){
+    const s = serieHis(e); if(s.length < 2) return null;
+    const pct = (s[s.length - 1].v - s[0].v) / s[0].v * 100;
+    return {pct, desde: s[0].f};
+  }
+  // Botón del historial en cada producto de Precios (al lado de VS similares).
+  function hsBtnHTML(p){
+    if(String(p.e).startsWith('fv-')) return '';
+    let det = '';
+    if(!lim().historial) det = '<span class="pro">Pro</span>';
+    else if(HIS){ const t = tendencia(p.e); det = t && Math.abs(t.pct) >= 1 ? `<span class="${t.pct < 0 ? 'baja' : 'sube'}">${t.pct < 0 ? '↓' : '↑'} ${Math.abs(Math.round(t.pct))}%</span>` : '<span>=</span>'; }
+    return `<button class="vsBtn hsBtn" data-hs="${esc(p.e)}" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>Historial ${det}</button>`;
+  }
+  // Gráfico simple: precio más bajo en cada actualización.
+  function graficoHis(s){
+    const W = 320, H = 120, pad = 8, vals = s.map(x => x.v), mn = Math.min(...vals), mx = Math.max(...vals), rango = mx - mn || mx * 0.1 || 1;
+    const X = i => s.length === 1 ? W / 2 : pad + i * (W - pad * 2) / (s.length - 1), Y = v => pad + (mx - v) / rango * (H - pad * 2);
+    const pts = s.map((x, i) => `${X(i).toFixed(1)},${Y(x.v).toFixed(1)}`).join(' ');
+    return `<svg class="hsChart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Precio más bajo en cada actualización">
+      <polyline points="${pts}" fill="none" stroke="var(--green)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+      ${s.map((x, i) => `<circle cx="${X(i).toFixed(1)}" cy="${Y(x.v).toFixed(1)}" r="${i === s.length - 1 ? 4.5 : 3}" fill="${i === s.length - 1 ? 'var(--green)' : 'var(--paper)'}" stroke="var(--green)" stroke-width="2"><title>${fechaCorta(x.f)}: ${fmt(x.v)}</title></circle>`).join('')}
+    </svg>`;
+  }
+  async function abrirHis(e){
+    if(!lim().historial){ avisoLimite('historial'); return; }
+    const p = PX && PX.productos.find(x => x.e === e); if(!p) return;
+    document.getElementById('hsTit').textContent = p.n;
+    document.getElementById('hsBody').innerHTML = '<p class="muted">Cargando historial…</p>';
+    document.getElementById('hsVer').hidden = false; document.body.classList.add('conLista');
+    evento('historial', {item_id: e});
+    await cargarHis();
+    const s = serieHis(e);
+    if(!s.length){ document.getElementById('hsBody').innerHTML = '<p class="muted">Todavía no tenemos historial de este producto.</p>'; return; }
+    const ult = s[s.length - 1], mn = s.reduce((a, b) => b.v < a.v ? b : a), mx = s.reduce((a, b) => b.v > a.v ? b : a), t = tendencia(e);
+    document.getElementById('hsBody').innerHTML = `
+      <div class="hsHoy"><span class="muted">Precio más bajo hoy entre los súper</span><b>${fmt(ult.v)}</b>${t && Math.abs(t.pct) >= 1 ? `<span class="${t.pct < 0 ? 'baja' : 'sube'}">${t.pct < 0 ? 'Bajó' : 'Subió'} ${Math.abs(Math.round(t.pct))}% desde el ${fechaCorta(t.desde)}</span>` : s.length > 1 ? `<span class="muted">Sin cambios desde el ${fechaCorta(s[0].f)}</span>` : ''}</div>
+      ${graficoHis(s)}
+      <div class="hsEje"><span>${fechaCorta(s[0].f)}</span><span>${fechaCorta(ult.f)}</span></div>
+      ${s.length > 1 ? `<div class="hsStats"><span>Más bajo<b>${fmt(mn.v)}</b><small>${fechaCorta(mn.f)}</small></span><span>Más alto<b>${fmt(mx.v)}</b><small>${fechaCorta(mx.f)}</small></span></div>` : ''}
+      <p class="muted" style="font-size:12.5px">Precio online más bajo entre Coto, Jumbo, Disco, Vea, Carrefour y Día en cada actualización (lunes y miércoles), sin descuentos de bancos. Empezamos a guardarlo el 26/11/2026: el historial se completa con cada actualización.</p>`;
+  }
+  function cerrarHis(){ document.getElementById('hsVer').hidden = true; if(document.getElementById('lsVer').hidden && document.getElementById('vsVer').hidden) document.body.classList.remove('conLista'); }
+  document.addEventListener('click', ev => { const b = ev.target.closest('[data-hs]'); if(b) abrirHis(b.dataset.hs); });
+  document.getElementById('hsCerrar').addEventListener('click', cerrarHis);
+  document.addEventListener('keydown', ev => { if(ev.key === 'Escape' && !document.getElementById('hsVer').hidden) cerrarHis(); });
 
   // Lista del súper: se abre una lista guardada a pantalla completa y se van tildando los productos.
   // Lo tildado se guarda en la lista (l.ok), así no se pierde si se bloquea el celular.

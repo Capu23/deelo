@@ -101,6 +101,7 @@ if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
   fs.mkdirSync(path.join(ROOT, 'data/historial'), { recursive: true });
   fs.writeFileSync(path.join(ROOT, 'data/historial', data.actualizado + '.json'), JSON.stringify(hist));
   console.log('historial guardado:', 'data/historial/' + data.actualizado + '.json', Object.keys(hist.p).length, 'productos');
+  console.log('historial-resumen:', require('./historial-resumen').resumir(), 'productos');
   console.log('productos con precio en 2+ súper:', out.length, '/', canasta.length);
   console.log('precios absurdos descartados:', descartados);
   console.log('precios viejos sin stock sacados:', viejosSinStock);
