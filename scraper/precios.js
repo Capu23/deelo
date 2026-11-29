@@ -94,10 +94,11 @@ if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
 
   // Historial: una foto chica por semana en data/historial/AAAA-MM-DD.json, base para "subió/bajó",
   // alertas de precio y el plan Plus. Por producto, el precio de cada súper en el orden de `supers` (0 = sin precio).
-  // Se guarda el precio del súper (con su oferta si la hay), sin descuentos de bancos.
+  // Se guarda el precio de lista de cada súper (sin ofertas del súper ni descuentos de bancos): sirve para medir
+  // cuánto suben los precios de verdad (inflación), sin que una oferta de una semana lo distorsione.
   const supsH = Object.keys(data.supers);
-  const hist = { fecha: data.actualizado, supers: supsH, p: {} };
-  for (const x of out) hist.p[x.e] = supsH.map(s => (x.p[s] ? Math.round(x.p[s][0] * 100) / 100 : 0));
+  const hist = { fecha: data.actualizado, tipo: 'lista', supers: supsH, p: {} };
+  for (const x of out) hist.p[x.e] = supsH.map(s => { const v = x.p[s]; return v ? Math.round((v[1] > 0 ? v[1] : v[0]) * 100) / 100 : 0; });
   fs.mkdirSync(path.join(ROOT, 'data/historial'), { recursive: true });
   fs.writeFileSync(path.join(ROOT, 'data/historial', data.actualizado + '.json'), JSON.stringify(hist));
   console.log('historial guardado:', 'data/historial/' + data.actualizado + '.json', Object.keys(hist.p).length, 'productos');
