@@ -639,6 +639,16 @@ details.others[open] summary{margin-bottom:10px}
 .masCh{flex:none;width:16px;height:16px;color:var(--ink3)}
 body[data-vista="mas"] #foot{display:none}
 .masPlan{white-space:nowrap}
+.siCard{display:flex;align-items:center;gap:12px;width:100%;border:1.5px solid var(--green);background:var(--green-soft);border-radius:var(--r);padding:12px 14px;text-align:left;font:inherit;color:var(--ink);cursor:pointer}
+.siCard .masIco{background:var(--paper)}
+.siRes{display:flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:14px}
+.siRes b{font-size:28px;font-weight:700;letter-spacing:-.02em}.siRes .g{color:var(--green-text);font-weight:600;font-size:14px}
+.siIda{display:flex;flex-direction:column;gap:10px;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:14px}
+.siIda header{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:start}
+.siN{width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--on-navy);display:grid;place-items:center;font-weight:700;font-size:14px}
+.siIda .w{display:flex;flex-direction:column;gap:2px;min-width:0}.siIda .w b{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.siIda .w small{color:var(--green-text);font-weight:600;font-size:12.5px}
+.siTot{text-align:right}.siTot b{display:block;font-size:17px}.siTot s{font-size:12.5px;color:var(--ink3)}
+.siIda ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px;font-size:13.5px;color:var(--ink2)}
 .masPie{font-size:12px;color:var(--ink3);text-align:center}
 .pruebaBar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;background:#fff4d6;color:#5c4200;border-bottom:1px solid #f0d48a;font-size:12.5px;padding:7px max(16px,env(safe-area-inset-right,0px)) 7px max(16px,env(safe-area-inset-left,0px))}
 .pruebaPl{display:flex;align-items:center;gap:4px;margin-left:auto}
@@ -839,6 +849,7 @@ body[data-vista="mas"] #foot{display:none}
     <section class="col" style="gap:10px" id="cxListas" aria-label="Mis listas" hidden></section>
     <div class="fscroll" id="cxDays" role="group" aria-label="Día de compra"></div>
     <section class="col" style="gap:10px" id="cxRank" aria-label="Dónde te conviene"></section>
+    <section id="cxSemana" hidden></section>
     <section class="col" style="gap:10px"><h3 style="font-size:15px" id="cxItemsTitle">Productos</h3><div class="prod" id="cxItems"></div></section>
   </main>
 
@@ -936,6 +947,13 @@ body[data-vista="mas"] #foot{display:none}
       <form class="escForm" id="escForm"><label class="sr" for="escCodigo">Código de barras</label><input id="escCodigo" inputmode="numeric" autocomplete="off" placeholder="O escribí los números del código"><button class="btn green sm" type="submit">Buscar</button></form>
       <button class="btn ghost sm" id="escOtro" type="button" style="align-self:flex-start">Escanear otro</button>
     </div>
+  </div>
+</section>
+
+<section class="lsVer" id="siVer" hidden role="dialog" aria-modal="true" aria-labelledby="siTit">
+  <div class="lsVerIn">
+    <header class="lsVerHead"><div class="col" style="gap:2px;min-width:0"><h2 id="siTit">Tu semana ideal</h2><p class="muted" style="font-size:13px">Qué comprar, en qué súper y qué día</p></div><button class="btn ghost sm" id="siCerrar" type="button">Cerrar</button></header>
+    <div class="col" style="gap:14px" id="siBody"></div>
   </div>
 </section>
 
@@ -3525,6 +3543,9 @@ body[data-vista="mas"] #foot{display:none}
     document.getElementById('cxVaciar').hidden = !items.length;
     const days = [...Array(7)].map((_,i) => addDays(mondayOf(TODAY), i)).filter(d => d >= TODAY || iso(d) === iso(TODAY));
     document.getElementById('cxDays').innerHTML = items.length ? days.map(d => `<button class="fchip plain" data-cd="${iso(d)}" aria-pressed="${iso(d)===iso(cxDay)}">${iso(d)===iso(TODAY) ? 'Hoy' : DC[isoDow(d)] + ' ' + d.getDate()}</button>`).join('') : '';
+    const semEl = document.getElementById('cxSemana');
+    semEl.hidden = !items.length;
+    if(items.length) semEl.innerHTML = `<button class="siCard" type="button" data-semana-ideal><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></span><span class="masTx"><b>Armá tu semana ideal${lim().semana ? '' : ' <span class="proTag">Pro</span>'}</b><small>Repartí la compra entre los mejores días y súper de la semana con tus tarjetas.</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>`;
     const rank = document.getElementById('cxRank'), lista = document.getElementById('cxItems');
     if(!items.length){
       rank.innerHTML = `<div class="empty">Buscá productos en <b>Precios</b> y tocá <b>+ Carrito</b>. Acá te decimos en qué súper te conviene hacer toda la compra. Después podés guardarlo como lista para reusarlo.<br><br><button class="btn green" data-go="precios">Ir a Precios</button></div>`;
@@ -3783,6 +3804,7 @@ body[data-vista="mas"] #foot{display:none}
     modoLista: ['El modo lista del súper es de Plus y Pro', 'Abrí tu lista a pantalla completa y tildá los productos mientras comprás.', 'plus'],
     compartirLista: ['Compartir listas es del plan Pro', 'Mandá tu lista por WhatsApp para que otro la vea y la guarde.', 'pro'],
     topes: ['El control de topes es del plan Pro', 'Anotá tus compras y deelo te dice cuánto te queda del tope de cada promo, y ya no te muestra las que agotaste.', 'pro'],
+    semana: ['La semana ideal es del plan Pro', 'Con tu carrito y tus tarjetas, deelo arma qué comprar en qué súper y qué día de la semana para pagar lo menos posible.', 'pro'],
     escanear: ['Escanear es del plan Pro', 'Apuntá con la cámara al código de barras de un producto en el súper y mirá al instante dónde está más barato con tus tarjetas.', 'pro'],
     historial: ['El historial de precios es del plan Pro', 'Mirá cuánto subió cada producto, con su precio de lista sin ofertas ni descuentos.', 'pro'],
   };
@@ -3909,6 +3931,113 @@ body[data-vista="mas"] #foot{display:none}
   document.addEventListener('click', ev => { const b = ev.target.closest('[data-hs]'); if(b) abrirHis(b.dataset.hs); });
   document.getElementById('hsCerrar').addEventListener('click', cerrarHis);
   document.addEventListener('keydown', ev => { if(ev.key === 'Escape' && !document.getElementById('hsVer').hidden) cerrarHis(); });
+
+  // ---------- semana ideal (plan Pro) ----------
+  // Con el carrito y las tarjetas de la persona, arma en qué súper y qué día conviene comprar cada producto en los
+  // próximos 7 días, con como mucho N idas al súper. Usa las mismas cuentas que el Carrito (ofertas del súper, promos
+  // por cantidad, descuento del banco que no se suma con la oferta) y respeta lo que queda de cada tope (control de topes).
+  let siVisitas = store.get('deelo-si-visitas', 2);
+  // Costo de una compra en el súper s el día d: total, descuento del banco y qué promo usa.
+  function costoVisita(s, d, lista, usadoPlan){
+    let sub = 0; const filas = [];
+    for(const x of lista){
+      const r = x.p.p[s]; if(!r || !r[2]) return null;
+      const [pr0, li0, m0] = conPromo(r, d);
+      const st = (!m0 || x.q < m0.n) ? pr0 * x.q : (() => { const g = Math.floor(x.q / m0.n) * m0.n; return g * m0.u + (x.q - g) * pr0; })();
+      sub += st; filas.push({st, base: (li0 || pr0) * x.q, oferta: li0 > 0 || (m0 && x.q >= m0.n)});
+    }
+    let best = null;
+    if(hasProfile()) for(const pr of D.promos){
+      if(!pr.sup.includes(s) || !aplicaEn(pr, d) || pr.canal === 'online' || !match(pr).ok) continue;
+      let B = 0, resto = 0;
+      for(const f of filas){ if(!f.oferta || f.base * (1 - pr.pct / 100) < f.st) B += f.base; else resto += f.st; }
+      if(pr.min && B < pr.min) continue;
+      const q = quedaTope(pr, d); let cap = q != null ? q : (pr.tope && typeof pr.tope === 'object' ? pr.tope.m : Infinity);
+      if(conTope(pr)) cap = Math.max(0, cap - (usadoPlan[pr.id] || 0)); // lo ya usado en otras idas de este plan
+      const v = Math.min(B * pr.pct / 100, cap);
+      if(v > 0 && (!best || resto + B - v < best.fin)) best = {pr, v, fin: resto + B - v};
+    }
+    return {s, d, sub, fin: best ? best.fin : sub, desc: best ? best.v : 0, pr: best && best.pr};
+  }
+  // Busca la mejor combinación de hasta k idas (súper + día) y a qué ida va cada producto.
+  function semanaIdeal(items, k){
+    const dias = [...Array(7)].map((_, i) => addDays(TODAY, i));
+    const sups = Object.keys(PX.supers).concat(PX.supers.coto ? [] : ['coto']).filter(s => miSuper(s) && D.supers[s]);
+    const idas = [];
+    for(const d of dias) for(const s of sups){ if(items.some(x => x.p.p[s] && x.p.p[s][2])) idas.push({s, d}); }
+    // Precio estimado de cada producto en cada ida (oferta del súper o banco, el mejor; sin topes), para repartir.
+    const est = idas.map(({s, d}) => {
+      const pctBanco = hasProfile() ? Math.max(0, ...D.promos.filter(pr => pr.sup.includes(s) && aplicaEn(pr, d) && pr.canal !== 'online' && match(pr).ok).map(pr => pr.pct)) : 0;
+      return items.map(x => { const r = x.p.p[s]; if(!r || !r[2]) return Infinity; const [p0, l0] = conPromo(r, d); return Math.min(p0, (l0 || p0) * (1 - pctBanco / 100)) * x.q; });
+    });
+    // Para que sea rápido en el celular: solo las idas más prometedoras (las más baratas para todo el carrito y la
+    // más barata para cada producto), como mucho 16.
+    const cand = new Set();
+    const totalEst = est.map(fila => fila.reduce((a, v) => a + (v < Infinity ? v : 0), 0) + fila.filter(v => v === Infinity).length * 1e9);
+    est.map((_, i) => i).sort((a, b) => totalEst[a] - totalEst[b]).slice(0, 10).forEach(i => cand.add(i));
+    items.forEach((_, j) => { let b = -1; est.forEach((f, i) => { if(f[j] < Infinity && (b < 0 || f[j] < est[b][j])) b = i; }); if(b >= 0) cand.add(b); });
+    const lista = [...cand].slice(0, 16);
+    let mejor = null;
+    const evaluar = idx => {
+      // Cada producto va a la ida donde sale más barato; las idas que quedan vacías no cuentan.
+      const grupos = idx.map(() => []), faltan = [];
+      items.forEach((x, j) => { let b = -1; idx.forEach((i, g) => { if(est[i][j] < Infinity && (b < 0 || est[i][j] < est[idx[b]][j])) b = g; }); if(b < 0) faltan.push(x); else grupos[b].push(x); });
+      if(faltan.length > (mejor ? mejor.faltan.length : Infinity)) return;
+      const usado = {}, visitas = [];
+      const orden = idx.map((i, g) => ({i, g})).filter(o => grupos[o.g].length).sort((a, b) => idas[a.i].d - idas[b.i].d);
+      for(const o of orden){
+        const c = costoVisita(idas[o.i].s, idas[o.i].d, grupos[o.g], usado); if(!c) return;
+        if(c.pr && conTope(c.pr)) usado[c.pr.id] = (usado[c.pr.id] || 0) + c.desc;
+        visitas.push({...c, items: grupos[o.g]});
+      }
+      const total = visitas.reduce((a, v) => a + v.fin, 0);
+      if(!mejor || faltan.length < mejor.faltan.length || (faltan.length === mejor.faltan.length && total < mejor.total - 1)) mejor = {visitas, total, faltan};
+    };
+    // Se prueban todas las combinaciones de 1 a k idas entre las candidatas.
+    const n = lista.length, K = Math.min(k, n);
+    for(let t = 1; t <= K; t++) (function combos(start, acc){ if(acc.length === t){ evaluar(acc); return; } for(let i = start; i < n; i++) combos(i + 1, acc.concat(lista[i])); })(0, []);
+    return mejor;
+  }
+  // Referencia: todo hoy en el súper más conveniente (lo que muestra el Carrito).
+  function todoHoy(items){
+    let m = null;
+    for(const s of Object.keys(D.supers).filter(miSuper)){ const c = costoVisita(s, TODAY, items, {}); if(c && (!m || c.fin < m.fin)) m = c; }
+    return m;
+  }
+  function abrirSemanaIdeal(){
+    if(!lim().semana){ avisoLimite('semana'); return; }
+    if(!PX){ cargarPrecios().then(abrirSemanaIdeal); return; }
+    document.getElementById('siVer').hidden = false; document.body.classList.add('conLista');
+    evento('semana-ideal', {visitas: siVisitas});
+    pintarSemanaIdeal();
+  }
+  function pintarSemanaIdeal(){
+    const body = document.getElementById('siBody');
+    const items = cart().map(x => ({...x, p: PX.productos.find(p => p.e === x.e)})).filter(x => x.p);
+    const sel3 = `<div class="col" style="gap:6px"><span class="muted" style="font-size:13px;font-weight:600">¿Cuántas veces querés ir al súper esta semana?</span><div class="mineTog" role="group" aria-label="Idas al súper">${[1, 2, 3].map(n => `<button type="button" data-siv="${n}" aria-pressed="${siVisitas === n}">${n} ${n === 1 ? 'vez' : 'veces'}</button>`).join('')}</div></div>`;
+    if(!items.length){ body.innerHTML = `<p class="muted">Agregá productos al carrito desde Precios y deelo te arma la semana ideal: qué comprar en qué súper y qué día, con tus tarjetas.</p><button class="btn green" type="button" data-go="precios">Ir a Precios</button>`; return; }
+    body.innerHTML = sel3 + '<p class="muted">Calculando…</p>';
+    setTimeout(() => {
+      const plan = semanaIdeal(items, siVisitas), hoy = todoHoy(items);
+      if(!plan || !plan.visitas.length){ body.innerHTML = sel3 + '<p class="muted">No encontramos dónde comprar estos productos en tus súper.</p>'; return; }
+      const ahorro = hoy ? hoy.fin - plan.total : 0;
+      const nomDia = d => iso(d) === iso(TODAY) ? 'Hoy' : DIAS[isoDow(d)].charAt(0).toUpperCase() + DIAS[isoDow(d)].slice(1) + ' ' + d.getDate() + '/' + (d.getMonth() + 1);
+      body.innerHTML = sel3 + `
+        <div class="siRes"><span class="muted">Total de la semana</span><b>${fmt(plan.total)}</b>${ahorro >= 1 ? `<span class="g">Ahorrás ${fmt(ahorro)} frente a comprar todo hoy en ${esc(D.supers[hoy.s].n)} (${fmt(hoy.fin)})</span>` : `<span class="muted">Comprar todo junto ya es lo más conveniente.</span>`}</div>
+        ${plan.visitas.map((v, i) => `<article class="siIda">
+          <header><span class="siN">${i + 1}</span><span class="w"><b>${nomDia(v.d)} · ${sbadge(v.s)} ${esc(D.supers[v.s].n)}</b><small>${v.pr ? `${v.pr.pct}% con ${esc(entName(v.pr))} · ahorrás ${fmt(v.desc)}` : 'Sin descuento del banco ese día'}</small></span><span class="siTot"><b>${fmt(v.fin)}</b>${v.desc ? `<s>${fmt(v.sub)}</s>` : ''}</span></header>
+          <ul>${v.items.map(x => `<li><span>${x.q} × ${esc(x.p.n)}</span></li>`).join('')}</ul>
+          ${sucHTML(v.s, 'cpSuc')}
+        </article>`).join('')}
+        ${plan.faltan.length ? `<p class="w" style="font-size:13px">No están en tus súper: ${esc(plan.faltan.map(x => x.p.n).join(', '))}.</p>` : ''}
+        <p class="muted" style="font-size:12px">Precios online y promos de los próximos 7 días con tus tarjetas. La oferta del súper y el descuento del banco no se suman: se toma el mayor. Respeta lo que te queda de cada tope según tu control de topes.</p>`;
+    }, 30);
+  }
+  document.getElementById('siBody').addEventListener('click', ev => { const b = ev.target.closest('[data-siv]'); if(b){ siVisitas = Number(b.dataset.siv); store.set('deelo-si-visitas', siVisitas); pintarSemanaIdeal(); } });
+  const cerrarSI = () => { document.getElementById('siVer').hidden = true; if(document.getElementById('lsVer').hidden && document.getElementById('vsVer').hidden) document.body.classList.remove('conLista'); };
+  document.getElementById('siCerrar').addEventListener('click', cerrarSI);
+  document.getElementById('siVer').addEventListener('click', ev => { if(ev.target.closest('[data-go]')) cerrarSI(); });
+  document.addEventListener('click', ev => { if(ev.target.closest('[data-semana-ideal]')) abrirSemanaIdeal(); });
 
   // ---------- escanear código de barras (plan Pro) ----------
   // Abre la cámara trasera y lee el código de barras (EAN-13, EAN-8, UPC). En Chrome y Android usa el lector del
