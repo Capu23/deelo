@@ -666,6 +666,7 @@ body[data-vista="mas"] #foot{display:none}
 .siCard .masIco{background:var(--paper)}
 .siRes{display:flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:14px}
 .siRes b{font-size:28px;font-weight:700;letter-spacing:-.02em}.siRes .g{color:var(--green-text);font-weight:600;font-size:14px}
+.siNota{font-size:13.5px;color:var(--ink2);background:var(--sunk);border-radius:var(--r-sm);padding:9px 12px}
 .siIda{display:flex;flex-direction:column;gap:10px;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:14px}
 .siIda header{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:start}
 .siN{width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--on-navy);display:grid;place-items:center;font-weight:700;font-size:14px}
@@ -3963,6 +3964,7 @@ body[data-vista="mas"] #foot{display:none}
   // próximos 7 días, con como mucho N idas al súper. Usa las mismas cuentas que el Carrito (ofertas del súper, promos
   // por cantidad, descuento del banco que no se suma con la oferta) y respeta lo que queda de cada tope (control de topes).
   let siVisitas = store.get('deelo-si-visitas', 2);
+  const SI_MIN_AHORRO = 2000; // una ida más al súper tiene que ahorrar al menos esto
   // Costo de una compra en el súper s el día d: total, descuento del banco y qué promo usa.
   function costoVisita(s, d, lista, usadoPlan){
     let sub = 0; const filas = [];
@@ -4003,12 +4005,10 @@ body[data-vista="mas"] #foot{display:none}
     est.map((_, i) => i).sort((a, b) => totalEst[a] - totalEst[b]).slice(0, 10).forEach(i => cand.add(i));
     items.forEach((_, j) => { let b = -1; est.forEach((f, i) => { if(f[j] < Infinity && (b < 0 || f[j] < est[b][j])) b = i; }); if(b >= 0) cand.add(b); });
     const lista = [...cand].slice(0, 16);
-    let mejor = null;
     const evaluar = idx => {
       // Cada producto va a la ida donde sale más barato; las idas que quedan vacías no cuentan.
       const grupos = idx.map(() => []), faltan = [];
       items.forEach((x, j) => { let b = -1; idx.forEach((i, g) => { if(est[i][j] < Infinity && (b < 0 || est[i][j] < est[idx[b]][j])) b = g; }); if(b < 0) faltan.push(x); else grupos[b].push(x); });
-      if(faltan.length > (mejor ? mejor.faltan.length : Infinity)) return;
       const usado = {}, visitas = [];
       const orden = idx.map((i, g) => ({i, g})).filter(o => grupos[o.g].length).sort((a, b) => idas[a.i].d - idas[b.i].d);
       for(const o of orden){
@@ -4017,12 +4017,23 @@ body[data-vista="mas"] #foot{display:none}
         visitas.push({...c, items: grupos[o.g]});
       }
       const total = visitas.reduce((a, v) => a + v.fin, 0);
-      if(!mejor || faltan.length < mejor.faltan.length || (faltan.length === mejor.faltan.length && total < mejor.total - 1)) mejor = {visitas, total, faltan};
+      const t = visitas.length; if(!t) return;
+      const m = porT[t];
+      if(!m || faltan.length < m.faltan.length || (faltan.length === m.faltan.length && total < m.total - 1)) porT[t] = {visitas, total, faltan};
     };
+    const porT = {};
     // Se prueban todas las combinaciones de 1 a k idas entre las candidatas.
     const n = lista.length, K = Math.min(k, n);
     for(let t = 1; t <= K; t++) (function combos(start, acc){ if(acc.length === t){ evaluar(acc); return; } for(let i = start; i < n; i++) combos(i + 1, acc.concat(lista[i])); })(0, []);
-    return mejor;
+    // Regla: una ida más se propone solo si consigue productos que faltaban o ahorra al menos SI_MIN_AHORRO.
+    let elegido = null;
+    for(let t = 1; t <= K; t++){
+      const c = porT[t]; if(!c) continue;
+      if(!elegido || c.faltan.length < elegido.faltan.length) { elegido = {...c, ahorroIda: elegido ? elegido.total - c.total : 0}; continue; }
+      if(c.faltan.length === elegido.faltan.length && elegido.total - c.total >= SI_MIN_AHORRO) elegido = {...c, ahorroIda: elegido.total - c.total};
+    }
+    if(elegido) elegido.pedidas = k;
+    return elegido;
   }
   // Referencia: todo hoy en el súper más conveniente (lo que muestra el Carrito).
   function todoHoy(items){
@@ -4050,6 +4061,8 @@ body[data-vista="mas"] #foot{display:none}
       const nomDia = d => iso(d) === iso(TODAY) ? 'Hoy' : DIAS[isoDow(d)].charAt(0).toUpperCase() + DIAS[isoDow(d)].slice(1) + ' ' + d.getDate() + '/' + (d.getMonth() + 1);
       body.innerHTML = sel3 + `
         <div class="siRes"><span class="muted">Total de la semana</span><b>${fmt(plan.total)}</b>${ahorro >= 1 ? `<span class="g">Ahorrás ${fmt(ahorro)} frente a comprar todo hoy en ${esc(D.supers[hoy.s].n)} (${fmt(hoy.fin)})</span>` : `<span class="muted">Comprar todo junto ya es lo más conveniente.</span>`}</div>
+        ${plan.visitas.length > 1 && plan.ahorroIda >= 1 ? `<p class="siNota">Ir ${plan.visitas.length} veces te ahorra ${fmt(plan.ahorroIda)} más que hacer todo en ${plan.visitas.length === 2 ? 'una sola ida' : plan.visitas.length - 1 + ' idas'}.</p>` : ''}
+        ${plan.pedidas > plan.visitas.length ? `<p class="siNota">Con ${plan.pedidas} idas ahorrarías menos de ${fmt(SI_MIN_AHORRO)}, así que te armamos ${plan.visitas.length === 1 ? 'una sola' : plan.visitas.length}.</p>` : ''}
         ${plan.visitas.map((v, i) => `<article class="siIda">
           <header><span class="siN">${i + 1}</span><span class="w"><b>${nomDia(v.d)} · ${sbadge(v.s)} ${esc(D.supers[v.s].n)}</b><small>${v.pr ? `${v.pr.pct}% con ${esc(entName(v.pr))} · ahorrás ${fmt(v.desc)}` : 'Sin descuento del banco ese día'}</small></span><span class="siTot"><b>${fmt(v.fin)}</b>${v.desc ? `<s>${fmt(v.sub)}</s>` : ''}</span></header>
           <ul>${v.items.map(x => `<li><span>${x.q} × ${esc(x.p.n)}</span></li>`).join('')}</ul>
