@@ -3620,9 +3620,11 @@ body[data-vista="mas"] #foot{display:none}
   };
   const NOMBRE_PLAN = {gratis: 'Gratis', plus: 'Plus', pro: 'Pro'};
   let planCuenta = null; // {plan, hasta} que manda cuenta.js al iniciar sesión
-  (function(){ const q = new URLSearchParams(location.search).get('plan'); if(q === 'real') store.set('deelo-plan-prueba', null); else if(q && LIM[q]) store.set('deelo-plan-prueba', q); })();
+  // El selector de plan es solo del ambiente de prueba: en deelo.ar no hace nada.
+  const EN_DEELO = /(^|\.)deelo\.ar$/.test(location.hostname);
+  (function(){ if(EN_DEELO) return; const q = new URLSearchParams(location.search).get('plan'); if(q === 'real') store.set('deelo-plan-prueba', null); else if(q && LIM[q]) store.set('deelo-plan-prueba', q); })();
   const enPromo = () => iso(TODAY) <= PROMO_PRO_HASTA;
-  const planPrueba = () => { const p = store.get('deelo-plan-prueba', null); return LIM[p] ? p : null; };
+  const planPrueba = () => { if(EN_DEELO) return null; const p = store.get('deelo-plan-prueba', null); return LIM[p] ? p : null; };
   function miPlan(){
     if(planPrueba()) return planPrueba();
     if(enPromo()) return 'pro';
@@ -4017,7 +4019,7 @@ body[data-vista="mas"] #foot{display:none}
         paso();
       } else {
         escMsg('Cargando el lector…');
-        if(!escLib) escLib = new Promise((ok, mal) => { const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js'; s.onload = () => ok(window.ZXing); s.onerror = mal; document.head.appendChild(s); });
+        if(!escLib) escLib = new Promise((ok, mal) => { const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js'; s.integrity = 'sha384-BzBxP10ZE72aitqj5UMmUsbKFliP/DZqA8Wq+BNNhlIJDGoEd1tpkMYXOg9+n6sB'; s.crossOrigin = 'anonymous'; s.onload = () => ok(window.ZXing); s.onerror = mal; document.head.appendChild(s); });
         const Z = await escLib; if(!escActivo) return;
         const hints = new Map(); hints.set(Z.DecodeHintType.POSSIBLE_FORMATS, [Z.BarcodeFormat.EAN_13, Z.BarcodeFormat.EAN_8, Z.BarcodeFormat.UPC_A, Z.BarcodeFormat.UPC_E]);
         // Cada 0,2 s se toma una foto del video y se busca el código (más confiable que el modo continuo de la librería).
