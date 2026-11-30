@@ -38,6 +38,8 @@ jobs:
             git fetch -q origin main prueba
             git reset -q --hard origin/prueba
             git checkout origin/main -- data
+            # Historial por producto (plan Pro): se rearma con las fotos semanales que llegaron de main.
+            if [ -f scraper/historial-resumen.js ]; then node scraper/historial-resumen.js; fi
             node scraper/build.js > /dev/null
             git add -A data src/app.html index.html descuentos promos sitemap.xml
             if git diff --cached --quiet; then echo "Prueba ya tiene los datos de deelo.ar."; exit 0; fi
