@@ -282,7 +282,7 @@ body.conLista{overflow:hidden}
 .shFaq{max-height:60vh;overflow-y:auto}
 .shFaq h2{display:none}
 .shForm{display:flex;flex-direction:column;gap:10px}
-.shForm textarea,.shForm input{width:100%;border:1px solid var(--rule);border-radius:11px;padding:11px 12px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink);resize:vertical}
+.shForm textarea,.shForm input,.shForm select{width:100%;border:1px solid var(--rule);border-radius:11px;padding:11px 12px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink);resize:vertical}
 .shTipos{display:flex;gap:6px;flex-wrap:wrap}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 body.conHola{overflow:hidden}
@@ -650,6 +650,19 @@ body[data-vista="mas"] #foot{display:none}
 .siIda .w{display:flex;flex-direction:column;gap:2px;min-width:0}.siIda .w b{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.siIda .w small{color:var(--green-text);font-weight:600;font-size:12.5px}
 .siTot{text-align:right}.siTot b{display:block;font-size:17px}.siTot s{font-size:12.5px;color:var(--ink3)}
 .siIda ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px;font-size:13.5px;color:var(--ink2)}
+.rsTot{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rsTot span{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:12px 14px}
+.rsTot small{font-size:12.5px;color:var(--ink3)}.rsTot b{font-size:24px;font-weight:700;letter-spacing:-.02em}.rsTot em{font-style:normal;font-size:12.5px;color:var(--ink2)}
+.rsTot .g b{color:var(--green-text)}
+.rsAcc{display:flex;gap:8px;flex-wrap:wrap}.rsAcc svg{width:15px;height:15px}
+.rsSec{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden}
+.rsSec h3{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);padding:12px 14px 6px}
+.rsFila{display:grid;grid-template-columns:1fr 28px auto 76px;gap:8px;align-items:center;padding:9px 14px;border-top:1px solid var(--rule);font-size:14px}
+.rsFila .w{display:flex;align-items:center;gap:8px;min-width:0}.rsFila > span:nth-child(2){color:var(--ink3);font-size:12.5px;text-align:right}
+.rsFila .g,.rsCompra .g{color:var(--green-text);text-align:right}
+.rsCompra{display:grid;grid-template-columns:1fr auto 32px;gap:8px;align-items:center;padding:9px 14px;border-top:1px solid var(--rule)}
+.rsCompra .w{display:flex;flex-direction:column;min-width:0}.rsCompra .w small{font-size:12.5px;color:var(--ink3)}
+.rsM{display:flex;flex-direction:column;align-items:flex-end}.rsM small{font-size:12.5px}
 .masPie{font-size:12px;color:var(--ink3);text-align:center}
 .pruebaBar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;background:#fff4d6;color:#5c4200;border-bottom:1px solid #f0d48a;font-size:12.5px;padding:7px max(16px,env(safe-area-inset-right,0px)) 7px max(16px,env(safe-area-inset-left,0px))}
 .pruebaPl{display:flex;align-items:center;gap:4px;margin-left:auto}
@@ -761,7 +774,7 @@ body[data-vista="mas"] #foot{display:none}
       <button data-go="precios">Precios</button>
       <button data-go="carrito">Carrito<span class="cbadge" data-cbadge hidden></span></button>
       <div class="masWrap"><button class="masBtn" type="button" data-mas="mDesk" aria-haspopup="true" aria-expanded="false">Más<svg class="ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-        <div class="masMenu" id="mDesk" hidden><button data-go="tarjetas">Mi billetera</button><button data-go="planes">Planes</button><button data-go="todas">Todas las promos</button><button data-tour="1">Cómo usar deelo</button><button data-share="deelo">Compartir deelo</button><button data-faq="1">Preguntas frecuentes</button><button data-comentar="1">Contanos qué mejorar</button></div></div>
+        <div class="masMenu" id="mDesk" hidden><button data-go="tarjetas">Mi billetera</button><button data-go="planes">Planes</button><button data-resumen="1">Resumen del mes</button><button data-go="todas">Todas las promos</button><button data-tour="1">Cómo usar deelo</button><button data-share="deelo">Compartir deelo</button><button data-faq="1">Preguntas frecuentes</button><button data-comentar="1">Contanos qué mejorar</button></div></div>
     </nav>
     <div class="topRight">
       <button class="profileBtn" id="profileBtn" data-go="tarjetas"></button>
@@ -877,6 +890,7 @@ body[data-vista="mas"] #foot{display:none}
       <button class="masFila" type="button" data-go="planes"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8-4.3-4.1 5.9-.9z"/></svg></span><span class="masTx"><b>Planes</b><small id="masSubPlan"></small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
       <button class="masFila" type="button" data-go="todas"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><span class="masTx"><b>Todas las promos</b><small>Todos los descuentos de la semana, de todos los bancos</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
       <button class="masFila" type="button" data-go="carrito"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span><span class="masTx"><b>Mis listas</b><small>Tus listas guardadas, en el Carrito</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="masFila" type="button" data-resumen><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span class="masTx"><b>Resumen del mes <span class="proTag" id="masResPro">Pro</span></b><small>Cuánto gastaste y ahorraste, por súper y por banco</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
     </section>
     <section class="masGrupo" aria-labelledby="masT2"><h3 id="masT2">Ayuda</h3>
       <button class="masFila" type="button" data-tour="1"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></span><span class="masTx"><b>Cómo usar deelo</b><small>Volvé a ver el recorrido guiado</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
@@ -955,6 +969,13 @@ body[data-vista="mas"] #foot{display:none}
   <div class="lsVerIn">
     <header class="lsVerHead"><div class="col" style="gap:2px;min-width:0"><h2 id="siTit">Tu semana ideal</h2><p class="muted" style="font-size:13px">Qué comprar, en qué súper y qué día</p></div><button class="btn ghost sm" id="siCerrar" type="button">Cerrar</button></header>
     <div class="col" style="gap:14px" id="siBody"></div>
+  </div>
+</section>
+
+<section class="lsVer" id="rsVer" hidden role="dialog" aria-modal="true" aria-labelledby="rsTit">
+  <div class="lsVerIn">
+    <header class="lsVerHead"><div class="col" style="gap:2px;min-width:0"><h2 id="rsTit">Resumen del mes</h2><p class="muted" style="font-size:13px">Cuánto gastaste y cuánto ahorraste</p></div><button class="btn ghost sm" id="rsCerrar" type="button">Cerrar</button></header>
+    <div class="col" style="gap:14px" id="rsBody"></div>
   </div>
 </section>
 
@@ -3115,7 +3136,7 @@ body[data-vista="mas"] #foot{display:none}
         ${opt && !(conTope(pr) && lim().topes) ? `<div class="col" style="gap:4px"><span>Con ${fmt(gasto)} usás el ${Math.round(pctUse)}% del tope. Para aprovecharlo entero, gastá <b>${fmt(opt)}</b>${pr.tope.p==='mes' ? ' en el mes' : pr.tope.p==='semana' ? ' en la semana' : pr.tope.p==='dia' ? ' ese día' : ' en esa compra'}.</span><div class="meter"><i style="width:${pctUse}%"></i></div></div>` : ''}
         ${pr.tope && pr.tope.extra ? `<span>Tope adicional ${esc(pr.tope.extra)}.</span>` : ''}
         ${pr.nota ? `<span>${esc(pr.nota)}</span>` : ''}
-        ${topeHTML(pr)}
+        ${topeHTML(pr, s)}
         ${sucHTML(s, 'cpSuc')}
         <span class="muted">Vigencia: ${pr.fechas ? 'solo el ' + pr.fechas.map(ddmm).join(' y ') : pr.vig ? 'hasta el ' + ddmm(pr.vig.hasta) : 'mientras el súper la publique (la revisamos cada lunes)'}. Fuentes: ${fu}</span>
       </div>
@@ -3805,6 +3826,7 @@ body[data-vista="mas"] #foot{display:none}
     modoLista: ['El modo lista del súper es de Plus y Pro', 'Abrí tu lista a pantalla completa y tildá los productos mientras comprás.', 'plus'],
     compartirLista: ['Compartir listas es del plan Pro', 'Mandá tu lista por WhatsApp para que otro la vea y la guarde.', 'pro'],
     topes: ['El control de topes es del plan Pro', 'Anotá tus compras y deelo te dice cuánto te queda del tope de cada promo, y ya no te muestra las que agotaste.', 'pro'],
+    resumen: ['El resumen del mes es del plan Pro', 'Anotá tus compras y mirá cuánto gastaste y cuánto ahorraste cada mes, por súper y por banco, y bajalo a Excel.', 'pro'],
     semana: ['La semana ideal es del plan Pro', 'Con tu carrito y tus tarjetas, deelo arma qué comprar en qué súper y qué día de la semana para pagar lo menos posible.', 'pro'],
     escanear: ['Escanear es del plan Pro', 'Apuntá con la cámara al código de barras de un producto en el súper y mirá al instante dónde está más barato con tus tarjetas.', 'pro'],
     historial: ['El historial de precios es del plan Pro', 'Mirá cuánto subió cada producto, con su precio de lista sin ofertas ni descuentos.', 'pro'],
@@ -3932,6 +3954,100 @@ body[data-vista="mas"] #foot{display:none}
   document.addEventListener('click', ev => { const b = ev.target.closest('[data-hs]'); if(b) abrirHis(b.dataset.hs); });
   document.getElementById('hsCerrar').addEventListener('click', cerrarHis);
   document.addEventListener('keydown', ev => { if(ev.key === 'Escape' && !document.getElementById('hsVer').hidden) cerrarHis(); });
+
+  // ---------- resumen del mes (plan Pro) ----------
+  // Con las compras anotadas (P.usos: con promo desde Mi semana o el control de topes, o cualquier compra desde acá),
+  // muestra cuánto gastaste y cuánto ahorraste en el mes, por súper y por banco o billetera, y lo exporta a Excel.
+  const MESES_L = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  let rsMes = iso(TODAY).slice(0, 7);
+  const nomMes = k => MESES_L[+k.slice(5) - 1] + ' ' + k.slice(0, 4);
+  const supDeUso = u => u.s || (promoPorId(u.id) || {sup: []}).sup[0] || '';
+  function abrirResumen(){
+    if(!lim().resumen){ avisoLimite('resumen'); return; }
+    cerrarMas(); document.getElementById('rsVer').hidden = false; document.body.classList.add('conLista');
+    evento('resumen-mes'); pintarResumen();
+  }
+  function pintarResumen(){
+    const meses = [0, 1, 2].map(i => { const d = new Date(TODAY.getFullYear(), TODAY.getMonth() - i, 1); return iso(d).slice(0, 7); });
+    const us = usos().filter(u => u.f.slice(0, 7) === rsMes).sort((a, b) => b.f.localeCompare(a.f));
+    const gasto = us.reduce((a, u) => a + u.m, 0), ahorro = us.reduce((a, u) => a + (u.a || 0), 0);
+    const porSup = {}, porEnt = {};
+    us.forEach(u => { const s = supDeUso(u), x = porSup[s] ||= {n: 0, m: 0, a: 0}; x.n++; x.m += u.m; x.a += u.a || 0; const pr = u.id && promoPorId(u.id); if(pr && u.a){ const e = porEnt[pr.ent] ||= {n: 0, a: 0}; e.n++; e.a += u.a; } });
+    const tabs = `<div class="mineTog" role="group" aria-label="Mes">${meses.map(k => `<button type="button" data-rsm="${k}" aria-pressed="${k === rsMes}">${nomMes(k).replace(/ \d+$/, '').replace(/^./, c => c.toUpperCase())}</button>`).join('')}</div>`;
+    const acc = `<div class="rsAcc"><button class="btn green sm" type="button" data-rs-anotar>${ICO_TOPE}Anotar una compra</button>${us.length ? `<button class="btn ghost sm" type="button" data-rs-excel>Descargar Excel</button>` : ''}</div>`;
+    const body = document.getElementById('rsBody');
+    if(!us.length){ body.innerHTML = tabs + `<p class="muted">Todavía no anotaste compras en ${nomMes(rsMes)}. Anotalas desde acá o desde cada promo en Mi semana, y deelo te muestra cuánto gastaste y cuánto ahorraste.</p>` + acc; return; }
+    body.innerHTML = tabs + `
+      <div class="rsTot"><span><small>Gastaste</small><b>${fmt(gasto)}</b><em>${us.length} ${us.length === 1 ? 'compra' : 'compras'}</em></span><span class="g"><small>Ahorraste</small><b>${fmt(ahorro)}</b><em>${gasto ? Math.round(ahorro / gasto * 100) : 0}% de lo que gastaste</em></span></div>
+      ${acc}
+      <section class="rsSec"><h3>Por súper</h3>${Object.entries(porSup).sort((a, b) => b[1].m - a[1].m).map(([s, x]) => `<div class="rsFila"><span class="w">${D.supers[s] ? sbadge(s) + esc(D.supers[s].n) : 'Otro'}</span><span>${x.n}</span><b>${fmt(x.m)}</b><span class="g">${x.a ? '−' + fmt(x.a) : ''}</span></div>`).join('')}</section>
+      ${Object.keys(porEnt).length ? `<section class="rsSec"><h3>Ahorro por banco o billetera</h3>${Object.entries(porEnt).sort((a, b) => b[1].a - a[1].a).map(([e, x]) => `<div class="rsFila"><span class="w">${eb(e)}${esc(D.entidades[e] ? D.entidades[e].n : e)}</span><span>${x.n}</span><b class="g">${fmt(x.a)}</b><span></span></div>`).join('')}</section>` : ''}
+      <section class="rsSec"><h3>Compras</h3>${us.map(u => { const pr = u.id && promoPorId(u.id), s = supDeUso(u); return `<div class="rsCompra"><span class="w"><b>${fechaCorta(u.f)} · ${D.supers[s] ? esc(D.supers[s].n) : ''}</b><small>${pr ? `${pr.pct}% con ${esc(entName(pr))}` : 'Sin promo'}</small></span><span class="rsM"><b>${fmt(u.m)}</b>${u.a ? `<small class="g">−${fmt(u.a)}</small>` : ''}</span><button class="lsX" type="button" data-rs-borrar="${esc(u.id || '')}|${u.f}|${u.m}|${s}" aria-label="Borrar compra">✕</button></div>`; }).join('')}</section>
+      <p class="muted" style="font-size:12px">El ahorro es el reintegro o descuento de cada promo según lo que anotaste. Se guardan los últimos 3 meses.</p>`;
+  }
+  // Anotar cualquier compra (con o sin promo) desde el resumen.
+  function abrirAnotarLibre(){
+    const sups = Object.keys(D.supers).filter(miSuper);
+    abrirSh(`<h2 id="shTit">Anotar una compra</h2>
+      <form class="shForm" id="libreForm">
+        <label for="lbSup" style="font-size:13px;font-weight:600">Súper</label>
+        <select id="lbSup">${sups.map(s => `<option value="${s}">${esc(D.supers[s].n)}</option>`).join('')}</select>
+        <label for="lbFecha" style="font-size:13px;font-weight:600">Día</label>
+        <input id="lbFecha" type="date" value="${iso(TODAY)}" max="${iso(TODAY)}">
+        <label for="lbMonto" style="font-size:13px;font-weight:600">¿Cuánto pagaste?</label>
+        <input id="lbMonto" type="text" inputmode="numeric" autocomplete="off" placeholder="Ej.: 45.000">
+        <label for="lbPromo" style="font-size:13px;font-weight:600">¿Usaste alguna promo?</label>
+        <select id="lbPromo"></select>
+        <p class="shOk" id="lbCalc" role="status"></p>
+        <button class="btn green" type="submit" style="justify-content:center;padding:12px 16px">Guardar</button>
+      </form>`);
+    promosLibre();
+  }
+  function promosLibre(){
+    const s = document.getElementById('lbSup').value, d = deIso(document.getElementById('lbFecha').value || iso(TODAY)), sel0 = document.getElementById('lbPromo').value;
+    const ps = D.promos.filter(pr => pr.sup.includes(s) && aplicaEn(pr, d) && pr.canal !== 'online' && match(pr).ok).sort((a, b) => b.pct - a.pct);
+    document.getElementById('lbPromo').innerHTML = '<option value="">Sin promo</option>' + ps.map(pr => `<option value="${esc(pr.id)}"${pr.id === sel0 ? ' selected' : ''}>${pr.pct}% con ${esc(entName(pr))}</option>`).join('');
+    calcLibre();
+  }
+  function reintegroLibre(){
+    const id = document.getElementById('lbPromo').value, pr = id && promoPorId(id), monto = Number(document.getElementById('lbMonto').value.replace(/\D/g, '')) || 0, d = deIso(document.getElementById('lbFecha').value || iso(TODAY));
+    if(!pr || !monto) return {pr, monto, a: 0, cap: false};
+    let tope = pr.tope && typeof pr.tope === 'object' ? pr.tope.m : Infinity;
+    if(conTope(pr)) tope = Math.max(0, pr.tope.m - usadoTope(pr, d));
+    const bruto = monto * pr.pct / 100;
+    return {pr, monto, a: Math.round(Math.min(bruto, tope)), cap: bruto > tope};
+  }
+  function calcLibre(){ const r = reintegroLibre(); document.getElementById('lbCalc').textContent = r.pr && r.monto ? `Reintegro: ${fmt(r.a)}${r.cap ? ' (llegás al tope)' : ''}` : ''; }
+  shBody.addEventListener('change', ev => { if(ev.target.closest('#libreForm') && /lbSup|lbFecha/.test(ev.target.id)) promosLibre(); else if(ev.target.id === 'lbPromo') calcLibre(); });
+  shBody.addEventListener('input', ev => { if(ev.target.id === 'lbMonto') calcLibre(); });
+  shBody.addEventListener('submit', ev => {
+    if(ev.target.id !== 'libreForm') return;
+    ev.preventDefault();
+    const r = reintegroLibre(); if(!r.monto) return;
+    const f = document.getElementById('lbFecha').value || iso(TODAY);
+    usos().push({id: r.pr ? r.pr.id : null, s: document.getElementById('lbSup').value, f, m: r.monto, a: r.a});
+    const corte = iso(addDays(TODAY, -100)); P.usos = usos().filter(u => u.f >= corte);
+    save(); evento('resumen-anotar', {promo: r.pr ? 'si' : 'no'}); cerrarSh(); rsMes = f.slice(0, 7); pintarResumen(); renderWeek();
+  });
+  // Excel: CSV con punto y coma (así lo abre bien el Excel en castellano) y BOM para los acentos.
+  function descargarResumen(){
+    const us = usos().filter(u => u.f.slice(0, 7) === rsMes).sort((a, b) => a.f.localeCompare(b.f));
+    const q = v => '"' + String(v).replace(/"/g, '""') + '"';
+    const filas = [['Fecha', 'Súper', 'Promo', 'Banco o billetera', 'Monto', 'Ahorro', 'Pagado']].concat(us.map(u => { const pr = u.id && promoPorId(u.id), s = supDeUso(u); return [u.f.split('-').reverse().join('/'), D.supers[s] ? D.supers[s].n : '', pr ? pr.pct + '%' : 'Sin promo', pr ? entName(pr) : '', u.m, u.a || 0, u.m - (u.a || 0)]; }));
+    const csv = '﻿' + filas.map(f => f.map(q).join(';')).join('\r\n');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], {type: 'text/csv;charset=utf-8'})); a.download = `deelo-${rsMes}.csv`;
+    document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    evento('resumen-excel');
+  }
+  document.getElementById('rsBody').addEventListener('click', ev => {
+    const m = ev.target.closest('[data-rsm]'); if(m){ rsMes = m.dataset.rsm; pintarResumen(); return; }
+    if(ev.target.closest('[data-rs-anotar]')){ abrirAnotarLibre(); return; }
+    if(ev.target.closest('[data-rs-excel]')){ descargarResumen(); return; }
+    const b = ev.target.closest('[data-rs-borrar]'); if(b){ const [id, f, mo, s] = b.dataset.rsBorrar.split('|'); const i = usos().findIndex(u => (u.id || '') === id && u.f === f && String(u.m) === mo && supDeUso(u) === s); if(i >= 0){ usos().splice(i, 1); save(); pintarResumen(); renderWeek(); } }
+  });
+  const cerrarRS = () => { document.getElementById('rsVer').hidden = true; if(document.getElementById('lsVer').hidden && document.getElementById('vsVer').hidden) document.body.classList.remove('conLista'); };
+  document.getElementById('rsCerrar').addEventListener('click', cerrarRS);
+  document.addEventListener('click', ev => { if(ev.target.closest('[data-resumen]')) abrirResumen(); });
 
   // ---------- semana ideal (plan Pro) ----------
   // Con el carrito y las tarjetas de la persona, arma en qué súper y qué día conviene comprar cada producto en los
@@ -4130,23 +4246,23 @@ body[data-vista="mas"] #foot{display:none}
   document.getElementById('pxList').addEventListener('click', ev => { if(ev.target.closest('[data-esc-limpiar]')){ pxEsc = null; renderPrecios(); } else if(ev.target.closest('[data-esc-otra]')) abrirEscaner(); });
 
   // Control de topes en cada promo de Mi semana (Pro): cuánto usaste y cuánto queda, y anotar una compra.
-  function topeHTML(pr){
+  function topeHTML(pr, s){
     if(!conTope(pr)) return '';
     if(!lim().topes) return `<button class="cpSuc" type="button" data-topes-pro>${ICO_TOPE}Controlá cuánto te queda del tope <span class="proTag">Pro</span></button>`;
     const m = pr.tope.m, usado = usadoTope(pr, sel), queda = Math.max(0, m - usado), pct = Math.min(100, usado / m * 100), per = PERIODO_TXT[pr.tope.p];
     return `<div class="tope">
       <div class="topeTxt">${usado ? `${queda > 0 ? `Te quedan <b>${fmt(queda)}</b>` : '<b>Tope agotado</b>'} de ${fmt(m)} ${per}` : `Tope de ${fmt(m)} ${per}: todavía no anotaste compras`}</div>
       <div class="meter"><i style="width:${pct}%"></i></div>
-      <div class="topeAcc"><button class="btn ghost sm" type="button" data-anotar="${esc(pr.id)}">${ICO_TOPE}Anotar una compra</button>${usado ? `<button class="linkBtn" type="button" data-usos="${esc(pr.id)}">Ver compras (${usosDe(pr, sel).length})</button>` : ''}</div>
+      <div class="topeAcc"><button class="btn ghost sm" type="button" data-anotar="${esc(pr.id)}|${s || ''}">${ICO_TOPE}Anotar una compra</button>${usado ? `<button class="linkBtn" type="button" data-usos="${esc(pr.id)}">Ver compras (${usosDe(pr, sel).length})</button>` : ''}</div>
     </div>`;
   }
   const ICO_TOPE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>';
   const promoPorId = id => D.promos.find(p => p.id === id);
-  function abrirAnotar(id){
-    const pr = promoPorId(id); if(!pr) return;
+  function abrirAnotar(arg){
+    const [id, sup] = String(arg).split('|'), pr = promoPorId(id); if(!pr) return;
     const queda = quedaTope(pr, sel), def = Math.round(Math.min(gasto, queda != null ? queda / (pr.pct / 100) : gasto));
     abrirSh(`<h2 id="shTit">Anotar una compra</h2><p>${pr.pct}% con ${esc(entName(pr))} en ${esc(pr.sup.map(s => D.supers[s].n).join(', '))}. Te quedan <b>${fmt(queda)}</b> de tope ${PERIODO_TXT[pr.tope.p]}.</p>
-      <form class="shForm" id="anotarForm" data-id="${esc(id)}">
+      <form class="shForm" id="anotarForm" data-id="${esc(id)}" data-s="${esc(sup || pr.sup[0])}">
         <label for="anMonto" style="font-size:13px;font-weight:600">¿Cuánto pagaste con la promo?</label>
         <input id="anMonto" type="text" inputmode="numeric" autocomplete="off" value="${def.toLocaleString('es-AR')}">
         <label for="anFecha" style="font-size:13px;font-weight:600">¿Qué día?</label>
@@ -4169,7 +4285,7 @@ body[data-vista="mas"] #foot{display:none}
     const pr = promoPorId(ev.target.dataset.id), monto = Number(document.getElementById('anMonto').value.replace(/\D/g, '')) || 0, fe = document.getElementById('anFecha').value || iso(sel);
     if(!pr || !monto) return;
     const queda = Math.max(0, pr.tope.m - usadoTope(pr, deIso(fe)));
-    usos().push({id: pr.id, f: fe, m: monto, a: Math.round(Math.min(monto * pr.pct / 100, queda))});
+    usos().push({id: pr.id, s: ev.target.dataset.s || pr.sup[0], f: fe, m: monto, a: Math.round(Math.min(monto * pr.pct / 100, queda))});
     // Se guardan solo los últimos 3 meses de compras.
     const corte = iso(addDays(TODAY, -100)); P.usos = usos().filter(u => u.f >= corte);
     save(); evento('tope-anotar', {ent: pr.ent}); cerrarSh(); renderWeek();
@@ -4299,6 +4415,7 @@ body[data-vista="mas"] #foot{display:none}
     document.getElementById('masCuenta').innerHTML = u
       ? `<span class="masAv">${esc((u.nombre || u.email || '?').trim().charAt(0).toUpperCase())}</span><span class="masTx"><b>${esc(u.nombre || 'Tu cuenta')}</b><small>${esc(u.email || '')}</small>${planTxt ? `<span class="masPlan">${esc(planTxt)}</span>` : ''}</span><button class="btn ghost sm" type="button" data-cuenta>Mi cuenta</button>`
       : `<span class="masAv vacio">${ICO_PERSONA}</span><span class="masTx"><b>Sin cuenta</b><small>Creá tu cuenta para guardar tus tarjetas y listas en todos tus dispositivos.</small>${planTxt ? `<span class="masPlan">${esc(planTxt)}</span>` : ''}</span><button class="btn green sm" type="button" data-cuenta>Ingresar</button>`;
+    document.getElementById('masResPro').hidden = !!lim().resumen;
     document.getElementById('masSubPlan').textContent = planTxt ? planTxt + ' · ver qué incluye cada plan' : 'Qué incluye cada plan';
     const n = Object.keys(P.ents || {}).length + (P.jubilado ? 1 : 0);
     document.getElementById('masSubBill').textContent = n ? `${n} ${n === 1 ? 'banco o billetera' : 'bancos y billeteras'}${P.supers && P.supers.length ? ` · ${P.supers.length} súper` : ''}` : 'Elegí tus bancos, tarjetas y súper';
