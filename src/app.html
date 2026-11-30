@@ -102,7 +102,7 @@ body.conLista{overflow:hidden}
 .hsBtn{gap:7px}.hsBtn svg{color:var(--green-text)}
 .hsBtn span{margin-left:auto}
 .hsBtn .baja,.hsHoy .baja{color:var(--green-text)}.hsBtn .sube,.hsHoy .sube{color:#c2410c}
-.hsBtn .pro{background:var(--navy);color:var(--on-navy);border-radius:6px;padding:1px 6px;font-size:11px}
+.vsBtn .pro,.hsBtn .pro{background:var(--navy);color:var(--on-navy);border-radius:6px;padding:1px 6px;font-size:11px}
 .hsHoy{display:flex;flex-direction:column;gap:2px}.hsHoy b{font-size:30px;font-weight:700;letter-spacing:-.02em}.hsHoy span{font-size:13.5px;font-weight:600}
 .hsTabs{align-self:flex-start}
 .hsTabla{display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:var(--r-sm);overflow:hidden}
@@ -3285,7 +3285,7 @@ details.others[open] summary{margin-bottom:10px}
           <span class="w">${sbadge(x.s)}<span>${esc(D.supers[x.s].n)}${x === best ? '<span class="tag">Más barato</span>' : ''}<span class="why${x.pr || x.lista ? '' : ' off'}"${x.via ? ` title="Con ${esc(x.via.map(b => D.entidades[b].n).join(', '))}"` : ''}>${!x.disp ? '' : (x.pr ? `−${x.pr.pct}% con ${esc(entName(x.pr))}` : x.lista ? `Oferta del súper −${Math.floor((1 - x.precio / x.lista) * 100 + 0.05)}%${x.pierde ? ` · mejor que tu −${x.pierde.pct}%` : ''}` : '') || (x.m ? '' : hasProfile() ? 'Sin descuento' : '')}</span>${x.disp && x.m ? `<span class="why multi">${esc(x.m.t)}: ${fmt(x.m.u)} c/u${/^llevando/i.test(x.m.t) ? '' : ' llevando ' + x.m.n}${x.m.h ? ` · hasta el ${Number(x.m.h.slice(8))}/${Number(x.m.h.slice(5,7))}` : ''}</span>` : ''}</span></span>
           <span class="pr"><b>${fmt(x.fin)}</b>${x.pr || x.lista ? `<s>${fmt(x.lista || x.precio)}</s>` : ''}</span></a>`;
       return `<article class="prod"><div class="ph">${p.i ? `<img src="${esc(p.i.replace(/(\/ids\/\d+)\//, '$1-120-120/'))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span class="ni"><b>${esc(p.n)}</b><small>${esc(p.c)}</small></span><span class="phR">${ahorro >= 1 ? `<span class="save" title="En ${esc(D.supers[best.s].n)}: ${fmt(orig)} → ${fmt(best.fin)}">Ahorrás<br><b>${fmt(ahorro)}</b></span>` : ''}${qtyCtrl(p.e)}</span></div>
-        ${fs.slice(0, pxCuantos || fs.length).map(row).join('')}<div class="pxPie">${(() => { const n = similares(p).length; return n ? `<button class="vsBtn" data-vs="${esc(p.e)}" type="button"><b>VS</b> similares <span>${n}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>` : ''; })()}${hsBtnHTML(p)}</div></article>`;
+        ${fs.slice(0, pxCuantos || fs.length).map(row).join('')}<div class="pxPie">${(() => { const n = similares(p).length; return n ? `<button class="vsBtn" data-vs="${esc(p.e)}" type="button"><b>VS</b> similares ${lim().vs === 0 ? '<span class="pro">Plus</span>' : `<span>${n}</span>`}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>` : ''; })()}${hsBtnHTML(p)}</div></article>`;
     }).join('') : (!q.length && !pxCat && Object.keys(PX.supers).filter(miSuper).length < 2 ? `<div class="empty">Para comparar, marcá al menos 2 súper en <button class="linkBtn" data-go="tarjetas">Mi billetera</button>, o buscá un producto.</div>` : `<div class="empty">No encontramos ese producto. Probá con otra palabra, por ejemplo la marca.</div>`));
   }
   // Filtros de Precios: se muestran u ocultan con un botón; se recuerda la elección en este dispositivo.
@@ -3347,7 +3347,7 @@ details.others[open] summary{margin-bottom:10px}
     document.getElementById('vsItems').innerHTML = otros.length ? otros.map(fila).join('') : '<li class="vacio">No hay similares en tus súper.</li>';
     document.getElementById('vsNota').textContent = (hasProfile() ? 'Precio más bajo con tus tarjetas en tus súper' : 'Precio de lista más bajo en tus súper') + '. −/+ es cuánto menos o más pagás que por tu producto; * cuando el tamaño es distinto, se calcula como si fuera del mismo tamaño que el tuyo. Similares: mismo tipo y variante, y tamaño a ±15%.';
   }
-  function abrirVs(e){ if(!puedeVs(e)){ avisoLimite('vs'); return; } vsBase = e; const pv = PX && PX.productos.find(x => x.e === e); evento('vs-similares', pv ? {item_id: e, item_name: pv.n.slice(0, 100), categoria: pv.c || ''} : {}); document.getElementById('vsVer').hidden = false; document.body.classList.add('conLista'); pintarVs(); document.getElementById('vsVer').scrollTop = 0; }
+  function abrirVs(e){ if(!puedeVs(e)){ avisoLimite(lim().vs === 0 ? 'vsGratis' : 'vs'); return; } vsBase = e; const pv = PX && PX.productos.find(x => x.e === e); evento('vs-similares', pv ? {item_id: e, item_name: pv.n.slice(0, 100), categoria: pv.c || ''} : {}); document.getElementById('vsVer').hidden = false; document.body.classList.add('conLista'); pintarVs(); document.getElementById('vsVer').scrollTop = 0; }
   function cerrarVs(){ vsBase = null; document.getElementById('vsVer').hidden = true; if(document.getElementById('lsVer').hidden) document.body.classList.remove('conLista'); }
   document.getElementById('vsCerrar').addEventListener('click', cerrarVs);
   document.addEventListener('keydown', ev => { if(ev.key === 'Escape' && vsBase) cerrarVs(); });
@@ -3691,8 +3691,8 @@ details.others[open] summary{margin-bottom:10px}
   const PROMO_PRO_HASTA = '2026-12-31';
   const INF = Infinity;
   const LIM = {
-    gratis: {ents: 3, carrito: 15, vs: 3, listas: 1, modoLista: false, compartirLista: false, aviso: false, alertas: 0, historial: false, topes: false, familia: false, escanear: false, semana: false, anticipo: false, resumen: false},
-    plus:   {ents: INF, carrito: INF, vs: 15, listas: 5, modoLista: true, compartirLista: true, aviso: true, alertas: 10, historial: false, topes: false, familia: false, escanear: false, semana: false, anticipo: false, resumen: false},
+    gratis: {ents: 3, carrito: 15, vs: 0, listas: 1, modoLista: false, compartirLista: false, aviso: false, alertas: 0, historial: false, topes: false, familia: false, escanear: false, semana: false, anticipo: false, resumen: false},
+    plus:   {ents: INF, carrito: INF, vs: 15, listas: 5, modoLista: true, compartirLista: false, aviso: true, alertas: 10, historial: false, topes: false, familia: false, escanear: false, semana: false, anticipo: false, resumen: false},
     pro:    {ents: INF, carrito: INF, vs: INF, listas: INF, modoLista: true, compartirLista: true, aviso: true, alertas: INF, historial: true, topes: true, familia: true, escanear: true, semana: true, anticipo: true, resumen: true},
   };
   const NOMBRE_PLAN = {gratis: 'Gratis', plus: 'Plus', pro: 'Pro'};
@@ -3713,10 +3713,11 @@ details.others[open] summary{margin-bottom:10px}
   const AVISO_LIM = {
     ents: ['Sumá todos tus bancos y billeteras', 'Con el plan Gratis podés tener hasta 3. Con Plus o Pro, todos los que uses.', 'plus'],
     carrito: ['Tu carrito llegó a 15 productos', 'Con Plus o Pro el carrito no tiene límite.', 'plus'],
-    vs: ['Ya usaste tus VS similares de la semana', 'El plan Gratis incluye 3 por semana (vuelven el lunes). Plus tiene 15 y Pro, ilimitados.', 'plus'],
+    vs: ['Ya usaste tus VS similares de la semana', 'Plus incluye 15 por semana (vuelven el lunes). Con Pro son ilimitados.', 'pro'],
+    vsGratis: ['VS similares es de Plus y Pro', 'Compará cada producto con otras marcas de la misma presentación y mirá cuánto ahorrás. Plus incluye 15 por semana y Pro, ilimitados.', 'plus'],
     listas: ['Llegaste al máximo de listas guardadas', 'Gratis guarda 1 lista y Plus, 5. Con Pro, todas las que quieras.', 'plus'],
     modoLista: ['El modo lista del súper es de Plus y Pro', 'Abrí tu lista a pantalla completa y tildá los productos mientras comprás.', 'plus'],
-    compartirLista: ['Compartir listas es de Plus y Pro', 'Mandá tu lista por WhatsApp para que otro la vea y la guarde.', 'plus'],
+    compartirLista: ['Compartir listas es del plan Pro', 'Mandá tu lista por WhatsApp para que otro la vea y la guarde.', 'pro'],
     topes: ['El control de topes es del plan Pro', 'Anotá tus compras y deelo te dice cuánto te queda del tope de cada promo, y ya no te muestra las que agotaste.', 'pro'],
     historial: ['El historial de precios es del plan Pro', 'Mirá cuánto subió cada producto, con su precio de lista sin ofertas ni descuentos.', 'pro'],
   };
@@ -3738,18 +3739,19 @@ details.others[open] summary{margin-bottom:10px}
 
   // Pestaña Planes
   const PLANES = [
-    {k: 'gratis', n: 'Gratis', para: 'Lo esencial para pagar menos en el súper.', m: 0, items: ['Mi semana: el mejor descuento de cada día con tus tarjetas', 'Precios de +8.000 productos con tus descuentos', 'Carrito de hasta 15 productos: dónde conviene comprar', 'Hasta 3 bancos y billeteras', 'VS similares: 3 por semana', '1 lista guardada']},
-    {k: 'plus', n: 'Plus', para: 'Sin límites y con avisos de cuándo conviene.', m: 2000, items: ['Todo lo de Gratis, sin límites de billetera ni carrito', 'VS similares: 15 por semana', '5 listas guardadas, modo lista del súper y compartir listas', 'Aviso del día por mail', 'Alertas de baja de precio (hasta 10 productos)']},
-    {k: 'pro', n: 'Pro', para: 'Todo deelo, para vos y tu casa.', m: 7000, dest: 'Lanzamiento', items: ['Todo lo de Plus, sin límites', 'Historial de precios: subió o bajó', 'Control de topes de tus tarjetas y las de tu casa', 'Familia: hasta 5 personas con lista compartida y quién conviene que pague', 'Escaneá el código de barras en el súper y compará al instante', 'Semana ideal: qué comprar, dónde y qué día', 'Promos antes que nadie y resumen del mes']},
+    {k: 'gratis', n: 'Gratis', para: 'Lo esencial para pagar menos en el súper.', m: 0, items: ['Mi semana: el mejor descuento de cada día con tus tarjetas', 'Precios de +8.000 productos con tus descuentos', 'Carrito de hasta 15 productos: dónde conviene comprar', 'Hasta 3 bancos y billeteras', '1 lista guardada']},
+    {k: 'plus', n: 'Plus', para: 'Sin límites y con avisos de cuándo conviene.', m: 2000, items: ['Todo lo de Gratis, sin límites de billetera ni carrito', 'VS similares: compará con otras marcas (15 por semana)', '5 listas guardadas y modo lista del súper', 'Aviso del día por mail', 'Alertas de baja de precio (hasta 10 productos)']},
+    {k: 'pro', n: 'Pro', para: 'Todo deelo, para vos y tu casa.', m: 7000, dest: 'Lanzamiento', items: ['Todo lo de Plus, sin límites: VS similares, listas y alertas', 'Compartir listas', 'Historial de precios: subió o bajó', 'Control de topes de tus tarjetas y las de tu casa', 'Familia: hasta 5 personas con lista compartida y quién conviene que pague', 'Escaneá el código de barras en el súper y compará al instante', 'Semana ideal: qué comprar, dónde y qué día', 'Promos antes que nadie y resumen del mes']},
   ];
   const PL_TABLA = [
     ['Mi semana, Todas las promos y Precios con tus descuentos', 1, 1, 1],
     ['Sucursal más cercana y compartir deelo', 1, 1, 1],
     ['Bancos y billeteras', 'Hasta 3', 'Ilimitados', 'Ilimitados'],
     ['Carrito', 'Hasta 15 productos', 'Ilimitado', 'Ilimitado'],
-    ['VS similares', '3 por semana', '15 por semana', 'Ilimitado'],
+    ['VS similares', 0, '15 por semana', 'Ilimitado'],
     ['Listas guardadas', '1', '5', 'Ilimitadas'],
-    ['Modo lista del súper y compartir listas', 0, 1, 1],
+    ['Modo lista del súper', 0, 1, 1],
+    ['Compartir listas', 0, 0, 1],
     ['Aviso del día por mail', 0, 1, 1],
     ['Alertas de baja de precio', 0, 'Hasta 10', 'Ilimitadas'],
     ['Historial de precios', 0, 0, 1],
