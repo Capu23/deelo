@@ -574,6 +574,7 @@ details.others[open] summary{margin-bottom:10px}
 .tope{display:flex;flex-direction:column;gap:6px;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r-sm);padding:10px 12px}
 .topeTxt{font-size:13.5px;color:var(--ink)}
 .topeAcc{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.topeAcc .btn svg,.cpSuc svg{width:15px;height:15px}
+.sinPlanes [data-go="planes"]{display:none!important}
 .proTag{background:var(--navy);color:var(--on-navy);border-radius:6px;padding:1px 6px;font-size:11px;margin-left:4px}
 .split{background:var(--sunk);border-radius:var(--r);padding:12px 14px;font-size:13.5px;color:var(--ink2)}
 .split b{color:var(--ink)}
@@ -3822,6 +3823,11 @@ body[data-vista="mas"] #foot{display:none}
   // El plan de cada cuenta lo guarda el servidor de cobro en planes/{uid} (la página solo lo lee; ver cuenta.js).
   // Lanzamiento: Pro gratis para todos hasta PROMO_PRO_HASTA. Para probar: ?plan=gratis|plus|pro (y ?plan=real para volver).
   const PROMO_PRO_HASTA = '2026-12-31';
+  // Interruptor de los planes en deelo.ar. Apagado: todos usan todo (como Pro), sin límites, sin la pestaña Planes ni
+  // etiquetas de plan, y sin fecha de fin. En el ambiente de prueba siempre están prendidos. Se prende con el OK del dueño.
+  const PLANES_EN_VIVO = false;
+  const PLANES_ON = PLANES_EN_VIVO || !/(^|\.)deelo\.ar$/.test(location.hostname);
+  if(!PLANES_ON) document.documentElement.classList.add('sinPlanes');
   const INF = Infinity;
   const LIM = {
     gratis: {ents: 3, carrito: 15, vs: 0, listas: 1, modoLista: false, compartirLista: false, aviso: false, alertas: 0, historial: false, topes: false, familia: false, escanear: false, semana: false, anticipo: false, resumen: false},
@@ -3834,6 +3840,7 @@ body[data-vista="mas"] #foot{display:none}
   const enPromo = () => iso(TODAY) <= PROMO_PRO_HASTA;
   const planPrueba = () => { const p = store.get('deelo-plan-prueba', null); return LIM[p] ? p : null; };
   function miPlan(){
+    if(!PLANES_ON) return 'pro';
     if(planPrueba()) return planPrueba();
     if(enPromo()) return 'pro';
     if(planCuenta && LIM[planCuenta.plan] && (!planCuenta.hasta || planCuenta.hasta >= iso(TODAY))) return planCuenta.plan;
@@ -4389,7 +4396,7 @@ body[data-vista="mas"] #foot{display:none}
   // ---------- navegación ----------
   const VIEWS = ['hoy','precios','carrito','tarjetas','todas','planes','mas'];
   function show(v){
-    if(!VIEWS.includes(v)) v = 'hoy';
+    if(!VIEWS.includes(v) || (v === 'planes' && !PLANES_ON)) v = 'hoy';
     VIEWS.forEach(x => document.getElementById('view-'+x).hidden = x !== v);
     document.body.dataset.vista = v;
     if(v === 'precios') renderPrecios();
@@ -4437,7 +4444,7 @@ body[data-vista="mas"] #foot{display:none}
   function renderMas(){
     const u = window.deeloUsuario, yo = window.deeloPlan ? window.deeloPlan.actual() : '';
     const nPl = {gratis: 'Gratis', plus: 'Plus', pro: 'Pro'}[yo] || '';
-    const planTxt = typeof enPromo === 'function' && enPromo() && !planPrueba() ? `Pro gratis hasta el 31/12` : nPl ? `Plan ${nPl}` : '';
+    const planTxt = !PLANES_ON ? '' : typeof enPromo === 'function' && enPromo() && !planPrueba() ? `Pro gratis hasta el 31/12` : nPl ? `Plan ${nPl}` : '';
     document.getElementById('masCuenta').innerHTML = u
       ? `<span class="masAv">${esc((u.nombre || u.email || '?').trim().charAt(0).toUpperCase())}</span><span class="masTx"><b>${esc(u.nombre || 'Tu cuenta')}</b><small>${esc(u.email || '')}</small>${planTxt ? `<span class="masPlan">${esc(planTxt)}</span>` : ''}</span><button class="btn ghost sm" type="button" data-cuenta>Mi cuenta</button>`
       : `<span class="masAv vacio">${ICO_PERSONA}</span><span class="masTx"><b>Sin cuenta</b><small>Creá tu cuenta para guardar tus tarjetas y listas en todos tus dispositivos.</small>${planTxt ? `<span class="masPlan">${esc(planTxt)}</span>` : ''}</span><button class="btn green sm" type="button" data-cuenta>Ingresar</button>`;
