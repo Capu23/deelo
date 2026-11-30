@@ -486,6 +486,16 @@ details.others[open] summary{margin-bottom:10px}
 .pxSearch:focus-within{border-color:var(--green)}
 .pxSearch svg{width:20px;height:20px;color:var(--ink3);flex:none}
 .pxSearch input{flex:1;min-width:0;border:0;background:none;outline:none;font-size:16px;padding:13px 0;color:var(--ink)}
+.pxScan{-webkit-tap-highlight-color:transparent;flex:none;display:flex;align-items:center;gap:5px;border:0;border-left:1px solid var(--rule);background:none;padding:6px 0 6px 12px;color:var(--ink2);cursor:pointer}
+.pxScan svg{width:22px;height:22px;color:var(--ink2)}
+.pxScan .pro{background:var(--navy);color:var(--on-navy);border-radius:6px;padding:1px 6px;font-size:11px;font-weight:600}
+.escCam{position:relative;width:100%;aspect-ratio:4/3;max-width:100%;background:#0d1220;border-radius:var(--r);overflow:hidden}
+.escCam video{width:100%;height:100%;object-fit:cover;display:block}
+.escMarco{position:absolute;left:12%;right:12%;top:30%;bottom:30%;border:3px solid #46c48a;border-radius:12px;box-shadow:0 0 0 9999px rgba(13,18,32,.35)}
+.escMsg{font-size:14.5px;color:var(--ink);text-align:center}
+.escForm{display:flex;gap:8px}.escForm input{flex:1;min-width:0;border:1px solid var(--rule);border-radius:11px;padding:10px 12px;font:inherit;font-size:16px;background:var(--bg);color:var(--ink)}
+.escBanner{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:var(--green-soft);border-radius:var(--r-sm);padding:10px 12px;font-size:14px;font-weight:600}
+.escBanner span{margin-right:auto}
 .prod{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
 .prod .ph{display:flex;gap:12px;align-items:center;padding:12px 14px}
 .prod .ph img{width:56px;height:56px;object-fit:contain;border-radius:10px;background:#fff;flex:none}
@@ -788,6 +798,7 @@ details.others[open] summary{margin-bottom:10px}
       <div class="pxSearch">
         <button class="pxLupa" id="pxLupa" type="button" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
         <input id="pxQ" type="search" enterkeyhint="search" placeholder="Buscá un producto: leche, yerba, detergente…" autocomplete="off" aria-label="Buscar producto">
+        <button class="pxScan" id="pxScan" type="button" aria-label="Escanear código de barras"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8v8M10 8v8M13 8v8M16 8v8"/></svg><span class="pro" hidden>Pro</span></button>
       </div>
       <div class="fscroll" id="pxDays" role="group" aria-label="Día de compra"></div>
       <button class="pxFBtn" id="pxFBtn" type="button" aria-expanded="false" aria-controls="pxFiltros"></button>
@@ -873,6 +884,18 @@ details.others[open] summary{margin-bottom:10px}
   <div class="lsVerIn">
     <header class="lsVerHead"><div class="col" style="gap:2px;min-width:0"><span class="muted" style="font-size:12.5px;font-weight:600">Historial de precios</span><h2 id="hsTit"></h2></div><button class="btn ghost sm" id="hsCerrar" type="button">Cerrar</button></header>
     <div class="col" style="gap:14px" id="hsBody"></div>
+  </div>
+</section>
+
+<section class="lsVer escVer" id="escVer" hidden role="dialog" aria-modal="true" aria-labelledby="escTit">
+  <div class="lsVerIn">
+    <header class="lsVerHead"><h2 id="escTit">Escanear código de barras</h2><button class="btn ghost sm" id="escCerrar" type="button">Cerrar</button></header>
+    <div class="escCam"><video id="escVideo" playsinline muted></video><i class="escMarco" aria-hidden="true"></i></div>
+    <p class="escMsg" id="escMsg" role="status"></p>
+    <div class="col" style="gap:10px" id="escManual" hidden>
+      <form class="escForm" id="escForm"><label class="sr" for="escCodigo">Código de barras</label><input id="escCodigo" inputmode="numeric" autocomplete="off" placeholder="O escribí los números del código"><button class="btn green sm" type="submit">Buscar</button></form>
+      <button class="btn ghost sm" id="escOtro" type="button" style="align-self:flex-start">Escanear otro</button>
+    </div>
   </div>
 </section>
 
@@ -3234,6 +3257,7 @@ details.others[open] summary{margin-bottom:10px}
     return best;
   }
   function renderPrecios(){
+    document.querySelector('#pxScan .pro').hidden = !!lim().escanear;
     const sub = document.getElementById('pxSub');
     if(!PX){ cargarPrecios(); return; }
     if(!pxDay) pxDay = new Date(sel);
@@ -3250,7 +3274,7 @@ details.others[open] summary{margin-bottom:10px}
     document.getElementById('pxNote').innerHTML = hasProfile() ? ''
       : `<div class="banner"><span class="grow">Elegí tus bancos y tarjetas para ver el precio <b>con tus descuentos</b>. Mientras tanto, ves el precio de lista.</span><button class="btn green" data-go="tarjetas">Elegir</button></div>`;
     const q = normTxt(document.getElementById('pxQ').value.trim()).split(/\s+/).filter(Boolean);
-    let list = PX.productos.filter(p => (!pxCat || p.c === pxCat) && q.every(w => p.k.includes(w)) && Object.keys(p.p).some(miSuper));
+    let list = pxEsc ? PX.productos.filter(p => p.e === pxEsc) : PX.productos.filter(p => (!pxCat || p.c === pxCat) && q.every(w => p.k.includes(w)) && Object.keys(p.p).some(miSuper));
     const desc = Object.fromEntries(Object.keys(PX.supers).map(s => [s, hasProfile() ? mejorDescuento(s, pxDay) : null]));
     const filas = p => Object.entries(p.p).filter(([s]) => miSuper(s)).map(([s, r]) => { const [, , disp, slug] = r, [precio, lista, m] = conPromo(r, pxDay);
       // El descuento del súper y el del banco no se suman: se toma el que deje el precio más bajo.
@@ -3258,7 +3282,7 @@ details.others[open] summary{margin-bottom:10px}
       const pr = conBanco < precio ? pb : null, fin = pr ? conBanco : precio;
       return {s, precio, lista, disp, slug, m, pr, via: pr && dd.via, fin, pierde: !pr && pb ? pb : null};
     }).sort((a,b) => a.fin - b.fin);
-    if(!q.length && !pxCat){
+    if(!q.length && !pxCat && !pxEsc){
       // Sin búsqueda: productos de todos los días donde más diferencia hay entre súper.
       // Se descartan los de temporada, los que están en pocos súper y las diferencias sospechosas (más del 60%),
       // y se toman como mucho 2 por categoría para que la lista sea variada.
@@ -3275,7 +3299,7 @@ details.others[open] summary{margin-bottom:10px}
         .slice(0, 12).map(x => x.p);
     }
     const total = list.length; list = list.slice(0, 40);
-    const head = !q.length && !pxCat ? `<h3 style="font-size:15px">Donde más conviene comparar</h3>` : `<p class="muted" style="font-size:13px">${total} ${total === 1 ? 'producto' : 'productos'}${total > 40 ? ' · mostramos los primeros 40, afiná la búsqueda' : ''}</p>`;
+    const head = pxEsc ? `<div class="escBanner"><span>📷 Producto escaneado</span><button class="linkBtn" type="button" data-esc-limpiar>Ver todos</button><button class="linkBtn" type="button" data-esc-otra>Escanear otro</button></div>` : !q.length && !pxCat ? `<h3 style="font-size:15px">Donde más conviene comparar</h3>` : `<p class="muted" style="font-size:13px">${total} ${total === 1 ? 'producto' : 'productos'}${total > 40 ? ' · mostramos los primeros 40, afiná la búsqueda' : ''}</p>`;
     document.getElementById('pxList').innerHTML = head + (list.length ? list.map(p => {
       const fs = filas(p), ok = fs, best = ok[0], worst = ok[ok.length-1];
       // Ahorro en el súper más conveniente: su precio original (el tachado) menos lo que pagás ahí.
@@ -3292,6 +3316,7 @@ details.others[open] summary{margin-bottom:10px}
   let pxFAbiertos = store.get('deelo-px-filtros', false);
   // Cuántos súper mostrar por producto (0 = todos). Se recuerda en este dispositivo.
   let pxCuantos = store.get('deelo-px-cuantos', 0);
+  let pxEsc = null; // producto escaneado (EAN): Precios muestra solo ese
   function pintarFiltrosBtn(){
     const n = (pxCat ? 1 : 0) + ((P.supers && P.supers.length) ? 1 : 0) + (pxCuantos ? 1 : 0);
     const b = document.getElementById('pxFBtn');
@@ -3353,7 +3378,7 @@ details.others[open] summary{margin-bottom:10px}
   document.addEventListener('keydown', ev => { if(ev.key === 'Escape' && vsBase) cerrarVs(); });
   document.addEventListener('click', ev => { const b = ev.target.closest('[data-vs]'); if(b) abrirVs(b.dataset.vs); });
   let pxT = null;
-  document.getElementById('pxQ').addEventListener('input', () => { clearTimeout(pxT); pxT = setTimeout(renderPrecios, 150); });
+  document.getElementById('pxQ').addEventListener('input', () => { pxEsc = null; clearTimeout(pxT); pxT = setTimeout(renderPrecios, 150); });
   // Enter o la lupa: busca ya y cierra el teclado del celular.
   const pxBuscarYa = () => { clearTimeout(pxT); renderPrecios(); document.getElementById('pxQ').blur(); };
   // Qué se busca (una vez por búsqueda: al apretar Enter o al salir del buscador).
@@ -3719,6 +3744,7 @@ details.others[open] summary{margin-bottom:10px}
     modoLista: ['El modo lista del súper es de Plus y Pro', 'Abrí tu lista a pantalla completa y tildá los productos mientras comprás.', 'plus'],
     compartirLista: ['Compartir listas es del plan Pro', 'Mandá tu lista por WhatsApp para que otro la vea y la guarde.', 'pro'],
     topes: ['El control de topes es del plan Pro', 'Anotá tus compras y deelo te dice cuánto te queda del tope de cada promo, y ya no te muestra las que agotaste.', 'pro'],
+    escanear: ['Escanear es del plan Pro', 'Apuntá con la cámara al código de barras de un producto en el súper y mirá al instante dónde está más barato con tus tarjetas.', 'pro'],
     historial: ['El historial de precios es del plan Pro', 'Mirá cuánto subió cada producto, con su precio de lista sin ofertas ni descuentos.', 'pro'],
   };
   function avisoLimite(k){
@@ -3844,6 +3870,83 @@ details.others[open] summary{margin-bottom:10px}
   document.addEventListener('click', ev => { const b = ev.target.closest('[data-hs]'); if(b) abrirHis(b.dataset.hs); });
   document.getElementById('hsCerrar').addEventListener('click', cerrarHis);
   document.addEventListener('keydown', ev => { if(ev.key === 'Escape' && !document.getElementById('hsVer').hidden) cerrarHis(); });
+
+  // ---------- escanear código de barras (plan Pro) ----------
+  // Abre la cámara trasera y lee el código de barras (EAN-13, EAN-8, UPC). En Chrome y Android usa el lector del
+  // navegador (BarcodeDetector); donde no existe (iPhone), carga una librería la primera vez. Al leerlo, Precios
+  // muestra ese producto con el precio en tus súper y con tus tarjetas. La imagen no sale del celular.
+  let escStream = null, escTimer = null, escLib = null, escActivo = false;
+  const escVer = () => document.getElementById('escVer');
+  const escMsg = (t, html) => { document.getElementById('escMsg').innerHTML = html ? t : esc(t); };
+  // Variantes del código para encontrarlo en deelo (con o sin ceros adelante, UPC → EAN).
+  function buscarEan(code){
+    const c = String(code).replace(/\D/g, ''), sinCeros = c.replace(/^0+/, '');
+    const cands = new Set([c, sinCeros, sinCeros.padStart(13, '0'), sinCeros.padStart(8, '0'), '0' + c]);
+    return PX && PX.productos.find(p => cands.has(String(p.e)) || cands.has(String(p.e).replace(/^0+/, '')));
+  }
+  async function abrirEscaner(){
+    if(!lim().escanear){ avisoLimite('escanear'); return; }
+    escVer().hidden = false; document.body.classList.add('conLista');
+    document.getElementById('escManual').hidden = true;
+    escMsg('Apuntá al código de barras del producto.');
+    evento('escanear-abrir');
+    if(!PX) cargarPrecios().catch(() => {});
+    if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){ sinCamara('Este navegador no permite usar la cámara.'); return; }
+    try{
+      escStream = await navigator.mediaDevices.getUserMedia({video: {facingMode: {ideal: 'environment'}, width: {ideal: 1280}, height: {ideal: 720}}, audio: false});
+    }catch(e){ sinCamara(e && e.name === 'NotAllowedError' ? 'Para escanear, deelo necesita permiso para usar la cámara. Podés darlo desde la configuración del navegador.' : 'No pudimos abrir la cámara.'); return; }
+    const v = document.getElementById('escVideo'); v.srcObject = escStream; await v.play().catch(() => {});
+    escActivo = true;
+    try{
+      if('BarcodeDetector' in window){
+        const det = new BarcodeDetector({formats: ['ean_13', 'ean_8', 'upc_a', 'upc_e']});
+        const paso = async () => { if(!escActivo) return; try{ const r = await det.detect(v); if(r && r[0]) return leido(r[0].rawValue); }catch(e){} escTimer = setTimeout(paso, 180); };
+        paso();
+      } else {
+        escMsg('Cargando el lector…');
+        if(!escLib) escLib = new Promise((ok, mal) => { const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js'; s.onload = () => ok(window.ZXing); s.onerror = mal; document.head.appendChild(s); });
+        const Z = await escLib; if(!escActivo) return;
+        const hints = new Map(); hints.set(Z.DecodeHintType.POSSIBLE_FORMATS, [Z.BarcodeFormat.EAN_13, Z.BarcodeFormat.EAN_8, Z.BarcodeFormat.UPC_A, Z.BarcodeFormat.UPC_E]);
+        // Cada 0,2 s se toma una foto del video y se busca el código (más confiable que el modo continuo de la librería).
+        const lector = new Z.MultiFormatReader(); lector.setHints(hints);
+        const cv = document.createElement('canvas'), cx = cv.getContext('2d', {willReadFrequently: true});
+        escMsg('Apuntá al código de barras del producto.');
+        const paso = () => {
+          if(!escActivo) return;
+          if(v.videoWidth){
+            cv.width = v.videoWidth; cv.height = v.videoHeight; cx.drawImage(v, 0, 0);
+            try{ const r = lector.decodeWithState(new Z.BinaryBitmap(new Z.HybridBinarizer(new Z.HTMLCanvasElementLuminanceSource(cv)))); if(r) return leido(r.getText()); }catch(e){}
+          }
+          escTimer = setTimeout(paso, 200);
+        };
+        paso();
+      }
+    }catch(e){ sinCamara('No pudimos iniciar el lector de códigos en este celular.'); }
+  }
+  function sinCamara(t){ cerrarCamara(); escMsg(t); document.getElementById('escManual').hidden = false; evento('escanear-sin-camara'); }
+  function cerrarCamara(){
+    escActivo = false; clearTimeout(escTimer);
+    if(escStream){ escStream.getTracks().forEach(t => t.stop()); escStream = null; }
+    const v = document.getElementById('escVideo'); if(v) v.srcObject = null;
+  }
+  function cerrarEscaner(){ cerrarCamara(); escVer().hidden = true; if(document.getElementById('lsVer').hidden && document.getElementById('vsVer').hidden && document.getElementById('hsVer').hidden) document.body.classList.remove('conLista'); }
+  async function leido(code){
+    cerrarCamara();
+    if(navigator.vibrate) try{ navigator.vibrate(60); }catch(e){}
+    if(!PX) await cargarPrecios().catch(() => {});
+    const p = buscarEan(code);
+    evento('escanear', {ok: p ? 'si' : 'no'});
+    if(p){ cerrarEscaner(); pxEsc = p.e; document.getElementById('pxQ').value = ''; show('precios'); renderPrecios(); window.scrollTo(0, 0); return; }
+    escMsg(`No encontramos el código <b>${esc(code)}</b> en deelo. Probá buscarlo por nombre o escaneá otro producto.`, true);
+    document.getElementById('escManual').hidden = false;
+  }
+  document.getElementById('pxScan').addEventListener('click', abrirEscaner);
+  document.getElementById('escCerrar').addEventListener('click', cerrarEscaner);
+  document.getElementById('escOtro').addEventListener('click', () => { cerrarCamara(); abrirEscaner(); });
+  document.getElementById('escForm').addEventListener('submit', ev => { ev.preventDefault(); const c = document.getElementById('escCodigo').value.replace(/\D/g, ''); if(c.length >= 8) leido(c); });
+  document.addEventListener('keydown', ev => { if(ev.key === 'Escape' && !escVer().hidden) cerrarEscaner(); });
+  document.addEventListener('visibilitychange', () => { if(document.hidden && escActivo) cerrarEscaner(); });
+  document.getElementById('pxList').addEventListener('click', ev => { if(ev.target.closest('[data-esc-limpiar]')){ pxEsc = null; renderPrecios(); } else if(ev.target.closest('[data-esc-otra]')) abrirEscaner(); });
 
   // Control de topes en cada promo de Mi semana (Pro): cuánto usaste y cuánto queda, y anotar una compra.
   function topeHTML(pr){
