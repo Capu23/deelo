@@ -416,12 +416,6 @@
    "marca": "Gallo"
   },
   {
-   "ean": "7791120098888",
-   "nombre": "Arroz integral Molinos Ala bolsa 1 kg.",
-   "categoria": "Almacén",
-   "marca": "Molinos Ala"
-  },
-  {
    "ean": "7790070433145",
    "nombre": "Arroz largo fino 00000 Gallo en bolsa 500 g",
    "categoria": "Almacén",
@@ -436,12 +430,6 @@
   {
    "ean": "7791120031557",
    "nombre": "Arroz largo fino Molinos Ala 1 kg.",
-   "categoria": "Almacén",
-   "marca": "Molinos Ala"
-  },
-  {
-   "ean": "7791120021558",
-   "nombre": "Arroz Molinos Ala doble carolina bolsa 1 kg.",
    "categoria": "Almacén",
    "marca": "Molinos Ala"
   },
@@ -1008,12 +996,6 @@
    "nombre": "Caramelo masticable tutti frutti Lengüetazo 13 g.",
    "categoria": "Almacén",
    "marca": "Lengüetazo"
-  },
-  {
-   "ean": "7622202247286",
-   "nombre": "Caramelos Halls Cherry 9 uni",
-   "categoria": "Almacén",
-   "marca": "Halls"
   },
   {
    "ean": "7622202247316",
@@ -2492,12 +2474,6 @@
    "marca": "Mayoliva"
   },
   {
-   "ean": "7792180142016",
-   "nombre": "Mayonesa Cañuelas 250 cc.",
-   "categoria": "Almacén",
-   "marca": "Cañuelas"
-  },
-  {
    "ean": "7792180142009",
    "nombre": "Mayonesa Cañuelas 500 cc.",
    "categoria": "Almacén",
@@ -3176,6 +3152,12 @@
    "marca": "Lactal"
   },
   {
+   "ean": "7790040127272",
+   "nombre": "Pan dulce Arcor con frutas 400 g.",
+   "categoria": "Almacén",
+   "marca": "Arcor"
+  },
+  {
    "ean": "7795735601006",
    "nombre": "Pan dulce Don Satur con chips 400 g.",
    "categoria": "Almacén",
@@ -3426,6 +3408,12 @@
    "nombre": "Pasta con salsa de hongos Knorr 200 grs",
    "categoria": "Almacén",
    "marca": "Knorr"
+  },
+  {
+   "ean": "7798151952332",
+   "nombre": "Pasta de maní Maní King 485 g. sin TACC",
+   "categoria": "Almacén",
+   "marca": "Maní King"
   },
   {
    "ean": "7794000009547",
@@ -6824,12 +6812,6 @@
    "marca": "Putruele"
   },
   {
-   "ean": "7798108833691",
-   "nombre": "Vino Rosé de Syrah Callia 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Callia"
-  },
-  {
    "ean": "7798081661533",
    "nombre": "Vino Rosé Reserva La Celia 750 ml",
    "categoria": "Bebidas",
@@ -6974,6 +6956,12 @@
    "marca": "Putruele"
   },
   {
+   "ean": "7791728247732",
+   "nombre": "Vino tinto Cabernet Sauvignon Santa Julia 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Santa Julia"
+  },
+  {
    "ean": "7790168904434",
    "nombre": "Vino tinto Cabernet Sauvignon Syrah Colón 750 ml",
    "categoria": "Bebidas",
@@ -7024,6 +7012,12 @@
   {
    "ean": "7791728248265",
    "nombre": "Vino tinto Dulce Santa Julia 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Santa Julia"
+  },
+  {
+   "ean": "7791728239331",
+   "nombre": "Vino tinto dulce Santa Julia en lata 269 ml",
    "categoria": "Bebidas",
    "marca": "Santa Julia"
   },
@@ -7322,12 +7316,6 @@
    "marca": "Las Perdices"
   },
   {
-   "ean": "7798000212037",
-   "nombre": "Vino tinto Malbec Phebus 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Phebus"
-  },
-  {
    "ean": "7798074864675",
    "nombre": "Vino tinto Malbec Portillo 750 ml",
    "categoria": "Bebidas",
@@ -7380,6 +7368,12 @@
    "nombre": "Vino tinto Malbec San Telmo 750 ml",
    "categoria": "Bebidas",
    "marca": "San Telmo"
+  },
+  {
+   "ean": "7791728247114",
+   "nombre": "Vino tinto Malbec Santa Julia 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Santa Julia"
   },
   {
    "ean": "7791728247671",
@@ -8612,12 +8606,6 @@
    "marca": "Ser"
   },
   {
-   "ean": "7790787087204",
-   "nombre": "Postre de vainilla ilolay con confites 110 g.",
-   "categoria": "Lácteos y frescos",
-   "marca": "Ilolay"
-  },
-  {
    "ean": "7791337010659",
    "nombre": "Postre de vainilla La Serenísima pack x2 95 grs",
    "categoria": "Lácteos y frescos",
@@ -9312,12 +9300,6 @@
    "nombre": "Yogur entero cremoso con Rocklets La Serenísima Nutrición Activa 164 grs (yogur 140 grs + cereal 24 grs)",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
-  },
-  {
-   "ean": "7794820902806",
-   "nombre": "Yogur entero Milkaut de vainilla 0 lact en pote 120 g.",
-   "categoria": "Lácteos y frescos",
-   "marca": "Milkaut"
   },
   {
    "ean": "7794820903056",
@@ -13442,6 +13424,12 @@
    "marca": "Head & Shoulders"
   },
   {
+   "ean": "650240081767",
+   "nombre": "Shampoo anticanas Tío Nacho 415 ml",
+   "categoria": "Perfumería",
+   "marca": "Tío Nacho"
+  },
+  {
    "ean": "650240069352",
    "nombre": "Shampoo anticaspa Tío Nacho propoleo 415 ml",
    "categoria": "Perfumería",
@@ -14288,10 +14276,10 @@
    "marca": "Zuccardi"
   },
   {
-   "ean": "7798080520077",
-   "nombre": "Aceite de oliva La Toscana extra virgen 500 cc",
+   "ean": "7791728246544",
+   "nombre": "Aceite de oliva genovesa Familia Zuccardi 500 cc",
    "categoria": "Almacén",
-   "marca": "La Toscana"
+   "marca": "Zuccardi"
   },
   {
    "ean": "7790070265166",
@@ -15620,6 +15608,12 @@
    "marca": "Lucchetti"
   },
   {
+   "ean": "7791120098888",
+   "nombre": "Arroz integral Molinos Ala bolsa 1 kg.",
+   "categoria": "Almacén",
+   "marca": "Molinos Ala"
+  },
+  {
    "ean": "7790503199105",
    "nombre": "Arroz integral non gmo Dos Hermanos 1 kg.",
    "categoria": "Almacén",
@@ -15664,6 +15658,12 @@
   {
    "ean": "7791120021565",
    "nombre": "Arroz Molinos Ala doble bolsa 500 g.",
+   "categoria": "Almacén",
+   "marca": "Molinos Ala"
+  },
+  {
+   "ean": "7791120021558",
+   "nombre": "Arroz Molinos Ala doble carolina bolsa 1 kg.",
    "categoria": "Almacén",
    "marca": "Molinos Ala"
   },
@@ -17552,12 +17552,6 @@
    "marca": "Arcor"
   },
   {
-   "ean": "7792860003033",
-   "nombre": "Caramelos duros Pico Dulce tradicionales 150 g.",
-   "categoria": "Almacén",
-   "marca": "Pico Dulce"
-  },
-  {
    "ean": "7798186034430",
    "nombre": "Caramelos frutales Billiken 150 g.",
    "categoria": "Almacén",
@@ -17568,6 +17562,12 @@
    "nombre": "Caramelos Fullmint menta 28 grs",
    "categoria": "Almacén",
    "marca": "Fullmint"
+  },
+  {
+   "ean": "7622202247286",
+   "nombre": "Caramelos Halls Cherry 9 uni",
+   "categoria": "Almacén",
+   "marca": "Halls"
   },
   {
    "ean": "7622202271267",
@@ -18560,12 +18560,6 @@
    "marca": "Pico Dulce"
   },
   {
-   "ean": "7792860004542",
-   "nombre": "Chupetín Pico Dulce 70 g.",
-   "categoria": "Almacén",
-   "marca": "Pico Dulce"
-  },
-  {
    "ean": "7790380029618",
    "nombre": "Chupetín tutti frutti Flynn Paff 432 g.",
    "categoria": "Almacén",
@@ -18830,6 +18824,12 @@
    "marca": "Nutri Foods"
   },
   {
+   "ean": "7797599000476",
+   "nombre": "Copos azucarados Nutri Foods zucar flakes 200 g.",
+   "categoria": "Almacén",
+   "marca": "Nutri Foods"
+  },
+  {
    "ean": "7797599000483",
    "nombre": "Copos azucarados Nutri Foods zucar flakes 400 g.",
    "categoria": "Almacén",
@@ -18888,6 +18888,12 @@
    "nombre": "Copos de maiz Lasfor naturales en bolesa 200 g.",
    "categoria": "Almacén",
    "marca": "Lasfor"
+  },
+  {
+   "ean": "7797599000513",
+   "nombre": "Copos de maíz Nutri Foods corn flakes 150 g.",
+   "categoria": "Almacén",
+   "marca": "Nutri Foods"
   },
   {
    "ean": "7896004004969",
@@ -20192,6 +20198,12 @@
    "marca": "Cerealitas"
   },
   {
+   "ean": "7622202861499",
+   "nombre": "Galletitas chips de chocolate Mini Pepitos 50 grs",
+   "categoria": "Almacén",
+   "marca": "Pepitos"
+  },
+  {
    "ean": "7790040133235",
    "nombre": "Galletitas chocolate rellenas vainilla Maná 152 g.",
    "categoria": "Almacén",
@@ -20708,6 +20720,18 @@
    "marca": "Granix"
   },
   {
+   "ean": "7790045825395",
+   "nombre": "Galletitas Frutigran semillas de chia y lino 240 g.",
+   "categoria": "Almacén",
+   "marca": "Granix"
+  },
+  {
+   "ean": "7790045825401",
+   "nombre": "Galletitas Frutigran semillas de sésamo, amaranto y girasol 260 g.",
+   "categoria": "Almacén",
+   "marca": "Granix"
+  },
+  {
    "ean": "7790040136076",
    "nombre": "Galletitas Hogareñas 7 semillas x3 567 grs",
    "categoria": "Almacén",
@@ -20778,12 +20802,6 @@
    "nombre": "Galletitas mini Par-nor mantecas bolsa 170 g.",
    "categoria": "Almacén",
    "marca": "Par-nor"
-  },
-  {
-   "ean": "7622201740399",
-   "nombre": "Galletitas Mini Pepitos con chips de chocolate 50 g.",
-   "categoria": "Almacén",
-   "marca": "Pepitos"
   },
   {
    "ean": "7794906040408",
@@ -21024,6 +21042,12 @@
    "nombre": "Galletitas Soriano hojaldre dulces triángulos 150 g.",
    "categoria": "Almacén",
    "marca": "Soriano"
+  },
+  {
+   "ean": "7798082743603",
+   "nombre": "Galletitas Tía Maruca manteca 200 g.",
+   "categoria": "Almacén",
+   "marca": "Tía Maruca"
   },
   {
    "ean": "7790380023432",
@@ -21622,12 +21646,6 @@
   {
    "ean": "7799037145176",
    "nombre": "Harina integral Chacabuco con legumbres 750 g.",
-   "categoria": "Almacén",
-   "marca": "Chacabuco"
-  },
-  {
-   "ean": "7799037060226",
-   "nombre": "Harina integral fina Chacabuco 1 kg.",
    "categoria": "Almacén",
    "marca": "Chacabuco"
   },
@@ -22392,6 +22410,12 @@
    "nombre": "Mayonesa Ajo X 250 Gr Livian",
    "categoria": "Almacén",
    "marca": "LIVIAN"
+  },
+  {
+   "ean": "7792180142016",
+   "nombre": "Mayonesa Cañuelas 250 cc.",
+   "categoria": "Almacén",
+   "marca": "Cañuelas"
   },
   {
    "ean": "7794000009714",
@@ -23918,12 +23942,6 @@
    "marca": "Mimago"
   },
   {
-   "ean": "7793890258752",
-   "nombre": "Pan Blanco Lactal 460 grs",
-   "categoria": "Almacén",
-   "marca": "Lactal"
-  },
-  {
    "ean": "7793890262384",
    "nombre": "Pan brioche para hamburguesa Bimbo Artesano 160 grs",
    "categoria": "Almacén",
@@ -24020,12 +24038,6 @@
    "marca": "Mimago"
   },
   {
-   "ean": "7898954933467",
-   "nombre": "Pan de mesa Schär multigranos 200 grs Sin TACC",
-   "categoria": "Almacén",
-   "marca": "Schär"
-  },
-  {
    "ean": "7798181511356",
    "nombre": "Pan de molde Smams clásico sin tacc 200 grs",
    "categoria": "Almacén",
@@ -24066,12 +24078,6 @@
    "nombre": "Pan doble integral Doña Noly 540 g.",
    "categoria": "Almacén",
    "marca": "Noly"
-  },
-  {
-   "ean": "7790040127272",
-   "nombre": "Pan dulce Arcor con frutas 400 g.",
-   "categoria": "Almacén",
-   "marca": "Arcor"
   },
   {
    "ean": "7793890261974",
@@ -24296,22 +24302,10 @@
    "marca": "Schar"
   },
   {
-   "ean": "7898954933450",
-   "nombre": "Pan tradicional Schär 200 g. sin TACC",
-   "categoria": "Almacén",
-   "marca": "Schär"
-  },
-  {
    "ean": "7793890263206",
    "nombre": "Panettone con frutos secos Artesano lata 700 grs",
    "categoria": "Almacén",
    "marca": "Artesano"
-  },
-  {
-   "ean": "7790310988459",
-   "nombre": "Papas fritas acanaladas Pehuamar 420 grs",
-   "categoria": "Almacén",
-   "marca": "Pehuamar"
   },
   {
    "ean": "7790310987742",
@@ -24504,12 +24498,6 @@
    "nombre": "Pasta de maní Croppers en pote 310 g.",
    "categoria": "Almacén",
    "marca": "Croppers"
-  },
-  {
-   "ean": "7798151952332",
-   "nombre": "Pasta de maní Maní King 485 g. sin TACC",
-   "categoria": "Almacén",
-   "marca": "Maní King"
   },
   {
    "ean": "7798151953117",
@@ -25628,13 +25616,13 @@
    "marca": "Dos Anclas"
   },
   {
-   "ean": "7792900634142",
+   "ean": "7792900634135",
    "nombre": "Sal fina Dos Anclas salero 500 g.",
    "categoria": "Almacén",
    "marca": "Dos Anclas"
   },
   {
-   "ean": "7792900634135",
+   "ean": "7792900634142",
    "nombre": "Sal fina Dos Anclas salero 500 g.",
    "categoria": "Almacén",
    "marca": "Dos Anclas"
@@ -26028,12 +26016,6 @@
    "nombre": "Salsa de soja Sakura reducida en sodio 500 ml",
    "categoria": "Almacén",
    "marca": "Sakura"
-  },
-  {
-   "ean": "7792900990941",
-   "nombre": "Salsa de soja suave Dos Anclas pet 500 ml",
-   "categoria": "Almacén",
-   "marca": "Dos Anclas"
   },
   {
    "ean": "7896007800001",
@@ -26912,8 +26894,20 @@
    "marca": "Arcor"
   },
   {
+   "ean": "7622210732507",
+   "nombre": "Tableta de chocolate Milka almond caramel 300 grs",
+   "categoria": "Almacén",
+   "marca": "Milka"
+  },
+  {
    "ean": "7622201424848",
    "nombre": "Tableta de chocolate Milka cookies 100 grs",
+   "categoria": "Almacén",
+   "marca": "Milka"
+  },
+  {
+   "ean": "7622300757717",
+   "nombre": "Tableta de chocolate Milka luflee caramel 250 grs",
    "categoria": "Almacén",
    "marca": "Milka"
   },
@@ -31160,6 +31154,12 @@
    "marca": "American Club"
   },
   {
+   "ean": "3245990043317",
+   "nombre": "Cognac Hennessy XO botella 700 ml",
+   "categoria": "Bebidas",
+   "marca": "Hennessy"
+  },
+  {
    "ean": "7790895650048",
    "nombre": "Combo Dúo Coca Cola Zero  Sprite Zero 1.75lt",
    "categoria": "Bebidas",
@@ -31236,12 +31236,6 @@
    "nombre": "Espumante Chandon extra brut 750 ml.",
    "categoria": "Bebidas",
    "marca": "Chandon"
-  },
-  {
-   "ean": "7792319000118",
-   "nombre": "Espumante Cosecha tardía Norton blanco dulce 750 cc.",
-   "categoria": "Bebidas",
-   "marca": "Norton"
   },
   {
    "ean": "7790070104854",
@@ -33548,12 +33542,6 @@
    "marca": "Argento"
   },
   {
-   "ean": "7798130466331",
-   "nombre": "Vino blanco Pinot Grigio Pacheco Pereda 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Pacheco Pereda"
-  },
-  {
    "ean": "7798074864170",
    "nombre": "Vino blanco Salentein Reserva corte de blancas 750 ml",
    "categoria": "Bebidas",
@@ -34082,6 +34070,12 @@
    "marca": "Conclave Nocturno"
   },
   {
+   "ean": "7798108833691",
+   "nombre": "Vino Rosé de Syrah Callia 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Callia"
+  },
+  {
    "ean": "7797942007770",
    "nombre": "Vino rose dulce natural Wampa en botella 750 ml",
    "categoria": "Bebidas",
@@ -34104,6 +34098,12 @@
    "nombre": "Vino Rosé Nieto Senetiner 750 ml",
    "categoria": "Bebidas",
    "marca": "Nieto Senetiner"
+  },
+  {
+   "ean": "7791728242577",
+   "nombre": "Vino Rosé Santa Julia en lata 269 ml",
+   "categoria": "Bebidas",
+   "marca": "Santa Julia"
   },
   {
    "ean": "7790070106292",
@@ -34434,6 +34434,12 @@
    "nombre": "Vino Tinto Cabernet Franc Salentein Reserva 750 ml",
    "categoria": "Bebidas",
    "marca": "Salentein"
+  },
+  {
+   "ean": "7791728247787",
+   "nombre": "Vino tinto Cabernet Franc Santa Julia 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Santa Julia"
   },
   {
    "ean": "7792319972750",
@@ -34958,12 +34964,6 @@
    "marca": "San Telmo"
   },
   {
-   "ean": "7791728247732",
-   "nombre": "Vino tinto Cabernet Sauvignon Santa Julia 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Santa Julia"
-  },
-  {
    "ean": "7791728247688",
    "nombre": "Vino tinto Cabernet Sauvignon Santa Julia 750 ml",
    "categoria": "Bebidas",
@@ -35142,12 +35142,6 @@
    "nombre": "Vino tinto dulce Cosecha Alaris 750 ml",
    "categoria": "Bebidas",
    "marca": "Alaris"
-  },
-  {
-   "ean": "7791728239331",
-   "nombre": "Vino tinto dulce Santa Julia en lata 269 ml",
-   "categoria": "Bebidas",
-   "marca": "Santa Julia"
   },
   {
    "ean": "7790314054099",
@@ -35822,6 +35816,12 @@
    "marca": "Ruca Malen"
   },
   {
+   "ean": "7798000212037",
+   "nombre": "Vino tinto Malbec Phebus 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Phebus"
+  },
+  {
    "ean": "7798124010243",
    "nombre": "Vino tinto Malbec Piatelli reserva cafayate 750 ml",
    "categoria": "Bebidas",
@@ -35972,12 +35972,6 @@
    "marca": "San Felipe"
   },
   {
-   "ean": "7791728247114",
-   "nombre": "Vino tinto Malbec Santa Julia 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Santa Julia"
-  },
-  {
    "ean": "7794450000781",
    "nombre": "Vino tinto Malbec Selección Álamos 750 ml",
    "categoria": "Bebidas",
@@ -36000,6 +35994,12 @@
    "nombre": "Vino tinto malbec Sombrero en botella 750 cc.",
    "categoria": "Bebidas",
    "marca": "Sombrero"
+  },
+  {
+   "ean": "7791250001697",
+   "nombre": "Vino tinto Malbec Syrah Navarro Correas 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Navarro Correas"
   },
   {
    "ean": "7792319971722",
@@ -37128,12 +37128,6 @@
    "nombre": "Bocaditos mix Vegabundancia 400 g.",
    "categoria": "Congelados",
    "marca": "Vegabundancia"
-  },
-  {
-   "ean": "7790580135416",
-   "nombre": "Bombón helado Cofler block chocolate pote 180 g",
-   "categoria": "Congelados",
-   "marca": "Cofler"
   },
   {
    "ean": "7790580135874",
@@ -39188,12 +39182,6 @@
    "marca": "Lario"
   },
   {
-   "ean": "7790079019173",
-   "nombre": "Mortadela con pistachos L'Abratto x 100 g.",
-   "categoria": "Lácteos y frescos",
-   "marca": "L'Abratto"
-  },
-  {
    "ean": "7798013106910",
    "nombre": "Mortadela mini Cagnoli 300 g.",
    "categoria": "Lácteos y frescos",
@@ -39310,6 +39298,12 @@
   {
    "ean": "7790787087174",
    "nombre": "Postre de chocolate Ilolay kids 120 g.",
+   "categoria": "Lácteos y frescos",
+   "marca": "Ilolay"
+  },
+  {
+   "ean": "7790787087204",
+   "nombre": "Postre de vainilla ilolay con confites 110 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Ilolay"
   },
@@ -39856,12 +39850,6 @@
   {
    "ean": "7794820903063",
    "nombre": "Queso untable Milkaut crematto en pote 285 g.",
-   "categoria": "Lácteos y frescos",
-   "marca": "Milkaut"
-  },
-  {
-   "ean": "7794820014967",
-   "nombre": "Queso untable Milkaut tradicional 190 g",
    "categoria": "Lácteos y frescos",
    "marca": "Milkaut"
   },
@@ -40636,6 +40624,12 @@
   {
    "ean": "7794820902899",
    "nombre": "Yogur entero Milkaut de frutilla en sachet 1.2 lts.",
+   "categoria": "Lácteos y frescos",
+   "marca": "Milkaut"
+  },
+  {
+   "ean": "7794820902806",
+   "nombre": "Yogur entero Milkaut de vainilla 0 lact en pote 120 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Milkaut"
   },
@@ -42844,12 +42838,6 @@
   {
    "ean": "7790520028969",
    "nombre": "Limpiador inodoro canasta solida Pato marina 27grs",
-   "categoria": "Limpieza",
-   "marca": "Pato Purific"
-  },
-  {
-   "ean": "7790520027269",
-   "nombre": "Limpiador Inodoro Canasta Solida Pato Marina 37grs",
    "categoria": "Limpieza",
    "marca": "Pato Purific"
   },
@@ -46682,14 +46670,14 @@
    "marca": "Nivea"
   },
   {
-   "ean": "4006000011158",
-   "nombre": "Crema corporal reafirmante Nivea Q10 + Colágeno 6 en 1 para todo tipo de piel 400 ml.",
+   "ean": "4005800326134",
+   "nombre": "Crema corporal reafirmante Nivea Q10 Pura + Vitamina C 250 ml",
    "categoria": "Perfumería",
    "marca": "Nivea"
   },
   {
-   "ean": "4005800326134",
-   "nombre": "Crema corporal reafirmante Nivea Q10 Pura + Vitamina C 250 ml",
+   "ean": "4006000011158",
+   "nombre": "Crema corporal reafirmante Nivea Q10 Pura + Vitamina C 400 ml",
    "categoria": "Perfumería",
    "marca": "Nivea"
   },
@@ -48570,12 +48558,6 @@
    "nombre": "Jabón Liquido para Manos Lux Botanicals Rosas Francesas 250 ml",
    "categoria": "Perfumería",
    "marca": "Lux"
-  },
-  {
-   "ean": "7509546053776",
-   "nombre": "Jabón líquido para manos Palmolive Naturals coco 221 ml",
-   "categoria": "Perfumería",
-   "marca": "Palmolive"
   },
   {
    "ean": "7794218106939",
@@ -51014,12 +50996,6 @@
    "marca": "Pantene"
   },
   {
-   "ean": "650240081767",
-   "nombre": "Shampoo anticanas Tío Nacho 415 ml",
-   "categoria": "Perfumería",
-   "marca": "Tío Nacho"
-  },
-  {
    "ean": "7501056344047",
    "nombre": "Shampoo Anticaspa Clear Caida Control 200 ml",
    "categoria": "Perfumería",
@@ -51826,12 +51802,6 @@
   {
    "ean": "7798140256724",
    "nombre": "Shampoo Tío Nacho Engrosador 415 ml",
-   "categoria": "Perfumería",
-   "marca": "Tío Nacho"
-  },
-  {
-   "ean": "7798140257851",
-   "nombre": "Shampoo Tío Nacho Henna Egipcia Efecto Anti Canas 415 ml",
    "categoria": "Perfumería",
    "marca": "Tío Nacho"
   },
