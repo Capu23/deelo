@@ -3829,7 +3829,7 @@ body[data-vista="mas"] #foot{display:none}
   const PLANES = [
     {k: 'gratis', n: 'Gratis', para: 'Lo esencial para pagar menos en el súper.', m: 0, items: ['Mi semana: el mejor descuento de cada día con tus tarjetas', 'Precios de +8.000 productos con tus descuentos', 'Carrito de hasta 15 productos: dónde conviene comprar', 'Hasta 3 bancos y billeteras', '1 lista guardada']},
     {k: 'plus', n: 'Plus', para: 'Sin límites y con avisos de cuándo conviene.', m: 2000, items: ['Todo lo de Gratis, sin límites de billetera ni carrito', 'VS similares: compará con otras marcas (15 por semana)', '5 listas guardadas y modo lista del súper', 'Aviso del día por mail', 'Alertas de baja de precio (hasta 10 productos)']},
-    {k: 'pro', n: 'Pro', para: 'Todo deelo, para vos y tu casa.', m: 7000, dest: 'Lanzamiento', items: ['Todo lo de Plus, sin límites: VS similares, listas y alertas', 'Compartir listas', 'Historial de precios: subió o bajó', 'Control de topes de tus tarjetas y las de tu casa', 'Familia: hasta 5 personas con lista compartida y quién conviene que pague', 'Escaneá el código de barras en el súper y compará al instante', 'Semana ideal: qué comprar, dónde y qué día', 'Promos antes que nadie y resumen del mes']},
+    {k: 'pro', n: 'Pro', para: 'Todo deelo, para vos y tu casa.', m: 7000, dest: 'Lanzamiento', items: ['Todo lo de Plus, sin límites: VS similares, listas y alertas', 'Compartir listas', 'Historial de precios: subió o bajó', 'Control de topes de tus tarjetas y las de tu casa', 'Familia (desde enero): hasta 5 personas con lista compartida y quién conviene que pague', 'Escaneá el código de barras en el súper y compará al instante', 'Semana ideal: qué comprar, dónde y qué día', 'Resumen del mes: cuánto ahorraste y gastaste']},
   ];
   const PL_TABLA = [
     ['Mi semana, Todas las promos y Precios con tus descuentos', 1, 1, 1],
@@ -3844,10 +3844,10 @@ body[data-vista="mas"] #foot{display:none}
     ['Alertas de baja de precio', 0, 'Hasta 10', 'Ilimitadas'],
     ['Historial de precios', 0, 0, 1],
     ['Control de topes (tuyos y de tu casa)', 0, 0, 1],
-    ['Familia: hasta 5 personas y quién conviene que pague', 0, 0, 1],
+    ['Familia: hasta 5 personas y quién conviene que pague (desde enero)', 0, 0, 1],
     ['Escanear el código de barras', 0, 0, 1],
     ['Semana ideal', 0, 0, 1],
-    ['Promos antes que nadie y resumen del mes', 0, 0, 1],
+    ['Resumen del mes', 0, 0, 1],
   ];
   let plCiclo = 'mes';
   const plPrecio = m => plCiclo === 'mes' ? m : m * 10;
