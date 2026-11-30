@@ -150,6 +150,7 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
     const antes = user;
     user = u;
     window.deeloSesion = !!u;
+    window.deeloUsuario = u ? { email: u.email || "", nombre: u.displayName || "" } : null;
     // Para medir: cómo entró (Google o mail) y si acaba de ingresar o crear la cuenta (sin datos personales).
     const metodo = u ? ((u.providerData || []).some(p => p.providerId === 'google.com') ? 'google' : 'mail') : 'sin_cuenta';
     window.dispatchEvent(new CustomEvent('deelo:sesion', { detail: { sesion: !!u, metodo } }));

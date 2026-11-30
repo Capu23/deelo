@@ -645,6 +645,24 @@ details.others[open] summary{margin-bottom:10px}
 .legend span{display:inline-flex;align-items:center;gap:5px}
 .legend i{width:8px;height:8px;border-radius:50%;display:inline-block}
 
+.masPag{gap:18px;max-width:640px}
+.masPag > h2{font-size:24px}
+.masCuenta{display:flex;align-items:center;gap:12px;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:14px}
+.masAv{flex:none;width:44px;height:44px;border-radius:50%;background:var(--green);color:var(--green-ink);display:grid;place-items:center;font-weight:700;font-size:18px}
+.masAv.vacio{background:var(--sunk);color:var(--ink3)}.masAv svg{width:22px;height:22px}
+.masCuenta .masTx{flex:1;min-width:0}
+.masPlan{display:inline-block;margin-top:5px;background:var(--green-soft);color:var(--green-text);border-radius:999px;padding:2px 9px;font-size:12px;font-weight:600}
+.masGrupo{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden}
+.masGrupo h3{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);padding:12px 14px 4px}
+.masFila{display:flex;align-items:center;gap:12px;width:100%;border:0;border-top:1px solid var(--rule);background:none;padding:12px 14px;text-align:left;font:inherit;color:var(--ink);cursor:pointer;text-decoration:none}
+.masGrupo h3 + .masFila,.masGrupo > .masFila:first-child{border-top:0}
+.masFila:hover{background:var(--sunk)}
+.masIco{flex:none;width:36px;height:36px;border-radius:10px;background:var(--green-soft);color:var(--green-text);display:grid;place-items:center}.masIco svg{width:19px;height:19px}
+.masTx{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1}.masTx b{font-size:15px;font-weight:600}.masTx small{font-size:12.5px;color:var(--ink3)}
+.masCh{flex:none;width:16px;height:16px;color:var(--ink3)}
+body[data-vista="mas"] #foot{display:none}
+.masPlan{white-space:nowrap}
+.masPie{font-size:12px;color:var(--ink3);text-align:center}
 .pruebaBar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;background:#fff4d6;color:#5c4200;border-bottom:1px solid #f0d48a;font-size:12.5px;padding:7px max(16px,env(safe-area-inset-right,0px)) 7px max(16px,env(safe-area-inset-left,0px))}
 .pruebaPl{display:flex;align-items:center;gap:4px;margin-left:auto}
 .pruebaPl button{border:1px solid #e3c36a;background:#fff;color:#5c4200;border-radius:999px;padding:2px 9px;font:inherit;font-weight:600;cursor:pointer}
@@ -863,6 +881,28 @@ details.others[open] summary{margin-bottom:10px}
   </main>
 
   <!-- ===== PLANES ===== -->
+
+  <!-- ===== MÁS (en el celular; en la compu sigue el desplegable de arriba) ===== -->
+  <main id="view-mas" class="col masPag" hidden>
+    <h2>Más</h2>
+    <section class="masCuenta" id="masCuenta"></section>
+    <section class="masGrupo" aria-labelledby="masT1"><h3 id="masT1">Mi deelo</h3>
+      <button class="masFila" type="button" data-go="tarjetas"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="13" rx="2.5"/><path d="M2.5 10.5h19M6 15h4"/></svg></span><span class="masTx"><b>Mi billetera</b><small id="masSubBill">Bancos, tarjetas y súper donde comprás</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="masFila" type="button" data-go="planes"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8-4.3-4.1 5.9-.9z"/></svg></span><span class="masTx"><b>Planes</b><small id="masSubPlan"></small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="masFila" type="button" data-go="todas"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><span class="masTx"><b>Todas las promos</b><small>Todos los descuentos de la semana, de todos los bancos</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="masFila" type="button" data-go="carrito"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span><span class="masTx"><b>Mis listas</b><small>Tus listas guardadas, en el Carrito</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    </section>
+    <section class="masGrupo" aria-labelledby="masT2"><h3 id="masT2">Ayuda</h3>
+      <button class="masFila" type="button" data-tour="1"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></span><span class="masTx"><b>Cómo usar deelo</b><small>Volvé a ver el recorrido guiado</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="masFila" type="button" data-faq="1"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.4M12 17h.01"/></svg></span><span class="masTx"><b>Preguntas frecuentes</b></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="masFila" type="button" data-comentar="1"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><span class="masTx"><b>Contanos qué mejorar</b><small>Ideas, algo que no anda u otra cosa</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    </section>
+    <section class="masGrupo">
+      <button class="masFila" type="button" data-share="deelo"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg></span><span class="masTx"><b>Compartir deelo</b><small>Pasale deelo a quien hace las compras</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <a class="masFila" href="/acerca.html"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span class="masTx"><b>Cómo funciona, aviso legal y privacidad</b></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+    </section>
+    <p class="masPie" id="masPie"></p>
+  </main>
   <main id="view-planes" class="col" style="gap:22px" hidden>
     <div class="plHead">
       <div><h2>Planes</h2><p>Empezá gratis con lo esencial. Con Plus y Pro, deelo trabaja por vos: sin límites, con avisos y herramientas para toda la casa.</p></div>
@@ -938,9 +978,8 @@ details.others[open] summary{margin-bottom:10px}
   <button data-go="hoy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Mi semana</button>
   <button data-go="precios"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>Precios</button>
   <button data-go="carrito"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1l1.6-6.8H6.2"/></svg><span class="cbadge" data-cbadge hidden></span></span>Carrito</button>
-  <button type="button" data-mas="mBottom" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="19" cy="12" r="1.6" fill="currentColor"/></svg>Más</button>
+  <button type="button" data-go="mas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="19" cy="12" r="1.6" fill="currentColor"/></svg>Más</button>
 </nav>
-<div class="masMenu abajo" id="mBottom" hidden><button data-go="tarjetas">Mi billetera</button><button data-go="planes">Planes</button><button data-go="todas">Todas las promos</button><button data-tour="1">Cómo usar deelo</button><button data-share="deelo">Compartir deelo</button><button data-faq="1">Preguntas frecuentes</button><button data-comentar="1">Contanos qué mejorar</button></div>
 
 <script id="promo-data" type="application/json">
 {
@@ -4090,7 +4129,7 @@ details.others[open] summary{margin-bottom:10px}
   }
 
   // ---------- navegación ----------
-  const VIEWS = ['hoy','precios','carrito','tarjetas','todas','planes'];
+  const VIEWS = ['hoy','precios','carrito','tarjetas','todas','planes','mas'];
   function show(v){
     if(!VIEWS.includes(v)) v = 'hoy';
     VIEWS.forEach(x => document.getElementById('view-'+x).hidden = x !== v);
@@ -4098,7 +4137,9 @@ details.others[open] summary{margin-bottom:10px}
     if(v === 'precios') renderPrecios();
     if(v === 'carrito') renderCarrito();
     if(v === 'planes') renderPlanes();
-    document.querySelectorAll('.deskNav button, .bottomNav button, .masMenu button').forEach(b => b.setAttribute('aria-current', b.dataset.go === v ? 'page' : 'false'));
+    if(v === 'mas') renderMas();
+    // En el celular, la pestaña Más queda marcada también en las páginas a las que se llega desde ahí.
+    document.querySelectorAll('.deskNav button, .bottomNav button, .masMenu button').forEach(b => b.setAttribute('aria-current', b.dataset.go === v || (b.dataset.go === 'mas' && ['tarjetas','todas','planes'].includes(v)) ? 'page' : 'false'));
     document.querySelectorAll('[data-mas]').forEach(b => b.setAttribute('aria-current', ['tarjetas','todas','planes'].includes(v) ? 'page' : 'false'));
     cerrarMas();
     if(location.hash.slice(1) !== v){ try{ history.replaceState(null, '', '#' + v); }catch(e){} }
@@ -4133,6 +4174,23 @@ details.others[open] summary{margin-bottom:10px}
 
   function renderAll(){ renderChrome(); renderWeek(); renderAllTable(); if(PX) renderPrecios(); pintarBadge(); if(!document.getElementById('view-carrito').hidden) renderCarrito(); }
   renderEnts(); renderAll();
+
+  // ---------- página Más (celular) ----------
+  function renderMas(){
+    const u = window.deeloUsuario, yo = window.deeloPlan ? window.deeloPlan.actual() : '';
+    const nPl = {gratis: 'Gratis', plus: 'Plus', pro: 'Pro'}[yo] || '';
+    const planTxt = typeof enPromo === 'function' && enPromo() && !planPrueba() ? `Pro gratis hasta el 31/12` : nPl ? `Plan ${nPl}` : '';
+    document.getElementById('masCuenta').innerHTML = u
+      ? `<span class="masAv">${esc((u.nombre || u.email || '?').trim().charAt(0).toUpperCase())}</span><span class="masTx"><b>${esc(u.nombre || 'Tu cuenta')}</b><small>${esc(u.email || '')}</small>${planTxt ? `<span class="masPlan">${esc(planTxt)}</span>` : ''}</span><button class="btn ghost sm" type="button" data-cuenta>Mi cuenta</button>`
+      : `<span class="masAv vacio">${ICO_PERSONA}</span><span class="masTx"><b>Sin cuenta</b><small>Creá tu cuenta para guardar tus tarjetas y listas en todos tus dispositivos.</small>${planTxt ? `<span class="masPlan">${esc(planTxt)}</span>` : ''}</span><button class="btn green sm" type="button" data-cuenta>Ingresar</button>`;
+    document.getElementById('masSubPlan').textContent = planTxt ? planTxt + ' · ver qué incluye cada plan' : 'Qué incluye cada plan';
+    const n = Object.keys(P.ents || {}).length + (P.jubilado ? 1 : 0);
+    document.getElementById('masSubBill').textContent = n ? `${n} ${n === 1 ? 'banco o billetera' : 'bancos y billeteras'}${P.supers && P.supers.length ? ` · ${P.supers.length} súper` : ''}` : 'Elegí tus bancos, tarjetas y súper';
+    document.getElementById('masPie').textContent = `deelo (Beta) · promos actualizadas el ${D.actualizado.split('-').reverse().join('/')} · no está afiliado a ningún súper ni banco`;
+  }
+  const ICO_PERSONA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>';
+  document.getElementById('view-mas').addEventListener('click', ev => { if(ev.target.closest('[data-cuenta]')){ const b = document.getElementById('acctBtn'); if(b && !b.hidden) b.click(); else { abrirHola(); } } });
+  window.addEventListener('deelo:sesion', () => { if(!document.getElementById('view-mas').hidden) setTimeout(renderMas, 50); });
   // ---------- ambiente de prueba ----------
   // Fuera de deelo.ar (el ambiente de prueba privado) se muestra un aviso arriba y, si están los planes,
   // un selector para probar la app con cada plan. En deelo.ar no aparece nada.
@@ -4189,7 +4247,7 @@ details.others[open] summary{margin-bottom:10px}
     {v:'precios', el:'.vsBtn', t:'VS similares', d:'Compará con otras marcas, misma presentación.', grupo:'Conocé deelo'},
     {v:'precios', el:'#pxList [data-cadd]', t:'Sumá al carrito', d:'Agregá los productos que vas a comprar.', grupo:'Conocé deelo'},
     {v:'carrito', el:'#view-carrito .secHead', t:'Tu carrito', d:'Te decimos en qué súper conviene hacer toda la compra. Guardala como lista para reusarla y tildarla en el súper.', grupo:'Conocé deelo'},
-    {v:null, el:'.bottomNav [data-mas], .deskNav [data-mas]', t:'Más', d:'Acá están Mi billetera, Todas las promos y este recorrido, por si querés verlo de nuevo.', grupo:'Conocé deelo'},
+    {v:null, el:'.bottomNav [data-go="mas"], .deskNav [data-mas]', t:'Más', d:'Acá están Mi billetera, tu plan, Todas las promos y la ayuda, con este recorrido por si querés verlo de nuevo.', grupo:'Conocé deelo'},
   ];
   let tourI = -1, tourLuz = null, tourBox = null;
   const espera = ms => new Promise(r => setTimeout(r, ms));
