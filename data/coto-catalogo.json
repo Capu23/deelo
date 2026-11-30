@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27",
+ "actualizado": "2026-11-29",
  "fuente": "https://www.coto.com.ar",
  "sucursal": "200",
  "nota": "Todos los productos de Coto menos Hogar, Textil, Aire Libre y la marca propia Coto. Se arma con scraper/coto-precios.js.",
@@ -650,16 +650,6 @@
    "plu": "223353"
   },
   {
-   "ean": "7798080520077",
-   "nombre": "Aceite Oliva Extra Virgen LA TOSCANA Botella 500 Ml",
-   "precio": 18999,
-   "url": "https://www.coto.com.ar/productos/_/R-00223356-00223356-200",
-   "marca": "LA TOSCANA",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "223356"
-  },
-  {
    "ean": "7798080520534",
    "nombre": "Aceite Oliva Extra Virgen LA TOSCANA Con Albahaca Botella 250 Ml",
    "precio": 13799,
@@ -948,6 +938,16 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "570405"
+  },
+  {
+   "ean": "7791728246544",
+   "nombre": "Aceite Oliva Virgen Extra Genovesa Zuccardi 500ml",
+   "precio": 27500,
+   "url": "https://www.coto.com.ar/productos/_/R-00570407-00570407-200",
+   "marca": "ZUCCARDI",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "570407"
   },
   {
    "ean": "7791728003550",
@@ -2336,16 +2336,6 @@
    "plu": "583937"
   },
   {
-   "ean": "7790139003371",
-   "nombre": "Aceto Manzana Casalta Bot 400 Cmq",
-   "precio": 265,
-   "url": "https://www.coto.com.ar/productos/_/R-00210063-00210063-200",
-   "marca": "CASALTA",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "210063"
-  },
-  {
    "ean": "7798104821890",
    "nombre": "Aceto Manzana Enrico Baronese 500cc",
    "precio": 5387,
@@ -2513,7 +2503,7 @@
   {
    "ean": "7798096882381",
    "nombre": "Aderezo Alioli Sueño Verde 200ml",
-   "precio": 8099,
+   "precio": 7599,
    "url": "https://www.coto.com.ar/productos/_/R-00549931-00549931-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Almacén",
@@ -2586,14 +2576,10 @@
   {
    "ean": "7798096881124",
    "nombre": "Aderezo Caesar SUEÑO VERDE X 200 Ml",
-   "precio": 8799,
-   "precioOferta": 4399.5,
-   "texto": "Llevando 2 2x1",
-   "unidades": 2,
+   "precio": 8299,
    "url": "https://www.coto.com.ar/productos/_/R-00294505-00294505-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "294505"
   },
@@ -2731,19 +2717,6 @@
    "plu": "591025"
   },
   {
-   "ean": "7792900990941",
-   "nombre": "Aderezo De Soja Suave Dos Anclas 500ml",
-   "precio": 7292,
-   "precioOferta": 5469,
-   "texto": "25%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00612307-00612307-200",
-   "marca": "DOS ANCLAS",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "612307"
-  },
-  {
    "ean": "7794000005204",
    "nombre": "Aderezo Fanacoa Mostaza 250g",
    "precio": 1088,
@@ -2877,7 +2850,7 @@
   {
    "ean": "7798096881148",
    "nombre": "Aderezo Mostaza Y Miel SUEÑO VERDE X 200 Ml",
-   "precio": 8999,
+   "precio": 8499,
    "url": "https://www.coto.com.ar/productos/_/R-00294826-00294826-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Almacén",
@@ -2995,7 +2968,7 @@
   {
    "ean": "7501017051267",
    "nombre": "Aderezo Sals.Guacamole La Costeña Bot 250 Grm",
-   "precio": 13350,
+   "precio": 12711,
    "url": "https://www.coto.com.ar/productos/_/R-00618435-00618435-200",
    "marca": "LA COSTEÑA",
    "categoria": "Almacén",
@@ -3005,7 +2978,7 @@
   {
    "ean": "7501017006403",
    "nombre": "Aderezo Sals.Haban.Ver La Costeña Bot 145 Grm",
-   "precio": 8350,
+   "precio": 8226,
    "url": "https://www.coto.com.ar/productos/_/R-00618434-00618434-200",
    "marca": "LA COSTEÑA",
    "categoria": "Almacén",
@@ -3015,7 +2988,7 @@
   {
    "ean": "7501017006045",
    "nombre": "Aderezo Salsa Chipotle La Costeña Bot 140 Grm",
-   "precio": 7100,
+   "precio": 6980,
    "url": "https://www.coto.com.ar/productos/_/R-00618433-00618433-200",
    "marca": "LA COSTEÑA",
    "categoria": "Almacén",
@@ -5319,12 +5292,9 @@
    "ean": "7794000007451",
    "nombre": "Almidón De Maiz Maizena 220g",
    "precio": 2467,
-   "precioOferta": 1726.9,
-   "texto": "30%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00562267-00562267-200",
    "marca": "MAIZENA",
    "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "562267"
   },
@@ -5332,12 +5302,9 @@
    "ean": "7794000007468",
    "nombre": "Almidón De Maiz Maizena 500g",
    "precio": 4213,
-   "precioOferta": 2949.1,
-   "texto": "30%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00562266-00562266-200",
    "marca": "MAIZENA",
    "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "562266"
   },
@@ -5590,16 +5557,6 @@
    "plu": "633347"
   },
   {
-   "ean": "7791120021558",
-   "nombre": "Arroz Doble Ala Blanco Paq 1 Kgm",
-   "precio": 3530,
-   "url": "https://www.coto.com.ar/productos/_/R-00057025-00057025-200",
-   "marca": "MOLINOS ALA",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "57025"
-  },
-  {
    "ean": "7790070431578",
    "nombre": "Arroz Doble Carolin Selección Gallo 1kg",
    "precio": 4545,
@@ -5727,16 +5684,6 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "521374"
-  },
-  {
-   "ean": "7791120098888",
-   "nombre": "Arroz Integral MOLINOS ALA 1kg",
-   "precio": 2450,
-   "url": "https://www.coto.com.ar/productos/_/R-00215862-00215862-200",
-   "marca": "MOLINOS ALA",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "215862"
   },
   {
    "ean": "7790070431585",
@@ -7980,16 +7927,6 @@
    "plu": "630072"
   },
   {
-   "ean": "7798446310182",
-   "nombre": "Barra Proteica entre nuts PROTEIN lemon pie 46g",
-   "precio": 2400,
-   "url": "https://www.coto.com.ar/productos/_/R-00630110-00630110-200",
-   "marca": "ENTRENUTS",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "630110"
-  },
-  {
    "ean": "7798446310168",
    "nombre": "Barra Proteica entrenuts Protein Frutilla Deli 46g",
    "precio": 2400,
@@ -9170,16 +9107,6 @@
    "plu": "261998"
   },
   {
-   "ean": "7790045825487",
-   "nombre": "Bocadito De Cereal Chocol. Rellen Granix Bsa 180 Grm",
-   "precio": 3495,
-   "url": "https://www.coto.com.ar/productos/_/R-00478309-00478309-200",
-   "marca": "GRANIX",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "478309"
-  },
-  {
    "ean": "7790045825470",
    "nombre": "Bocadito De Cereal Chocol. Rellen Granix Bsa 180 Grm",
    "precio": 4436,
@@ -9188,6 +9115,16 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "485744"
+  },
+  {
+   "ean": "7790045825487",
+   "nombre": "Bocadito De Cereal Chocol. Rellen Granix Bsa 180 Grm",
+   "precio": 3495,
+   "url": "https://www.coto.com.ar/productos/_/R-00478309-00478309-200",
+   "marca": "GRANIX",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "478309"
   },
   {
    "ean": "7790045002123",
@@ -9923,7 +9860,7 @@
   {
    "ean": "7790387120370",
    "nombre": "Botella Térmica Mate Listo Taragui 1u.",
-   "precio": 3700,
+   "precio": 3950,
    "url": "https://www.coto.com.ar/productos/_/R-00011038-00011038-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -13677,20 +13614,6 @@
    "plu": "616923"
   },
   {
-   "ean": "7790580151263",
-   "nombre": "Caramelos Masti Extreme Palotes Mogul 80g",
-   "precio": 1800.99,
-   "precioOferta": 1200.72,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00616927-00616927-200",
-   "marca": "MOGUL",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "616927"
-  },
-  {
    "ean": "7790580151232",
    "nombre": "Caramelos Masti Palotes MOGUL 80g",
    "precio": 1800.99,
@@ -13961,16 +13884,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "614006"
-  },
-  {
-   "ean": "7792860003033",
-   "nombre": "Caramelos PICO DULCE Duro 150 Gr",
-   "precio": 2669,
-   "url": "https://www.coto.com.ar/productos/_/R-00255286-00255286-200",
-   "marca": "PICO DULCE",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "255286"
   },
   {
    "ean": "7790580060602",
@@ -15417,7 +15330,7 @@
   {
    "ean": "7501017005895",
    "nombre": "Chiles Chipotles Pica La Costeña 220 Grm",
-   "precio": 11650,
+   "precio": 11537,
    "url": "https://www.coto.com.ar/productos/_/R-00545161-00545161-200",
    "marca": "LA COSTEÑA",
    "categoria": "Almacén",
@@ -16423,6 +16336,16 @@
    "plu": "261997"
   },
   {
+   "ean": "7622300757717",
+   "nombre": "Chocolate Bubbly Caramel Milka 250g",
+   "precio": 30380,
+   "url": "https://www.coto.com.ar/productos/_/R-00602244-00602244-200",
+   "marca": "MILKA",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "602244"
+  },
+  {
    "ean": "7790380024750",
    "nombre": "Chocolate C/Leche Y Maní Georgalos Tab 100 Grm",
    "precio": 3742,
@@ -16711,6 +16634,16 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "519973"
+  },
+  {
+   "ean": "7622210732507",
+   "nombre": "Chocolate Con Almendras Y Caramelo Milka 300g",
+   "precio": 31010,
+   "url": "https://www.coto.com.ar/productos/_/R-00602251-00602251-200",
+   "marca": "MILKA",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "602251"
   },
   {
    "ean": "7891330018178",
@@ -18051,9 +17984,13 @@
    "ean": "7622202333255",
    "nombre": "Chocolate SHOT Con Maní 90g",
    "precio": 6220,
+   "precioOferta": 3110,
+   "texto": "Llevando 2 2x1",
+   "unidades": 2,
    "url": "https://www.coto.com.ar/productos/_/R-00253990-00253990-200",
    "marca": "SHOT",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "253990"
   },
@@ -18384,16 +18321,6 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "68781"
-  },
-  {
-   "ean": "7792860004542",
-   "nombre": "Chupetin PICO DULCE Lheritier 5u",
-   "precio": 2389,
-   "url": "https://www.coto.com.ar/productos/_/R-00066678-00066678-200",
-   "marca": "PICO DULCE",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "66678"
   },
   {
    "ean": "7792860009141",
@@ -19601,7 +19528,7 @@
   {
    "ean": "7798036732738",
    "nombre": "Confites De Maní Costa Atlantica 60g",
-   "precio": 500,
+   "precio": 899.99,
    "url": "https://www.coto.com.ar/productos/_/R-00614150-00614150-200",
    "marca": "COSTA ATLANTICA",
    "categoria": "Almacén",
@@ -19759,7 +19686,7 @@
   {
    "ean": "7501017004379",
    "nombre": "Conservas Frijoles Negros Refritos La Costeña 400g",
-   "precio": 8355,
+   "precio": 8570,
    "url": "https://www.coto.com.ar/productos/_/R-00201572-00201572-200",
    "marca": "LA COSTEÑA",
    "categoria": "Almacén",
@@ -19769,7 +19696,7 @@
   {
    "ean": "7501017004621",
    "nombre": "Conservas Nachos De Jalapeño La Costeña 380g",
-   "precio": 9299,
+   "precio": 10072,
    "url": "https://www.coto.com.ar/productos/_/R-00583942-00583942-200",
    "marca": "LA COSTEÑA",
    "categoria": "Almacén",
@@ -19817,6 +19744,16 @@
    "plu": "492433"
   },
   {
+   "ean": "7797599000476",
+   "nombre": "Copos Azucarados Fortificados ZUCAR FLAKES 200g",
+   "precio": 2667.99,
+   "url": "https://www.coto.com.ar/productos/_/R-00536070-00536070-200",
+   "marca": "ZUCAR FLAKES",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "536070"
+  },
+  {
    "ean": "7797599000483",
    "nombre": "Copos Azucarados Fortificados ZUCAR FLAKES 400g",
    "precio": 4456.99,
@@ -19845,6 +19782,16 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "602112"
+  },
+  {
+   "ean": "7797599000513",
+   "nombre": "Copos De Maíz NUTRI BALANCE 150g",
+   "precio": 2248.99,
+   "url": "https://www.coto.com.ar/productos/_/R-00536073-00536073-200",
+   "marca": "NUTRI BALANCE",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "536073"
   },
   {
    "ean": "7798169802858",
@@ -22283,7 +22230,7 @@
   {
    "ean": "7790427000013",
    "nombre": "Fid.Semolin C/Hvo Nido N°1 308 Paq 500 Grm",
-   "precio": 2957,
+   "precio": 3261,
    "url": "https://www.coto.com.ar/productos/_/R-00479175-00479175-200",
    "marca": "308",
    "categoria": "Almacén",
@@ -22293,7 +22240,7 @@
   {
    "ean": "7790427000020",
    "nombre": "Fid.Semolin C/Hvo Nido N°2 308 Paq 500 Grm",
-   "precio": 2957,
+   "precio": 3261,
    "url": "https://www.coto.com.ar/productos/_/R-00479161-00479161-200",
    "marca": "308",
    "categoria": "Almacén",
@@ -22303,7 +22250,7 @@
   {
    "ean": "7790427000037",
    "nombre": "Fid.Semolin C/Hvo Nido Nº3 308 Paq 500 Grm",
-   "precio": 2957,
+   "precio": 3261,
    "url": "https://www.coto.com.ar/productos/_/R-00479176-00479176-200",
    "marca": "308",
    "categoria": "Almacén",
@@ -22596,7 +22543,7 @@
   {
    "ean": "7790427004196",
    "nombre": "Fideos De Sémola Cabello De Ángel 308 500g",
-   "precio": 2272,
+   "precio": 2505,
    "url": "https://www.coto.com.ar/productos/_/R-00569740-00569740-200",
    "marca": "308",
    "categoria": "Almacén",
@@ -22606,7 +22553,7 @@
   {
    "ean": "7790427000440",
    "nombre": "Fideos De Semolin Con Huevo N4 308 Paq 500 Grm",
-   "precio": 2957,
+   "precio": 3261,
    "url": "https://www.coto.com.ar/productos/_/R-00522419-00522419-200",
    "marca": "308",
    "categoria": "Almacén",
@@ -23337,7 +23284,7 @@
   {
    "ean": "7790427005162",
    "nombre": "Fideos Semolin Cabello De Ángel 308 500g",
-   "precio": 2579,
+   "precio": 2844,
    "url": "https://www.coto.com.ar/productos/_/R-00512447-00512447-200",
    "marca": "308",
    "categoria": "Almacén",
@@ -23347,7 +23294,7 @@
   {
    "ean": "7790427000051",
    "nombre": "Fideos Semolín Con Espinaca Nido 308 500g",
-   "precio": 3209,
+   "precio": 3538,
    "url": "https://www.coto.com.ar/productos/_/R-00569741-00569741-200",
    "marca": "308",
    "categoria": "Almacén",
@@ -23357,7 +23304,7 @@
   {
    "ean": "7790427000259",
    "nombre": "Fideos Semolín Con Espinaca Tallarines N2 308 500g",
-   "precio": 2752,
+   "precio": 3035,
    "url": "https://www.coto.com.ar/productos/_/R-00569743-00569743-200",
    "marca": "308",
    "categoria": "Almacén",
@@ -23367,7 +23314,7 @@
   {
    "ean": "7790427005148",
    "nombre": "Fideos Semolín Con Huevo Tallarines N2 308 500g",
-   "precio": 2588,
+   "precio": 2854,
    "url": "https://www.coto.com.ar/productos/_/R-00569745-00569745-200",
    "marca": "308",
    "categoria": "Almacén",
@@ -23377,7 +23324,7 @@
   {
    "ean": "7790427005155",
    "nombre": "Fideos Semolín Con Huevo Tallarines N3 308 500g",
-   "precio": 2588,
+   "precio": 2854,
    "url": "https://www.coto.com.ar/productos/_/R-00569744-00569744-200",
    "marca": "308",
    "categoria": "Almacén",
@@ -23387,7 +23334,7 @@
   {
    "ean": "7790427000242",
    "nombre": "Fideos Semolín Con Morrón Tallarines N2 308 500g",
-   "precio": 2752,
+   "precio": 3035,
    "url": "https://www.coto.com.ar/productos/_/R-00569742-00569742-200",
    "marca": "308",
    "categoria": "Almacén",
@@ -23976,7 +23923,7 @@
   {
    "ean": "7501017004416",
    "nombre": "Frijoles Negros La Costeña 400 Grm",
-   "precio": 7615,
+   "precio": 7148,
    "url": "https://www.coto.com.ar/productos/_/R-00201569-00201569-200",
    "marca": "LA COSTEÑA",
    "categoria": "Almacén",
@@ -24138,6 +24085,16 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "56959"
+  },
+  {
+   "ean": "7790045825401",
+   "nombre": "Gall.Dulces Semillas Giras Granix Paq 260 Gr",
+   "precio": 2855,
+   "url": "https://www.coto.com.ar/productos/_/R-00204273-00204273-200",
+   "marca": "GRANIX",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "204273"
   },
   {
    "ean": "7798157740131",
@@ -25506,6 +25463,16 @@
    "plu": "622873"
   },
   {
+   "ean": "7792180136329",
+   "nombre": "Galletitas Crackers Mini Zapallo PASEO 150 Grm",
+   "precio": 992,
+   "url": "https://www.coto.com.ar/productos/_/R-00495382-00495382-200",
+   "marca": "PASEO",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "495382"
+  },
+  {
    "ean": "7790040136090",
    "nombre": "Galletitas Crackers Mix De Cereales Hogareñas Paq 185 Grm",
    "precio": 1754.99,
@@ -26052,6 +26019,16 @@
    "plu": "163529"
   },
   {
+   "ean": "7790045825395",
+   "nombre": "Galletitas De Sésamo Granix 185g",
+   "precio": 2855,
+   "url": "https://www.coto.com.ar/productos/_/R-00204274-00204274-200",
+   "marca": "FRUTIGRAN",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "204274"
+  },
+  {
    "ean": "7790045827559",
    "nombre": "Galletitas De Sésamo GRANIX 185g",
    "precio": 1711,
@@ -26102,19 +26079,6 @@
    "plu": "531672"
   },
   {
-   "ean": "7841503002282",
-   "nombre": "Galletitas dulces anillo de limón sin azúcar MAZZEI 150g",
-   "precio": 5134.99,
-   "precioOferta": 2567.5,
-   "texto": "50%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00603673-00603673-200",
-   "marca": "MAZZEI",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "603673"
-  },
-  {
    "ean": "7792180143471",
    "nombre": "Galletitas Dulces Anillos Chocolate 9 De Oro 180g",
    "precio": 2011,
@@ -26133,16 +26097,6 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "580269"
-  },
-  {
-   "ean": "7841503001414",
-   "nombre": "Galletitas Dulces Anillos Coco Anillitos 300g",
-   "precio": 2561,
-   "url": "https://www.coto.com.ar/productos/_/R-00547451-00547451-200",
-   "marca": "MAZZEI",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "547451"
   },
   {
    "ean": "7841503001391",
@@ -26538,6 +26492,16 @@
    "plu": "521337"
   },
   {
+   "ean": "7791324156834",
+   "nombre": "Galletitas Dulces Coquitos Par-Nor 170 Grm",
+   "precio": 1649.99,
+   "url": "https://www.coto.com.ar/productos/_/R-00070644-00070644-200",
+   "marca": "PAR-NOR",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "70644"
+  },
+  {
    "ean": "7798360810010",
    "nombre": "Galletitas dulces de chocolate KUKIINAS 180g",
    "precio": 1361,
@@ -26756,6 +26720,16 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "549392"
+  },
+  {
+   "ean": "7798082743603",
+   "nombre": "Galletitas dulces mantequitas TIA MARUCA 200g",
+   "precio": 2599.99,
+   "url": "https://www.coto.com.ar/productos/_/R-00622874-00622874-200",
+   "marca": "TIA MARUCA",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "622874"
   },
   {
    "ean": "8008698010402",
@@ -28350,7 +28324,7 @@
   {
    "ean": "7790045824879",
    "nombre": "Galletitas Salvado Sin Sal Light GRANIX 410g",
-   "precio": 3702,
+   "precio": 4258,
    "url": "https://www.coto.com.ar/productos/_/R-00059925-00059925-200",
    "marca": "GRANIX",
    "categoria": "Almacén",
@@ -28732,7 +28706,7 @@
   {
    "ean": "7798036732752",
    "nombre": "Garrapiñadas D/Mani Poema Paq 80 Grm",
-   "precio": 902.17,
+   "precio": 1552.99,
    "url": "https://www.coto.com.ar/productos/_/R-00614537-00614537-200",
    "marca": "POEMA",
    "categoria": "Almacén",
@@ -28831,19 +28805,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "626229"
-  },
-  {
-   "ean": "7790070432452",
-   "nombre": "Gelatina Light Sabor Cereza Exquisita 25g",
-   "precio": 1299,
-   "precioOferta": 844.35,
-   "texto": "35%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00579129-00579129-200",
-   "marca": "EXQUISITA",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "579129"
   },
   {
    "ean": "7622201819736",
@@ -30266,16 +30227,6 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "253696"
-  },
-  {
-   "ean": "7799037060226",
-   "nombre": "Harina Integral Fina CHACABUCO Paq 1 Kgm",
-   "precio": 1699,
-   "url": "https://www.coto.com.ar/productos/_/R-00497452-00497452-200",
-   "marca": "CHACABUCO",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "497452"
   },
   {
    "ean": "7792180141095",
@@ -31724,7 +31675,7 @@
   {
    "ean": "7798036732806",
    "nombre": "Lentejas De Chocolate Poema 80g",
-   "precio": 2989.13,
+   "precio": 6037.99,
    "url": "https://www.coto.com.ar/productos/_/R-00614538-00614538-200",
    "marca": "POEMA",
    "categoria": "Almacén",
@@ -32482,16 +32433,6 @@
    "plu": "78646"
   },
   {
-   "ean": "7798048720822",
-   "nombre": "Maiz Pisingallo LONQUIMAY Bolsa 400 Gr",
-   "precio": 1658,
-   "url": "https://www.coto.com.ar/productos/_/R-00170567-00170567-200",
-   "marca": "LONQUIMAY",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "170567"
-  },
-  {
    "ean": "7790279000087",
    "nombre": "Maiz RAMONEDA Pisado Bolsa 500 Gr",
    "precio": 3180,
@@ -32842,6 +32783,16 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "577960"
+  },
+  {
+   "ean": "7798151952332",
+   "nombre": "Mani Pasta De Mani Mani King Fra 500 Grm",
+   "precio": 4999.99,
+   "url": "https://www.coto.com.ar/productos/_/R-00472541-00472541-200",
+   "marca": "MANI KING",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "472541"
   },
   {
    "ean": "7790310986028",
@@ -33310,7 +33261,7 @@
   {
    "ean": "7790387010046",
    "nombre": "Mate Cocido TARAGUI Caja 40 Saquitos",
-   "precio": 3350,
+   "precio": 3600,
    "url": "https://www.coto.com.ar/productos/_/R-00004263-00004263-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -33320,7 +33271,7 @@
   {
    "ean": "7790387011852",
    "nombre": "Mate Cocido TARAGUI Vainilla Y Miel Caja 20 Saquitos",
-   "precio": 2550,
+   "precio": 2609,
    "url": "https://www.coto.com.ar/productos/_/R-00186322-00186322-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -33373,7 +33324,7 @@
   {
    "ean": "7790387800074",
    "nombre": "Mate Cocido X100 Saq Filtr Taragui Est 300 Grm",
-   "precio": 5025,
+   "precio": 5350,
    "url": "https://www.coto.com.ar/productos/_/R-00510767-00510767-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -33789,19 +33740,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "616884"
-  },
-  {
-   "ean": "7792180142016",
-   "nombre": "Mayonesa Con Jugo De Limon Cañuelas 241g",
-   "precio": 1472,
-   "precioOferta": 1104,
-   "texto": "25%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00582369-00582369-200",
-   "marca": "CAÑUELAS",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "582369"
   },
   {
    "ean": "7792180142009",
@@ -35507,16 +35445,6 @@
    "plu": "120066"
   },
   {
-   "ean": "7791113003424",
-   "nombre": "Mermelada Naranja Emeth 420g",
-   "precio": 1920,
-   "url": "https://www.coto.com.ar/productos/_/R-00239576-00239576-200",
-   "marca": "EMETH",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "239576"
-  },
-  {
    "ean": "7791113001284",
    "nombre": "Mermelada Naranja Emeth 420g",
    "precio": 1979,
@@ -35525,6 +35453,16 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "241446"
+  },
+  {
+   "ean": "7791113003424",
+   "nombre": "Mermelada Naranja Emeth 420g",
+   "precio": 1920,
+   "url": "https://www.coto.com.ar/productos/_/R-00239576-00239576-200",
+   "marca": "EMETH",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "239576"
   },
   {
    "ean": "7793360131431",
@@ -38793,16 +38731,6 @@
    "plu": "611915"
   },
   {
-   "ean": "7790349851670",
-   "nombre": "Oblea Vainilla Z 100g",
-   "precio": 899,
-   "url": "https://www.coto.com.ar/productos/_/R-00583124-00583124-200",
-   "marca": "Z",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "583124"
-  },
-  {
    "ean": "7790349851328",
    "nombre": "Oblea Vainilla Zupay Paq 50 Grm",
    "precio": 470,
@@ -39403,26 +39331,6 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "558091"
-  },
-  {
-   "ean": "7793890258752",
-   "nombre": "Pan Blanco LACTAL 460g",
-   "precio": 5263.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00558090-00558090-200",
-   "marca": "LACTAL",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "558090"
-  },
-  {
-   "ean": "7898954933450",
-   "nombre": "Pan Blanco Schar Bsa 200 Grm",
-   "precio": 6105,
-   "url": "https://www.coto.com.ar/productos/_/R-00533328-00533328-200",
-   "marca": "SCHAR",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "533328"
   },
   {
    "ean": "2001588500003",
@@ -40662,16 +40570,6 @@
    "plu": "602097"
   },
   {
-   "ean": "7898954933467",
-   "nombre": "Pan Rústico Schar Bsa 200 Grm",
-   "precio": 6800,
-   "url": "https://www.coto.com.ar/productos/_/R-00533329-00533329-200",
-   "marca": "SCHAR",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "533329"
-  },
-  {
    "ean": "7793890259308",
    "nombre": "Pan Salvado BRIOSH 330g",
    "precio": 4299,
@@ -41306,19 +41204,6 @@
    "plu": "633005"
   },
   {
-   "ean": "7790310988459",
-   "nombre": "Papas Fritas Pehuamar Acanaladas 420g",
-   "precio": 10800,
-   "precioOferta": 7020,
-   "texto": "35%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00633004-00633004-200",
-   "marca": "PEHUAMAR",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "633004"
-  },
-  {
    "ean": "7790310985557",
    "nombre": "Papas Fritas Queso Crema Y Cebolla Lays 77g",
    "precio": 4200,
@@ -41591,7 +41476,7 @@
   {
    "ean": "7798036732813",
    "nombre": "Pasas De Uva Con Chocolate Poema 80g",
-   "precio": 2391.31,
+   "precio": 4657.99,
    "url": "https://www.coto.com.ar/productos/_/R-00614536-00614536-200",
    "marca": "POEMA",
    "categoria": "Almacén",
@@ -41684,16 +41569,6 @@
    "plu": "570333"
   },
   {
-   "ean": "736684208721",
-   "nombre": "Pasta De Maní Con Coco Entrenuts 370g",
-   "precio": 4399.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00602247-00602247-200",
-   "marca": "ENTRENUTS",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "602247"
-  },
-  {
    "ean": "7790524324753",
    "nombre": "Pasta De Maní Crunchy Croppers 305g",
    "precio": 4145,
@@ -41742,6 +41617,16 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "630064"
+  },
+  {
+   "ean": "7798094223278",
+   "nombre": "Pasta Frola Frutos Rojos Aires De Luján 50g",
+   "precio": 559,
+   "url": "https://www.coto.com.ar/productos/_/R-00562363-00562363-200",
+   "marca": "AIRES DE LUJAN",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "562363"
   },
   {
    "ean": "7798094229768",
@@ -42575,7 +42460,7 @@
   {
    "ean": "7798096882114",
    "nombre": "Pesto De Rúcula Fres Sueño Verde Fra 160 Grm",
-   "precio": 15399,
+   "precio": 14599,
    "url": "https://www.coto.com.ar/productos/_/R-00513680-00513680-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Almacén",
@@ -44110,12 +43995,9 @@
    "ean": "7794000008199",
    "nombre": "Premezcla Pan Y Pizza Maizena 500g",
    "precio": 4999,
-   "precioOferta": 3499.3,
-   "texto": "30%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00580897-00580897-200",
    "marca": "MAIZENA",
    "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "580897"
   },
@@ -44138,16 +44020,6 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "582764"
-  },
-  {
-   "ean": "7790199605003",
-   "nombre": "Premezcla para Bizcochuelo Morixe Sabor Carrot Cake 540g",
-   "precio": 3600,
-   "url": "https://www.coto.com.ar/productos/_/R-00632202-00632202-200",
-   "marca": "MORIXE",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "632202"
   },
   {
    "ean": "7790199606000",
@@ -44396,12 +44268,9 @@
    "ean": "7794000008243",
    "nombre": "Premezcla Para Tapitas De Alfajor Maizena 400g",
    "precio": 3479,
-   "precioOferta": 2435.3,
-   "texto": "30%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00591026-00591026-200",
    "marca": "MAIZENA",
    "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "591026"
   },
@@ -47786,19 +47655,6 @@
    "plu": "582158"
   },
   {
-   "ean": "7790158229646",
-   "nombre": "Salsa Honey Barbecue Aleluya Pet 205 Grm",
-   "precio": 3980,
-   "precioOferta": 2985,
-   "texto": "25%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00503743-00503743-200",
-   "marca": "ALELUYA",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "503743"
-  },
-  {
    "ean": "7790158229653",
    "nombre": "Salsa Honey Barbecue Aleluya Pet 205 Grm",
    "precio": 3980,
@@ -47810,6 +47666,19 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "503745"
+  },
+  {
+   "ean": "7790158229646",
+   "nombre": "Salsa Honey Barbecue Aleluya Pet 205 Grm",
+   "precio": 3980,
+   "precioOferta": 2985,
+   "texto": "25%Dto",
+   "url": "https://www.coto.com.ar/productos/_/R-00503743-00503743-200",
+   "marca": "ALELUYA",
+   "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "503743"
   },
   {
    "ean": "7790158229707",
@@ -48369,7 +48238,7 @@
   {
    "ean": "7501017006038",
    "nombre": "Salsa Picante La Costeña 140ml",
-   "precio": 6950,
+   "precio": 6980,
    "url": "https://www.coto.com.ar/productos/_/R-00201346-00201346-200",
    "marca": "LA COSTEÑA",
    "categoria": "Almacén",
@@ -48683,7 +48552,7 @@
   {
    "ean": "7501017005932",
    "nombre": "Salsa Ranchera La Costeña 250g",
-   "precio": 9500,
+   "precio": 9899,
    "url": "https://www.coto.com.ar/productos/_/R-00612306-00612306-200",
    "marca": "LA COSTEÑA",
    "categoria": "Almacén",
@@ -48693,7 +48562,7 @@
   {
    "ean": "7501017005949",
    "nombre": "Salsa Roja Taquera La Costeña 250g",
-   "precio": 9500,
+   "precio": 9899,
    "url": "https://www.coto.com.ar/productos/_/R-00612305-00612305-200",
    "marca": "LA COSTEÑA",
    "categoria": "Almacén",
@@ -48908,7 +48777,7 @@
   {
    "ean": "7501017005925",
    "nombre": "Salsa Verde La Costeña 250g",
-   "precio": 10050,
+   "precio": 9899,
    "url": "https://www.coto.com.ar/productos/_/R-00626236-00626236-200",
    "marca": "LA COSTEÑA",
    "categoria": "Almacén",
@@ -48931,7 +48800,7 @@
   {
    "ean": "76397030234",
    "nombre": "Salsas Dip Hot LA COSTEÑA 453 Grm",
-   "precio": 16000,
+   "precio": 16447,
    "url": "https://www.coto.com.ar/productos/_/R-00201344-00201344-200",
    "marca": "LA COSTEÑA",
    "categoria": "Almacén",
@@ -49437,20 +49306,6 @@
    "plu": "15982"
   },
   {
-   "ean": "2000000159836",
-   "nombre": "Sándwich Triple Pan Negro Integral Queso Y Aceitunas 1u",
-   "precio": 2099,
-   "precioOferta": 1469.09,
-   "texto": "Llevando 6 30%Dto",
-   "unidades": 6,
-   "url": "https://www.coto.com.ar/productos/_/R-00015983-00015983-200",
-   "marca": ".",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "15983"
-  },
-  {
    "ean": "2000000159843",
    "nombre": "Sándwich Triple Pan Negro Integral Queso Y Aceitunas 1u",
    "precio": 2099,
@@ -49463,6 +49318,20 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15984"
+  },
+  {
+   "ean": "2000000159836",
+   "nombre": "Sándwich Triple Pan Negro Integral Queso Y Aceitunas 1u",
+   "precio": 2099,
+   "precioOferta": 1469.09,
+   "texto": "Llevando 6 30%Dto",
+   "unidades": 6,
+   "url": "https://www.coto.com.ar/productos/_/R-00015983-00015983-200",
+   "marca": ".",
+   "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "15983"
   },
   {
    "ean": "2000000167800",
@@ -49505,16 +49374,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "16778"
-  },
-  {
-   "ean": "7891167831384",
-   "nombre": "Sardina Con Tomate GOMES DA COSTA 125g",
-   "precio": 2799,
-   "url": "https://www.coto.com.ar/productos/_/R-00181021-00181021-200",
-   "marca": "GOMES DA COSTA",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "181021"
   },
   {
    "ean": "7790202000320",
@@ -50228,16 +50087,6 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "633006"
-  },
-  {
-   "ean": "7790503460212",
-   "nombre": "Snacks de Arroz Dos Hermanos Sabor Provoleta Horneados 80g",
-   "precio": 2152.51,
-   "url": "https://www.coto.com.ar/productos/_/R-00636832-00636832-200",
-   "marca": "DOS HNOS.",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "636832"
   },
   {
    "ean": "7790847000242",
@@ -51017,16 +50866,6 @@
    "plu": "608133"
   },
   {
-   "ean": "8445291061361",
-   "nombre": "Starbucks® Cápsulas Caramel Macchiato X 12u",
-   "precio": 17939,
-   "url": "https://www.coto.com.ar/productos/_/R-00585514-00585514-200",
-   "marca": "STARBUCKS",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "585514"
-  },
-  {
    "ean": "8445291061347",
    "nombre": "Starbucks® Cápsulas Madagascar Vainilla Macchiato X 12u",
    "precio": 17939,
@@ -51678,6 +51517,16 @@
    "plu": "594793"
   },
   {
+   "ean": "7798157740162",
+   "nombre": "Talitas Jamon Natural Rianitos Paq 120 Grm",
+   "precio": 3509.99,
+   "url": "https://www.coto.com.ar/productos/_/R-00518816-00518816-200",
+   "marca": "RIANITOS",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "518816"
+  },
+  {
    "ean": "7798157740155",
    "nombre": "Talitas Oliva Y Parmesano Rianitos Paq 120 Grm",
    "precio": 3509.99,
@@ -51780,7 +51629,7 @@
   {
    "ean": "7790387800135",
    "nombre": "Te 25 Saquitos TARAGUI Caja 50 Grm",
-   "precio": 1300,
+   "precio": 1400,
    "url": "https://www.coto.com.ar/productos/_/R-00530605-00530605-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -51790,7 +51639,7 @@
   {
    "ean": "7790387800142",
    "nombre": "Te 50 Saquitos TARAGUI Caja 100 Grm",
-   "precio": 2300,
+   "precio": 2459,
    "url": "https://www.coto.com.ar/productos/_/R-00511775-00511775-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -51970,7 +51819,7 @@
   {
    "ean": "7790387800166",
    "nombre": "Te Chai 25 Saquitos TARAGUI Caja 50 Grm",
-   "precio": 3790,
+   "precio": 4050,
    "url": "https://www.coto.com.ar/productos/_/R-00524316-00524316-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -52210,7 +52059,7 @@
   {
    "ean": "7790387001419",
    "nombre": "Te De Boldo 20 Saquitos TARAGUI 30 Grm",
-   "precio": 1950,
+   "precio": 2120,
    "url": "https://www.coto.com.ar/productos/_/R-00599466-00599466-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -52320,7 +52169,7 @@
   {
    "ean": "7790387001426",
    "nombre": "Te De Manzanilla 20 Saquitos TARAGUI Caja 20 Grm",
-   "precio": 1650,
+   "precio": 1739,
    "url": "https://www.coto.com.ar/productos/_/R-00590578-00590578-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -52420,7 +52269,7 @@
   {
    "ean": "7790387711929",
    "nombre": "Té Earl Grey TARAGUI Caja 25 Saquitos",
-   "precio": 3790,
+   "precio": 4050,
    "url": "https://www.coto.com.ar/productos/_/R-00024367-00024367-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -52840,7 +52689,7 @@
   {
    "ean": "7790387013306",
    "nombre": "Té Manzana, Canela Y Sabor Miel TARAGUI Caja 20 Saquitos",
-   "precio": 2428,
+   "precio": 2429,
    "url": "https://www.coto.com.ar/productos/_/R-00188348-00188348-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -53050,7 +52899,7 @@
   {
    "ean": "7790387800227",
    "nombre": "Té Negro Avellanas 20 Saquitos TARAGUI Caja 40 Grm",
-   "precio": 2428,
+   "precio": 2600,
    "url": "https://www.coto.com.ar/productos/_/R-00568474-00568474-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -53133,7 +52982,7 @@
   {
    "ean": "7790387711882",
    "nombre": "Té Negro TARAGUI Clásico Caja 50 Saquitos",
-   "precio": 5319,
+   "precio": 5700,
    "url": "https://www.coto.com.ar/productos/_/R-00034003-00034003-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -53143,7 +52992,7 @@
   {
    "ean": "7790387010213",
    "nombre": "Té Negro TARAGUI En Hebras Caja 180 Gr",
-   "precio": 3500,
+   "precio": 3629,
    "url": "https://www.coto.com.ar/productos/_/R-00004236-00004236-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -53559,7 +53408,7 @@
   {
    "ean": "7790387800173",
    "nombre": "Te Verde Jazmín 25 Saquitos TARAGUI 50 Grm",
-   "precio": 3790,
+   "precio": 4050,
    "url": "https://www.coto.com.ar/productos/_/R-00524315-00524315-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -53599,7 +53448,7 @@
   {
    "ean": "7790387001792",
    "nombre": "Té Verde TARAGUI Caja 40 Saquitos",
-   "precio": 3489,
+   "precio": 3700,
    "url": "https://www.coto.com.ar/productos/_/R-00185684-00185684-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -53959,19 +53808,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "469857"
-  },
-  {
-   "ean": "7798132922309",
-   "nombre": "Tomate Triturado ALCO Nuevo 970g",
-   "precio": 2690,
-   "precioOferta": 2017.5,
-   "texto": "25%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00632185-00632185-200",
-   "marca": "ALCO",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "632185"
   },
   {
    "ean": "2800005811162",
@@ -56189,7 +56025,7 @@
   {
    "ean": "7790387015324",
    "nombre": "Yerba Mate 4 Flex Mañanita Paq 500 Grm",
-   "precio": 2850,
+   "precio": 3100,
    "url": "https://www.coto.com.ar/productos/_/R-00499471-00499471-200",
    "marca": "MAÑANITA",
    "categoria": "Almacén",
@@ -56199,7 +56035,7 @@
   {
    "ean": "7790387013498",
    "nombre": "Yerba Mate 4 Flex Sin Pal Taragui Paq 1 Kgm",
-   "precio": 7038,
+   "precio": 7500,
    "url": "https://www.coto.com.ar/productos/_/R-00507766-00507766-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -56219,7 +56055,7 @@
   {
    "ean": "7790387013610",
    "nombre": "Yerba Mate 4 Flex Taragui 1 Kg",
-   "precio": 5650,
+   "precio": 5749,
    "url": "https://www.coto.com.ar/productos/_/R-00499474-00499474-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -56229,7 +56065,7 @@
   {
    "ean": "7790387013627",
    "nombre": "Yerba Mate 4 Flex TARAGUI 500 Gr",
-   "precio": 3050,
+   "precio": 3100,
    "url": "https://www.coto.com.ar/productos/_/R-00499473-00499473-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -56285,7 +56121,7 @@
   {
    "ean": "7790387015621",
    "nombre": "Yerba Mate Barbacuá La Merced Est 500 Grm",
-   "precio": 4771,
+   "precio": 4926,
    "url": "https://www.coto.com.ar/productos/_/R-00507762-00507762-200",
    "marca": "LA MERCED",
    "categoria": "Almacén",
@@ -56396,7 +56232,7 @@
   {
    "ean": "7790387015607",
    "nombre": "Yerba Mate Campo La Merced Est 500 Grm",
-   "precio": 4771,
+   "precio": 4926,
    "url": "https://www.coto.com.ar/productos/_/R-00507767-00507767-200",
    "marca": "LA MERCED",
    "categoria": "Almacén",
@@ -56406,7 +56242,7 @@
   {
    "ean": "7790387015638",
    "nombre": "Yerba Mate Campo Y Monte La Merced Est 500 Grm",
-   "precio": 4771,
+   "precio": 4926,
    "url": "https://www.coto.com.ar/productos/_/R-00507764-00507764-200",
    "marca": "LA MERCED",
    "categoria": "Almacén",
@@ -56416,7 +56252,7 @@
   {
    "ean": "7790387015645",
    "nombre": "Yerba Mate Campo Y Sur La Merced Est 500 Grm",
-   "precio": 4771,
+   "precio": 4926,
    "url": "https://www.coto.com.ar/productos/_/R-00507763-00507763-200",
    "marca": "LA MERCED",
    "categoria": "Almacén",
@@ -56749,16 +56585,6 @@
    "plu": "501847"
   },
   {
-   "ean": "7798028020485",
-   "nombre": "Yerba Mate Cosecha Especi ADELGAMATE Paq 500 Grm",
-   "precio": 2869,
-   "url": "https://www.coto.com.ar/productos/_/R-00501846-00501846-200",
-   "marca": "ADELGAMATE",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "501846"
-  },
-  {
    "ean": "7798028020461",
    "nombre": "Yerba Mate Cosecha Especi ADELGAMATE Paq 500 Grm",
    "precio": 2869,
@@ -56767,6 +56593,16 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "501845"
+  },
+  {
+   "ean": "7798028020485",
+   "nombre": "Yerba Mate Cosecha Especi ADELGAMATE Paq 500 Grm",
+   "precio": 2869,
+   "url": "https://www.coto.com.ar/productos/_/R-00501846-00501846-200",
+   "marca": "ADELGAMATE",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "501846"
   },
   {
    "ean": "7798028020478",
@@ -56887,19 +56723,6 @@
    "plu": "603696"
   },
   {
-   "ean": "790757863439",
-   "nombre": "Yerba Mate Don Basilio Con Palo Paquete 500 Gr",
-   "precio": 2575,
-   "precioOferta": 1931.25,
-   "texto": "25%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00603694-00603694-200",
-   "marca": "DON BASILIO",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "603694"
-  },
-  {
    "ean": "763571871027",
    "nombre": "Yerba Mate Don Basilio Con Palo Paquete 500 Gr",
    "precio": 2113,
@@ -56911,6 +56734,19 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "603693"
+  },
+  {
+   "ean": "790757863439",
+   "nombre": "Yerba Mate Don Basilio Con Palo Paquete 500 Gr",
+   "precio": 2575,
+   "precioOferta": 1931.25,
+   "texto": "25%Dto",
+   "url": "https://www.coto.com.ar/productos/_/R-00603694-00603694-200",
+   "marca": "DON BASILIO",
+   "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "603694"
   },
   {
    "ean": "734191378050",
@@ -57098,7 +56934,7 @@
   {
    "ean": "7790387015447",
    "nombre": "Yerba Mate La Merced Con Palo Paquete 1 Kg",
-   "precio": 6700,
+   "precio": 6979,
    "url": "https://www.coto.com.ar/productos/_/R-00618896-00618896-200",
    "marca": "LA MERCED",
    "categoria": "Almacén",
@@ -57118,7 +56954,7 @@
   {
    "ean": "7790387120363",
    "nombre": "Yerba Mate Listo Taragui Paq 1 Uni",
-   "precio": 1486,
+   "precio": 1799,
    "url": "https://www.coto.com.ar/productos/_/R-00011037-00011037-200",
    "marca": "TARAGUI",
    "categoria": "Almacén",
@@ -57227,7 +57063,7 @@
   {
    "ean": "7790387015614",
    "nombre": "Yerba Mate Monte La Merced Est 500 Grm",
-   "precio": 4771,
+   "precio": 4926,
    "url": "https://www.coto.com.ar/productos/_/R-00507768-00507768-200",
    "marca": "LA MERCED",
    "categoria": "Almacén",
@@ -58360,19 +58196,6 @@
    "plu": "480427"
   },
   {
-   "ean": "7795930000550",
-   "nombre": "Agua Mineralizada Artificialmente Glaciar Bidón 6.3 L",
-   "precio": 9310,
-   "precioOferta": 6982.5,
-   "texto": "25%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00475549-00475549-200",
-   "marca": "GLACIAR",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "475549"
-  },
-  {
    "ean": "7798065735151",
    "nombre": "Agua Mineralizada Artificialmente Nihuil Baja en Sodio 5L",
    "precio": 4300,
@@ -59249,19 +59072,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "529772"
-  },
-  {
-   "ean": "7798113301505",
-   "nombre": "Agua Sin Gas Mineral MANAOS 6l",
-   "precio": 3290,
-   "precioOferta": 2467.5,
-   "texto": "25%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00620408-00620408-200",
-   "marca": "MANAOS",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "620408"
   },
   {
    "ean": "7792799000905",
@@ -64385,6 +64195,25 @@
    "plu": "189595"
   },
   {
+   "ean": "7790119011389",
+   "nombre": "Cocktail 1888 Naranjo Spritz 473ml",
+   "precio": 4850,
+   "precioOferta": 3152.5,
+   "texto": "35%Dto",
+   "url": "https://www.coto.com.ar/productos/_/R-00639352-00639352-200",
+   "marca": "1888",
+   "categoria": "Bebidas",
+   "extra": [
+    {
+     "texto": "+5%",
+     "precio": 2910
+    }
+   ],
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "639352"
+  },
+  {
    "ean": "7790070109095",
    "nombre": "Cocktail de Vino Emilia Nieto Senetiner Lima Menta & Jengibre 750ml",
    "precio": 12000,
@@ -65074,20 +64903,6 @@
    "plu": "573998"
   },
   {
-   "ean": "7792319000118",
-   "nombre": "Espumante Blanco NORTON Dulce Cosecha Tardia 750ml",
-   "precio": 11774,
-   "precioOferta": 7849.73,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00219610-00219610-200",
-   "marca": "NORTON",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "219610"
-  },
-  {
    "ean": "7791540053153",
    "nombre": "Espumante Blue Evolution Frizze Lat 473 Ml",
    "precio": 2761,
@@ -65186,20 +65001,6 @@
    "plu": "525189"
   },
   {
-   "ean": "7790070761064",
-   "nombre": "Espumante Brut Nature Nieto Senetiner 750ml",
-   "precio": 24500,
-   "precioOferta": 16334.15,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00573978-00573978-200",
-   "marca": "NIETO SENETINER",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "573978"
-  },
-  {
    "ean": "7790070761026",
    "nombre": "Espumante Brut Nature Nieto Senetiner 750ml",
    "precio": 18450,
@@ -65212,6 +65013,20 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "569291"
+  },
+  {
+   "ean": "7790070761064",
+   "nombre": "Espumante Brut Nature Nieto Senetiner 750ml",
+   "precio": 24500,
+   "precioOferta": 16334.15,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00573978-00573978-200",
+   "marca": "NIETO SENETINER",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "573978"
   },
   {
    "ean": "7798276560313",
@@ -67008,16 +66823,6 @@
    "plu": "14450"
   },
   {
-   "ean": "7790895068164",
-   "nombre": "Gaseosa Coca-Cola Sabor Original 2,5 Lt",
-   "precio": 4490,
-   "url": "https://www.coto.com.ar/productos/_/R-00198715-00198715-200",
-   "marca": "COCA COLA",
-   "categoria": "Bebidas",
-   "pesable": false,
-   "plu": "198715"
-  },
-  {
    "ean": "7790895005794",
    "nombre": "Gaseosa Coca-Cola Sabor Original 2,5 Lt",
    "precio": 5990,
@@ -67026,6 +66831,16 @@
    "categoria": "Bebidas",
    "pesable": false,
    "plu": "180538"
+  },
+  {
+   "ean": "7790895068164",
+   "nombre": "Gaseosa Coca-Cola Sabor Original 2,5 Lt",
+   "precio": 4490,
+   "url": "https://www.coto.com.ar/productos/_/R-00198715-00198715-200",
+   "marca": "COCA COLA",
+   "categoria": "Bebidas",
+   "pesable": false,
+   "plu": "198715"
   },
   {
    "ean": "7790895642081",
@@ -74221,6 +74036,34 @@
    "plu": "500598"
   },
   {
+   "ean": "7798108834018",
+   "nombre": "Vino Blanco Callia Chardonnay 750 ml",
+   "precio": 6000,
+   "precioOferta": 4000.2,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562886-00562886-200",
+   "marca": "CALLIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562886"
+  },
+  {
+   "ean": "7798108834070",
+   "nombre": "Vino Blanco Callia Sauvignon Blanc 750 ml",
+   "precio": 6000,
+   "precioOferta": 4000.2,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562889-00562889-200",
+   "marca": "CALLIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562889"
+  },
+  {
    "ean": "7798108834155",
    "nombre": "Vino Blanco Callia Tardío Torrontés 750 ml",
    "precio": 5900,
@@ -74433,6 +74276,20 @@
    "plu": "590229"
   },
   {
+   "ean": "7792319972224",
+   "nombre": "Vino Blanco Cosecha Tardía Blend 750 ml",
+   "precio": 6900,
+   "precioOferta": 4600.23,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00561915-00561915-200",
+   "marca": "COSECHA TARDÍA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "561915"
+  },
+  {
    "ean": "7791540050251",
    "nombre": "Vino Blanco Dadá 6 Honey Blend 750 ml",
    "precio": 7992,
@@ -74461,6 +74318,20 @@
    "plu": "525295"
   },
   {
+   "ean": "7790189000191",
+   "nombre": "Vino Blanco Don David Chardonnay 750 ml",
+   "precio": 11570,
+   "precioOferta": 7713.72,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562270-00562270-200",
+   "marca": "DON DAVID",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562270"
+  },
+  {
    "ean": "7790189000023",
    "nombre": "Vino Blanco Don David Torrontés 750 ml",
    "precio": 11570,
@@ -74487,6 +74358,20 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "461092"
+  },
+  {
+   "ean": "7790703204982",
+   "nombre": "Vino Blanco Don Valentín Lacrado Blend 750 ml",
+   "precio": 4539,
+   "precioOferta": 3026.15,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563986-00563986-200",
+   "marca": "DON VALENTÍN",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563986"
   },
   {
    "ean": "7791540000164",
@@ -74839,6 +74724,20 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "544024"
+  },
+  {
+   "ean": "7798113557186",
+   "nombre": "Vino Blanco Finca La Anita Chardonnay 750 ml",
+   "precio": 20900,
+   "precioOferta": 13934.03,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562261-00562261-200",
+   "marca": "FINCA LA ANITA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562261"
   },
   {
    "ean": "7791540047909",
@@ -75253,6 +75152,20 @@
    "plu": "41790"
   },
   {
+   "ean": "7798113557261",
+   "nombre": "Vino Blanco Luna Chardonnay 750 ml",
+   "precio": 6960,
+   "precioOferta": 4640.23,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562260-00562260-200",
+   "marca": "LUNA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562260"
+  },
+  {
    "ean": "7791728018868",
    "nombre": "Vino Blanco Malamado Viognier 500 ml",
    "precio": 22522,
@@ -75305,6 +75218,20 @@
    "plu": "459710"
   },
   {
+   "ean": "7790703205224",
+   "nombre": "Vino Blanco Marló Dulce Blend 750 ml",
+   "precio": 5406,
+   "precioOferta": 3604.18,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563982-00563982-200",
+   "marca": "MARLÓ",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563982"
+  },
+  {
    "ean": "7798126083894",
    "nombre": "Vino blanco Naranjo ALMA NEGRA 750ml",
    "precio": 52000,
@@ -75345,6 +75272,48 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "610941"
+  },
+  {
+   "ean": "7790703205293",
+   "nombre": "Vino Blanco New Age Sweet Wine Blend 750 ml",
+   "precio": 5406,
+   "precioOferta": 3604.18,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563979-00563979-200",
+   "marca": "NEW AGE",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563979"
+  },
+  {
+   "ean": "7790945006726",
+   "nombre": "Vino Blanco Nina Cosecha Tardía Dulce Natural Moscato Giallo 500 ml",
+   "precio": 11798,
+   "precioOferta": 7865.73,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563992-00563992-200",
+   "marca": "NINA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563992"
+  },
+  {
+   "ean": "7798074863449",
+   "nombre": "Vino Blanco Numina Spirit Vineyard Chardonnay 750 ml",
+   "precio": 21900,
+   "precioOferta": 14600.73,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562885-00562885-200",
+   "marca": "NUMINA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562885"
   },
   {
    "ean": "7794450947543",
@@ -75417,6 +75386,20 @@
    "plu": "559462"
   },
   {
+   "ean": "7798074864873",
+   "nombre": "Vino Blanco Portillo Dulce Natural Sauvignon Blanc 750 ml",
+   "precio": 7200,
+   "precioOferta": 4800.24,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00561253-00561253-200",
+   "marca": "PORTILLO",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "561253"
+  },
+  {
    "ean": "7798074864774",
    "nombre": "Vino Blanco Portillo Sauvignon Blanc 750 ml",
    "precio": 6990,
@@ -75467,6 +75450,34 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "3942"
+  },
+  {
+   "ean": "7790070651075",
+   "nombre": "Vino Blanco Ruca Malen Capítulo Dos Corte de Blancas Blend 750 ml",
+   "precio": 20300,
+   "precioOferta": 13534.01,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562257-00562257-200",
+   "marca": "RUCA MALEN",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562257"
+  },
+  {
+   "ean": "7790070650931",
+   "nombre": "Vino Blanco Ruca Malen Capítulo Uno Chardonnay 750 ml",
+   "precio": 12000,
+   "precioOferta": 8000.4,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562258-00562258-200",
+   "marca": "RUCA MALEN",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562258"
   },
   {
    "ean": "7790577001700",
@@ -76659,6 +76670,20 @@
    "plu": "581319"
   },
   {
+   "ean": "7791728247787",
+   "nombre": "Vino Cabernet Franc SANTA JULIA 750ml",
+   "precio": 6836,
+   "precioOferta": 4557.56,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00595128-00595128-200",
+   "marca": "SANTA JULIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "595128"
+  },
+  {
    "ean": "7792319972750",
    "nombre": "Vino Cabernet Franc Sexy Fish 750ml",
    "precio": 8441,
@@ -76889,20 +76914,6 @@
    "plu": "611364"
   },
   {
-   "ean": "7790070760449",
-   "nombre": "Vino Cabernet Sauvignon Appellation Tupungato CADUS 750ml",
-   "precio": 41000,
-   "precioOferta": 27334.7,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562252-00562252-200",
-   "marca": "CADUS",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562252"
-  },
-  {
    "ean": "7798070290126",
    "nombre": "Vino Cabernet Sauvignon ARISTIDES 750 Ml",
    "precio": 13250,
@@ -77015,20 +77026,6 @@
    "plu": "573393"
   },
   {
-   "ean": "7798108834032",
-   "nombre": "Vino Cabernet Sauvignon Callia 750ml",
-   "precio": 6000,
-   "precioOferta": 4000.2,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562887-00562887-200",
-   "marca": "CALLIA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562887"
-  },
-  {
    "ean": "7798108834292",
    "nombre": "Vino Cabernet Sauvignon Callia Esperado 750ml",
    "precio": 6800,
@@ -77041,34 +77038,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "572881"
-  },
-  {
-   "ean": "7790070651082",
-   "nombre": "Vino Cabernet Sauvignon Capitulo Dos RUCA MALEN 750ml",
-   "precio": 20300,
-   "precioOferta": 13534.01,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562255-00562255-200",
-   "marca": "RUCA MALEN",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562255"
-  },
-  {
-   "ean": "7790070650948",
-   "nombre": "Vino Cabernet Sauvignon Capitulo Uno Ruca Malen 750ml",
-   "precio": 12000,
-   "precioOferta": 8000.4,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562256-00562256-200",
-   "marca": "RUCA MALEN",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562256"
   },
   {
    "ean": "7790984004912",
@@ -77111,34 +77080,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "616587"
-  },
-  {
-   "ean": "7790945006764",
-   "nombre": "Vino Cabernet Sauvignon Clásico San Huberto 1500ml",
-   "precio": 10181,
-   "precioOferta": 6787.67,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563994-00563994-200",
-   "marca": "SAN HUBERTO",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "563994"
-  },
-  {
-   "ean": "7790945006757",
-   "nombre": "Vino Cabernet Sauvignon Clásico San Huberto 750ml",
-   "precio": 5058,
-   "precioOferta": 3372.17,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563993-00563993-200",
-   "marca": "SAN HUBERTO",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "563993"
   },
   {
    "ean": "7798353194660",
@@ -77205,20 +77146,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "569771"
-  },
-  {
-   "ean": "7790703205095",
-   "nombre": "Vino Cabernet Sauvignon DON VALENTIN 750ml",
-   "precio": 4917,
-   "precioOferta": 3278.16,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563981-00563981-200",
-   "marca": "DON VALENTIN",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "563981"
   },
   {
    "ean": "7798144670649",
@@ -77401,20 +77328,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "590235"
-  },
-  {
-   "ean": "7798113557216",
-   "nombre": "Vino Cabernet Sauvignon Finca La Anita 750ml",
-   "precio": 20900,
-   "precioOferta": 13934.03,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562263-00562263-200",
-   "marca": "FINCA LA ANITA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562263"
   },
   {
    "ean": "7790314080005",
@@ -78019,6 +77932,20 @@
    "plu": "568209"
   },
   {
+   "ean": "7791728247688",
+   "nombre": "Vino Cabernet Sauvignon Reserva Santa Julia 750ml",
+   "precio": 10205,
+   "precioOferta": 6803.67,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00580677-00580677-200",
+   "marca": "SANTA JULIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "580677"
+  },
+  {
    "ean": "7798000212952",
    "nombre": "Vino Cabernet Sauvignon Reserva Viñalba 750ml",
    "precio": 11000,
@@ -78103,6 +78030,20 @@
    "plu": "568206"
   },
   {
+   "ean": "7791728247732",
+   "nombre": "Vino Cabernet Sauvignon Santa Julia 750ml",
+   "precio": 6836,
+   "precioOferta": 4557.56,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00580672-00580672-200",
+   "marca": "SANTA JULIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "580672"
+  },
+  {
    "ean": "7792319971111",
    "nombre": "Vino Cabernet Sauvignon Select Norton 750ml",
    "precio": 9884,
@@ -78115,6 +78056,20 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "566208"
+  },
+  {
+   "ean": "7791670000157",
+   "nombre": "Vino Cabernet Sauvignon Signum Bot 750 Ml",
+   "precio": 5999,
+   "precioOferta": 3999.53,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00614129-00614129-200",
+   "marca": "SIGNUM",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "614129"
   },
   {
    "ean": "742832741682",
@@ -78311,20 +78266,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "572880"
-  },
-  {
-   "ean": "7798108834117",
-   "nombre": "Vino CALLIA Sryah/Malbec 750ml",
-   "precio": 6000,
-   "precioOferta": 4000.2,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562891-00562891-200",
-   "marca": "CALLIA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562891"
   },
   {
    "ean": "7798108834131",
@@ -78561,34 +78502,6 @@
    "plu": "573375"
   },
   {
-   "ean": "7798108834018",
-   "nombre": "Vino Chardonnay Callia 750ml",
-   "precio": 6000,
-   "precioOferta": 4000.2,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562886-00562886-200",
-   "marca": "CALLIA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562886"
-  },
-  {
-   "ean": "7790070651075",
-   "nombre": "Vino Chardonnay Capítulo Dos Ruca Malen 750ml",
-   "precio": 20300,
-   "precioOferta": 13534.01,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562257-00562257-200",
-   "marca": "RUCA MALEN",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562257"
-  },
-  {
    "ean": "7790945007570",
    "nombre": "Vino Chardonnay Clásico San Huberto 375ml",
    "precio": 3541,
@@ -78643,20 +78556,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "611912"
-  },
-  {
-   "ean": "7790189000191",
-   "nombre": "Vino Chardonnay Don David 750ml",
-   "precio": 11570,
-   "precioOferta": 7713.72,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562270-00562270-200",
-   "marca": "DON DAVID",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562270"
   },
   {
    "ean": "7798144670885",
@@ -78785,20 +78684,6 @@
    "plu": "590232"
   },
   {
-   "ean": "7798113557186",
-   "nombre": "Vino Chardonnay Finca La Anita 750ml",
-   "precio": 20900,
-   "precioOferta": 13934.03,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562261-00562261-200",
-   "marca": "FINCA LA ANITA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562261"
-  },
-  {
    "ean": "7790240094626",
    "nombre": "Vino Chardonnay Fond De Cave 720ml",
    "precio": 14957,
@@ -78879,20 +78764,6 @@
    "plu": "516567"
   },
   {
-   "ean": "7798113557261",
-   "nombre": "Vino Chardonnay Luna 750ml",
-   "precio": 6960,
-   "precioOferta": 4640.23,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562260-00562260-200",
-   "marca": "LUNA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562260"
-  },
-  {
    "ean": "7791843009048",
    "nombre": "Vino Chardonnay Nampe 2023 750ml",
    "precio": 4631,
@@ -78933,20 +78804,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "573364"
-  },
-  {
-   "ean": "7798074863449",
-   "nombre": "Vino Chardonnay NUMINA SALENTEIN 750ml",
-   "precio": 21900,
-   "precioOferta": 14600.73,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562885-00562885-200",
-   "marca": "NUMINA SALENTEIN",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562885"
   },
   {
    "ean": "7798101654880",
@@ -79101,6 +78958,20 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "568205"
+  },
+  {
+   "ean": "7791728247701",
+   "nombre": "Vino Chardonnay Reserva Santa Julia 750ml",
+   "precio": 10205,
+   "precioOferta": 6803.67,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00580682-00580682-200",
+   "marca": "SANTA JULIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "580682"
   },
   {
    "ean": "7798074864170",
@@ -79659,20 +79530,6 @@
    "plu": "567792"
   },
   {
-   "ean": "7792319972224",
-   "nombre": "Vino Fino Blanco Cosecha Tardia 750ml",
-   "precio": 6900,
-   "precioOferta": 4600.23,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00561915-00561915-200",
-   "marca": "COSECHA TARDIA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "561915"
-  },
-  {
    "ean": "7790314080494",
    "nombre": "Vino Fino Blanco De Criolla Giol 750ml",
    "precio": 5655,
@@ -79785,20 +79642,6 @@
    "plu": "581734"
   },
   {
-   "ean": "7790703205224",
-   "nombre": "Vino Fino Blanco Dulce MARLÓ 750ml",
-   "precio": 5406,
-   "precioOferta": 3604.18,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563982-00563982-200",
-   "marca": "MARLÓ",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "563982"
-  },
-  {
    "ean": "7790314079399",
    "nombre": "Vino Fino Blanco Dulce Nacido Y Criado 750ml",
    "precio": 6173,
@@ -79897,20 +79740,6 @@
    "plu": "573394"
   },
   {
-   "ean": "7790703204982",
-   "nombre": "Vino Fino Blanco Lacrado DON VALENTIN 750ml",
-   "precio": 4539,
-   "precioOferta": 3026.15,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563986-00563986-200",
-   "marca": "DON VALENTIN",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "563986"
-  },
-  {
    "ean": "7790336034512",
    "nombre": "Vino Fino Blanco MONTCHENOT 750cc",
    "precio": 12100,
@@ -79951,20 +79780,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "572529"
-  },
-  {
-   "ean": "7790703205293",
-   "nombre": "Vino Fino Blanco NEW AGE 750ml",
-   "precio": 5406,
-   "precioOferta": 3604.18,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563979-00563979-200",
-   "marca": "NEW AGE",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "563979"
   },
   {
    "ean": "7798130466775",
@@ -80557,20 +80372,6 @@
    "plu": "623329"
   },
   {
-   "ean": "7790070760456",
-   "nombre": "Vino Malbec Appellation Tufangato Cadus 750ml",
-   "precio": 41000,
-   "precioOferta": 27334.7,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562274-00562274-200",
-   "marca": "CADUS",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562274"
-  },
-  {
    "ean": "7798070290133",
    "nombre": "Vino Malbec ARISTIDES 750 Ml",
    "precio": 13250,
@@ -80893,34 +80694,6 @@
    "plu": "572860"
   },
   {
-   "ean": "7798108833950",
-   "nombre": "Vino Malbec Callia 750ml",
-   "precio": 6000,
-   "precioOferta": 4000.2,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562896-00562896-200",
-   "marca": "CALLIA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562896"
-  },
-  {
-   "ean": "7798108833974",
-   "nombre": "Vino Malbec Callia Bot 1500 Ml",
-   "precio": 12000,
-   "precioOferta": 8000.4,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562883-00562883-200",
-   "marca": "CALLIA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562883"
-  },
-  {
    "ean": "7798108834339",
    "nombre": "Vino Malbec Callia Esperado 750ml",
    "precio": 6800,
@@ -80947,34 +80720,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "573621"
-  },
-  {
-   "ean": "7790070651044",
-   "nombre": "Vino Malbec Capitulo Dos Ruca Malen 750ml",
-   "precio": 20300,
-   "precioOferta": 13534.01,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562271-00562271-200",
-   "marca": "RUCA MALEN",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562271"
-  },
-  {
-   "ean": "7790070651068",
-   "nombre": "Vino Malbec Capitulo Uno Ruca Malen 750ml",
-   "precio": 12000,
-   "precioOferta": 8000.4,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562272-00562272-200",
-   "marca": "RUCA MALEN",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562272"
   },
   {
    "ean": "7790984004905",
@@ -81061,20 +80806,6 @@
    "plu": "616593"
   },
   {
-   "ean": "7790945006788",
-   "nombre": "Vino Malbec Clásico San Huberto 1500ml",
-   "precio": 10181,
-   "precioOferta": 6787.67,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563996-00563996-200",
-   "marca": "SAN HUBERTO",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "563996"
-  },
-  {
    "ean": "7790945007532",
    "nombre": "Vino Malbec Clásico San Huberto 375ml",
    "precio": 3280,
@@ -81087,20 +80818,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "568204"
-  },
-  {
-   "ean": "7790945006771",
-   "nombre": "Vino Malbec Clásico San Huberto 750ml",
-   "precio": 5058,
-   "precioOferta": 3372.17,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563995-00563995-200",
-   "marca": "SAN HUBERTO",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "563995"
   },
   {
    "ean": "7798058680420",
@@ -81689,20 +81406,6 @@
    "plu": "590236"
   },
   {
-   "ean": "7798113557223",
-   "nombre": "Vino Malbec Finca La Anita 750ml",
-   "precio": 20900,
-   "precioOferta": 13934.03,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562253-00562253-200",
-   "marca": "FINCA LA ANITA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562253"
-  },
-  {
    "ean": "7790314079993",
    "nombre": "Vino Malbec Finca Magnolia 750ml",
    "precio": 6240,
@@ -82047,20 +81750,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "630104"
-  },
-  {
-   "ean": "7790703205064",
-   "nombre": "Vino Malbec Lacrado DON VALENTIN 750ml",
-   "precio": 4917,
-   "precioOferta": 3278.16,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563980-00563980-200",
-   "marca": "DON VALENTIN",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "563980"
   },
   {
    "ean": "7798368780094",
@@ -83075,6 +82764,20 @@
    "plu": "568208"
   },
   {
+   "ean": "7791728247671",
+   "nombre": "Vino Malbec Reserva Santa Julia 750ml",
+   "precio": 10205,
+   "precioOferta": 6803.67,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00580683-00580683-200",
+   "marca": "SANTA JULIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "580683"
+  },
+  {
    "ean": "7790984004622",
    "nombre": "Vino Malbec Reserva Viejo Rincon 750ml",
    "precio": 4431,
@@ -83263,6 +82966,20 @@
    "plu": "568222"
   },
   {
+   "ean": "7791728247114",
+   "nombre": "Vino Malbec Santa Julia 750ml",
+   "precio": 6836,
+   "precioOferta": 4557.56,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00570448-00570448-200",
+   "marca": "SANTA JULIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "570448"
+  },
+  {
    "ean": "7798353195438",
    "nombre": "Vino Malbec Sapo De Otro Pozo 750ml",
    "precio": 17600,
@@ -83275,20 +82992,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "611906"
-  },
-  {
-   "ean": "7792319971104",
-   "nombre": "Vino Malbec Select Norton 750ml",
-   "precio": 9884,
-   "precioOferta": 6589.66,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563989-00563989-200",
-   "marca": "NORTON",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "563989"
   },
   {
    "ean": "7798078237444",
@@ -83373,20 +83076,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "570437"
-  },
-  {
-   "ean": "7791728234527",
-   "nombre": "Vino Malbec Tensión La Ribera 750ml",
-   "precio": 11445,
-   "precioOferta": 7630.38,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563977-00563977-200",
-   "marca": "TENSIÓN LA RIBERA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "563977"
   },
   {
    "ean": "7798051304767",
@@ -83713,20 +83402,6 @@
    "plu": "573404"
   },
   {
-   "ean": "7798108834056",
-   "nombre": "Vino Merlot Callia 750ml",
-   "precio": 6000,
-   "precioOferta": 4000.2,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562888-00562888-200",
-   "marca": "CALLIA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562888"
-  },
-  {
    "ean": "7798058680819",
    "nombre": "Vino Merlot Conclave Nocturno 750ml",
    "precio": 17100,
@@ -83739,20 +83414,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "631325"
-  },
-  {
-   "ean": "7798074864835",
-   "nombre": "Vino Merlot El Portillo 750 Ml",
-   "precio": 6990,
-   "precioOferta": 4660.23,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00561252-00561252-200",
-   "marca": "EL PORTILLO",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "561252"
   },
   {
    "ean": "7798348710950",
@@ -83881,20 +83542,6 @@
    "plu": "501772"
   },
   {
-   "ean": "7790945006726",
-   "nombre": "Vino Moscato Giallo Nina 750ml",
-   "precio": 11798,
-   "precioOferta": 7865.73,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563992-00563992-200",
-   "marca": "NINA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "563992"
-  },
-  {
    "ean": "7790189744040",
    "nombre": "Vino Naranjo de Torrontés El Último Tramo 750ml",
    "precio": 17358,
@@ -84021,20 +83668,6 @@
    "plu": "572940"
   },
   {
-   "ean": "7790070651013",
-   "nombre": "Vino Petit Verdot Capitulo Dos Ruca Malen 750ml",
-   "precio": 20300,
-   "precioOferta": 13534.01,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562273-00562273-200",
-   "marca": "RUCA MALEN",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562273"
-  },
-  {
    "ean": "7790945007068",
    "nombre": "Vino Petit Verdot NINA Gold 750ml",
    "precio": 10719,
@@ -84131,20 +83764,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "567137"
-  },
-  {
-   "ean": "7798130466331",
-   "nombre": "Vino Pinot Grigio Pacheco Pereda 750ml",
-   "precio": 4716,
-   "precioOferta": 3144.16,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00579652-00579652-200",
-   "marca": "PACHECO PEREDA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "579652"
   },
   {
    "ean": "7791728247824",
@@ -84331,60 +83950,18 @@
    "plu": "532349"
   },
   {
-   "ean": "7798074864873",
-   "nombre": "Vino Portillo Dulce Natural 750ml",
-   "precio": 7200,
-   "precioOferta": 4800.24,
+   "ean": "7791728247770",
+   "nombre": "Vino Pinot Noir Santa Julia 750ml",
+   "precio": 6836,
+   "precioOferta": 4557.56,
    "texto": "Llevando 3 3x2",
    "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00561253-00561253-200",
-   "marca": "EL PORTILLO",
+   "url": "https://www.coto.com.ar/productos/_/R-00634236-00634236-200",
+   "marca": "SANTA JULIA",
    "categoria": "Bebidas",
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
-   "plu": "561253"
-  },
-  {
-   "ean": "7798074864675",
-   "nombre": "Vino Portillo Malbec 750ml",
-   "precio": 6990,
-   "precioOferta": 4660.23,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00561250-00561250-200",
-   "marca": "EL PORTILLO",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "561250"
-  },
-  {
-   "ean": "7798074864811",
-   "nombre": "Vino Portillo Rosado Malbec 750ml",
-   "precio": 6990,
-   "precioOferta": 4660.23,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00561251-00561251-200",
-   "marca": "EL PORTILLO",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "561251"
-  },
-  {
-   "ean": "7798074864897",
-   "nombre": "Vino Portillo Syrah 750ml",
-   "precio": 6990,
-   "precioOferta": 4660.23,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00561254-00561254-200",
-   "marca": "EL PORTILLO",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "561254"
+   "plu": "634236"
   },
   {
    "ean": "7790070760487",
@@ -84553,20 +84130,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "593513"
-  },
-  {
-   "ean": "7791203003358",
-   "nombre": "Vino Red Blend La Linda 750ml",
-   "precio": 10850,
-   "precioOferta": 7233.7,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00561910-00561910-200",
-   "marca": "LA LINDA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "561910"
   },
   {
    "ean": "7798123971170",
@@ -84953,20 +84516,6 @@
    "plu": "593471"
   },
   {
-   "ean": "7790945006870",
-   "nombre": "Vino Rosado Dulce Natural San Huberto 750ml",
-   "precio": 5058,
-   "precioOferta": 3372.17,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563990-00563990-200",
-   "marca": "SAN HUBERTO",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "563990"
-  },
-  {
    "ean": "7790314063978",
    "nombre": "Vino Rosado Dulce Simona Los Helecho 750 Ml",
    "precio": 5681,
@@ -85187,20 +84736,6 @@
    "plu": "473808"
   },
   {
-   "ean": "7790945006719",
-   "nombre": "Vino Rosado Malbec Nina 750ml",
-   "precio": 11798,
-   "precioOferta": 7865.73,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563991-00563991-200",
-   "marca": "NINA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "563991"
-  },
-  {
    "ean": "7790314080487",
    "nombre": "Vino Rosado Naranjo De Criolla Giol 750ml",
    "precio": 5655,
@@ -85229,8 +84764,22 @@
    "plu": "573390"
   },
   {
+   "ean": "7790945006719",
+   "nombre": "Vino Rosado Nina Cosecha Tardía Dulce Natural Malbec 750 ml",
+   "precio": 11798,
+   "precioOferta": 7865.73,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563991-00563991-200",
+   "marca": "NINA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563991"
+  },
+  {
    "ean": "7792319972248",
-   "nombre": "Vino Rosado NORTON Cosecha Tardia 750ml",
+   "nombre": "Vino Rosado Norton Cosecha Tardía Blend 750 ml",
    "precio": 6900,
    "precioOferta": 4600.23,
    "texto": "Llevando 3 3x2",
@@ -85283,6 +84832,34 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "559466"
+  },
+  {
+   "ean": "7798074864811",
+   "nombre": "Vino Rosado Portillo Malbec 750 ml",
+   "precio": 6990,
+   "precioOferta": 4660.23,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00561251-00561251-200",
+   "marca": "PORTILLO",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "561251"
+  },
+  {
+   "ean": "7790945006870",
+   "nombre": "Vino Rosado San Huberto Dulce Natural Blend 750 ml",
+   "precio": 5058,
+   "precioOferta": 3372.17,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563990-00563990-200",
+   "marca": "SAN HUBERTO",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563990"
   },
   {
    "ean": "7790314000416",
@@ -85697,20 +85274,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "574364"
-  },
-  {
-   "ean": "7798108834070",
-   "nombre": "Vino Sauvignon Blanc Callia 750ml",
-   "precio": 6000,
-   "precioOferta": 4000.2,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562889-00562889-200",
-   "marca": "CALLIA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562889"
   },
   {
    "ean": "7798111990688",
@@ -86161,20 +85724,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "573405"
-  },
-  {
-   "ean": "7798108834094",
-   "nombre": "Vino Syrah Callia 750ml",
-   "precio": 6000,
-   "precioOferta": 4000.2,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562890-00562890-200",
-   "marca": "CALLIA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562890"
   },
   {
    "ean": "7797942007275",
@@ -87669,6 +87218,34 @@
    "plu": "622408"
   },
   {
+   "ean": "7790070760449",
+   "nombre": "Vino Tinto Cadus Appellation Tupungato Cabernet Sauvignon 750 ml",
+   "precio": 41000,
+   "precioOferta": 27334.7,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562252-00562252-200",
+   "marca": "CADUS",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562252"
+  },
+  {
+   "ean": "7790070760456",
+   "nombre": "Vino Tinto Cadus Appellation Tupungato Malbec 750 ml",
+   "precio": 41000,
+   "precioOferta": 27334.7,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562274-00562274-200",
+   "marca": "CADUS",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562274"
+  },
+  {
    "ean": "7790093521775",
    "nombre": "Vino Tinto Cafayate Cabernet Sauvignon 750 ml",
    "precio": 6407,
@@ -87807,6 +87384,90 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "545733"
+  },
+  {
+   "ean": "7798108834032",
+   "nombre": "Vino Tinto Callia Alta Cabernet Sauvignon 750 ml",
+   "precio": 6000,
+   "precioOferta": 4000.2,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562887-00562887-200",
+   "marca": "CALLIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562887"
+  },
+  {
+   "ean": "7798108833950",
+   "nombre": "Vino Tinto Callia Alta Malbec 750 ml",
+   "precio": 6000,
+   "precioOferta": 4000.2,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562896-00562896-200",
+   "marca": "CALLIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562896"
+  },
+  {
+   "ean": "7798108834094",
+   "nombre": "Vino Tinto Callia Alta Syrah 750 ml",
+   "precio": 6000,
+   "precioOferta": 4000.2,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562890-00562890-200",
+   "marca": "CALLIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562890"
+  },
+  {
+   "ean": "7798108834117",
+   "nombre": "Vino Tinto Callia Blend 750 ml",
+   "precio": 6000,
+   "precioOferta": 4000.2,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562891-00562891-200",
+   "marca": "CALLIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562891"
+  },
+  {
+   "ean": "7798108833974",
+   "nombre": "Vino Tinto Callia Malbec 1500 ml",
+   "precio": 12000,
+   "precioOferta": 8000.4,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562883-00562883-200",
+   "marca": "CALLIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562883"
+  },
+  {
+   "ean": "7798108834056",
+   "nombre": "Vino Tinto Callia Merlot 750 ml",
+   "precio": 6000,
+   "precioOferta": 4000.2,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562888-00562888-200",
+   "marca": "CALLIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562888"
   },
   {
    "ean": "7798108834193",
@@ -88673,6 +88334,48 @@
    "plu": "235403"
   },
   {
+   "ean": "7790703204968",
+   "nombre": "Vino Tinto Don Valentín Lacrado Blend 750 ml",
+   "precio": 4539,
+   "precioOferta": 3026.15,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563985-00563985-200",
+   "marca": "DON VALENTÍN",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563985"
+  },
+  {
+   "ean": "7790703205095",
+   "nombre": "Vino Tinto Don Valentín Lacrado Cabernet Sauvignon 750 ml",
+   "precio": 4917,
+   "precioOferta": 3278.16,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563981-00563981-200",
+   "marca": "DON VALENTÍN",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563981"
+  },
+  {
+   "ean": "7790703205064",
+   "nombre": "Vino Tinto Don Valentín Lacrado Malbec 750 ml",
+   "precio": 4917,
+   "precioOferta": 3278.16,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563980-00563980-200",
+   "marca": "DON VALENTÍN",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563980"
+  },
+  {
    "ean": "7790240941258",
    "nombre": "Vino tinto dulce ALARIS 750ml",
    "precio": 5450,
@@ -88685,6 +88388,20 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "624548"
+  },
+  {
+   "ean": "7791728239331",
+   "nombre": "Vino Tinto Dulce Natural Santa Julia Lat 269 Ml",
+   "precio": 3149,
+   "precioOferta": 2099.44,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00510567-00510567-200",
+   "marca": "SANTA JULIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "510567"
   },
   {
    "ean": "7790984006718",
@@ -89397,6 +89114,48 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "506246"
+  },
+  {
+   "ean": "7798113557216",
+   "nombre": "Vino Tinto Finca La Anita Cabernet Sauvignon 750 ml",
+   "precio": 20900,
+   "precioOferta": 13934.03,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562263-00562263-200",
+   "marca": "FINCA LA ANITA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562263"
+  },
+  {
+   "ean": "7798113557223",
+   "nombre": "Vino Tinto Finca La Anita Malbec 750 ml",
+   "precio": 20900,
+   "precioOferta": 13934.03,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562253-00562253-200",
+   "marca": "FINCA LA ANITA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562253"
+  },
+  {
+   "ean": "7798113557193",
+   "nombre": "Vino Tinto Finca La Anita Petit Verdot 750 ml",
+   "precio": 23050,
+   "precioOferta": 15367.44,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562275-00562275-200",
+   "marca": "FINCA LA ANITA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562275"
   },
   {
    "ean": "7790240128574",
@@ -90179,18 +89938,18 @@
    "plu": "541158"
   },
   {
-   "ean": "7790703204968",
-   "nombre": "Vino Tinto Lacrado DON VALENTIN 750ml",
-   "precio": 4539,
-   "precioOferta": 3026.15,
+   "ean": "7791203003358",
+   "nombre": "Vino Tinto La Linda Red Blend Blend 750 ml",
+   "precio": 10850,
+   "precioOferta": 7233.7,
    "texto": "Llevando 3 3x2",
    "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00563985-00563985-200",
-   "marca": "DON VALENTIN",
+   "url": "https://www.coto.com.ar/productos/_/R-00561910-00561910-200",
+   "marca": "LA LINDA",
    "categoria": "Bebidas",
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
-   "plu": "563985"
+   "plu": "561910"
   },
   {
    "ean": "7792756010015",
@@ -91194,7 +90953,7 @@
   },
   {
    "ean": "7792319972231",
-   "nombre": "Vino Tinto NORTON Cosecha Tardia 750ml",
+   "nombre": "Vino Tinto Norton Cosecha Tardía Merlot 750 ml",
    "precio": 6900,
    "precioOferta": 4600.23,
    "texto": "Llevando 3 3x2",
@@ -91205,6 +90964,20 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "561913"
+  },
+  {
+   "ean": "7792319971104",
+   "nombre": "Vino Tinto Norton Select Malbec 750 ml",
+   "precio": 9884,
+   "precioOferta": 6589.66,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563989-00563989-200",
+   "marca": "NORTON",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563989"
   },
   {
    "ean": "7798074869304",
@@ -91299,6 +91072,20 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "169463"
+  },
+  {
+   "ean": "7791728242577",
+   "nombre": "Vino Tinto Orgánic Malbec - Rosé Santa Julia Lat 269 Ml",
+   "precio": 3149,
+   "precioOferta": 2099.44,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00502985-00502985-200",
+   "marca": "SANTA JULIA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "502985"
   },
   {
    "ean": "7794450947536",
@@ -91469,20 +91256,6 @@
    "plu": "216039"
   },
   {
-   "ean": "7798113557193",
-   "nombre": "Vino Tinto Petit Verdot Finca La Anita 750ml",
-   "precio": 23050,
-   "precioOferta": 15367.44,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00562275-00562275-200",
-   "marca": "FINCA LA ANITA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "562275"
-  },
-  {
    "ean": "7798000212303",
    "nombre": "Vino Tinto Phebus Cabernet Sauvignon 750 ml",
    "precio": 12685,
@@ -91565,6 +91338,48 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "561249"
+  },
+  {
+   "ean": "7798074864675",
+   "nombre": "Vino Tinto Portillo Malbec 750 ml",
+   "precio": 6990,
+   "precioOferta": 4660.23,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00561250-00561250-200",
+   "marca": "PORTILLO",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "561250"
+  },
+  {
+   "ean": "7798074864835",
+   "nombre": "Vino Tinto Portillo Merlot 750 ml",
+   "precio": 6990,
+   "precioOferta": 4660.23,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00561252-00561252-200",
+   "marca": "PORTILLO",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "561252"
+  },
+  {
+   "ean": "7798074864897",
+   "nombre": "Vino Tinto Portillo Syrah 750 ml",
+   "precio": 6990,
+   "precioOferta": 4660.23,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00561254-00561254-200",
+   "marca": "PORTILLO",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "561254"
   },
   {
    "ean": "7798074864859",
@@ -91729,6 +91544,76 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "610935"
+  },
+  {
+   "ean": "7790070651082",
+   "nombre": "Vino Tinto Ruca Malen Capítulo Dos Cabernet Sauvignon 750 ml",
+   "precio": 20300,
+   "precioOferta": 13534.01,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562255-00562255-200",
+   "marca": "RUCA MALEN",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562255"
+  },
+  {
+   "ean": "7790070651044",
+   "nombre": "Vino Tinto Ruca Malen Capítulo Dos Malbec 750 ml",
+   "precio": 20300,
+   "precioOferta": 13534.01,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562271-00562271-200",
+   "marca": "RUCA MALEN",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562271"
+  },
+  {
+   "ean": "7790070651013",
+   "nombre": "Vino Tinto Ruca Malen Capítulo Dos Petit Verdot 750 ml",
+   "precio": 20300,
+   "precioOferta": 13534.01,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562273-00562273-200",
+   "marca": "RUCA MALEN",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562273"
+  },
+  {
+   "ean": "7790070650948",
+   "nombre": "Vino Tinto Ruca Malen Capítulo Uno Cabernet Sauvignon 750 ml",
+   "precio": 12000,
+   "precioOferta": 8000.4,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562256-00562256-200",
+   "marca": "RUCA MALEN",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562256"
+  },
+  {
+   "ean": "7790070651068",
+   "nombre": "Vino Tinto Ruca Malen Capítulo Uno Malbec 750 ml",
+   "precio": 12000,
+   "precioOferta": 8000.4,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00562272-00562272-200",
+   "marca": "RUCA MALEN",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "562272"
   },
   {
    "ean": "7790577001663",
@@ -91899,6 +91784,62 @@
    "categoria": "Bebidas",
    "pesable": false,
    "plu": "183158"
+  },
+  {
+   "ean": "7790945006757",
+   "nombre": "Vino Tinto San Huberto Clásico Blend 750 ml",
+   "precio": 5058,
+   "precioOferta": 3372.17,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563993-00563993-200",
+   "marca": "SAN HUBERTO",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563993"
+  },
+  {
+   "ean": "7790945006764",
+   "nombre": "Vino Tinto San Huberto Clásico Cabernet Sauvignon 1500 ml",
+   "precio": 10181,
+   "precioOferta": 6787.67,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563994-00563994-200",
+   "marca": "SAN HUBERTO",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563994"
+  },
+  {
+   "ean": "7790945006788",
+   "nombre": "Vino Tinto San Huberto Clásico Malbec 1500 ml",
+   "precio": 10181,
+   "precioOferta": 6787.67,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563996-00563996-200",
+   "marca": "SAN HUBERTO",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563996"
+  },
+  {
+   "ean": "7790945006771",
+   "nombre": "Vino Tinto San Huberto Clásico Malbec 750 ml",
+   "precio": 5058,
+   "precioOferta": 3372.17,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563995-00563995-200",
+   "marca": "SAN HUBERTO",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563995"
   },
   {
    "ean": "7791250001017",
@@ -92277,6 +92218,20 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "602090"
+  },
+  {
+   "ean": "7791728234527",
+   "nombre": "Vino Tinto Tensión La Ribera Blend 750 ml",
+   "precio": 11445,
+   "precioOferta": 7630.38,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00563977-00563977-200",
+   "marca": "TENSIÓN LA RIBERA",
+   "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "563977"
   },
   {
    "ean": "7791540053351",
@@ -93733,16 +93688,6 @@
    "plu": "206974"
   },
   {
-   "ean": "763571777763",
-   "nombre": "Vodka Spectre 750ml",
-   "precio": 5835,
-   "url": "https://www.coto.com.ar/productos/_/R-00562250-00562250-200",
-   "marca": "SPECTRE",
-   "categoria": "Bebidas",
-   "pesable": false,
-   "plu": "562250"
-  },
-  {
    "ean": "7791250003400",
    "nombre": "Vodka Tamarindo Smirnoff 700 Ml",
    "precio": 13600,
@@ -95063,16 +95008,6 @@
    "plu": "292186"
   },
   {
-   "ean": "7798304841865",
-   "nombre": "Bombones Con Crema Y Chocolate Oreo 72g",
-   "precio": 7280,
-   "url": "https://www.coto.com.ar/productos/_/R-00616592-00616592-200",
-   "marca": "OREO",
-   "categoria": "Congelados",
-   "pesable": false,
-   "plu": "616592"
-  },
-  {
    "ean": "7798138004610",
    "nombre": "Bombones D/Crem.America Sei Tu Pot 180 Grm",
    "precio": 8089,
@@ -96018,19 +95953,6 @@
    "categoria": "Congelados",
    "pesable": false,
    "plu": "609778"
-  },
-  {
-   "ean": "7798104630348",
-   "nombre": "Frutas Congeladas Moras Quillen 300g",
-   "precio": 6999,
-   "precioOferta": 3499.5,
-   "texto": "50%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00604312-00604312-200",
-   "marca": "QUILLEN",
-   "categoria": "Congelados",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "604312"
   },
   {
    "ean": "7798141132720",
@@ -102155,19 +102077,6 @@
    "plu": "501609"
   },
   {
-   "ean": "2800004978224",
-   "nombre": "Aspiradora Trineo TOP HOUSE 1600 W Vcb43a17m",
-   "precio": 155479,
-   "precioOferta": 93287.4,
-   "texto": "40%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00497822-00497822-200",
-   "marca": "TOP HOUSE",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "497822"
-  },
-  {
    "ean": "7798366206237",
    "nombre": "Auriculares DAEWOO Nova Dw-no441wi Blanco",
    "precio": 45699,
@@ -103624,19 +103533,6 @@
    "plu": "490953"
   },
   {
-   "ean": "2800004778602",
-   "nombre": "Balanza De Cocina TOP HOUSE Ek321105",
-   "precio": 23999,
-   "precioOferta": 17999.25,
-   "texto": "1 Pago 25%",
-   "url": "https://www.coto.com.ar/productos/_/R-00477860-00477860-200",
-   "marca": "TOP HOUSE",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "477860"
-  },
-  {
    "ean": "2800004909556",
    "nombre": "Balanza De Cocina TOP HOUSE Ek321105",
    "precio": 23999,
@@ -103648,6 +103544,19 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "490955"
+  },
+  {
+   "ean": "2800004778602",
+   "nombre": "Balanza De Cocina TOP HOUSE Ek321105",
+   "precio": 23999,
+   "precioOferta": 17999.25,
+   "texto": "1 Pago 25%",
+   "url": "https://www.coto.com.ar/productos/_/R-00477860-00477860-200",
+   "marca": "TOP HOUSE",
+   "categoria": "Electro",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "477860"
   },
   {
    "ean": "2800004778633",
@@ -103741,19 +103650,6 @@
    "plu": "490952"
   },
   {
-   "ean": "2800004789950",
-   "nombre": "Balanzas De Baño TOP HOUSE Eb9370s844",
-   "precio": 25999,
-   "precioOferta": 19499.25,
-   "texto": "1 Pago 25%",
-   "url": "https://www.coto.com.ar/productos/_/R-00478995-00478995-200",
-   "marca": "TOP HOUSE",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "478995"
-  },
-  {
    "ean": "2800004909594",
    "nombre": "Balanzas De Baño TOP HOUSE Eb9370s844",
    "precio": 25999,
@@ -103765,6 +103661,19 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "490959"
+  },
+  {
+   "ean": "2800004789950",
+   "nombre": "Balanzas De Baño TOP HOUSE Eb9370s844",
+   "precio": 25999,
+   "precioOferta": 19499.25,
+   "texto": "1 Pago 25%",
+   "url": "https://www.coto.com.ar/productos/_/R-00478995-00478995-200",
+   "marca": "TOP HOUSE",
+   "categoria": "Electro",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "478995"
   },
   {
    "ean": "2800004909549",
@@ -103868,6 +103777,16 @@
    "plu": "629283"
   },
   {
+   "ean": "4548736067455",
+   "nombre": "Barra De Sonido Sony HT-S100F 120 W",
+   "precio": 459999,
+   "url": "https://www.coto.com.ar/productos/_/R-00482714-00482714-200",
+   "marca": "SONY",
+   "categoria": "Electro",
+   "pesable": false,
+   "plu": "482714"
+  },
+  {
    "ean": "7799111672116",
    "nombre": "Batidora ATMA 400 W Bm8739ap",
    "precio": 66999,
@@ -103944,6 +103863,19 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "619504"
+  },
+  {
+   "ean": "53891178075",
+   "nombre": "Batidora Con Bowl OSTER 850 W Fpstsmpl2b",
+   "precio": 230999,
+   "precioOferta": 184799.2,
+   "texto": "1 Pago 20%",
+   "url": "https://www.coto.com.ar/productos/_/R-00614969-00614969-200",
+   "marca": "OSTER",
+   "categoria": "Electro",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "614969"
   },
   {
    "ean": "8710103915935",
@@ -106051,8 +105983,8 @@
   {
    "ean": "7790894902100",
    "nombre": "Celular Libre MOTOROLA EDGE 70 FUSION 4G 6.7\" 8 Gb Ram 256 Gb Azul",
-   "precio": 1199999,
-   "precioOferta": 1019999.15,
+   "precio": 949999,
+   "precioOferta": 807499.15,
    "texto": "1 Pago 15%",
    "url": "https://www.coto.com.ar/productos/_/R-00624429-00624429-200",
    "marca": "MOTOROLA",
@@ -106090,8 +106022,8 @@
   {
    "ean": "7796962038825",
    "nombre": "Celular Libre MOTOROLA G47 4G 6.7\" 4 Gb Ram 128 Gb Gris",
-   "precio": 649999,
-   "precioOferta": 552499.15,
+   "precio": 519999,
+   "precioOferta": 441999.15,
    "texto": "1 Pago 15%",
    "url": "https://www.coto.com.ar/productos/_/R-00635199-00635199-200",
    "marca": "MOTOROLA",
@@ -106103,8 +106035,8 @@
   {
    "ean": "7790894901936",
    "nombre": "Celular Libre MOTOROLA G77 4G 6.6\" 8 Gb Ram 256 Gb Negro",
-   "precio": 899999,
-   "precioOferta": 764999.15,
+   "precio": 699999,
+   "precioOferta": 594999.15,
    "texto": "1 Pago 15%",
    "url": "https://www.coto.com.ar/productos/_/R-00624431-00624431-200",
    "marca": "MOTOROLA",
@@ -106112,19 +106044,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "624431"
-  },
-  {
-   "ean": "7796962998327",
-   "nombre": "Celular Libre NOBLEX N62 4G LTE 6.5\" 4 Gb Ram 64 Gb Azul",
-   "precio": 199999,
-   "precioOferta": 169999.15,
-   "texto": "1 Pago 15%",
-   "url": "https://www.coto.com.ar/productos/_/R-00604907-00604907-200",
-   "marca": "NOBLEX",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "604907"
   },
   {
    "ean": "6932169355933",
@@ -106138,19 +106057,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "599968"
-  },
-  {
-   "ean": "8806095755403",
-   "nombre": "Celular Libre SAMSUNG A06 4G LTE 6.7\" 4 Gb Ram 64 Gb Negro",
-   "precio": 289999,
-   "precioOferta": 246499.15,
-   "texto": "1 Pago 15%",
-   "url": "https://www.coto.com.ar/productos/_/R-00594420-00594420-200",
-   "marca": "SAMSUNG",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "594420"
   },
   {
    "ean": "8806099122263",
@@ -106918,19 +106824,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "589070"
-  },
-  {
-   "ean": "7796962007906",
-   "nombre": "Cocina Multigas Philco 4 Hornallas Plata Phcn50p",
-   "precio": 519999,
-   "precioOferta": 415999.2,
-   "texto": "1 Pago 20%",
-   "url": "https://www.coto.com.ar/productos/_/R-00633839-00633839-200",
-   "marca": "PHILCO",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "633839"
   },
   {
    "ean": "7798367491236",
@@ -108100,19 +107993,6 @@
    "plu": "512264"
   },
   {
-   "ean": "1210002614559",
-   "nombre": "Extensor De Red TP-Link TL-WA850RE",
-   "precio": 46599,
-   "precioOferta": 37279.2,
-   "texto": "1 Pago 20%",
-   "url": "https://www.coto.com.ar/productos/_/R-00637466-00637466-200",
-   "marca": "TP-LINK",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "637466"
-  },
-  {
    "ean": "7790672000837",
    "nombre": "Filtro Purificador Carbón Activado SPAR 0115 1 Unidad",
    "precio": 30999,
@@ -108958,19 +108838,6 @@
    "plu": "638535"
   },
   {
-   "ean": "8801643931919",
-   "nombre": "Heladera Con Freezer No Frost Samsung 321 L Rt32k5070ww Blanco",
-   "precio": 1244999,
-   "precioOferta": 995999.2,
-   "texto": "1 Pago 20%",
-   "url": "https://www.coto.com.ar/productos/_/R-00489595-00489595-200",
-   "marca": "SAMSUNG",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "489595"
-  },
-  {
    "ean": "7798081280550",
    "nombre": "Heladera Con Freezer No Frost Samsung 384 L Rt38cg6720s9 Gris",
    "precio": 1549999,
@@ -109025,8 +108892,8 @@
   {
    "ean": "7796941329968",
    "nombre": "Heladera Con Freezer No Frost Tcl 332 L P333tmw Blanco",
-   "precio": 1099999,
-   "precioOferta": 824999.25,
+   "precio": 999999,
+   "precioOferta": 749999.25,
    "texto": "1 Pago 25%",
    "url": "https://www.coto.com.ar/productos/_/R-00633490-00633490-200",
    "marca": "TCL",
@@ -109038,8 +108905,8 @@
   {
    "ean": "7796941330018",
    "nombre": "Heladera Con Freezer No Frost Tcl 414 L P415tmn Plata",
-   "precio": 1249999,
-   "precioOferta": 999999.2,
+   "precio": 1149999,
+   "precioOferta": 919999.2,
    "texto": "1 Pago 20%",
    "url": "https://www.coto.com.ar/productos/_/R-00633491-00633491-200",
    "marca": "TCL",
@@ -109658,6 +109525,19 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "618171"
+  },
+  {
+   "ean": "53891179676",
+   "nombre": "Horno Eléctrico OSTER 35 L Tssttv35fdma Con Airfryer",
+   "precio": 339999,
+   "precioOferta": 271999.2,
+   "texto": "1 Pago 20%",
+   "url": "https://www.coto.com.ar/productos/_/R-00632217-00632217-200",
+   "marca": "OSTER",
+   "categoria": "Electro",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "632217"
   },
   {
    "ean": "53891179744",
@@ -110356,32 +110236,6 @@
    "plu": "635183"
   },
   {
-   "ean": "7861106353215",
-   "nombre": "Lavarropas Automático Electrolux Carga Frontal 7 Kg Elaf207w Blanco",
-   "precio": 789999,
-   "precioOferta": 631999.2,
-   "texto": "1 Pago 20%",
-   "url": "https://www.coto.com.ar/productos/_/R-00625410-00625410-200",
-   "marca": "ELECTROLUX",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "625410"
-  },
-  {
-   "ean": "7798181994135",
-   "nombre": "Lavarropas Automático Enova Carga Frontal 6 Kg Le06f12-bl Blanco",
-   "precio": 619999,
-   "precioOferta": 464999.25,
-   "texto": "1 Pago 25%",
-   "url": "https://www.coto.com.ar/productos/_/R-00632501-00632501-200",
-   "marca": "ENOVA",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "632501"
-  },
-  {
    "ean": "7798181993480",
    "nombre": "Lavarropas Automático Enova Carga Superior 8 Kg Le08s10-bl Blanco",
    "precio": 699999,
@@ -110564,19 +110418,6 @@
    "plu": "581385"
   },
   {
-   "ean": "7891129613614",
-   "nombre": "Lavarropas Automático Whirlpool Carga Frontal 7 Kg Wnq07abdna Blanco",
-   "precio": 839999,
-   "precioOferta": 671999.2,
-   "texto": "1 Pago 20%",
-   "url": "https://www.coto.com.ar/productos/_/R-00629957-00629957-200",
-   "marca": "WHIRLPOOL",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "629957"
-  },
-  {
    "ean": "7797750979948",
    "nombre": "Lavarropas Automático Whirlpool Carga Frontal 9 Kg Wnq90ab Blanco",
    "precio": 1229999,
@@ -110707,19 +110548,6 @@
    "plu": "635178"
   },
   {
-   "ean": "7795473036863",
-   "nombre": "Lavasecarropas Drean Carga Frontal 12 Kg Lscdr1208sg0 Gris",
-   "precio": 1459999,
-   "precioOferta": 1167999.2,
-   "texto": "1 Pago 20%",
-   "url": "https://www.coto.com.ar/productos/_/R-00619749-00619749-200",
-   "marca": "DREAN",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "619749"
-  },
-  {
    "ean": "7795473036849",
    "nombre": "Lavasecarropas Drean Carga Frontal 8 Kg Lscdr0805sg0 Gris",
    "precio": 1199999,
@@ -110796,19 +110624,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "619748"
-  },
-  {
-   "ean": "7795473037525",
-   "nombre": "Lavavajillas Drean 15 Cubiertos LVDR1506CI0 Plata",
-   "precio": 1219999,
-   "precioOferta": 1036999.15,
-   "texto": "1 Pago 15%",
-   "url": "https://www.coto.com.ar/productos/_/R-00610717-00610717-200",
-   "marca": "DREAN",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "610717"
   },
   {
    "ean": "7799111672277",
@@ -110996,9 +110811,12 @@
    "ean": "7793862014669",
    "nombre": "Licuadora LILIANA Al950 500 W 1.5 L",
    "precio": 59999,
+   "precioOferta": 47999.2,
+   "texto": "1 Pago 20%",
    "url": "https://www.coto.com.ar/productos/_/R-00630492-00630492-200",
    "marca": "LILIANA",
    "categoria": "Electro",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "630492"
   },
@@ -111131,19 +110949,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "286031"
-  },
-  {
-   "ean": "7798122111638",
-   "nombre": "Licuadora MOULINEX Optimix Plus Lm2701 550 W 2 L",
-   "precio": 69999,
-   "precioOferta": 41999.4,
-   "texto": "40%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00286032-00286032-200",
-   "marca": "MOULINEX",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "286032"
   },
   {
    "ean": "3016667248553",
@@ -111653,19 +111458,6 @@
    "plu": "602384"
   },
   {
-   "ean": "7899882318982",
-   "nombre": "Microondas Mondial 33 L Plata MO-02-34-E",
-   "precio": 316799,
-   "precioOferta": 253439.2,
-   "texto": "1 Pago 20%",
-   "url": "https://www.coto.com.ar/productos/_/R-00602383-00602383-200",
-   "marca": "MONDIAL",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "602383"
-  },
-  {
    "ean": "7799111674516",
    "nombre": "Microondas Philco 23 L Blanco 94MPHDW23UAP",
    "precio": 242999,
@@ -111976,19 +111768,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "520959"
-  },
-  {
-   "ean": "7793862009764",
-   "nombre": "Mixer LILIANA 450 W Ah130 600 Ml 500 Ml",
-   "precio": 93999,
-   "precioOferta": 75199.2,
-   "texto": "1 Pago 20%",
-   "url": "https://www.coto.com.ar/productos/_/R-00494583-00494583-200",
-   "marca": "LILIANA",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "494583"
   },
   {
    "ean": "7793862015420",
@@ -114166,19 +113945,6 @@
    "plu": "593647"
   },
   {
-   "ean": "7793862011255",
-   "nombre": "Pava Eléctrica LILIANA Ap175 1.7 L Negro",
-   "precio": 54999,
-   "precioOferta": 38499.3,
-   "texto": "30%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00514960-00514960-200",
-   "marca": "LILIANA",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "514960"
-  },
-  {
    "ean": "34264491298",
    "nombre": "Pava Electrica OSTER Bvstkt4970b-05 1.7 L Negro",
    "precio": 84999,
@@ -114377,9 +114143,12 @@
    "ean": "2800004960946",
    "nombre": "Pava Eléctrica TOP HOUSE Hhb8702d 1.7 L Plata",
    "precio": 64999,
+   "precioOferta": 48749.25,
+   "texto": "1 Pago 25%",
    "url": "https://www.coto.com.ar/productos/_/R-00496094-00496094-200",
    "marca": "TOP HOUSE",
    "categoria": "Electro",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "496094"
   },
@@ -117358,19 +117127,6 @@
    "plu": "633287"
   },
   {
-   "ean": "7796941329418",
-   "nombre": "Smart Tv Qd-mini Led TCL 75\" 4K 75c6k Google Tv",
-   "precio": 2999999,
-   "precioOferta": 2399999.2,
-   "texto": "1 Pago 20%",
-   "url": "https://www.coto.com.ar/productos/_/R-00609643-00609643-200",
-   "marca": "TCL",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "609643"
-  },
-  {
    "ean": "7796941329104",
    "nombre": "Smart Tv Qd-mini Led TCL 98\" 4K 98c6k Google Tv",
    "precio": 6599999,
@@ -117408,16 +117164,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "609645"
-  },
-  {
-   "ean": "2800006392318",
-   "nombre": "Smart Tv Qled NOBLEX 65\" 4K Dl65x9500 Google Tv",
-   "precio": 1699999,
-   "url": "https://www.coto.com.ar/productos/_/R-00639231-00639231-200",
-   "marca": "NOBLEX",
-   "categoria": "Electro",
-   "pesable": false,
-   "plu": "639231"
   },
   {
    "ean": "7796962037231",
@@ -117538,7 +117284,7 @@
   },
   {
    "ean": "7796941329296",
-   "nombre": "Smart Tv Qled TCL 43\" FHD 43s5k Google Tv",
+   "nombre": "Smart Tv Qled TCL 43\" FHD 43s5k Android Tv",
    "precio": 599999,
    "precioOferta": 479999.2,
    "texto": "1 Pago 20%",
@@ -118353,19 +118099,6 @@
    "plu": "619734"
   },
   {
-   "ean": "7796941336447",
-   "nombre": "Tablet TCL Tab10 Gen2 10.4\" 64 Gb Gris",
-   "precio": 349999,
-   "precioOferta": 314999.1,
-   "texto": "10%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00619736-00619736-200",
-   "marca": "TCL",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "619736"
-  },
-  {
    "ean": "7798042206629",
    "nombre": "Tablet X-VIEW Quantum Q7 7\" 64 Gb Azul",
    "precio": 149999,
@@ -118472,10 +118205,13 @@
   {
    "ean": "7796847009889",
    "nombre": "Teclado Dynacom Keypad Gamer Usb-a Negro",
-   "precio": 16999,
+   "precio": 34999,
+   "precioOferta": 24499.3,
+   "texto": "30%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00500918-00500918-200",
    "marca": "DYNACOM",
    "categoria": "Electro",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "500918"
   },
@@ -118610,19 +118346,6 @@
    "plu": "582148"
   },
   {
-   "ean": "7790808030158",
-   "nombre": "Tensiometro ASPEN As102",
-   "precio": 34299,
-   "precioOferta": 24009.3,
-   "texto": "1 Pago 30%",
-   "url": "https://www.coto.com.ar/productos/_/R-00193138-00193138-200",
-   "marca": "ASPEN",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "193138"
-  },
-  {
    "ean": "7798028884308",
    "nombre": "Tensiómetro De Brazo Digital Silfab TAB100",
    "precio": 90470,
@@ -118751,19 +118474,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "22779"
-  },
-  {
-   "ean": "7796825000693",
-   "nombre": "Termotanque A Gas SEÑORIAL 160 L Safiro Tsz-160 Multigas",
-   "precio": 661499,
-   "precioOferta": 562274.15,
-   "texto": "1 Pago 15%",
-   "url": "https://www.coto.com.ar/productos/_/R-00192047-00192047-200",
-   "marca": "SEÑORIAL",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "192047"
   },
   {
    "ean": "7796825000570",
@@ -119791,19 +119501,6 @@
    "plu": "572944"
   },
   {
-   "ean": "7793862012047",
-   "nombre": "Turboventilador LILIANA 12\" Plastico Vt12 55 W",
-   "precio": 59999,
-   "precioOferta": 44999.25,
-   "texto": "25%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00540705-00540705-200",
-   "marca": "LILIANA",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "540705"
-  },
-  {
    "ean": "7793862011484",
    "nombre": "Turboventilador LILIANA 16\" Metal Vthd16g",
    "precio": 259999,
@@ -119854,19 +119551,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "540707"
-  },
-  {
-   "ean": "2800005903911",
-   "nombre": "Turboventilador MONDIAL 16\" Plastico Nvt-40c-8p-b 140 W",
-   "precio": 140999,
-   "precioOferta": 91649.35,
-   "texto": "35%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00590391-00590391-200",
-   "marca": "MONDIAL",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "590391"
   },
   {
    "ean": "2800005903928",
@@ -120441,6 +120125,19 @@
    "plu": "614277"
   },
   {
+   "ean": "7793862017080",
+   "nombre": "Ventilador De Pie THS 18\" Metal Ths18vpm 75 W",
+   "precio": 129999,
+   "precioOferta": 90999.3,
+   "texto": "30%Dto",
+   "url": "https://www.coto.com.ar/productos/_/R-00635255-00635255-200",
+   "marca": "THS",
+   "categoria": "Electro",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "635255"
+  },
+  {
    "ean": "7793862011187",
    "nombre": "Ventilador De Pie THS 18\" Plastico Ths18vp",
    "precio": 109999,
@@ -120504,6 +120201,19 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "540709"
+  },
+  {
+   "ean": "7793862014881",
+   "nombre": "Ventilador De Techo LILIANA Blanco Plastico Vthb603r",
+   "precio": 169999,
+   "precioOferta": 135999.2,
+   "texto": "20%Dto",
+   "url": "https://www.coto.com.ar/productos/_/R-00614279-00614279-200",
+   "marca": "LILIANA",
+   "categoria": "Electro",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "614279"
   },
   {
    "ean": "7793862014911",
@@ -120946,7 +120656,7 @@
   {
    "ean": "7798096880387",
    "nombre": "Acelga Lavada Y Cortada SUEÑO VERDE X 400 Gr",
-   "precio": 4899,
+   "precio": 4599,
    "url": "https://www.coto.com.ar/productos/_/R-00186721-00186721-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -121047,7 +120757,7 @@
   {
    "ean": "7798096881131",
    "nombre": "Aderezo Coleslaw SUEÑO VERDE X 200 Ml",
-   "precio": 8799,
+   "precio": 8299,
    "url": "https://www.coto.com.ar/productos/_/R-00294506-00294506-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -121141,7 +120851,7 @@
   {
    "ean": "7798096880042",
    "nombre": "Albahaca SUEÑO VERDE X 35 Gr",
-   "precio": 4799,
+   "precio": 4599,
    "url": "https://www.coto.com.ar/productos/_/R-00186708-00186708-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -121279,16 +120989,6 @@
    "categoria": "Frescos",
    "pesable": false,
    "plu": "468249"
-  },
-  {
-   "ean": "7798115470742",
-   "nombre": "Almendras Peladas XT-CORMILLOT 200g",
-   "precio": 10899,
-   "url": "https://www.coto.com.ar/productos/_/R-00611404-00611404-200",
-   "marca": "XT-CORMILLOT",
-   "categoria": "Frescos",
-   "pesable": false,
-   "plu": "611404"
   },
   {
    "ean": "7798391620022",
@@ -121560,18 +121260,6 @@
    "categoria": "Frescos",
    "pesable": false,
    "plu": "514422"
-  },
-  {
-   "ean": "7798154950878",
-   "nombre": "Arroz Yamaní Terrasana Bsa 500 Grm",
-   "precio": 4699,
-   "precioOferta": 2799,
-   "texto": "Oferta",
-   "url": "https://www.coto.com.ar/productos/_/R-00514423-00514423-200",
-   "marca": "TERRASANA",
-   "categoria": "Frescos",
-   "pesable": false,
-   "plu": "514423"
   },
   {
    "ean": "7793323004994",
@@ -122112,6 +121800,18 @@
    "plu": "558376"
   },
   {
+   "ean": "2003506800004",
+   "nombre": "Berenjena Especial X Kg Xkg",
+   "precio": 5399,
+   "precioOferta": 4799,
+   "texto": "Oferta",
+   "url": "https://www.coto.com.ar/productos/_/R-00035068-00035068-200",
+   "marca": "COSECHA CRIOLLA",
+   "categoria": "Frescos",
+   "pesable": true,
+   "plu": "35068"
+  },
+  {
    "ean": "2000795000009",
    "nombre": "Berenjena Veteada x Kg",
    "precio": 4699,
@@ -122344,9 +122044,19 @@
    "plu": "598"
   },
   {
+   "ean": "7798096880233",
+   "nombre": "Brote Alfalfa SUEÑO VERDE X 100 Gr",
+   "precio": 5599,
+   "url": "https://www.coto.com.ar/productos/_/R-00244942-00244942-200",
+   "marca": "SUEÑO VERDE",
+   "categoria": "Frescos",
+   "pesable": false,
+   "plu": "244942"
+  },
+  {
    "ean": "7798096880318",
    "nombre": "Brotes Berro SUEÑO VERDE X 100 Gr",
-   "precio": 5899,
+   "precio": 5599,
    "url": "https://www.coto.com.ar/productos/_/R-00244944-00244944-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -122356,7 +122066,7 @@
   {
    "ean": "7798096880264",
    "nombre": "Brotes Rabanito SUEÑO VERDE X 100 Gr",
-   "precio": 5899,
+   "precio": 5599,
    "url": "https://www.coto.com.ar/productos/_/R-00244941-00244941-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -122431,7 +122141,7 @@
   {
    "ean": "7798096882688",
    "nombre": "Calabaza Cocida Al Vacío Sueño Verde 400g",
-   "precio": 7999,
+   "precio": 7599,
    "url": "https://www.coto.com.ar/productos/_/R-00590398-00590398-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -122932,7 +122642,7 @@
   {
    "ean": "7798096880103",
    "nombre": "Cherry SUEÑO VERDE X 250 Gr",
-   "precio": 5899,
+   "precio": 5599,
    "url": "https://www.coto.com.ar/productos/_/R-00186710-00186710-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -125137,7 +124847,7 @@
   {
    "ean": "7798096881889",
    "nombre": "Ensalada Beetslaw Sueño Verde Bsa 250 Grm",
-   "precio": 5399,
+   "precio": 5099,
    "url": "https://www.coto.com.ar/productos/_/R-00513665-00513665-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -125147,7 +124857,7 @@
   {
    "ean": "7798096880554",
    "nombre": "Ensalada Blend SUEÑO VERDE X 250 Gr",
-   "precio": 7299,
+   "precio": 6899,
    "url": "https://www.coto.com.ar/productos/_/R-00224253-00224253-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -125157,7 +124867,7 @@
   {
    "ean": "7798096882299",
    "nombre": "Ensalada Cítrica Sueño Verde Bja 200 Grm",
-   "precio": 6999,
+   "precio": 6599,
    "url": "https://www.coto.com.ar/productos/_/R-00533435-00533435-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -125197,7 +124907,7 @@
   {
    "ean": "7798096880578",
    "nombre": "Ensalada Hojas Crujientes SUEÑO VERDE X 300 Gr",
-   "precio": 7599,
+   "precio": 7199,
    "url": "https://www.coto.com.ar/productos/_/R-00224254-00224254-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -125207,7 +124917,7 @@
   {
    "ean": "7798096881247",
    "nombre": "Ensalada Kale Super Vegetal Sueño Verde X 300 Gr",
-   "precio": 6499,
+   "precio": 5999,
    "url": "https://www.coto.com.ar/productos/_/R-00477202-00477202-200",
    "marca": "POWER GREENS",
    "categoria": "Frescos",
@@ -125217,7 +124927,7 @@
   {
    "ean": "7798096881216",
    "nombre": "Ensalada Kale Y Remolacha Sueño Verde X 200 Gr",
-   "precio": 5299,
+   "precio": 4999,
    "url": "https://www.coto.com.ar/productos/_/R-00477200-00477200-200",
    "marca": "POWER GREENS",
    "categoria": "Frescos",
@@ -125227,7 +124937,7 @@
   {
    "ean": "7798096880530",
    "nombre": "Ensalada Mix De Verdes SUEÑO VERDE X 300 Gr",
-   "precio": 7499,
+   "precio": 7099,
    "url": "https://www.coto.com.ar/productos/_/R-00224255-00224255-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -125237,7 +124947,7 @@
   {
    "ean": "7798096881537",
    "nombre": "Ensalada Sueño Verde Americana 180g",
-   "precio": 10699,
+   "precio": 10199,
    "url": "https://www.coto.com.ar/productos/_/R-00484629-00484629-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -125247,7 +124957,7 @@
   {
    "ean": "7798096881490",
    "nombre": "Ensalada Sueño Verde Del Cocinero 200g",
-   "precio": 14299,
+   "precio": 13299,
    "url": "https://www.coto.com.ar/productos/_/R-00484630-00484630-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -125257,7 +124967,7 @@
   {
    "ean": "7798096880257",
    "nombre": "Ensalada Sueño Verde Rúcula y Radicchio 110g",
-   "precio": 5499,
+   "precio": 5199,
    "url": "https://www.coto.com.ar/productos/_/R-00186727-00186727-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -125267,7 +124977,7 @@
   {
    "ean": "7798096881230",
    "nombre": "Ensalada Super Hojas Power Green X 300 Gr",
-   "precio": 5999,
+   "precio": 5699,
    "url": "https://www.coto.com.ar/productos/_/R-00477201-00477201-200",
    "marca": "POWER GREENS",
    "categoria": "Frescos",
@@ -125277,7 +124987,7 @@
   {
    "ean": "7798096881506",
    "nombre": "Ensalada Tana SUEÑO VERDE X 190 Gr",
-   "precio": 11699,
+   "precio": 11099,
    "url": "https://www.coto.com.ar/productos/_/R-00484631-00484631-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -125287,7 +124997,7 @@
   {
    "ean": "7798096880592",
    "nombre": "Ensalada Vegetariana SUEÑO VERDE X 180 Gr",
-   "precio": 7299,
+   "precio": 6899,
    "url": "https://www.coto.com.ar/productos/_/R-00224256-00224256-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -125694,6 +125404,18 @@
    "plu": "72205"
   },
   {
+   "ean": "7798004350025",
+   "nombre": "Frutillas X 500 Gr",
+   "precio": 4999,
+   "precioOferta": 4499,
+   "texto": "Oferta",
+   "url": "https://www.coto.com.ar/productos/_/R-00038405-00038405-200",
+   "marca": null,
+   "categoria": "Frescos",
+   "pesable": false,
+   "plu": "38405"
+  },
+  {
    "ean": "7798013100697",
    "nombre": "Fuet De Cerdo CAGNOLI Bli 150 Grm",
    "precio": 9909,
@@ -126023,19 +125745,6 @@
    "categoria": "Frescos",
    "pesable": false,
    "plu": "560448"
-  },
-  {
-   "ean": "7798010465799",
-   "nombre": "Hongos Girgolas Porto bandeja 150 Grm",
-   "precio": 6999,
-   "precioOferta": 5949.15,
-   "texto": "15%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00558612-00558612-200",
-   "marca": "PORTO",
-   "categoria": "Frescos",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "558612"
   },
   {
    "ean": "2069556000009",
@@ -126523,6 +126232,8 @@
    "ean": "2000000133805",
    "nombre": "Jamon Cocido Clásico Fetead Lario X Kg",
    "precio": 24189,
+   "precioOferta": 16119,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00013380-00013380-200",
    "marca": "LARIO",
    "categoria": "Frescos",
@@ -126533,6 +126244,8 @@
    "ean": "2000000133799",
    "nombre": "Jamon Cocido Clasico Lario x Kg (Por pieza)",
    "precio": 24189,
+   "precioOferta": 16119,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00013379-00013379-200",
    "marca": "LARIO",
    "categoria": "Frescos",
@@ -126872,8 +126585,8 @@
    "ean": "8033087340686",
    "nombre": "Jamón crudo Devodier 80g",
    "precio": 24499,
-   "precioOferta": 18366.9,
-   "texto": "25%Dto",
+   "precioOferta": 14699.4,
+   "texto": "40%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00632571-00632571-200",
    "marca": "DEVODIER",
    "categoria": "Frescos",
@@ -126885,8 +126598,8 @@
    "ean": "8033087341256",
    "nombre": "Jamón Crudo Devodier Eccellenze 80g",
    "precio": 30499,
-   "precioOferta": 22865.1,
-   "texto": "25%Dto",
+   "precioOferta": 18299.4,
+   "texto": "40%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00632570-00632570-200",
    "marca": "DEVODIER",
    "categoria": "Frescos",
@@ -127010,8 +126723,8 @@
    "ean": "8033087340570",
    "nombre": "Jamón Crudo Italiano Devodier 100g",
    "precio": 24149,
-   "precioOferta": 18106.92,
-   "texto": "25%Dto",
+   "precioOferta": 14489.4,
+   "texto": "40%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00595748-00595748-200",
    "marca": "DEVODIER",
    "categoria": "Frescos",
@@ -127053,8 +126766,8 @@
    "ean": "8033087341508",
    "nombre": "Jamón Crudo Parma 24 Meses Devodier 80g",
    "precio": 27799,
-   "precioOferta": 20846.47,
-   "texto": "25%Dto",
+   "precioOferta": 16679.4,
+   "texto": "40%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00595747-00595747-200",
    "marca": "DEVODIER",
    "categoria": "Frescos",
@@ -127066,8 +126779,8 @@
    "ean": "8033087341119",
    "nombre": "Jamón Crudo Parma Devodier 80g",
    "precio": 26249,
-   "precioOferta": 19681.5,
-   "texto": "25%Dto",
+   "precioOferta": 15749.4,
+   "texto": "40%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00595751-00595751-200",
    "marca": "DEVODIER",
    "categoria": "Frescos",
@@ -127109,8 +126822,8 @@
    "ean": "8033087344011",
    "nombre": "Jamon crudo riserva Devodier 70g",
    "precio": 34649,
-   "precioOferta": 25979.82,
-   "texto": "25%Dto",
+   "precioOferta": 20789.4,
+   "texto": "40%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00632572-00632572-200",
    "marca": "DEVODIER",
    "categoria": "Frescos",
@@ -127146,8 +126859,8 @@
    "ean": "8033087343687",
    "nombre": "Jamón crudo tartufo Devodier 70g",
    "precio": 24149,
-   "precioOferta": 18106.92,
-   "texto": "25%Dto",
+   "precioOferta": 14489.4,
+   "texto": "40%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00632566-00632566-200",
    "marca": "DEVODIER",
    "categoria": "Frescos",
@@ -127159,8 +126872,8 @@
    "ean": "8033087340402",
    "nombre": "Jamón Culatelo Feteado Devodier 80g",
    "precio": 32999,
-   "precioOferta": 24742.65,
-   "texto": "25%Dto",
+   "precioOferta": 19799.4,
+   "texto": "40%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00595743-00595743-200",
    "marca": "DEVODIER",
    "categoria": "Frescos",
@@ -127223,16 +126936,6 @@
    "categoria": "Frescos",
    "pesable": true,
    "plu": "13789"
-  },
-  {
-   "ean": "8436011779116",
-   "nombre": "Jamón Serrano Lonchas Nico Fwp 100 Grm",
-   "precio": 8599,
-   "url": "https://www.coto.com.ar/productos/_/R-00501409-00501409-200",
-   "marca": "NICO",
-   "categoria": "Frescos",
-   "pesable": false,
-   "plu": "501409"
   },
   {
    "ean": "8427926103523",
@@ -128375,6 +128078,16 @@
    "plu": "650"
   },
   {
+   "ean": "7798331180098",
+   "nombre": "Lechuga Hidroponic Crispy Vequa Bol 220 Grm",
+   "precio": 2499,
+   "url": "https://www.coto.com.ar/productos/_/R-00513703-00513703-200",
+   "marca": "VEQUA",
+   "categoria": "Frescos",
+   "pesable": false,
+   "plu": "513703"
+  },
+  {
    "ean": "7798438110035",
    "nombre": "Lechuga Hidropónica Crespa Ximabe 1u",
    "precio": 1999,
@@ -128427,7 +128140,7 @@
   {
    "ean": "7798096880127",
    "nombre": "Lechuga Mantecosa SUEÑO VERDE X Uni",
-   "precio": 6499,
+   "precio": 6099,
    "url": "https://www.coto.com.ar/productos/_/R-00267363-00267363-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -128679,6 +128392,16 @@
    "categoria": "Frescos",
    "pesable": false,
    "plu": "13158"
+  },
+  {
+   "ean": "2003511200004",
+   "nombre": "Limon Especial Xkg",
+   "precio": 4499,
+   "url": "https://www.coto.com.ar/productos/_/R-00035112-00035112-200",
+   "marca": "COSECHA CRIOLLA",
+   "categoria": "Frescos",
+   "pesable": true,
+   "plu": "35112"
   },
   {
    "ean": "2061007000002",
@@ -129509,6 +129232,8 @@
    "ean": "2004022900001",
    "nombre": "Manzana Bolsita Xkg",
    "precio": 3499,
+   "precioOferta": 2999,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00040229-00040229-200",
    "marca": null,
    "categoria": "Frescos",
@@ -130046,7 +129771,7 @@
   {
    "ean": "7798096880301",
    "nombre": "Mix De Brotes SUEÑO VERDE X 100 Gr",
-   "precio": 5899,
+   "precio": 5599,
    "url": "https://www.coto.com.ar/productos/_/R-00243395-00243395-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -130284,18 +130009,6 @@
    "plu": "611411"
   },
   {
-   "ean": "2004034400001",
-   "nombre": "Mixto Palta/Limon Xkg",
-   "precio": 7499,
-   "precioOferta": 4999,
-   "texto": "Oferta",
-   "url": "https://www.coto.com.ar/productos/_/R-00040344-00040344-200",
-   "marca": "COSECHA CRIOLLA",
-   "categoria": "Frescos",
-   "pesable": true,
-   "plu": "40344"
-  },
-  {
    "ean": "7798004350094",
    "nombre": "Moras GERGAL 160g",
    "precio": 3999,
@@ -130317,16 +130030,6 @@
    "categoria": "Frescos",
    "pesable": true,
    "plu": "36504"
-  },
-  {
-   "ean": "2017380000009",
-   "nombre": "Morcilla Atada PALADINI Xkg",
-   "precio": 15400,
-   "url": "https://www.coto.com.ar/productos/_/R-00017380-00017380-200",
-   "marca": "PALADINI",
-   "categoria": "Frescos",
-   "pesable": true,
-   "plu": "17380"
   },
   {
    "ean": "2036506000006",
@@ -130397,16 +130100,6 @@
    "categoria": "Frescos",
    "pesable": true,
    "plu": "36505"
-  },
-  {
-   "ean": "2017445000005",
-   "nombre": "Morcilla Rosca PALADINI Xkg",
-   "precio": 14800,
-   "url": "https://www.coto.com.ar/productos/_/R-00017445-00017445-200",
-   "marca": "PALADINI",
-   "categoria": "Frescos",
-   "pesable": true,
-   "plu": "17445"
   },
   {
    "ean": "2036509000003",
@@ -130530,16 +130223,6 @@
    "categoria": "Frescos",
    "pesable": false,
    "plu": "595749"
-  },
-  {
-   "ean": "7790079019173",
-   "nombre": "Mortadela Con Pistachos L'Abratto 100gr",
-   "precio": 3999,
-   "url": "https://www.coto.com.ar/productos/_/R-00267209-00267209-200",
-   "marca": "L`ABRATTO",
-   "categoria": "Frescos",
-   "pesable": false,
-   "plu": "267209"
   },
   {
    "ean": "2000000160641",
@@ -131529,7 +131212,7 @@
   {
    "ean": "7798096882718",
    "nombre": "Papines Con Ajo Y Romero Cocidos Al Vacío Sueño Verde 400g",
-   "precio": 9099,
+   "precio": 8599,
    "url": "https://www.coto.com.ar/productos/_/R-00590399-00590399-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -131794,6 +131477,8 @@
    "ean": "2000000141756",
    "nombre": "Pategras . La Maria Pi X 1 Kgm",
    "precio": 24899,
+   "precioOferta": 19999,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00014175-00014175-200",
    "marca": "LA MARIA PILAR",
    "categoria": "Frescos",
@@ -132039,7 +131724,7 @@
   {
    "ean": "7798096881193",
    "nombre": "Pesto De Albahaca SUEÑO VERDE X 170 Gr",
-   "precio": 16099,
+   "precio": 15199,
    "url": "https://www.coto.com.ar/productos/_/R-00466750-00466750-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -132119,7 +131804,7 @@
   {
    "ean": "7798096882466",
    "nombre": "Pimientos Dulces Sueño Verde 1u.",
-   "precio": 9899,
+   "precio": 9399,
    "url": "https://www.coto.com.ar/productos/_/R-00566938-00566938-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -132430,6 +132115,8 @@
    "ean": "7790080019971",
    "nombre": "Port Salut La Maria Pilar X Kg",
    "precio": 15999,
+   "precioOferta": 12999,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00017387-00017387-200",
    "marca": "LA MARIA PILAR",
    "categoria": "Frescos",
@@ -132841,16 +132528,6 @@
    "plu": "624910"
   },
   {
-   "ean": "7790787087204",
-   "nombre": "Postre Vainilla Top Confites Ilolay 110 Grm",
-   "precio": 3465,
-   "url": "https://www.coto.com.ar/productos/_/R-00535404-00535404-200",
-   "marca": "ILOLAY",
-   "categoria": "Frescos",
-   "pesable": false,
-   "plu": "535404"
-  },
-  {
    "ean": "7793897085009",
    "nombre": "Prepizza C/Tomate Yuli Bsa 330 Grm",
    "precio": 2399,
@@ -133084,7 +132761,7 @@
   {
    "ean": "7798096882695",
    "nombre": "Pure De Calabaza Cocida Al Vacío Sueño Verde 500g",
-   "precio": 11399,
+   "precio": 10799,
    "url": "https://www.coto.com.ar/productos/_/R-00590397-00590397-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -133095,6 +132772,8 @@
    "ean": "2000000141749",
    "nombre": "Q.Barra Dambo . La Maria Pi X 1 Kgm",
    "precio": 19599,
+   "precioOferta": 15999,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00014174-00014174-200",
    "marca": "LA MARIA PILAR",
    "categoria": "Frescos",
@@ -133152,16 +132831,6 @@
    "categoria": "Frescos",
    "pesable": false,
    "plu": "462338"
-  },
-  {
-   "ean": "5760466602617",
-   "nombre": "Ques.Brie Danes Menu Cja 125 Grm",
-   "precio": 10899,
-   "url": "https://www.coto.com.ar/productos/_/R-00481200-00481200-200",
-   "marca": "VIKING",
-   "categoria": "Frescos",
-   "pesable": false,
-   "plu": "481200"
   },
   {
    "ean": "7798096210269",
@@ -133470,6 +133139,16 @@
    "categoria": "Frescos",
    "pesable": true,
    "plu": "40330"
+  },
+  {
+   "ean": "2051631000004",
+   "nombre": "Queso Azul Rosenborg Xkg",
+   "precio": 73999,
+   "url": "https://www.coto.com.ar/productos/_/R-00051631-00051631-200",
+   "marca": "ROSENBORG",
+   "categoria": "Frescos",
+   "pesable": true,
+   "plu": "51631"
   },
   {
    "ean": "7790080017618",
@@ -134405,6 +134084,8 @@
    "ean": "7790080024418",
    "nombre": "Queso Cremoso La Maria Pilar X Kg",
    "precio": 14399,
+   "precioOferta": 11999,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00017543-00017543-200",
    "marca": "LA MARIA PILAR",
    "categoria": "Frescos",
@@ -135935,6 +135616,8 @@
    "ean": "7790080019056",
    "nombre": "Queso Port Salut Light Trozado La Maria Pilar Xkg 1 Kgm",
    "precio": 16999,
+   "precioOferta": 13999,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00041561-00041561-200",
    "marca": "LA MARIA PILAR",
    "categoria": "Frescos",
@@ -136882,16 +136565,6 @@
    "plu": "621582"
   },
   {
-   "ean": "7794820014967",
-   "nombre": "Queso Untable MILKAUT Clásico 190 Gr",
-   "precio": 3515,
-   "url": "https://www.coto.com.ar/productos/_/R-00089270-00089270-200",
-   "marca": "MILKAUT",
-   "categoria": "Frescos",
-   "pesable": false,
-   "plu": "89270"
-  },
-  {
    "ean": "7794820015001",
    "nombre": "Queso Untable MILKAUT Queso Azul 190 Gr",
    "precio": 3515,
@@ -137208,7 +136881,7 @@
   {
    "ean": "7798096880035",
    "nombre": "Radicheta SUEÑO VERDE X 100 Gr",
-   "precio": 4299,
+   "precio": 3999,
    "url": "https://www.coto.com.ar/productos/_/R-00186711-00186711-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -137230,9 +136903,7 @@
   {
    "ean": "7798436710046",
    "nombre": "Radicheta Ximabe 220g",
-   "precio": 1899,
-   "precioOferta": 1799,
-   "texto": "Oferta",
+   "precio": 1799,
    "url": "https://www.coto.com.ar/productos/_/R-00618225-00618225-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -137441,16 +137112,6 @@
    "categoria": "Frescos",
    "pesable": false,
    "plu": "547883"
-  },
-  {
-   "ean": "7793897101662",
-   "nombre": "Ravioles De Ricotta Yuli 500g",
-   "precio": 3359,
-   "url": "https://www.coto.com.ar/productos/_/R-00571048-00571048-200",
-   "marca": "YULI",
-   "categoria": "Frescos",
-   "pesable": false,
-   "plu": "571048"
   },
   {
    "ean": "7793897031532",
@@ -137731,7 +137392,7 @@
   {
    "ean": "7798096882671",
    "nombre": "Remolacha Cocida Al Vacío Sueño Verde 500g",
-   "precio": 7599,
+   "precio": 7199,
    "url": "https://www.coto.com.ar/productos/_/R-00590401-00590401-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -137897,7 +137558,7 @@
   {
    "ean": "7798096880806",
    "nombre": "Romero SUEÑO VERDE X 35 Grm",
-   "precio": 4799,
+   "precio": 4499,
    "url": "https://www.coto.com.ar/productos/_/R-00283274-00283274-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -137976,7 +137637,7 @@
   {
    "ean": "7798096880240",
    "nombre": "Rucula Selvatica SUEÑO VERDE X 100 Gr",
-   "precio": 4699,
+   "precio": 4399,
    "url": "https://www.coto.com.ar/productos/_/R-00267341-00267341-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -139027,8 +138688,8 @@
    "ean": "7790360983947",
    "nombre": "Salchichas X6 Swift Paq 225 Grm",
    "precio": 2919,
-   "precioOferta": 1167.6,
-   "texto": "60%Dto",
+   "precioOferta": 2189.25,
+   "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00618091-00618091-200",
    "marca": "SWIFT",
    "categoria": "Frescos",
@@ -139121,16 +138782,6 @@
    "plu": "47935"
   },
   {
-   "ean": "2000949000008",
-   "nombre": "Salchichón Primavera EBRO X Kg (Por pieza)",
-   "precio": 12159,
-   "url": "https://www.coto.com.ar/productos/_/R-00000949-00000949-200",
-   "marca": "EBRO",
-   "categoria": "Frescos",
-   "pesable": true,
-   "plu": "949"
-  },
-  {
    "ean": "2000000479323",
    "nombre": "Salchichón Primavera LA OCTAVA x Kg (Por pieza)",
    "precio": 9419,
@@ -139141,19 +138792,6 @@
    "categoria": "Frescos",
    "pesable": true,
    "plu": "47932"
-  },
-  {
-   "ean": "688264996910",
-   "nombre": "Salmon Rosado Ahumado Feteado LATITUDE 45 113g",
-   "precio": 14999,
-   "precioOferta": 11999.2,
-   "texto": "20%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00521600-00521600-200",
-   "marca": "LATITUDE 45",
-   "categoria": "Frescos",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "521600"
   },
   {
    "ean": "2000000131207",
@@ -140509,6 +140147,19 @@
    "plu": "603718"
   },
   {
+   "ean": "7798404470194",
+   "nombre": "Tomate Cherry Varios Colores Compostela 200g",
+   "precio": 4799,
+   "precioOferta": 4079.15,
+   "texto": "15%Dto",
+   "url": "https://www.coto.com.ar/productos/_/R-00603719-00603719-200",
+   "marca": "COMPOSTELA",
+   "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "603719"
+  },
+  {
    "ean": "2000567000008",
    "nombre": "Tomate Cherry X Kg",
    "precio": 9999,
@@ -140602,7 +140253,7 @@
   {
    "ean": "7798096880813",
    "nombre": "Tomillo SUEÑO VERDE X 35 Gr",
-   "precio": 4799,
+   "precio": 4499,
    "url": "https://www.coto.com.ar/productos/_/R-00281972-00281972-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -141471,16 +141122,6 @@
    "plu": "124696"
   },
   {
-   "ean": "7794820902158",
-   "nombre": "Yogur Cremoso Descremado Light Colchón Milkaut Pot 150 Grm",
-   "precio": 2565,
-   "url": "https://www.coto.com.ar/productos/_/R-00521693-00521693-200",
-   "marca": "MILKAUT",
-   "categoria": "Frescos",
-   "pesable": false,
-   "plu": "521693"
-  },
-  {
    "ean": "7794820903711",
    "nombre": "Yogur cremoso descremado sabor natural MILKAUT 300g",
    "precio": 4075,
@@ -142042,16 +141683,6 @@
    "categoria": "Frescos",
    "pesable": false,
    "plu": "572012"
-  },
-  {
-   "ean": "7794820902806",
-   "nombre": "Yogur Entero 0% Lactosa Sabor Vainilla Milkaut 120g",
-   "precio": 1595,
-   "url": "https://www.coto.com.ar/productos/_/R-00596277-00596277-200",
-   "marca": "MILKAUT",
-   "categoria": "Frescos",
-   "pesable": false,
-   "plu": "596277"
   },
   {
    "ean": "7798327840166",
@@ -143599,7 +143230,7 @@
   {
    "ean": "7798096882725",
    "nombre": "Zanahoria Cocida Al Vacío Sueño Verde 400g",
-   "precio": 5899,
+   "precio": 5599,
    "url": "https://www.coto.com.ar/productos/_/R-00590402-00590402-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -143643,7 +143274,7 @@
   {
    "ean": "7798096880974",
    "nombre": "Zanahoria Rallada SUEÑO VERDE X 250 Gr",
-   "precio": 4499,
+   "precio": 4199,
    "url": "https://www.coto.com.ar/productos/_/R-00294362-00294362-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -145577,16 +145208,6 @@
    "categoria": "Limpieza",
    "pesable": false,
    "plu": "586879"
-  },
-  {
-   "ean": "37000811145",
-   "nombre": "Aromatizante Para Autos Febreze Hawaiian Aloha, 1 Unidad",
-   "precio": 10633.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00523144-00523144-200",
-   "marca": "FEBREZE",
-   "categoria": "Limpieza",
-   "pesable": false,
-   "plu": "523144"
   },
   {
    "ean": "37000811169",
@@ -153896,16 +153517,6 @@
    "categoria": "Limpieza",
    "pesable": false,
    "plu": "581960"
-  },
-  {
-   "ean": "7790520027269",
-   "nombre": "Limpiador Inodoro Canasta Solida Pato Marina 37gr",
-   "precio": 4828.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00488001-00488001-200",
-   "marca": "LYSOFORM",
-   "categoria": "Limpieza",
-   "pesable": false,
-   "plu": "488001"
   },
   {
    "ean": "7790520028075",
@@ -164817,20 +164428,6 @@
    "plu": "559733"
   },
   {
-   "ean": "7791293049465",
-   "nombre": "Antitranspirante Invisible Rexona 150ml",
-   "precio": 4558.99,
-   "precioOferta": 3039.48,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00572053-00572053-200",
-   "marca": "REXONA",
-   "categoria": "Perfumería",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "572053"
-  },
-  {
    "ean": "7791293049625",
    "nombre": "Antitranspirante Men Care Dove 150ml",
    "precio": 8818.99,
@@ -166162,8 +165759,8 @@
    "ean": "7509546693712",
    "nombre": "Cepillo de Dientes Colgate Total Single",
    "precio": 7765.99,
-   "precioOferta": 5047.89,
-   "texto": "35%Dto",
+   "precioOferta": 5824.49,
+   "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00627187-00627187-200",
    "marca": "COLGATE",
    "categoria": "Perfumería",
@@ -169053,12 +168650,9 @@
    "ean": "7509546704043",
    "nombre": "Crema Dental Colgate Total Prevención Activa Limpieza Interdental 140g",
    "precio": 11085.99,
-   "precioOferta": 7205.89,
-   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00635925-00635925-200",
    "marca": "COLGATE",
    "categoria": "Perfumería",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "635925"
   },
@@ -171664,20 +171258,6 @@
    "plu": "287325"
   },
   {
-   "ean": "7791293049526",
-   "nombre": "Desodorante REXONA Invisible Women 150 Ml",
-   "precio": 4558.99,
-   "precioOferta": 3039.48,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00572050-00572050-200",
-   "marca": "REXONA",
-   "categoria": "Perfumería",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "572050"
-  },
-  {
    "ean": "7791293049502",
    "nombre": "Desodorante REXONA Men 150 Ml",
    "precio": 5121.99,
@@ -172319,12 +171899,9 @@
    "ean": "7891024028834",
    "nombre": "Enjuague Bucal COLGATE Total Clean Mint 250 Ml",
    "precio": 6725.99,
-   "precioOferta": 4371.89,
-   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00476784-00476784-200",
    "marca": "COLGATE",
    "categoria": "Perfumería",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "476784"
   },
@@ -172332,12 +171909,9 @@
    "ean": "7891024028018",
    "nombre": "Enjuague Bucal Colgate Total Clean Mint 500 Ml",
    "precio": 9745.99,
-   "precioOferta": 6334.89,
-   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00626259-00626259-200",
    "marca": "COLGATE",
    "categoria": "Perfumería",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "626259"
   },
@@ -174072,16 +173646,6 @@
    "categoria": "Perfumería",
    "pesable": false,
    "plu": "9187"
-  },
-  {
-   "ean": "7791274200755",
-   "nombre": "Hisopos Papel Ecológico 100u Algabo",
-   "precio": 3250,
-   "url": "https://www.coto.com.ar/productos/_/R-00585616-00585616-200",
-   "marca": "ALGABO",
-   "categoria": "Perfumería",
-   "pesable": false,
-   "plu": "585616"
   },
   {
    "ean": "7790773007124",
@@ -175826,16 +175390,6 @@
    "categoria": "Perfumería",
    "pesable": false,
    "plu": "585648"
-  },
-  {
-   "ean": "7509546053776",
-   "nombre": "Jabon Liquido Para Manos PALMOLIVE Naturals Coco 221ml",
-   "precio": 4580.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00287918-00287918-200",
-   "marca": "PALMOLIVE",
-   "categoria": "Perfumería",
-   "pesable": false,
-   "plu": "287918"
   },
   {
    "ean": "7794218106939",
@@ -178051,16 +177605,6 @@
    "plu": "616217"
   },
   {
-   "ean": "650240050961",
-   "nombre": "Máquina de Afeitar Groomen 300 Sistema Mango + 1 Repuesto",
-   "precio": 13906.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00616197-00616197-200",
-   "marca": "GROOMEN 500",
-   "categoria": "Perfumería",
-   "pesable": false,
-   "plu": "616197"
-  },
-  {
    "ean": "650240050091",
    "nombre": "Máquina de Afeitar Groomen 300 Sistema Mango + 1 Repuesto",
    "precio": 9600.99,
@@ -178069,6 +177613,16 @@
    "categoria": "Perfumería",
    "pesable": false,
    "plu": "616400"
+  },
+  {
+   "ean": "650240050961",
+   "nombre": "Máquina de Afeitar Groomen 300 Sistema Mango + 1 Repuesto",
+   "precio": 13906.99,
+   "url": "https://www.coto.com.ar/productos/_/R-00616197-00616197-200",
+   "marca": "GROOMEN 500",
+   "categoria": "Perfumería",
+   "pesable": false,
+   "plu": "616197"
   },
   {
    "ean": "650240064418",
@@ -180787,12 +180341,9 @@
    "ean": "7509546702636",
    "nombre": "Pasta Dental COLGATE Total Original Mint 140 G",
    "precio": 11085.99,
-   "precioOferta": 7205.89,
-   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00613177-00613177-200",
    "marca": "COLGATE",
    "categoria": "Perfumería",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "613177"
   },
@@ -180800,12 +180351,9 @@
    "ean": "7509546702605",
    "nombre": "Pasta Dental COLGATE Total Original Mint 90 G",
    "precio": 7495.99,
-   "precioOferta": 4872.39,
-   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00612717-00612717-200",
    "marca": "COLGATE",
    "categoria": "Perfumería",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "612717"
   },
@@ -181925,16 +181473,6 @@
    "categoria": "Perfumería",
    "pesable": false,
    "plu": "532857"
-  },
-  {
-   "ean": "7790740001940",
-   "nombre": "Plusbelle Método Curly Tratamiento Capilar Nutritiva 400ml",
-   "precio": 5949.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00629642-00629642-200",
-   "marca": "PLUSBELLE",
-   "categoria": "Perfumería",
-   "pesable": false,
-   "plu": "629642"
   },
   {
    "ean": "77976468",
@@ -185519,19 +185057,6 @@
    "plu": "560541"
   },
   {
-   "ean": "7509552815269",
-   "nombre": "Shampoo ELVIVE Colorvive 200ml",
-   "precio": 8990.99,
-   "precioOferta": 5394.59,
-   "texto": "40%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00541536-00541536-200",
-   "marca": "ELVIVE",
-   "categoria": "Perfumería",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "541536"
-  },
-  {
    "ean": "7509552907759",
    "nombre": "Shampoo ELVIVE Colorvive 200ml",
    "precio": 7990.99,
@@ -185543,6 +185068,19 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "568501"
+  },
+  {
+   "ean": "7509552815269",
+   "nombre": "Shampoo ELVIVE Colorvive 200ml",
+   "precio": 8990.99,
+   "precioOferta": 5394.59,
+   "texto": "40%Dto",
+   "url": "https://www.coto.com.ar/productos/_/R-00541536-00541536-200",
+   "marca": "ELVIVE",
+   "categoria": "Perfumería",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "541536"
   },
   {
    "ean": "7509552903461",
@@ -188384,16 +187922,6 @@
    "categoria": "Perfumería",
    "pesable": false,
    "plu": "522593"
-  },
-  {
-   "ean": "7809604031709",
-   "nombre": "Toalla Femenina KOTEX Nocturna Larga x20 unidades",
-   "precio": 10567.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00621541-00621541-200",
-   "marca": "KOTEX",
-   "categoria": "Perfumería",
-   "pesable": false,
-   "plu": "621541"
   },
   {
    "ean": "7809604031631",
