@@ -4029,7 +4029,7 @@ body[data-vista="mas"] #foot{display:none}
   // Para que lea bien: cámara principal (no la gran angular), enfoque continuo, zoom 2x si el celular lo permite (así
   // se puede alejar el producto y la cámara enfoca), solo se mira el recuadro, se valida el dígito verificador y se
   // acepta un código recién cuando se lee igual dos veces seguidas.
-  let escStream = null, escTimer = null, escLib = null, escActivo = false, escTrack = null, escUltimo = null, escVeces = 0;
+  let escStream = null, escTimer = null, escLib = null, escActivo = false, escTrack = null, escUltimo = null, escVeces = 0, escPaso = 0;
   const escVer = () => document.getElementById('escVer');
   const escMsg = (t, html) => { document.getElementById('escMsg').innerHTML = html ? t : esc(t); };
   // Variantes del código para encontrarlo en deelo (con o sin ceros adelante, UPC → EAN).
@@ -4040,7 +4040,7 @@ body[data-vista="mas"] #foot{display:none}
   }
   // Dígito verificador de EAN-8, UPC-A (12) y EAN-13: descarta lecturas con un número mal leído.
   function eanValido(code){
-    const c = String(code); if(!/^(\d{8}|\d{12}|\d{13})$/.test(c)) return /^\d{6,8}$/.test(c); // UPC-E (6 a 8) sin verificar
+    const c = String(code); if(!/^(\d{8}|\d{12}|\d{13})$/.test(c)) return false;
     const d = c.split('').map(Number), chk = d.pop();
     const s = d.reverse().reduce((a, x, i) => a + x * (i % 2 === 0 ? 3 : 1), 0);
     return (10 - s % 10) % 10 === chk;
@@ -4049,7 +4049,7 @@ body[data-vista="mas"] #foot{display:none}
   function candidato(code){
     if(!eanValido(code)){ escUltimo = null; escVeces = 0; return; }
     if(code === escUltimo) escVeces++; else { escUltimo = code; escVeces = 1; }
-    if(escVeces >= 2){ escUltimo = null; escVeces = 0; leido(code); return true; }
+    if(escVeces >= (String(code).length === 8 ? 3 : 2)){ escUltimo = null; escVeces = 0; leido(code); return true; }
   }
   // De las cámaras traseras, la principal (la gran angular no enfoca de cerca).
   async function camaraPrincipal(){
@@ -4095,14 +4095,15 @@ body[data-vista="mas"] #foot{display:none}
     const recorte = () => {
       const W = v.videoWidth, H = v.videoHeight; if(!W) return false;
       const x = Math.round(W * .06), y = Math.round(H * .22), w = W - 2 * x, h = H - 2 * y;
-      cv.width = w; cv.height = h; cx.drawImage(v, x, y, w, h, 0, 0, w, h); return true;
+      escPaso = (escPaso + 1) % 2; const k = Math.min(1, (escPaso ? 600 : 900) / w);
+      cv.width = Math.round(w * k); cv.height = Math.round(h * k); cx.drawImage(v, x, y, w, h, 0, 0, cv.width, cv.height); return true;
     };
     try{
       if('BarcodeDetector' in window){
-        const det = new BarcodeDetector({formats: ['ean_13', 'ean_8', 'upc_a', 'upc_e']});
+        const det = new BarcodeDetector({formats: ['ean_13', 'ean_8', 'upc_a']});
         const paso = async () => {
           if(!escActivo) return;
-          try{ if(recorte()){ const r = await det.detect(cv); if(r && r[0] && candidato(r[0].rawValue)) return; } }catch(e){}
+          try{ if(recorte()){ const r = (await det.detect(cv) || []).map(x => x.rawValue).filter(eanValido).sort((a, b) => b.length - a.length); if(r[0] && candidato(r[0])) return; } }catch(e){}
           escTimer = setTimeout(paso, 120);
         };
         paso();
@@ -4110,7 +4111,7 @@ body[data-vista="mas"] #foot{display:none}
         escMsg('Cargando el lector…');
         if(!escLib) escLib = new Promise((ok, mal) => { const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js'; s.integrity = 'sha384-BzBxP10ZE72aitqj5UMmUsbKFliP/DZqA8Wq+BNNhlIJDGoEd1tpkMYXOg9+n6sB'; s.crossOrigin = 'anonymous'; s.onload = () => ok(window.ZXing); s.onerror = mal; document.head.appendChild(s); });
         const Z = await escLib; if(!escActivo) return;
-        const hints = new Map(); hints.set(Z.DecodeHintType.POSSIBLE_FORMATS, [Z.BarcodeFormat.EAN_13, Z.BarcodeFormat.EAN_8, Z.BarcodeFormat.UPC_A, Z.BarcodeFormat.UPC_E]); hints.set(Z.DecodeHintType.TRY_HARDER, true);
+        const hints = new Map(); hints.set(Z.DecodeHintType.POSSIBLE_FORMATS, [Z.BarcodeFormat.EAN_13, Z.BarcodeFormat.EAN_8, Z.BarcodeFormat.UPC_A]); hints.set(Z.DecodeHintType.TRY_HARDER, true);
         const lector = new Z.MultiFormatReader(); lector.setHints(hints);
         escMsg('Poné el código dentro del recuadro, a unos 15 cm. Si se ve borroso, alejalo un poco.');
         const paso = () => {
