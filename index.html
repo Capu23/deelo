@@ -516,7 +516,8 @@ details.others[open] summary{margin-bottom:10px}
 .pxScan .pro{background:var(--navy);color:var(--on-navy);border-radius:6px;padding:1px 6px;font-size:11px;font-weight:600}
 .escCam{position:relative;width:100%;aspect-ratio:4/3;max-width:100%;background:#0d1220;border-radius:var(--r);overflow:hidden}
 .escCam video{width:100%;height:100%;object-fit:cover;display:block}
-.escMarco{position:absolute;left:12%;right:12%;top:30%;bottom:30%;border:3px solid #46c48a;border-radius:12px;box-shadow:0 0 0 9999px rgba(13,18,32,.35)}
+.escMarco{position:absolute;left:8%;right:8%;top:24%;bottom:24%;pointer-events:none;border:3px solid #46c48a;border-radius:12px;box-shadow:0 0 0 9999px rgba(13,18,32,.35)}
+.escCtl{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:8px}.escCtl button{font:inherit;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:rgba(13,18,32,.55);color:#fff;cursor:pointer}.escCtl button[aria-pressed="true"]{background:#fff;color:#0d1220}
 .escMsg{font-size:14.5px;color:var(--ink);text-align:center}
 .escForm{display:flex;gap:8px}.escForm input{flex:1;min-width:0;border:1px solid var(--rule);border-radius:11px;padding:10px 12px;font:inherit;font-size:16px;background:var(--bg);color:var(--ink)}
 .escBanner{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:var(--green-soft);border-radius:var(--r-sm);padding:10px 12px;font-size:14px;font-weight:600}
@@ -985,7 +986,7 @@ body[data-vista="mas"] #foot{display:none}
 <section class="lsVer escVer" id="escVer" hidden role="dialog" aria-modal="true" aria-labelledby="escTit">
   <div class="lsVerIn">
     <header class="lsVerHead"><h2 id="escTit">Escanear código de barras</h2><button class="btn ghost sm" id="escCerrar" type="button">Cerrar</button></header>
-    <div class="escCam"><video id="escVideo" playsinline muted></video><i class="escMarco" aria-hidden="true"></i></div>
+    <div class="escCam"><video id="escVideo" playsinline muted></video><i class="escMarco" aria-hidden="true"></i><div class="escCtl"><button type="button" id="escZoom" aria-pressed="false" hidden>Zoom 2x</button><button type="button" id="escLuz" aria-pressed="false" hidden>Linterna</button></div></div>
     <p class="escMsg" id="escMsg" role="status"></p>
     <div class="col" style="gap:10px" id="escManual" hidden>
       <form class="escForm" id="escForm"><label class="sr" for="escCodigo">Código de barras</label><input id="escCodigo" inputmode="numeric" autocomplete="off" placeholder="O escribí los números del código"><button class="btn green sm" type="submit">Buscar</button></form>
@@ -4025,7 +4026,10 @@ body[data-vista="mas"] #foot{display:none}
   // Abre la cámara trasera y lee el código de barras (EAN-13, EAN-8, UPC). En Chrome y Android usa el lector del
   // navegador (BarcodeDetector); donde no existe (iPhone), carga una librería la primera vez. Al leerlo, Precios
   // muestra ese producto con el precio en tus súper y con tus tarjetas. La imagen no sale del celular.
-  let escStream = null, escTimer = null, escLib = null, escActivo = false;
+  // Para que lea bien: cámara principal (no la gran angular), enfoque continuo, zoom 2x si el celular lo permite (así
+  // se puede alejar el producto y la cámara enfoca), solo se mira el recuadro, se valida el dígito verificador y se
+  // acepta un código recién cuando se lee igual dos veces seguidas.
+  let escStream = null, escTimer = null, escLib = null, escActivo = false, escTrack = null, escUltimo = null, escVeces = 0, escPaso = 0;
   const escVer = () => document.getElementById('escVer');
   const escMsg = (t, html) => { document.getElementById('escMsg').innerHTML = html ? t : esc(t); };
   // Variantes del código para encontrarlo en deelo (con o sin ceros adelante, UPC → EAN).
@@ -4034,40 +4038,86 @@ body[data-vista="mas"] #foot{display:none}
     const cands = new Set([c, sinCeros, sinCeros.padStart(13, '0'), sinCeros.padStart(8, '0'), '0' + c]);
     return PX && PX.productos.find(p => cands.has(String(p.e)) || cands.has(String(p.e).replace(/^0+/, '')));
   }
+  // Dígito verificador de EAN-8, UPC-A (12) y EAN-13: descarta lecturas con un número mal leído.
+  function eanValido(code){
+    const c = String(code); if(!/^(\d{8}|\d{12}|\d{13})$/.test(c)) return false;
+    const d = c.split('').map(Number), chk = d.pop();
+    const s = d.reverse().reduce((a, x, i) => a + x * (i % 2 === 0 ? 3 : 1), 0);
+    return (10 - s % 10) % 10 === chk;
+  }
+  // Un código cuenta cuando sale igual dos veces seguidas (y con el dígito verificador bien).
+  function candidato(code){
+    if(!eanValido(code)){ escUltimo = null; escVeces = 0; return; }
+    if(code === escUltimo) escVeces++; else { escUltimo = code; escVeces = 1; }
+    if(escVeces >= (String(code).length === 8 ? 3 : 2)){ escUltimo = null; escVeces = 0; leido(code); return true; }
+  }
+  // De las cámaras traseras, la principal (la gran angular no enfoca de cerca).
+  async function camaraPrincipal(){
+    try{
+      const ds = (await navigator.mediaDevices.enumerateDevices()).filter(d => d.kind === 'videoinput' && d.label);
+      const tras = ds.filter(d => /back|rear|tras|environment|posterior/i.test(d.label));
+      if(tras.length < 2) return null;
+      const buena = tras.find(d => /camera2 0\b|camera 0\b/i.test(d.label)) || tras.find(d => !/ultra|wide|gran angular|angular|tele|macro|0[,.]5/i.test(d.label));
+      return buena ? buena.deviceId : null;
+    }catch(e){ return null; }
+  }
+  const VIDEO = {width: {ideal: 1920}, height: {ideal: 1080}, frameRate: {ideal: 30}};
+  async function ajustarCamara(){
+    escTrack = escStream && escStream.getVideoTracks()[0];
+    const cap = escTrack && escTrack.getCapabilities ? escTrack.getCapabilities() : {};
+    const av = [];
+    if((cap.focusMode || []).includes('continuous')) av.push({focusMode: 'continuous'});
+    if(cap.zoom && cap.zoom.max >= 1.6) av.push({zoom: Math.min(2, cap.zoom.max)});
+    if(av.length) try{ await escTrack.applyConstraints({advanced: av}); }catch(e){}
+    const z = document.getElementById('escZoom'), l = document.getElementById('escLuz');
+    z.hidden = !(cap.zoom && cap.zoom.max >= 1.6); l.hidden = !cap.torch;
+    z.setAttribute('aria-pressed', String(!z.hidden)); l.setAttribute('aria-pressed', 'false');
+  }
   async function abrirEscaner(){
     if(!lim().escanear){ avisoLimite('escanear'); return; }
     escVer().hidden = false; document.body.classList.add('conLista');
     document.getElementById('escManual').hidden = true;
-    escMsg('Apuntá al código de barras del producto.');
+    escMsg('Poné el código dentro del recuadro, a unos 15 cm. Si se ve borroso, alejalo un poco.');
     evento('escanear-abrir');
     if(!PX) cargarPrecios().catch(() => {});
     if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){ sinCamara('Este navegador no permite usar la cámara.'); return; }
     try{
-      escStream = await navigator.mediaDevices.getUserMedia({video: {facingMode: {ideal: 'environment'}, width: {ideal: 1280}, height: {ideal: 720}}, audio: false});
+      escStream = await navigator.mediaDevices.getUserMedia({video: {facingMode: {ideal: 'environment'}, ...VIDEO}, audio: false});
+      // Con el permiso ya dado se ven los nombres de las cámaras: si hay varias traseras, se pasa a la principal.
+      const id = await camaraPrincipal(), actual = escStream.getVideoTracks()[0].getSettings().deviceId;
+      if(id && id !== actual){ escStream.getTracks().forEach(t => t.stop()); escStream = await navigator.mediaDevices.getUserMedia({video: {deviceId: {exact: id}, ...VIDEO}, audio: false}); }
     }catch(e){ sinCamara(e && e.name === 'NotAllowedError' ? 'Para escanear, deelo necesita permiso para usar la cámara. Podés darlo desde la configuración del navegador.' : 'No pudimos abrir la cámara.'); return; }
     const v = document.getElementById('escVideo'); v.srcObject = escStream; await v.play().catch(() => {});
-    escActivo = true;
+    await ajustarCamara();
+    escActivo = true; escUltimo = null; escVeces = 0;
+    // Solo se busca el código en el recuadro (más rápido y con menos lecturas falsas).
+    const cv = document.createElement('canvas'), cx = cv.getContext('2d', {willReadFrequently: true});
+    const recorte = () => {
+      const W = v.videoWidth, H = v.videoHeight; if(!W) return false;
+      const x = Math.round(W * .06), y = Math.round(H * .22), w = W - 2 * x, h = H - 2 * y;
+      escPaso = (escPaso + 1) % 2; const k = Math.min(1, (escPaso ? 600 : 900) / w);
+      cv.width = Math.round(w * k); cv.height = Math.round(h * k); cx.drawImage(v, x, y, w, h, 0, 0, cv.width, cv.height); return true;
+    };
     try{
       if('BarcodeDetector' in window){
-        const det = new BarcodeDetector({formats: ['ean_13', 'ean_8', 'upc_a', 'upc_e']});
-        const paso = async () => { if(!escActivo) return; try{ const r = await det.detect(v); if(r && r[0]) return leido(r[0].rawValue); }catch(e){} escTimer = setTimeout(paso, 180); };
+        const det = new BarcodeDetector({formats: ['ean_13', 'ean_8', 'upc_a']});
+        const paso = async () => {
+          if(!escActivo) return;
+          try{ if(recorte()){ const r = (await det.detect(cv) || []).map(x => x.rawValue).filter(eanValido).sort((a, b) => b.length - a.length); if(r[0] && candidato(r[0])) return; } }catch(e){}
+          escTimer = setTimeout(paso, 120);
+        };
         paso();
       } else {
         escMsg('Cargando el lector…');
         if(!escLib) escLib = new Promise((ok, mal) => { const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js'; s.integrity = 'sha384-BzBxP10ZE72aitqj5UMmUsbKFliP/DZqA8Wq+BNNhlIJDGoEd1tpkMYXOg9+n6sB'; s.crossOrigin = 'anonymous'; s.onload = () => ok(window.ZXing); s.onerror = mal; document.head.appendChild(s); });
         const Z = await escLib; if(!escActivo) return;
-        const hints = new Map(); hints.set(Z.DecodeHintType.POSSIBLE_FORMATS, [Z.BarcodeFormat.EAN_13, Z.BarcodeFormat.EAN_8, Z.BarcodeFormat.UPC_A, Z.BarcodeFormat.UPC_E]);
-        // Cada 0,2 s se toma una foto del video y se busca el código (más confiable que el modo continuo de la librería).
+        const hints = new Map(); hints.set(Z.DecodeHintType.POSSIBLE_FORMATS, [Z.BarcodeFormat.EAN_13, Z.BarcodeFormat.EAN_8, Z.BarcodeFormat.UPC_A]); hints.set(Z.DecodeHintType.TRY_HARDER, true);
         const lector = new Z.MultiFormatReader(); lector.setHints(hints);
-        const cv = document.createElement('canvas'), cx = cv.getContext('2d', {willReadFrequently: true});
-        escMsg('Apuntá al código de barras del producto.');
+        escMsg('Poné el código dentro del recuadro, a unos 15 cm. Si se ve borroso, alejalo un poco.');
         const paso = () => {
           if(!escActivo) return;
-          if(v.videoWidth){
-            cv.width = v.videoWidth; cv.height = v.videoHeight; cx.drawImage(v, 0, 0);
-            try{ const r = lector.decodeWithState(new Z.BinaryBitmap(new Z.HybridBinarizer(new Z.HTMLCanvasElementLuminanceSource(cv)))); if(r) return leido(r.getText()); }catch(e){}
-          }
-          escTimer = setTimeout(paso, 200);
+          if(recorte()){ try{ const r = lector.decodeWithState(new Z.BinaryBitmap(new Z.HybridBinarizer(new Z.HTMLCanvasElementLuminanceSource(cv)))); if(r && candidato(r.getText())) return; }catch(e){} }
+          escTimer = setTimeout(paso, 150);
         };
         paso();
       }
@@ -4075,9 +4125,10 @@ body[data-vista="mas"] #foot{display:none}
   }
   function sinCamara(t){ cerrarCamara(); escMsg(t); document.getElementById('escManual').hidden = false; evento('escanear-sin-camara'); }
   function cerrarCamara(){
-    escActivo = false; clearTimeout(escTimer);
+    escActivo = false; clearTimeout(escTimer); escTrack = null;
     if(escStream){ escStream.getTracks().forEach(t => t.stop()); escStream = null; }
     const v = document.getElementById('escVideo'); if(v) v.srcObject = null;
+    document.getElementById('escZoom').hidden = true; document.getElementById('escLuz').hidden = true;
   }
   function cerrarEscaner(){ cerrarCamara(); escVer().hidden = true; if(document.getElementById('lsVer').hidden && document.getElementById('vsVer').hidden && document.getElementById('hsVer').hidden) document.body.classList.remove('conLista'); }
   async function leido(code){
@@ -4087,9 +4138,27 @@ body[data-vista="mas"] #foot{display:none}
     const p = buscarEan(code);
     evento('escanear', {ok: p ? 'si' : 'no'});
     if(p){ cerrarEscaner(); pxEsc = p.e; document.getElementById('pxQ').value = ''; show('precios'); renderPrecios(); window.scrollTo(0, 0); return; }
-    escMsg(`No encontramos el código <b>${esc(code)}</b> en deelo. Probá buscarlo por nombre o escaneá otro producto.`, true);
+    escMsg(`Leímos el código <b>${esc(code)}</b>, pero no está en deelo. Fijate que coincida con los números del paquete: si no, escaneá de nuevo o escribilo.`, true);
     document.getElementById('escManual').hidden = false;
   }
+  // Zoom 2x (para alejar el producto y que enfoque) y linterna, si el celular los tiene.
+  document.getElementById('escZoom').addEventListener('click', async ev => {
+    const b = ev.currentTarget, cap = escTrack && escTrack.getCapabilities ? escTrack.getCapabilities() : {}; if(!cap.zoom) return;
+    const on = b.getAttribute('aria-pressed') !== 'true';
+    try{ await escTrack.applyConstraints({advanced: [{zoom: on ? Math.min(2, cap.zoom.max) : Math.max(1, cap.zoom.min)}]}); b.setAttribute('aria-pressed', String(on)); }catch(e){}
+  });
+  document.getElementById('escLuz').addEventListener('click', async ev => {
+    const b = ev.currentTarget; if(!escTrack) return; const on = b.getAttribute('aria-pressed') !== 'true';
+    try{ await escTrack.applyConstraints({advanced: [{torch: on}]}); b.setAttribute('aria-pressed', String(on)); }catch(e){}
+  });
+  // Tocar la imagen vuelve a enfocar en ese punto (donde el celular lo permite).
+  document.getElementById('escVideo').addEventListener('click', async ev => {
+    const cap = escTrack && escTrack.getCapabilities ? escTrack.getCapabilities() : {}; if(!escTrack) return;
+    const r = ev.currentTarget.getBoundingClientRect(), pt = {x: (ev.clientX - r.left) / r.width, y: (ev.clientY - r.top) / r.height};
+    const a = {}; if('pointsOfInterest' in (escTrack.getSettings() || {}) || cap.pointsOfInterest !== undefined) a.pointsOfInterest = [pt];
+    if((cap.focusMode || []).includes('single-shot')) a.focusMode = 'single-shot';
+    try{ await escTrack.applyConstraints({advanced: [a]}); if((cap.focusMode || []).includes('continuous')) setTimeout(() => escTrack && escTrack.applyConstraints({advanced: [{focusMode: 'continuous'}]}).catch(() => {}), 1500); }catch(e){}
+  });
   document.getElementById('pxScan').addEventListener('click', abrirEscaner);
   document.getElementById('escCerrar').addEventListener('click', cerrarEscaner);
   document.getElementById('escOtro').addEventListener('click', () => { cerrarCamara(); abrirEscaner(); });
