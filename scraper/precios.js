@@ -110,6 +110,7 @@ if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
     fs.writeFileSync(path.join(dirH, data.actualizado + '.json'), JSON.stringify(hist));
     console.log('historial guardado:', 'data/historial/' + data.actualizado + '.json', Object.keys(hist.p).length, 'productos');
   } else console.log('historial: esta semana ya tiene foto (se guarda los lunes)');
+  console.log('historial por producto:', require('./historial-resumen').resumir(), 'productos');
   console.log('productos con precio en 2+ súper:', out.length, '/', canasta.length);
   console.log('precios absurdos descartados:', descartados);
   console.log('precios viejos sin stock sacados:', viejosSinStock);

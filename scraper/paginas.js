@@ -126,9 +126,8 @@ function pagina({ ruta, titulo, desc, h1, lead, miga, cuerpo, ref }) {
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Poppins:wght@400;500;600;700&display=swap">
 <style>${CSS}</style>
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
-<script data-goatcounter="https://deelo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA_ID}',{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+<script>/* Estadísticas solo en deelo.ar (no en el ambiente de prueba) */if(/(^|\\.)deelo\\.ar$/.test(location.hostname)){var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.setAttribute("data-goatcounter","https://deelo.goatcounter.com/count");document.head.appendChild(g);}</script>
+<script>if(/(^|\\.)deelo\\.ar$/.test(location.hostname)){var t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtag/js?id=${GA_ID}';document.head.appendChild(t);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','${GA_ID}',{allow_google_signals:false,allow_ad_personalization_signals:false});}</script>
 </head>
 <body>
 <div class="wrap">
