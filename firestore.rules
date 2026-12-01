@@ -9,6 +9,12 @@ service cloud.firestore {
         && request.resource.data.perfil is map
         && request.resource.data.gasto is number;
     }
+    // Plan de cada usuario (gratis, plus o pro, y hasta cuándo): lo escribe solo el servidor de cobro
+    // (Mercado Pago); cada usuario puede leer el suyo.
+    match /planes/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if false;
+    }
     // Comentarios de "Contanos qué mejorar": cualquiera puede crear uno (con o sin cuenta); nadie puede leerlos
     // desde la página. Se leen desde la consola de Firebase.
     match /comentarios/{id} {

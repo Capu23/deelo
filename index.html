@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://apis.google.com https://www.googletagmanager.com https://gc.zgo.at https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://*.googleapis.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://deelo.goatcounter.com; frame-src https://deelo-6e0e9.firebaseapp.com https://accounts.google.com https://apis.google.com; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Descuentos del súper en CABA según tus bancos, tarjetas y billeteras. Mirá qué día y con qué medio de pago te conviene comprar en Coto, Jumbo, Disco, Vea, Carrefour y Día.">
 <meta name="theme-color" content="#ffffff">
 <meta name="google-site-verification" content="z1HCUTcU63BH0YFqt2Cu-WAwDusZzHBzXuebVJgiXbE">
@@ -20,7 +22,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿deelo es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Podés usar deelo gratis, con o sin cuenta."}}, {"@type": "Question", "name": "¿Necesito crear una cuenta?", "acceptedAnswer": {"@type": "Answer", "text": "No. Sin cuenta, lo que elegís queda guardado en tu navegador. Con cuenta (Google o mail), tus tarjetas, súper y listas se guardan y los ves en todos tus dispositivos."}}, {"@type": "Question", "name": "¿De dónde salen las promos y los precios?", "acceptedAnswer": {"@type": "Answer", "text": "Las promos salen de las páginas oficiales de cada súper, banco y billetera. Los precios son los de la web de cada súper. Cada promo muestra su fuente."}}, {"@type": "Question", "name": "¿Cada cuánto se actualiza?", "acceptedAnswer": {"@type": "Answer", "text": "Los precios y las promos se actualizan los lunes y miércoles, las ofertas de fin de semana los viernes, y todos los días controlamos que los precios sigan iguales."}}, {"@type": "Question", "name": "¿El precio es el mismo en la sucursal?", "acceptedAnswer": {"@type": "Answer", "text": "Usamos el precio online de cada súper. En la sucursal puede variar un poco, y algunas promos excluyen productos puntuales. Antes de pagar, confirmá en la app de tu banco o billetera."}}, {"@type": "Question", "name": "¿Necesito darles datos de mis tarjetas?", "acceptedAnswer": {"@type": "Answer", "text": "No. Solo marcás qué bancos y billeteras usás (por ejemplo, \"Galicia Visa\"). Nunca te pedimos números de tarjeta ni claves."}}, {"@type": "Question", "name": "¿deelo es de algún súper o banco?", "acceptedAnswer": {"@type": "Answer", "text": "No. deelo es independiente y no está afiliado a ningún súper, banco ni billetera."}}]}</script>
-<script data-goatcounter="https://deelo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>/* Estadísticas solo en deelo.ar (no en el ambiente de prueba) */if(/(^|\.)deelo\.ar$/.test(location.hostname)){var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.setAttribute("data-goatcounter","https://deelo.goatcounter.com/count");document.head.appendChild(g);}</script>
 <title>deelo · Pagá menos, siempre.</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -118,6 +120,25 @@ body.conLista{overflow:hidden}
 .vsBtn span{margin-left:auto;font-size:12px;color:var(--ink3);font-weight:600}
 .vsBtn svg{width:16px;height:16px;color:var(--ink3)}
 .vsBtn:hover{background:var(--sunk)}
+.pxPie{display:flex;border-top:1px solid var(--rule)}
+.pxPie:empty{display:none}
+.pxPie .vsBtn{border-top:0;flex:1;min-width:0}
+.pxPie .vsBtn + .vsBtn{border-left:1px solid var(--rule)}
+.hsBtn{gap:7px}.hsBtn svg{color:var(--green-text)}
+.hsBtn span{margin-left:auto}
+.hsBtn .baja,.hsHoy .baja{color:var(--green-text)}.hsBtn .sube,.hsHoy .sube{color:#c2410c}
+.vsBtn .pro,.hsBtn .pro{background:var(--navy);color:var(--on-navy);border-radius:6px;padding:1px 6px;font-size:11px}
+.hsHoy{display:flex;flex-direction:column;gap:2px}.hsHoy b{font-size:30px;font-weight:700;letter-spacing:-.02em}.hsHoy span{font-size:13.5px;font-weight:600}
+.hsTabs{align-self:flex-start}
+.hsTabla{display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:var(--r-sm);overflow:hidden}
+.hsFila{display:grid;grid-template-columns:1fr auto 64px;gap:10px;align-items:center;padding:9px 12px;border-top:1px solid var(--rule);font-size:14px}
+.hsFila:first-child{border-top:0}.hsFila .w{display:flex;align-items:center;gap:8px}.hsFila b{font-variant-numeric:tabular-nums}
+.hsFila > span:last-child{text-align:right;font-weight:600;font-size:13px}.hsFila .baja{color:var(--green-text)}.hsFila .sube{color:#c2410c}
+.hsChart{width:100%;height:auto;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r-sm)}
+.hsEje{display:flex;justify-content:space-between;font-size:12px;color:var(--ink3);margin-top:-8px}
+.hsStats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hsStats span{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r-sm);padding:10px 12px;font-size:12.5px;color:var(--ink2)}
+.hsStats b{font-size:18px;color:var(--ink)}.hsStats small{color:var(--ink3)}
 .vsTag{background:var(--navy);color:var(--on-navy);border-radius:7px;padding:1px 8px;font-size:17px;margin-right:4px}
 .vsList{list-style:none;margin:0;padding:0;border:1px solid var(--rule);border-radius:var(--r);overflow:hidden;background:var(--paper)}
 .vsList li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px}
@@ -229,6 +250,50 @@ body.conLista{overflow:hidden}
 .lEj b{color:var(--green-text)}
 .lSups{font-weight:700;font-size:15px;color:var(--ink);line-height:1.5}
 .lTodas{display:inline-block;margin-top:8px;font-size:13.5px;font-weight:600;color:var(--green-text)}
+/* ---------- planes ---------- */
+.plHead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px}
+.plHead p{color:var(--ink2);font-size:14px;margin-top:4px;max-width:52ch}
+.plCiclo{display:inline-flex;background:var(--sunk);border:1px solid var(--rule);border-radius:999px;padding:3px}
+.plCiclo button{border:0;background:none;border-radius:999px;padding:7px 14px;font-weight:600;font-size:13px;color:var(--ink2);cursor:pointer;white-space:nowrap}
+.plCiclo button[aria-pressed="true"]{background:var(--navy);color:var(--on-navy)}
+.plCiclo small{font-weight:700;color:var(--green-text);margin-left:4px}
+.plCiclo button[aria-pressed="true"] small{color:var(--brand-green)}
+.plGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;align-items:stretch}
+.plan{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:12px;min-width:0;position:relative}
+.plan.dest{border:1.5px solid var(--navy)}
+.plan .badge{position:absolute;top:-11px;left:16px;background:var(--navy);color:var(--on-navy);font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:3px 10px}
+.plan .badge.soon{background:var(--sunk);color:var(--ink2);border:1px solid var(--rule)}
+.plan h3{font-size:18px;font-weight:700;letter-spacing:-.01em}
+.plan .para{color:var(--ink2);font-size:13px;min-height:2.9em}
+.plan .precio{display:flex;align-items:baseline;gap:4px}
+.plan .precio b{font-size:30px;font-weight:700;letter-spacing:-.02em}
+.plan .precio span{color:var(--ink3);font-size:13px}
+.plan .eq{color:var(--green-text);font-size:12.5px;font-weight:600;min-height:1.2em;margin-top:-8px}
+.plan ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:13.5px;flex:1}
+.plan li{display:grid;grid-template-columns:18px 1fr;gap:8px;align-items:start}
+.plan li::before{content:"";width:16px;height:16px;margin-top:2px;border-radius:50%;background:var(--green-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%230f8f5b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.plan li.no{color:var(--ink3)}
+.plan li.no::before{background:var(--sunk) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 8h6' stroke='%238b93a5' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.plan .btn{width:100%;justify-content:center;text-align:center}
+.plan .btn[disabled]{opacity:.55;cursor:not-allowed}
+.plTablaWrap{overflow-x:auto;border:1px solid var(--rule);border-radius:var(--r)}
+.plTabla{border-collapse:collapse;width:100%;min-width:560px;font-size:13.5px}
+.plTabla th:first-child,.plTabla td:first-child{position:sticky;left:0;z-index:1;background:var(--paper);width:38%;min-width:170px;box-shadow:1px 0 0 var(--rule)}
+.plTabla thead th:first-child{background:var(--sunk)}
+@media (max-width:640px){.plTabla{min-width:0;font-size:12px;table-layout:fixed}.plTabla th,.plTabla td{padding:9px 6px}.plTabla th:first-child,.plTabla td:first-child{position:static;width:40%;min-width:0;box-shadow:none;padding-left:10px}.plTabla thead th{font-size:12px}}
+.plTabla th,.plTabla td{padding:11px 14px;border-bottom:1px solid var(--rule);text-align:center;vertical-align:middle}
+.plTabla th:first-child,.plTabla td:first-child{text-align:left;color:var(--ink)}
+.plTabla thead th{background:var(--sunk);font-size:13px;font-weight:700}
+.plTabla tbody tr:last-child td{border-bottom:0}
+.plTabla .si{color:var(--green-text);font-weight:700}
+.plTabla .nn{color:var(--ink3)}
+.plNota{color:var(--ink3);font-size:12.5px}
+.plFaq{display:grid;gap:8px}
+.plFaq details{border:1px solid var(--rule);border-radius:var(--r-sm);padding:12px 14px;background:var(--paper)}
+.plFaq summary{font-weight:600;cursor:pointer;font-size:14px}
+.plFaq p{color:var(--ink2);font-size:13.5px;margin-top:8px}
+.plEstado{background:var(--green-soft);border-radius:var(--r-sm);padding:12px 14px;font-size:14px;color:var(--ink)}
+.plEstado a{color:var(--green-text);font-weight:600}
 .lSups small{display:block;font-weight:400;font-size:13px;color:var(--ink3);margin-top:4px}
 .lFaq{width:100%;text-align:left;display:flex;flex-direction:column;gap:8px}
 .lFaq h2{text-align:center;margin-bottom:4px}
@@ -242,7 +307,7 @@ body.conLista{overflow:hidden}
 .shFaq{max-height:60vh;overflow-y:auto}
 .shFaq h2{display:none}
 .shForm{display:flex;flex-direction:column;gap:10px}
-.shForm textarea,.shForm input{width:100%;border:1px solid var(--rule);border-radius:11px;padding:11px 12px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink);resize:vertical}
+.shForm textarea,.shForm input,.shForm select{width:100%;border:1px solid var(--rule);border-radius:11px;padding:11px 12px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink);resize:vertical}
 .shTipos{display:flex;gap:6px;flex-wrap:wrap}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 body.conHola{overflow:hidden}
@@ -446,6 +511,16 @@ details.others[open] summary{margin-bottom:10px}
 .pxSearch:focus-within{border-color:var(--green)}
 .pxSearch svg{width:20px;height:20px;color:var(--ink3);flex:none}
 .pxSearch input{flex:1;min-width:0;border:0;background:none;outline:none;font-size:16px;padding:13px 0;color:var(--ink)}
+.pxScan{-webkit-tap-highlight-color:transparent;flex:none;display:flex;align-items:center;gap:5px;border:0;border-left:1px solid var(--rule);background:none;padding:6px 0 6px 12px;color:var(--ink2);cursor:pointer}
+.pxScan svg{width:22px;height:22px;color:var(--ink2)}
+.pxScan .pro{background:var(--navy);color:var(--on-navy);border-radius:6px;padding:1px 6px;font-size:11px;font-weight:600}
+.escCam{position:relative;width:100%;aspect-ratio:4/3;max-width:100%;background:#0d1220;border-radius:var(--r);overflow:hidden}
+.escCam video{width:100%;height:100%;object-fit:cover;display:block}
+.escMarco{position:absolute;left:12%;right:12%;top:30%;bottom:30%;border:3px solid #46c48a;border-radius:12px;box-shadow:0 0 0 9999px rgba(13,18,32,.35)}
+.escMsg{font-size:14.5px;color:var(--ink);text-align:center}
+.escForm{display:flex;gap:8px}.escForm input{flex:1;min-width:0;border:1px solid var(--rule);border-radius:11px;padding:10px 12px;font:inherit;font-size:16px;background:var(--bg);color:var(--ink)}
+.escBanner{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:var(--green-soft);border-radius:var(--r-sm);padding:10px 12px;font-size:14px;font-weight:600}
+.escBanner span{margin-right:auto}
 .prod{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
 .prod .ph{display:flex;gap:12px;align-items:center;padding:12px 14px}
 .prod .ph img{width:56px;height:56px;object-fit:contain;border-radius:10px;background:#fff;flex:none}
@@ -498,6 +573,11 @@ details.others[open] summary{margin-bottom:10px}
 .rk button.mapa,button.cpSuc{font:inherit;cursor:pointer}
 .cpSuc{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid var(--rule);border-radius:999px;font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;background:var(--paper)}
 .cpSuc svg{flex:none;width:15px;height:15px;color:var(--green-text)}
+.tope{display:flex;flex-direction:column;gap:6px;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r-sm);padding:10px 12px}
+.topeTxt{font-size:13.5px;color:var(--ink)}
+.topeAcc{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.topeAcc .btn svg,.cpSuc svg{width:15px;height:15px}
+.sinPlanes [data-go="planes"]{display:none!important}
+.proTag{background:var(--navy);color:var(--on-navy);border-radius:6px;padding:1px 6px;font-size:11px;margin-left:4px}
 .split{background:var(--sunk);border-radius:var(--r);padding:12px 14px;font-size:13.5px;color:var(--ink2)}
 .split b{color:var(--ink)}
 .ci{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 14px;border-top:1px solid var(--rule)}
@@ -568,6 +648,52 @@ details.others[open] summary{margin-bottom:10px}
 .legend span{display:inline-flex;align-items:center;gap:5px}
 .legend i{width:8px;height:8px;border-radius:50%;display:inline-block}
 
+.masPag{gap:18px;max-width:640px}
+.masPag > h2{font-size:24px}
+.masCuenta{display:flex;align-items:center;gap:12px;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:14px}
+.masAv{flex:none;width:44px;height:44px;border-radius:50%;background:var(--green);color:var(--green-ink);display:grid;place-items:center;font-weight:700;font-size:18px}
+.masAv.vacio{background:var(--sunk);color:var(--ink3)}.masAv svg{width:22px;height:22px}
+.masCuenta .masTx{flex:1;min-width:0}
+.masPlan{display:inline-block;margin-top:5px;background:var(--green-soft);color:var(--green-text);border-radius:999px;padding:2px 9px;font-size:12px;font-weight:600}
+.masGrupo{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden}
+.masGrupo h3{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);padding:12px 14px 4px}
+.masFila{display:flex;align-items:center;gap:12px;width:100%;border:0;border-top:1px solid var(--rule);background:none;padding:12px 14px;text-align:left;font:inherit;color:var(--ink);cursor:pointer;text-decoration:none}
+.masGrupo h3 + .masFila,.masGrupo > .masFila:first-child{border-top:0}
+.masFila:hover{background:var(--sunk)}
+.masIco{flex:none;width:36px;height:36px;border-radius:10px;background:var(--green-soft);color:var(--green-text);display:grid;place-items:center}.masIco svg{width:19px;height:19px}
+.masTx{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1}.masTx b{font-size:15px;font-weight:600}.masTx small{font-size:12.5px;color:var(--ink3)}
+.masCh{flex:none;width:16px;height:16px;color:var(--ink3)}
+body[data-vista="mas"] #foot{display:none}
+.masPlan{white-space:nowrap}
+.siCard{display:flex;align-items:center;gap:12px;width:100%;border:1.5px solid var(--green);background:var(--green-soft);border-radius:var(--r);padding:12px 14px;text-align:left;font:inherit;color:var(--ink);cursor:pointer}
+.siCard .masIco{background:var(--paper)}
+.siRes{display:flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:14px}
+.siRes b{font-size:28px;font-weight:700;letter-spacing:-.02em}.siRes .g{color:var(--green-text);font-weight:600;font-size:14px}
+.siNota{font-size:13.5px;color:var(--ink2);background:var(--sunk);border-radius:var(--r-sm);padding:9px 12px}
+.siIda{display:flex;flex-direction:column;gap:10px;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:14px}
+.siIda header{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:start}
+.siN{width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--on-navy);display:grid;place-items:center;font-weight:700;font-size:14px}
+.siIda .w{display:flex;flex-direction:column;gap:2px;min-width:0}.siIda .w b{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.siIda .w small{color:var(--green-text);font-weight:600;font-size:12.5px}
+.siTot{text-align:right}.siTot b{display:block;font-size:17px}.siTot s{font-size:12.5px;color:var(--ink3)}
+.siIda ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px;font-size:13.5px;color:var(--ink2)}
+.rsTot{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rsTot span{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:12px 14px}
+.rsTot small{font-size:12.5px;color:var(--ink3)}.rsTot b{font-size:24px;font-weight:700;letter-spacing:-.02em}.rsTot em{font-style:normal;font-size:12.5px;color:var(--ink2)}
+.rsTot .g b{color:var(--green-text)}
+.rsAcc{display:flex;gap:8px;flex-wrap:wrap}.rsAcc svg{width:15px;height:15px}
+.rsSec{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden}
+.rsSec h3{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);padding:12px 14px 6px}
+.rsFila{display:grid;grid-template-columns:1fr 28px auto 76px;gap:8px;align-items:center;padding:9px 14px;border-top:1px solid var(--rule);font-size:14px}
+.rsFila .w{display:flex;align-items:center;gap:8px;min-width:0}.rsFila > span:nth-child(2){color:var(--ink3);font-size:12.5px;text-align:right}
+.rsFila .g,.rsCompra .g{color:var(--green-text);text-align:right}
+.rsCompra{display:grid;grid-template-columns:1fr auto 32px;gap:8px;align-items:center;padding:9px 14px;border-top:1px solid var(--rule)}
+.rsCompra .w{display:flex;flex-direction:column;min-width:0}.rsCompra .w small{font-size:12.5px;color:var(--ink3)}
+.rsM{display:flex;flex-direction:column;align-items:flex-end}.rsM small{font-size:12.5px}
+.masPie{font-size:12px;color:var(--ink3);text-align:center}
+.pruebaBar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;background:#fff4d6;color:#5c4200;border-bottom:1px solid #f0d48a;font-size:12.5px;padding:7px max(16px,env(safe-area-inset-right,0px)) 7px max(16px,env(safe-area-inset-left,0px))}
+.pruebaPl{display:flex;align-items:center;gap:4px;margin-left:auto}
+.pruebaPl button{border:1px solid #e3c36a;background:#fff;color:#5c4200;border-radius:999px;padding:2px 9px;font:inherit;font-weight:600;cursor:pointer}
+.pruebaPl button[aria-pressed="true"]{background:#5c4200;color:#fff4d6;border-color:#5c4200}
 .foot{font-size:12px;color:var(--ink3);display:flex;flex-direction:column;gap:6px;padding-top:6px;border-top:1px solid var(--rule)}
 @media (prefers-reduced-motion:no-preference){.day,.cp,.btn,.tog,.ent{transition:background .15s,border-color .15s,box-shadow .15s,transform .15s}.day:active,.btn:active{transform:scale(.97)}}
 </style>
@@ -677,7 +803,7 @@ details.others[open] summary{margin-bottom:10px}
       <button data-go="precios">Precios</button>
       <button data-go="carrito">Carrito<span class="cbadge" data-cbadge hidden></span></button>
       <div class="masWrap"><button class="masBtn" type="button" data-mas="mDesk" aria-haspopup="true" aria-expanded="false">Más<svg class="ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-        <div class="masMenu" id="mDesk" hidden><button data-go="tarjetas">Mi billetera</button><button data-go="todas">Todas las promos</button><button data-tour="1">Cómo usar deelo</button><button data-share="deelo">Compartir deelo</button><button data-faq="1">Preguntas frecuentes</button><button data-comentar="1">Contanos qué mejorar</button></div></div>
+        <div class="masMenu" id="mDesk" hidden><button data-go="tarjetas">Mi billetera</button><button data-go="planes">Planes</button><button data-resumen="1">Resumen del mes</button><button data-go="todas">Todas las promos</button><button data-tour="1">Cómo usar deelo</button><button data-share="deelo">Compartir deelo</button><button data-faq="1">Preguntas frecuentes</button><button data-comentar="1">Contanos qué mejorar</button></div></div>
     </nav>
     <div class="topRight">
       <button class="profileBtn" id="profileBtn" data-go="tarjetas"></button>
@@ -743,6 +869,7 @@ details.others[open] summary{margin-bottom:10px}
       <div class="pxSearch">
         <button class="pxLupa" id="pxLupa" type="button" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
         <input id="pxQ" type="search" enterkeyhint="search" placeholder="Buscá un producto: leche, yerba, detergente…" autocomplete="off" aria-label="Buscar producto">
+        <button class="pxScan" id="pxScan" type="button" aria-label="Escanear código de barras"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8v8M10 8v8M13 8v8M16 8v8"/></svg><span class="pro" hidden>Pro</span></button>
       </div>
       <div class="fscroll" id="pxDays" role="group" aria-label="Día de compra"></div>
       <button class="pxFBtn" id="pxFBtn" type="button" aria-expanded="false" aria-controls="pxFiltros"></button>
@@ -765,6 +892,7 @@ details.others[open] summary{margin-bottom:10px}
     <section class="col" style="gap:10px" id="cxListas" aria-label="Mis listas" hidden></section>
     <div class="fscroll" id="cxDays" role="group" aria-label="Día de compra"></div>
     <section class="col" style="gap:10px" id="cxRank" aria-label="Dónde te conviene"></section>
+    <section id="cxSemana" hidden></section>
     <section class="col" style="gap:10px"><h3 style="font-size:15px" id="cxItemsTitle">Productos</h3><div class="prod" id="cxItems"></div></section>
   </main>
 
@@ -778,6 +906,51 @@ details.others[open] summary{margin-bottom:10px}
       <div class="legend" aria-hidden="true"><span><i style="background:var(--green)"></i>Oficial</span><span><i style="background:var(--warn)"></i>Confirmar en app</span><span><i style="background:var(--bad)"></i>Verificar</span><span><b style="color:var(--green-text)">✓</b> La podés usar</span></div>
     </div>
     <div class="groups" id="allGroups"></div>
+  </main>
+
+  <!-- ===== PLANES ===== -->
+
+  <!-- ===== MÁS (en el celular; en la compu sigue el desplegable de arriba) ===== -->
+  <main id="view-mas" class="col masPag" hidden>
+    <h2>Más</h2>
+    <section class="masCuenta" id="masCuenta"></section>
+    <section class="masGrupo" aria-labelledby="masT1"><h3 id="masT1">Mi deelo</h3>
+      <button class="masFila" type="button" data-go="tarjetas"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="13" rx="2.5"/><path d="M2.5 10.5h19M6 15h4"/></svg></span><span class="masTx"><b>Mi billetera</b><small id="masSubBill">Bancos, tarjetas y súper donde comprás</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="masFila" type="button" data-go="planes"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8-4.3-4.1 5.9-.9z"/></svg></span><span class="masTx"><b>Planes</b><small id="masSubPlan"></small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="masFila" type="button" data-go="todas"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><span class="masTx"><b>Todas las promos</b><small>Todos los descuentos de la semana, de todos los bancos</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="masFila" type="button" data-go="carrito"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span><span class="masTx"><b>Mis listas</b><small>Tus listas guardadas, en el Carrito</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="masFila" type="button" data-resumen><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span class="masTx"><b>Resumen del mes <span class="proTag" id="masResPro">Pro</span></b><small>Cuánto gastaste y ahorraste, por súper y por banco</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    </section>
+    <section class="masGrupo" aria-labelledby="masT2"><h3 id="masT2">Ayuda</h3>
+      <button class="masFila" type="button" data-tour="1"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></span><span class="masTx"><b>Cómo usar deelo</b><small>Volvé a ver el recorrido guiado</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="masFila" type="button" data-faq="1"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.4M12 17h.01"/></svg></span><span class="masTx"><b>Preguntas frecuentes</b></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="masFila" type="button" data-comentar="1"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><span class="masTx"><b>Contanos qué mejorar</b><small>Ideas, algo que no anda u otra cosa</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    </section>
+    <section class="masGrupo">
+      <button class="masFila" type="button" data-share="deelo"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg></span><span class="masTx"><b>Compartir deelo</b><small>Pasale deelo a quien hace las compras</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <a class="masFila" href="/acerca.html"><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span class="masTx"><b>Cómo funciona, aviso legal y privacidad</b></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+    </section>
+    <p class="masPie" id="masPie"></p>
+  </main>
+  <main id="view-planes" class="col" style="gap:22px" hidden>
+    <div class="plHead">
+      <div><h2>Planes</h2><p>Empezá gratis con lo esencial. Con Plus y Pro, deelo trabaja por vos: sin límites, con avisos y herramientas para toda la casa.</p></div>
+      <div class="plCiclo" role="group" aria-label="Forma de pago"><button data-ciclo="mes" aria-pressed="true">Mensual</button><button data-ciclo="anio" aria-pressed="false">Anual<small>2 meses gratis</small></button></div>
+    </div>
+    <p class="plEstado" id="plEstado"></p>
+    <div class="plGrid" id="plGrid"></div>
+    <div class="col" style="gap:10px">
+      <h3 style="font-size:16px">Compará los planes</h3>
+      <div class="plTablaWrap"><table class="plTabla" id="plTabla"></table></div>
+    </div>
+    <div class="plFaq">
+      <h3 style="font-size:16px">Preguntas frecuentes</h3>
+      <details><summary>¿Qué pasa después del 31 de diciembre?</summary><p>Unos días antes te avisamos. Desde el 1 de enero seguís con el plan Gratis, o elegís Plus o Pro si te sirven.</p></details>
+      <details><summary>¿Cómo se va a pagar?</summary><p>Con Mercado Pago: tarjeta de crédito, débito o dinero en cuenta. Se renueva solo cada mes o cada año.</p></details>
+      <details><summary>¿Puedo cancelar cuando quiera?</summary><p>Sí, desde tu cuenta y sin llamar a nadie. Seguís con el plan hasta que termine el período que pagaste.</p></details>
+      <details><summary>¿deelo cobra comisión a los súper o bancos?</summary><p>No. deelo no está afiliado a ningún súper, banco ni billetera: los planes son lo que lo mantiene independiente.</p></details>
+    </div>
+    <p class="plNota">Precios en pesos argentinos, con impuestos incluidos. Todavía no se cobra nada.</p>
   </main>
 
   <footer class="foot" id="foot"></footer>
@@ -802,6 +975,39 @@ details.others[open] summary{margin-bottom:10px}
   </div>
 </section>
 
+<section class="lsVer" id="hsVer" hidden role="dialog" aria-modal="true" aria-labelledby="hsTit">
+  <div class="lsVerIn">
+    <header class="lsVerHead"><div class="col" style="gap:2px;min-width:0"><span class="muted" style="font-size:12.5px;font-weight:600">Historial de precios</span><h2 id="hsTit"></h2></div><button class="btn ghost sm" id="hsCerrar" type="button">Cerrar</button></header>
+    <div class="col" style="gap:14px" id="hsBody"></div>
+  </div>
+</section>
+
+<section class="lsVer escVer" id="escVer" hidden role="dialog" aria-modal="true" aria-labelledby="escTit">
+  <div class="lsVerIn">
+    <header class="lsVerHead"><h2 id="escTit">Escanear código de barras</h2><button class="btn ghost sm" id="escCerrar" type="button">Cerrar</button></header>
+    <div class="escCam"><video id="escVideo" playsinline muted></video><i class="escMarco" aria-hidden="true"></i></div>
+    <p class="escMsg" id="escMsg" role="status"></p>
+    <div class="col" style="gap:10px" id="escManual" hidden>
+      <form class="escForm" id="escForm"><label class="sr" for="escCodigo">Código de barras</label><input id="escCodigo" inputmode="numeric" autocomplete="off" placeholder="O escribí los números del código"><button class="btn green sm" type="submit">Buscar</button></form>
+      <button class="btn ghost sm" id="escOtro" type="button" style="align-self:flex-start">Escanear otro</button>
+    </div>
+  </div>
+</section>
+
+<section class="lsVer" id="siVer" hidden role="dialog" aria-modal="true" aria-labelledby="siTit">
+  <div class="lsVerIn">
+    <header class="lsVerHead"><div class="col" style="gap:2px;min-width:0"><h2 id="siTit">Tu semana ideal</h2><p class="muted" style="font-size:13px">Qué comprar, en qué súper y qué día</p></div><button class="btn ghost sm" id="siCerrar" type="button">Cerrar</button></header>
+    <div class="col" style="gap:14px" id="siBody"></div>
+  </div>
+</section>
+
+<section class="lsVer" id="rsVer" hidden role="dialog" aria-modal="true" aria-labelledby="rsTit">
+  <div class="lsVerIn">
+    <header class="lsVerHead"><div class="col" style="gap:2px;min-width:0"><h2 id="rsTit">Resumen del mes</h2><p class="muted" style="font-size:13px">Cuánto gastaste y cuánto ahorraste</p></div><button class="btn ghost sm" id="rsCerrar" type="button">Cerrar</button></header>
+    <div class="col" style="gap:14px" id="rsBody"></div>
+  </div>
+</section>
+
 <section class="lsVer" id="lsVer" hidden role="dialog" aria-modal="true" aria-labelledby="lsVerTit">
   <div class="lsVerIn">
     <header class="lsVerHead"><div class="col" style="gap:2px;min-width:0"><h2 id="lsVerTit"></h2><p class="muted" id="lsVerSub" style="font-size:13px"></p></div><button class="btn ghost sm" id="lsVerCerrar" type="button">Cerrar</button></header>
@@ -815,9 +1021,8 @@ details.others[open] summary{margin-bottom:10px}
   <button data-go="hoy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Mi semana</button>
   <button data-go="precios"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>Precios</button>
   <button data-go="carrito"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1l1.6-6.8H6.2"/></svg><span class="cbadge" data-cbadge hidden></span></span>Carrito</button>
-  <button type="button" data-mas="mBottom" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="19" cy="12" r="1.6" fill="currentColor"/></svg>Más</button>
+  <button type="button" data-go="mas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="19" cy="12" r="1.6" fill="currentColor"/></svg>Más</button>
 </nav>
-<div class="masMenu abajo" id="mBottom" hidden><button data-go="tarjetas">Mi billetera</button><button data-go="todas">Todas las promos</button><button data-tour="1">Cómo usar deelo</button><button data-share="deelo">Compartir deelo</button><button data-faq="1">Preguntas frecuentes</button><button data-comentar="1">Contanos qué mejorar</button></div>
 
 <script id="promo-data" type="application/json">
 {
@@ -2616,7 +2821,8 @@ details.others[open] summary{margin-bottom:10px}
   // Mide cómo se usa deelo: con qué cuenta se entra, qué súper y billeteras se eligen, qué se busca y compara,
   // listas y carritos. No se mandan mails, nombres ni datos de tarjetas. Sin GA_ID no se carga nada.
   // El ID sale de Firebase → Configuración del proyecto → Integraciones → Google Analytics (G-XXXXXXXXXX).
-  var GA_ID = 'G-K91SZSCVKH';
+  // Solo en deelo.ar: en el ambiente de prueba no se mide nada.
+  var GA_ID = /(^|\.)deelo\.ar$/.test(location.hostname) ? 'G-K91SZSCVKH' : '';
   function ga(){ if(!GA_ID) return; window.dataLayer = window.dataLayer || []; window.dataLayer.push(arguments); }
   if(GA_ID){
     const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID; document.head.appendChild(s);
@@ -2637,7 +2843,7 @@ details.others[open] summary{margin-bottom:10px}
       const listasN = Array.isArray(P.listas) ? P.listas.length : 0, carritoN = Array.isArray(P.carrito) ? P.carrito.length : 0;
       const login = window.deeloLogin || 'sin_cuenta';
       ga('set', 'user_properties', {
-        login, cant_supers: String(P.supers && P.supers.length ? P.supers.length : 0), cant_billeteras: String(ents.length),
+        login, plan: window.deeloPlan ? window.deeloPlan.actual() : '', cant_supers: String(P.supers && P.supers.length ? P.supers.length : 0), cant_billeteras: String(ents.length),
         jubilado: P.jubilado ? 'si' : 'no', tiene_listas: listasN ? 'si' : 'no', configurado: hasProfile() ? 'si' : 'no'
       });
       const sem = iso(mondayOf(TODAY)), firma = [login, sups.join(','), ents.join(','), P.jubilado ? 1 : 0, listasN, carritoN].join('|');
@@ -2692,12 +2898,29 @@ details.others[open] summary{margin-bottom:10px}
   const aplicaEn = (pr, d) => inVig(d) && (!pr.vig || (iso(d) >= pr.vig.desde && iso(d) <= pr.vig.hasta)) && (pr.fechas ? pr.fechas.includes(iso(d)) : pr.dias.includes(isoDow(d)));
   const ddmm = f => f.slice(8) + '/' + f.slice(5,7);
 
+  // ---------- control de topes (plan Pro) ----------
+  // P.usos: compras anotadas con una promo [{id, f: 'AAAA-MM-DD', m: monto, a: reintegro}] (se guardan con el perfil).
+  // Con eso se calcula cuánto queda del tope de cada promo en su período (día, semana o mes) y el ahorro ya lo tiene en cuenta.
+  const usos = () => (P.usos = Array.isArray(P.usos) ? P.usos : []);
+  const deIso = f => { const [y, m, d] = f.split('-').map(Number); return new Date(y, m - 1, d); };
+  function periodoTope(pr, f){ const p = pr.tope && typeof pr.tope === 'object' ? pr.tope.p : null; return p === 'mes' ? f.slice(0, 7) : p === 'semana' ? iso(mondayOf(deIso(f))) : p === 'dia' ? f : null; }
+  const PERIODO_TXT = {mes: 'este mes', semana: 'esta semana', dia: 'ese día'};
+  const conTope = pr => !!periodoTope(pr, iso(TODAY));
+  const usosDe = (pr, d) => { const k = periodoTope(pr, iso(d)); return k ? usos().filter(u => u.id === pr.id && periodoTope(pr, u.f) === k) : []; };
+  const usadoTope = (pr, d) => usosDe(pr, d).reduce((a, u) => a + u.a, 0);
+  // Lo que queda del tope en el período de ese día (null si no se controla: sin tope, tope por compra o plan sin topes).
+  const quedaTope = (pr, d) => (d && conTope(pr) && lim().topes) ? Math.max(0, pr.tope.m - usadoTope(pr, d)) : null;
+
   // ---------- cálculo ----------
-  function ahorro(pr, monto){
+  // d (opcional): día de la compra; con el control de topes (Pro) el tope es lo que queda en ese período.
+  function ahorro(pr, monto, d){
     if(pr.min && monto < pr.min) return {v:0, note:'Mínimo ' + fmt(pr.min)};
+    const q = quedaTope(pr, d);
+    if(q === 0) return {v:0, note:'Tope agotado ' + PERIODO_TXT[pr.tope.p], agotado:true};
+    const cap = q != null ? q : (pr.tope && typeof pr.tope === 'object' ? pr.tope.m : null);
     let v = monto * pr.pct / 100, capped = false;
-    if(pr.tope && typeof pr.tope === 'object' && v > pr.tope.m){ v = pr.tope.m; capped = true; }
-    return {v, capped, unsure: pr.tope === 'app'};
+    if(cap != null && v > cap){ v = cap; capped = true; }
+    return {v, capped, unsure: pr.tope === 'app', queda: q};
   }
   const optimo = pr => (pr.tope && typeof pr.tope === 'object') ? pr.tope.m / (pr.pct/100) : null;
   const visible = pr => P.online || pr.canal !== 'online';
@@ -2705,7 +2928,7 @@ details.others[open] summary{margin-bottom:10px}
   const miSuper = s => !P.supers || !P.supers.length || P.supers.includes(s);
   function optionsFor(d){
     const out = [];
-    D.promos.forEach(pr => { if(aplicaEn(pr, d) && (hasProfile() || visible(pr))) pr.sup.filter(miSuper).forEach(s => out.push({pr, s, m: match(pr), a: ahorro(pr, gasto)})); });
+    D.promos.forEach(pr => { if(aplicaEn(pr, d) && (hasProfile() || visible(pr))) pr.sup.filter(miSuper).forEach(s => out.push({pr, s, m: match(pr), a: ahorro(pr, gasto, d)})); });
     const mine = hasProfile() ? out.filter(x => x.m.ok) : out;
     const rest = hasProfile() ? out.filter(x => !x.m.ok && visible(x.pr)) : [];
     const sort = arr => arr.sort((a,b) => (b.a.v - a.a.v) || (b.pr.pct - a.pr.pct));
@@ -2755,9 +2978,10 @@ details.others[open] summary{margin-bottom:10px}
         <span class="chips">${chips(pr)}</span>
       </div>
       <div class="more" id="${id}" hidden>
-        ${opt ? `<div class="col" style="gap:4px"><span>Con ${fmt(gasto)} usás el ${Math.round(pctUse)}% del tope. Para aprovecharlo entero, gastá <b>${fmt(opt)}</b>${pr.tope.p==='mes' ? ' en el mes' : pr.tope.p==='semana' ? ' en la semana' : pr.tope.p==='dia' ? ' ese día' : ' en esa compra'}.</span><div class="meter"><i style="width:${pctUse}%"></i></div></div>` : ''}
+        ${opt && !(conTope(pr) && lim().topes) ? `<div class="col" style="gap:4px"><span>Con ${fmt(gasto)} usás el ${Math.round(pctUse)}% del tope. Para aprovecharlo entero, gastá <b>${fmt(opt)}</b>${pr.tope.p==='mes' ? ' en el mes' : pr.tope.p==='semana' ? ' en la semana' : pr.tope.p==='dia' ? ' ese día' : ' en esa compra'}.</span><div class="meter"><i style="width:${pctUse}%"></i></div></div>` : ''}
         ${pr.tope && pr.tope.extra ? `<span>Tope adicional ${esc(pr.tope.extra)}.</span>` : ''}
         ${pr.nota ? `<span>${esc(pr.nota)}</span>` : ''}
+        ${topeHTML(pr, s)}
         ${sucHTML(s, 'cpSuc')}
         <span class="muted">Vigencia: ${pr.fechas ? 'solo el ' + pr.fechas.map(ddmm).join(' y ') : pr.vig ? 'hasta el ' + ddmm(pr.vig.hasta) : 'mientras el súper la publique (la revisamos cada lunes)'}. Fuentes: ${fu}</span>
       </div>
@@ -2872,7 +3096,7 @@ details.others[open] summary{margin-bottom:10px}
     if(t.dataset.jub) P.jubilado = t.checked;
     else if(t.dataset.online) P.online = t.checked;
     else if(t.dataset.tj){ const e = P.ents[t.dataset.ent] || (P.ents[t.dataset.ent] = {cards:[]}); e.cards = t.checked ? [...new Set([...(e.cards||[]), t.dataset.tj])] : (e.cards||[]).filter(x => x !== t.dataset.tj); }
-    else if(t.dataset.ent){ if(t.checked) P.ents[t.dataset.ent] = {cards: D.entidades[t.dataset.ent].t === 'banco' ? ['debito'] : []}; else delete P.ents[t.dataset.ent]; }
+    else if(t.dataset.ent){ if(t.checked && Object.keys(P.ents).length >= lim().ents){ t.checked = false; avisoLimite('ents'); return; } if(t.checked) P.ents[t.dataset.ent] = {cards: D.entidades[t.dataset.ent].t === 'banco' ? ['debito'] : []}; else delete P.ents[t.dataset.ent]; }
     save(); renderEnts(); renderAll();
     const again = document.getElementById(t.id); if(again) again.focus();
   });
@@ -2957,6 +3181,7 @@ details.others[open] summary{margin-bottom:10px}
     return best;
   }
   function renderPrecios(){
+    document.querySelector('#pxScan .pro').hidden = !!lim().escanear;
     const sub = document.getElementById('pxSub');
     if(!PX){ cargarPrecios(); return; }
     if(!pxDay) pxDay = new Date(sel);
@@ -2973,7 +3198,7 @@ details.others[open] summary{margin-bottom:10px}
     document.getElementById('pxNote').innerHTML = hasProfile() ? ''
       : `<div class="banner"><span class="grow">Elegí tus bancos y tarjetas para ver el precio <b>con tus descuentos</b>. Mientras tanto, ves el precio de lista.</span><button class="btn green" data-go="tarjetas">Elegir</button></div>`;
     const q = normTxt(document.getElementById('pxQ').value.trim()).split(/\s+/).filter(Boolean);
-    let list = PX.productos.filter(p => (!pxCat || p.c === pxCat) && q.every(w => p.k.includes(w)) && Object.keys(p.p).some(miSuper));
+    let list = pxEsc ? PX.productos.filter(p => p.e === pxEsc) : PX.productos.filter(p => (!pxCat || p.c === pxCat) && q.every(w => p.k.includes(w)) && Object.keys(p.p).some(miSuper));
     const desc = Object.fromEntries(Object.keys(PX.supers).map(s => [s, hasProfile() ? mejorDescuento(s, pxDay) : null]));
     const filas = p => Object.entries(p.p).filter(([s]) => miSuper(s)).map(([s, r]) => { const [, , disp, slug] = r, [precio, lista, m] = conPromo(r, pxDay);
       // El descuento del súper y el del banco no se suman: se toma el que deje el precio más bajo.
@@ -2981,7 +3206,7 @@ details.others[open] summary{margin-bottom:10px}
       const pr = conBanco < precio ? pb : null, fin = pr ? conBanco : precio;
       return {s, precio, lista, disp, slug, m, pr, via: pr && dd.via, fin, pierde: !pr && pb ? pb : null};
     }).sort((a,b) => a.fin - b.fin);
-    if(!q.length && !pxCat){
+    if(!q.length && !pxCat && !pxEsc){
       // Sin búsqueda: productos de todos los días donde más diferencia hay entre súper.
       // Se descartan los de temporada, los que están en pocos súper y las diferencias sospechosas (más del 60%),
       // y se toman como mucho 2 por categoría para que la lista sea variada.
@@ -2998,7 +3223,7 @@ details.others[open] summary{margin-bottom:10px}
         .slice(0, 12).map(x => x.p);
     }
     const total = list.length; list = list.slice(0, 40);
-    const head = !q.length && !pxCat ? `<h3 style="font-size:15px">Donde más conviene comparar</h3>` : `<p class="muted" style="font-size:13px">${total} ${total === 1 ? 'producto' : 'productos'}${total > 40 ? ' · mostramos los primeros 40, afiná la búsqueda' : ''}</p>`;
+    const head = pxEsc ? `<div class="escBanner"><span>📷 Producto escaneado</span><button class="linkBtn" type="button" data-esc-limpiar>Ver todos</button><button class="linkBtn" type="button" data-esc-otra>Escanear otro</button></div>` : !q.length && !pxCat ? `<h3 style="font-size:15px">Donde más conviene comparar</h3>` : `<p class="muted" style="font-size:13px">${total} ${total === 1 ? 'producto' : 'productos'}${total > 40 ? ' · mostramos los primeros 40, afiná la búsqueda' : ''}</p>`;
     document.getElementById('pxList').innerHTML = head + (list.length ? list.map(p => {
       const fs = filas(p), ok = fs, best = ok[0], worst = ok[ok.length-1];
       // Ahorro en el súper más conveniente: su precio original (el tachado) menos lo que pagás ahí.
@@ -3008,13 +3233,14 @@ details.others[open] summary{margin-bottom:10px}
           <span class="w">${sbadge(x.s)}<span>${esc(D.supers[x.s].n)}${x === best ? '<span class="tag">Más barato</span>' : ''}<span class="why${x.pr || x.lista ? '' : ' off'}"${x.via ? ` title="Con ${esc(x.via.map(b => D.entidades[b].n).join(', '))}"` : ''}>${!x.disp ? '' : (x.pr ? `−${x.pr.pct}% con ${esc(entName(x.pr))}` : x.lista ? `Oferta del súper −${Math.floor((1 - x.precio / x.lista) * 100 + 0.05)}%${x.pierde ? ` · mejor que tu −${x.pierde.pct}%` : ''}` : '') || (x.m ? '' : hasProfile() ? 'Sin descuento' : '')}</span>${x.disp && x.m ? `<span class="why multi">${esc(x.m.t)}: ${fmt(x.m.u)} c/u${/^llevando/i.test(x.m.t) ? '' : ' llevando ' + x.m.n}${x.m.h ? ` · hasta el ${Number(x.m.h.slice(8))}/${Number(x.m.h.slice(5,7))}` : ''}</span>` : ''}</span></span>
           <span class="pr"><b>${fmt(x.fin)}</b>${x.pr || x.lista ? `<s>${fmt(x.lista || x.precio)}</s>` : ''}</span></a>`;
       return `<article class="prod"><div class="ph">${p.i ? `<img src="${esc(p.i.replace(/(\/ids\/\d+)\//, '$1-120-120/'))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span class="ni"><b>${esc(p.n)}</b><small>${esc(p.c)}</small></span><span class="phR">${ahorro >= 1 ? `<span class="save" title="En ${esc(D.supers[best.s].n)}: ${fmt(orig)} → ${fmt(best.fin)}">Ahorrás<br><b>${fmt(ahorro)}</b></span>` : ''}${qtyCtrl(p.e)}</span></div>
-        ${fs.slice(0, pxCuantos || fs.length).map(row).join('')}${(() => { const n = similares(p).length; return n ? `<button class="vsBtn" data-vs="${esc(p.e)}" type="button"><b>VS</b> similares <span>${n}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>` : ''; })()}</article>`;
+        ${fs.slice(0, pxCuantos || fs.length).map(row).join('')}<div class="pxPie">${(() => { const n = similares(p).length; return n ? `<button class="vsBtn" data-vs="${esc(p.e)}" type="button"><b>VS</b> similares ${lim().vs === 0 ? '<span class="pro">Plus</span>' : `<span>${n}</span>`}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>` : ''; })()}${hsBtnHTML(p)}</div></article>`;
     }).join('') : (!q.length && !pxCat && Object.keys(PX.supers).filter(miSuper).length < 2 ? `<div class="empty">Para comparar, marcá al menos 2 súper en <button class="linkBtn" data-go="tarjetas">Mi billetera</button>, o buscá un producto.</div>` : `<div class="empty">No encontramos ese producto. Probá con otra palabra, por ejemplo la marca.</div>`));
   }
   // Filtros de Precios: se muestran u ocultan con un botón; se recuerda la elección en este dispositivo.
   let pxFAbiertos = store.get('deelo-px-filtros', false);
   // Cuántos súper mostrar por producto (0 = todos). Se recuerda en este dispositivo.
   let pxCuantos = store.get('deelo-px-cuantos', 0);
+  let pxEsc = null; // producto escaneado (EAN): Precios muestra solo ese
   function pintarFiltrosBtn(){
     const n = (pxCat ? 1 : 0) + ((P.supers && P.supers.length) ? 1 : 0) + (pxCuantos ? 1 : 0);
     const b = document.getElementById('pxFBtn');
@@ -3070,13 +3296,13 @@ details.others[open] summary{margin-bottom:10px}
     document.getElementById('vsItems').innerHTML = otros.length ? otros.map(fila).join('') : '<li class="vacio">No hay similares en tus súper.</li>';
     document.getElementById('vsNota').textContent = (hasProfile() ? 'Precio más bajo con tus tarjetas en tus súper' : 'Precio de lista más bajo en tus súper') + '. −/+ es cuánto menos o más pagás que por tu producto; * cuando el tamaño es distinto, se calcula como si fuera del mismo tamaño que el tuyo. Similares: mismo tipo y variante, y tamaño a ±15%.';
   }
-  function abrirVs(e){ vsBase = e; const pv = PX && PX.productos.find(x => x.e === e); evento('vs-similares', pv ? {item_id: e, item_name: pv.n.slice(0, 100), categoria: pv.c || ''} : {}); document.getElementById('vsVer').hidden = false; document.body.classList.add('conLista'); pintarVs(); document.getElementById('vsVer').scrollTop = 0; }
+  function abrirVs(e){ if(!puedeVs(e)){ avisoLimite(lim().vs === 0 ? 'vsGratis' : 'vs'); return; } vsBase = e; const pv = PX && PX.productos.find(x => x.e === e); evento('vs-similares', pv ? {item_id: e, item_name: pv.n.slice(0, 100), categoria: pv.c || ''} : {}); document.getElementById('vsVer').hidden = false; document.body.classList.add('conLista'); pintarVs(); document.getElementById('vsVer').scrollTop = 0; }
   function cerrarVs(){ vsBase = null; document.getElementById('vsVer').hidden = true; if(document.getElementById('lsVer').hidden) document.body.classList.remove('conLista'); }
   document.getElementById('vsCerrar').addEventListener('click', cerrarVs);
   document.addEventListener('keydown', ev => { if(ev.key === 'Escape' && vsBase) cerrarVs(); });
   document.addEventListener('click', ev => { const b = ev.target.closest('[data-vs]'); if(b) abrirVs(b.dataset.vs); });
   let pxT = null;
-  document.getElementById('pxQ').addEventListener('input', () => { clearTimeout(pxT); pxT = setTimeout(renderPrecios, 150); });
+  document.getElementById('pxQ').addEventListener('input', () => { pxEsc = null; clearTimeout(pxT); pxT = setTimeout(renderPrecios, 150); });
   // Enter o la lupa: busca ya y cierra el teclado del celular.
   const pxBuscarYa = () => { clearTimeout(pxT); renderPrecios(); document.getElementById('pxQ').blur(); };
   // Qué se busca (una vez por búsqueda: al apretar Enter o al salir del buscador).
@@ -3101,7 +3327,7 @@ details.others[open] summary{margin-bottom:10px}
     const c = cart(), it = c.find(x => x.e === e);
     if(q <= 0) P.carrito = c.filter(x => x.e !== e);
     else if(it) it.q = Math.min(q, 99);
-    else { c.push({e, q: 1, n: nombre || ''}); const pa = PX && PX.productos.find(x => x.e === e); medir('add_to_cart', {items: [{item_id: e, item_name: (nombre || '').slice(0, 100), item_category: (pa && pa.c) || ''}]}); }
+    else { if(c.length >= lim().carrito){ avisoLimite('carrito'); return; } c.push({e, q: 1, n: nombre || ''}); const pa = PX && PX.productos.find(x => x.e === e); medir('add_to_cart', {items: [{item_id: e, item_name: (nombre || '').slice(0, 100), item_category: (pa && pa.c) || ''}]}); }
     save(); pintarBadge();
   }
   function pintarBadge(){
@@ -3118,8 +3344,10 @@ details.others[open] summary{margin-bottom:10px}
       if(!pr.sup.includes(s) || !aplicaEn(pr, d) || pr.canal === 'online') return;
       const m = match(pr); if(!m.ok) return;
       if(pr.min && total < pr.min) return;
+      const q = quedaTope(pr, d); if(q === 0) return; // tope agotado (control de topes, Pro)
+      const tope = q != null ? q : (pr.tope && typeof pr.tope === 'object' ? pr.tope.m : null);
       let v = total * pr.pct / 100, cap = false;
-      if(pr.tope && typeof pr.tope === 'object' && v > pr.tope.m){ v = pr.tope.m; cap = true; }
+      if(tope != null && v > tope){ v = tope; cap = true; }
       if(!best || v > best.v) best = {pr, v, cap, via: m.via};
     });
     return best;
@@ -3182,6 +3410,9 @@ details.others[open] summary{margin-bottom:10px}
     document.getElementById('cxVaciar').hidden = !items.length;
     const days = [...Array(7)].map((_,i) => addDays(mondayOf(TODAY), i)).filter(d => d >= TODAY || iso(d) === iso(TODAY));
     document.getElementById('cxDays').innerHTML = items.length ? days.map(d => `<button class="fchip plain" data-cd="${iso(d)}" aria-pressed="${iso(d)===iso(cxDay)}">${iso(d)===iso(TODAY) ? 'Hoy' : DC[isoDow(d)] + ' ' + d.getDate()}</button>`).join('') : '';
+    const semEl = document.getElementById('cxSemana');
+    semEl.hidden = !items.length;
+    if(items.length) semEl.innerHTML = `<button class="siCard" type="button" data-semana-ideal><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></span><span class="masTx"><b>Armá tu semana ideal${lim().semana ? '' : ' <span class="proTag">Pro</span>'}</b><small>Repartí la compra entre los mejores días y súper de la semana con tus tarjetas.</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>`;
     const rank = document.getElementById('cxRank'), lista = document.getElementById('cxItems');
     if(!items.length){
       rank.innerHTML = `<div class="empty">Buscá productos en <b>Precios</b> y tocá <b>+ Carrito</b>. Acá te decimos en qué súper te conviene hacer toda la compra. Después podés guardarlo como lista para reusarlo.<br><br><button class="btn green" data-go="precios">Ir a Precios</button></div>`;
@@ -3265,7 +3496,7 @@ details.others[open] summary{margin-bottom:10px}
     const L = listas(), id = b.dataset.id, l = L.find(x => x.id === id), t = b.dataset.ls;
     if(t === 'ver' && l){ abrirLista(l.id); return; }
     if(t === 'compartir'){ const a = L.find(x => x.id === P.listaActual); compartirLista(a ? a.n : 'Mi compra', copiaCarrito()); return; }
-    if(t === 'nueva'){ lsForm = true; lsConf = null; renderListas(); return; }
+    if(t === 'nueva'){ if(L.length >= lim().listas){ avisoLimite('listas'); return; } lsForm = true; lsConf = null; renderListas(); return; }
     if(t === 'cancelar'){ lsForm = false; renderListas(); return; }
     if(t === 'actualizar'){ const a = L.find(x => x.id === P.listaActual); if(a){ a.items = copiaCarrito(); a.f = iso(TODAY); save(); lsAviso('Lista actualizada'); } return; }
     if(t === 'cargar' && l){
@@ -3281,6 +3512,7 @@ details.others[open] summary{margin-bottom:10px}
   document.getElementById('cxListas').addEventListener('submit', ev => {
     ev.preventDefault();
     const L = listas(), n = (document.getElementById('lsNombre').value || '').trim().slice(0, 40) || `Lista ${L.length + 1}`;
+    if(L.length >= lim().listas){ lsForm = false; renderListas(); avisoLimite('listas'); return; }
     const l = {id: Date.now().toString(36), n, items: copiaCarrito(), f: iso(TODAY)};
     L.unshift(l); P.listaActual = l.id; lsForm = false; save(); evento('lista-guardada'); lsAviso('Lista guardada');
   });
@@ -3333,6 +3565,7 @@ details.others[open] summary{margin-bottom:10px}
   const linkLista = (n, items) => DEELO_URL + '?ref=lista#lista=' + encodeURIComponent(n.slice(0, 40)) + '|' + items.slice(0, MAX_COMP).map(x => x.e + '.' + x.q).join(',');
   function compartirLista(n, items){
     if(!items.length) return;
+    if(!lim().compartirLista){ avisoLimite('compartirLista'); return; }
     const nom = x => { const p = PX && PX.productos.find(y => y.e === x.e); return (p && p.n) || x.n || ''; };
     const lineas = items.slice(0, 12).map(x => `• ${x.q} × ${nom(x)}`).join('\n') + (items.length > 12 ? `\n… y ${items.length - 12} más` : '');
     compartir('lista', `Compartir "${n}"`, `Te paso mi lista "${n}" (${items.length} ${items.length === 1 ? 'producto' : 'productos'}):\n${lineas}\n\nAbrila en deelo y fijate en qué súper te conviene:`, linkLista(n, items),
@@ -3379,6 +3612,7 @@ details.others[open] summary{margin-bottom:10px}
   }
   function guardarRecibida(){
     if(!recibida) return;
+    if(listas().length >= lim().listas){ cerrarSh(); avisoLimite('listas'); return; }
     const l = {id: Date.now().toString(36), n: recibida.n, items: recibida.items.map(x => ({...x})), f: iso(TODAY)};
     listas().unshift(l); recibida.id = l.id;
     // Si el carrito está vacío, la lista queda cargada para ver directo en qué súper conviene.
@@ -3403,6 +3637,526 @@ details.others[open] summary{margin-bottom:10px}
     return h.slice(1);
   }
 
+  // ---------- planes: Gratis, Plus y Pro ----------
+  // El plan de cada cuenta lo guarda el servidor de cobro en planes/{uid} (la página solo lo lee; ver cuenta.js).
+  // Lanzamiento: Pro gratis para todos hasta PROMO_PRO_HASTA. Para probar: ?plan=gratis|plus|pro (y ?plan=real para volver).
+  const PROMO_PRO_HASTA = '2026-12-31';
+  // Interruptor de los planes en deelo.ar. Apagado: todos usan todo (como Pro), sin límites, sin la pestaña Planes ni
+  // etiquetas de plan, y sin fecha de fin. En el ambiente de prueba siempre están prendidos. Se prende con el OK del dueño.
+  const PLANES_EN_VIVO = false;
+  const PLANES_ON = PLANES_EN_VIVO || !/(^|\.)deelo\.ar$/.test(location.hostname);
+  if(!PLANES_ON) document.documentElement.classList.add('sinPlanes');
+  const INF = Infinity;
+  const LIM = {
+    gratis: {ents: 3, carrito: 15, vs: 0, listas: 1, modoLista: false, compartirLista: false, aviso: false, alertas: 0, historial: false, topes: false, familia: false, escanear: false, semana: false, anticipo: false, resumen: false},
+    plus:   {ents: INF, carrito: INF, vs: 15, listas: 5, modoLista: true, compartirLista: false, aviso: true, alertas: 10, historial: false, topes: false, familia: false, escanear: false, semana: false, anticipo: false, resumen: false},
+    pro:    {ents: INF, carrito: INF, vs: INF, listas: INF, modoLista: true, compartirLista: true, aviso: true, alertas: INF, historial: true, topes: true, familia: true, escanear: true, semana: true, anticipo: true, resumen: true},
+  };
+  const NOMBRE_PLAN = {gratis: 'Gratis', plus: 'Plus', pro: 'Pro'};
+  let planCuenta = null; // {plan, hasta} que manda cuenta.js al iniciar sesión
+  // El selector de plan es solo del ambiente de prueba: en deelo.ar no hace nada.
+  const EN_DEELO = /(^|\.)deelo\.ar$/.test(location.hostname);
+  (function(){ if(EN_DEELO) return; const q = new URLSearchParams(location.search).get('plan'); if(q === 'real') store.set('deelo-plan-prueba', null); else if(q && LIM[q]) store.set('deelo-plan-prueba', q); })();
+  const enPromo = () => iso(TODAY) <= PROMO_PRO_HASTA;
+  const planPrueba = () => { if(EN_DEELO) return null; const p = store.get('deelo-plan-prueba', null); return LIM[p] ? p : null; };
+  function miPlan(){
+    if(!PLANES_ON) return 'pro';
+    if(planPrueba()) return planPrueba();
+    if(enPromo()) return 'pro';
+    if(planCuenta && LIM[planCuenta.plan] && (!planCuenta.hasta || planCuenta.hasta >= iso(TODAY))) return planCuenta.plan;
+    return 'gratis';
+  }
+  const lim = () => LIM[miPlan()];
+  window.deeloPlan = { set(d){ planCuenta = d || null; if(!document.getElementById('view-planes').hidden) renderPlanes(); medirPerfilLuego(); }, actual: miPlan };
+
+  // Aviso al llegar a un límite: qué plan lo incluye y botón a Planes.
+  const AVISO_LIM = {
+    ents: ['Sumá todos tus bancos y billeteras', 'Con el plan Gratis podés tener hasta 3. Con Plus o Pro, todos los que uses.', 'plus'],
+    carrito: ['Tu carrito llegó a 15 productos', 'Con Plus o Pro el carrito no tiene límite.', 'plus'],
+    vs: ['Ya usaste tus VS similares de la semana', 'Plus incluye 15 por semana (vuelven el lunes). Con Pro son ilimitados.', 'pro'],
+    vsGratis: ['VS similares es de Plus y Pro', 'Compará cada producto con otras marcas de la misma presentación y mirá cuánto ahorrás. Plus incluye 15 por semana y Pro, ilimitados.', 'plus'],
+    listas: ['Llegaste al máximo de listas guardadas', 'Gratis guarda 1 lista y Plus, 5. Con Pro, todas las que quieras.', 'plus'],
+    modoLista: ['El modo lista del súper es de Plus y Pro', 'Abrí tu lista a pantalla completa y tildá los productos mientras comprás.', 'plus'],
+    compartirLista: ['Compartir listas es del plan Pro', 'Mandá tu lista por WhatsApp para que otro la vea y la guarde.', 'pro'],
+    topes: ['El control de topes es del plan Pro', 'Anotá tus compras y deelo te dice cuánto te queda del tope de cada promo, y ya no te muestra las que agotaste.', 'pro'],
+    resumen: ['El resumen del mes es del plan Pro', 'Anotá tus compras y mirá cuánto gastaste y cuánto ahorraste cada mes, por súper y por banco, y bajalo a Excel.', 'pro'],
+    semana: ['La semana ideal es del plan Pro', 'Con tu carrito y tus tarjetas, deelo arma qué comprar en qué súper y qué día de la semana para pagar lo menos posible.', 'pro'],
+    escanear: ['Escanear es del plan Pro', 'Apuntá con la cámara al código de barras de un producto en el súper y mirá al instante dónde está más barato con tus tarjetas.', 'pro'],
+    historial: ['El historial de precios es del plan Pro', 'Mirá cuánto subió cada producto, con su precio de lista sin ofertas ni descuentos.', 'pro'],
+  };
+  function avisoLimite(k){
+    const a = AVISO_LIM[k] || ['Esta función es de otro plan', '', 'plus'];
+    evento('limite-plan', {limite: k, plan: miPlan()});
+    abrirSh(`<h2 id="shTit">${esc(a[0])}</h2><p>${esc(a[1])}</p><div class="shBtns"><button class="btn green" type="button" data-plan-ver>Ver planes</button><button class="btn ghost" type="button" data-shcerrar>Ahora no</button></div>`);
+  }
+  shBody.addEventListener('click', ev => { if(ev.target.closest('[data-plan-ver]')){ cerrarSh(); show('planes'); } });
+  // VS similares: cuenta productos distintos por semana (lunes a domingo), en este dispositivo.
+  function puedeVs(e){
+    const L = lim().vs; if(L === INF) return true;
+    const sem = iso(mondayOf(TODAY)); let c = store.get('deelo-vs-semana', null);
+    if(!c || c.sem !== sem) c = {sem, e: []};
+    if(c.e.includes(e)) return true;
+    if(c.e.length >= L) return false;
+    c.e.push(e); store.set('deelo-vs-semana', c); return true;
+  }
+
+  // Pestaña Planes
+  const PLANES = [
+    {k: 'gratis', n: 'Gratis', para: 'Lo esencial para pagar menos en el súper.', m: 0, items: ['Mi semana: el mejor descuento de cada día con tus tarjetas', 'Precios de +8.000 productos con tus descuentos', 'Carrito de hasta 15 productos: dónde conviene comprar', 'Hasta 3 bancos y billeteras', '1 lista guardada']},
+    {k: 'plus', n: 'Plus', para: 'Sin límites y con avisos de cuándo conviene.', m: 2000, items: ['Todo lo de Gratis, sin límites de billetera ni carrito', 'VS similares: compará con otras marcas (15 por semana)', '5 listas guardadas y modo lista del súper', 'Aviso del día por mail', 'Alertas de baja de precio (hasta 10 productos)']},
+    {k: 'pro', n: 'Pro', para: 'Todo deelo, para vos y tu casa.', m: 7000, dest: 'Lanzamiento', items: ['Todo lo de Plus, sin límites: VS similares, listas y alertas', 'Compartir listas', 'Historial de precios: subió o bajó', 'Control de topes de tus tarjetas y las de tu casa', 'Familia (desde enero): hasta 5 personas con lista compartida y quién conviene que pague', 'Escaneá el código de barras en el súper y compará al instante', 'Semana ideal: qué comprar, dónde y qué día', 'Resumen del mes: cuánto ahorraste y gastaste']},
+  ];
+  const PL_TABLA = [
+    ['Mi semana, Todas las promos y Precios con tus descuentos', 1, 1, 1],
+    ['Sucursal más cercana y compartir deelo', 1, 1, 1],
+    ['Bancos y billeteras', 'Hasta 3', 'Ilimitados', 'Ilimitados'],
+    ['Carrito', 'Hasta 15 productos', 'Ilimitado', 'Ilimitado'],
+    ['VS similares', 0, '15 por semana', 'Ilimitado'],
+    ['Listas guardadas', '1', '5', 'Ilimitadas'],
+    ['Modo lista del súper', 0, 1, 1],
+    ['Compartir listas', 0, 0, 1],
+    ['Aviso del día por mail', 0, 1, 1],
+    ['Alertas de baja de precio', 0, 'Hasta 10', 'Ilimitadas'],
+    ['Historial de precios', 0, 0, 1],
+    ['Control de topes (tuyos y de tu casa)', 0, 0, 1],
+    ['Familia: hasta 5 personas y quién conviene que pague (desde enero)', 0, 0, 1],
+    ['Escanear el código de barras', 0, 0, 1],
+    ['Semana ideal', 0, 0, 1],
+    ['Resumen del mes', 0, 0, 1],
+  ];
+  let plCiclo = 'mes';
+  const plPrecio = m => plCiclo === 'mes' ? m : m * 10;
+  function renderPlanes(){
+    const yo = miPlan();
+    document.getElementById('plEstado').innerHTML = planPrueba()
+      ? `<b>Modo prueba:</b> estás viendo deelo con el plan ${NOMBRE_PLAN[yo]}. <a href="?plan=real">Volver a tu plan</a>`
+      : enPromo() ? `🎉 <b>Lanzamiento: tenés Pro gratis hasta el 31/12.</b> Probá todo deelo. Desde enero elegís el plan que más te sirva.`
+      : `Tu plan: <b>${NOMBRE_PLAN[yo]}</b>`;
+    document.querySelectorAll('[data-ciclo]').forEach(b => b.setAttribute('aria-pressed', b.dataset.ciclo === plCiclo));
+    document.getElementById('plGrid').innerHTML = PLANES.map(p => {
+      const es = p.k === yo;
+      return `<article class="plan${p.dest ? ' dest' : ''}">
+        ${p.dest ? `<span class="badge">${esc(p.dest)}</span>` : ''}
+        <h3>${esc(p.n)}</h3><p class="para">${esc(p.para)}</p>
+        <div class="precio"><b>${p.m ? fmt(plPrecio(p.m)) : '$0'}</b><span>${p.m ? '/' + (plCiclo === 'mes' ? 'mes' : 'año') : ''}</span></div>
+        <div class="eq">${p.m && plCiclo === 'anio' ? `Equivale a ${fmt(Math.round(p.m * 10 / 12))} por mes` : ''}</div>
+        <ul>${p.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul>
+        ${es ? '<button class="btn green" disabled>Tu plan</button>' : p.m ? `<button class="btn ghost" disabled title="El cobro arranca en enero">Desde enero</button>` : '<button class="btn ghost" disabled>Incluido</button>'}
+      </article>`;
+    }).join('');
+    const cel = v => v === 1 ? '<span class="si" aria-label="Incluido">✓</span>' : v === 0 ? '<span class="nn" aria-label="No incluido">—</span>' : esc(v);
+    document.getElementById('plTabla').innerHTML = `<thead><tr><th scope="col">Incluye</th>${PLANES.map(p => `<th scope="col">${esc(p.n)}<br><span class="muted" style="font-weight:500">${p.m ? fmt(plPrecio(p.m)) + '<br>' + (plCiclo === 'mes' ? 'por mes' : 'por año') : '$0'}</span></th>`).join('')}</tr></thead>
+      <tbody>${PL_TABLA.map(([t, ...v]) => `<tr><td>${esc(t)}</td>${v.map(x => `<td>${cel(x)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+  }
+  document.getElementById('view-planes').addEventListener('click', ev => { const c = ev.target.closest('[data-ciclo]'); if(c){ plCiclo = c.dataset.ciclo; renderPlanes(); } });
+
+  // ---------- historial de precios (plan Pro) ----------
+  // data/historial/p/NN.json: por producto y por súper, el precio de lista (sin ofertas ni descuentos) de cada semana
+  // (una foto por semana, los lunes). Se baja solo el archivo del producto que se abre (NN = 2 últimos dígitos del EAN).
+  const HIS = {}, MESES_C = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  let hisVista = 'semana', hisE = null;
+  const cargarHis = g => HIS[g] || (HIS[g] = fetch(`data/historial/p/${g}.json`, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null));
+  function hsBtnHTML(p){
+    if(String(p.e).startsWith('fv-')) return '';
+    return `<button class="vsBtn hsBtn" data-hs="${esc(p.e)}" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>Historial ${lim().historial ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-left:auto;color:var(--ink3)"><path d="m9 6 6 6-6 6"/></svg>' : '<span class="pro">Pro</span>'}</button>`;
+  }
+  // Puntos por súper según la vista: semanal (cada lunes) o mensual (el último precio de cada mes).
+  function puntosHis(d, e){
+    const fechas = d.fechas, prod = d.p[e] || {};
+    let cols; // [{lab, idx}] índices de fechas que se muestran
+    if(hisVista === 'semana') cols = fechas.map((f, i) => ({lab: fechaCorta(f), f, idx: [i]}));
+    else { const m = {}; fechas.forEach((f, i) => (m[f.slice(0, 7)] ||= []).push(i)); cols = Object.entries(m).map(([k, idx]) => ({lab: MESES_C[+k.slice(5) - 1] + ' ' + k.slice(2, 4), f: k, idx})); }
+    const series = Object.entries(prod).filter(([s]) => D.supers[s] && miSuper(s)).map(([s, arr]) => ({s, v: cols.map(c => { for(let k = c.idx.length - 1; k >= 0; k--) if(arr[c.idx[k]] > 0) return arr[c.idx[k]]; return 0; })})).filter(x => x.v.some(Boolean));
+    return {cols, series};
+  }
+  function graficoHis(cols, series){
+    const W = 320, H = 150, pl = 6, pr = 6, pt = 10, pb = 10, vals = series.flatMap(x => x.v.filter(Boolean)), mn = Math.min(...vals), mx = Math.max(...vals), r = mx - mn || mx * 0.1 || 1;
+    const X = i => cols.length === 1 ? W / 2 : pl + i * (W - pl - pr) / (cols.length - 1), Y = v => pt + (mx + r * 0.05 - v) / (r * 1.1) * (H - pt - pb);
+    const linea = x => { const pts = x.v.map((v, i) => v ? `${X(i).toFixed(1)},${Y(v).toFixed(1)}` : null); const segs = []; let cur = []; pts.forEach(p => { if(p) cur.push(p); else if(cur.length){ segs.push(cur); cur = []; } }); if(cur.length) segs.push(cur); return segs.map(sg => `<polyline points="${sg.join(' ')}" fill="none" stroke="${D.supers[x.s].c}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`).join(''); };
+    return `<svg class="hsChart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Precio de lista por súper">
+      ${series.map(x => linea(x) + x.v.map((v, i) => v ? `<circle cx="${X(i).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="3.2" fill="${D.supers[x.s].c}"><title>${esc(D.supers[x.s].n)} · ${cols[i].lab}: ${fmt(v)}</title></circle>` : '').join('')).join('')}
+    </svg>`;
+  }
+  function pintarHis(d){
+    const {cols, series} = puntosHis(d, hisE), body = document.getElementById('hsBody');
+    const tabs = `<div class="mineTog hsTabs" role="group" aria-label="Ver evolución"><button data-hv="semana" aria-pressed="${hisVista === 'semana'}">Semanal</button><button data-hv="mes" aria-pressed="${hisVista === 'mes'}">Mensual</button></div>`;
+    if(!series.length){ body.innerHTML = tabs + '<p class="muted">Todavía no tenemos historial de este producto en tus súper.</p>'; return; }
+    const filas = series.map(x => { const v = x.v.filter(Boolean), ult = v[v.length - 1], pri = v[0], pct = (ult - pri) / pri * 100; return {s: x.s, ult, pri, pct, n: v.length}; }).sort((a, b) => a.ult - b.ult);
+    const desde = cols[0].lab;
+    body.innerHTML = `${tabs}
+      ${graficoHis(cols, series)}
+      <div class="hsEje"${cols.length === 1 ? ' style="justify-content:center"' : ''}><span>${esc(cols[0].lab)}</span>${cols.length > 2 ? `<span>${esc(cols[Math.floor(cols.length / 2)].lab)}</span>` : ''}${cols.length > 1 ? `<span>${esc(cols[cols.length - 1].lab)}</span>` : ''}</div>
+      <div class="hsTabla">${filas.map(f => `<div class="hsFila"><span class="w">${sbadge(f.s)}<span>${esc(D.supers[f.s].n)}</span></span><b>${fmt(f.ult)}</b><span class="${f.n < 2 || Math.abs(f.pct) < 0.5 ? 'muted' : f.pct > 0 ? 'sube' : 'baja'}">${f.n < 2 ? '—' : Math.abs(f.pct) < 0.5 ? '=' : (f.pct > 0 ? '↑ ' : '↓ ') + Math.abs(f.pct).toLocaleString('es-AR', {maximumFractionDigits: 1}) + '%'}</span></div>`).join('')}</div>
+      <p class="muted" style="font-size:12.5px">Precio de lista online de cada súper, sin ofertas ni descuentos de bancos: muestra cuánto sube el producto de verdad. La variación es desde ${esc(desde)}. ${hisVista === 'semana' ? 'Se toma todos los lunes.' : 'Cada mes muestra el último precio del mes.'}${cols.length < 2 ? ` Por ahora hay datos de ${hisVista === 'semana' ? 'una sola semana' : 'un solo mes'}: el historial se completa con el tiempo.` : ''}</p>`;
+  }
+  async function abrirHis(e){
+    if(!lim().historial){ avisoLimite('historial'); return; }
+    const p = PX && PX.productos.find(x => x.e === e); if(!p) return;
+    hisE = e;
+    document.getElementById('hsTit').textContent = p.n;
+    document.getElementById('hsBody').innerHTML = '<p class="muted">Cargando historial…</p>';
+    document.getElementById('hsVer').hidden = false; document.body.classList.add('conLista');
+    evento('historial', {item_id: e});
+    const d = await cargarHis(String(e).slice(-2).padStart(2, '0'));
+    if(hisE !== e) return;
+    if(!d){ document.getElementById('hsBody').innerHTML = '<p class="muted">No pudimos cargar el historial. Probá de nuevo en un rato.</p>'; return; }
+    pintarHis(d);
+  }
+  document.getElementById('hsBody').addEventListener('click', async ev => { const b = ev.target.closest('[data-hv]'); if(!b || !hisE) return; hisVista = b.dataset.hv; pintarHis(await cargarHis(String(hisE).slice(-2).padStart(2, '0'))); });
+  function cerrarHis(){ hisE = null; document.getElementById('hsVer').hidden = true; if(document.getElementById('lsVer').hidden && document.getElementById('vsVer').hidden) document.body.classList.remove('conLista'); }
+  document.addEventListener('click', ev => { const b = ev.target.closest('[data-hs]'); if(b) abrirHis(b.dataset.hs); });
+  document.getElementById('hsCerrar').addEventListener('click', cerrarHis);
+  document.addEventListener('keydown', ev => { if(ev.key === 'Escape' && !document.getElementById('hsVer').hidden) cerrarHis(); });
+
+  // ---------- resumen del mes (plan Pro) ----------
+  // Con las compras anotadas (P.usos: con promo desde Mi semana o el control de topes, o cualquier compra desde acá),
+  // muestra cuánto gastaste y cuánto ahorraste en el mes, por súper y por banco o billetera, y lo exporta a Excel.
+  const MESES_L = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  let rsMes = iso(TODAY).slice(0, 7);
+  const nomMes = k => MESES_L[+k.slice(5) - 1] + ' ' + k.slice(0, 4);
+  const supDeUso = u => u.s || (promoPorId(u.id) || {sup: []}).sup[0] || '';
+  function abrirResumen(){
+    if(!lim().resumen){ avisoLimite('resumen'); return; }
+    cerrarMas(); document.getElementById('rsVer').hidden = false; document.body.classList.add('conLista');
+    evento('resumen-mes'); pintarResumen();
+  }
+  function pintarResumen(){
+    const meses = [0, 1, 2].map(i => { const d = new Date(TODAY.getFullYear(), TODAY.getMonth() - i, 1); return iso(d).slice(0, 7); });
+    const us = usos().filter(u => u.f.slice(0, 7) === rsMes).sort((a, b) => b.f.localeCompare(a.f));
+    const gasto = us.reduce((a, u) => a + u.m, 0), ahorro = us.reduce((a, u) => a + (u.a || 0), 0);
+    const porSup = {}, porEnt = {};
+    us.forEach(u => { const s = supDeUso(u), x = porSup[s] ||= {n: 0, m: 0, a: 0}; x.n++; x.m += u.m; x.a += u.a || 0; const pr = u.id && promoPorId(u.id); if(pr && u.a){ const e = porEnt[pr.ent] ||= {n: 0, a: 0}; e.n++; e.a += u.a; } });
+    const tabs = `<div class="mineTog" role="group" aria-label="Mes">${meses.map(k => `<button type="button" data-rsm="${k}" aria-pressed="${k === rsMes}">${nomMes(k).replace(/ \d+$/, '').replace(/^./, c => c.toUpperCase())}</button>`).join('')}</div>`;
+    const acc = `<div class="rsAcc"><button class="btn green sm" type="button" data-rs-anotar>${ICO_TOPE}Anotar una compra</button>${us.length ? `<button class="btn ghost sm" type="button" data-rs-excel>Descargar Excel</button>` : ''}</div>`;
+    const body = document.getElementById('rsBody');
+    if(!us.length){ body.innerHTML = tabs + `<p class="muted">Todavía no anotaste compras en ${nomMes(rsMes)}. Anotalas desde acá o desde cada promo en Mi semana, y deelo te muestra cuánto gastaste y cuánto ahorraste.</p>` + acc; return; }
+    body.innerHTML = tabs + `
+      <div class="rsTot"><span><small>Gastaste</small><b>${fmt(gasto)}</b><em>${us.length} ${us.length === 1 ? 'compra' : 'compras'}</em></span><span class="g"><small>Ahorraste</small><b>${fmt(ahorro)}</b><em>${gasto ? Math.round(ahorro / gasto * 100) : 0}% de lo que gastaste</em></span></div>
+      ${acc}
+      <section class="rsSec"><h3>Por súper</h3>${Object.entries(porSup).sort((a, b) => b[1].m - a[1].m).map(([s, x]) => `<div class="rsFila"><span class="w">${D.supers[s] ? sbadge(s) + esc(D.supers[s].n) : 'Otro'}</span><span>${x.n}</span><b>${fmt(x.m)}</b><span class="g">${x.a ? '−' + fmt(x.a) : ''}</span></div>`).join('')}</section>
+      ${Object.keys(porEnt).length ? `<section class="rsSec"><h3>Ahorro por banco o billetera</h3>${Object.entries(porEnt).sort((a, b) => b[1].a - a[1].a).map(([e, x]) => `<div class="rsFila"><span class="w">${eb(e)}${esc(D.entidades[e] ? D.entidades[e].n : e)}</span><span>${x.n}</span><b class="g">${fmt(x.a)}</b><span></span></div>`).join('')}</section>` : ''}
+      <section class="rsSec"><h3>Compras</h3>${us.map(u => { const pr = u.id && promoPorId(u.id), s = supDeUso(u); return `<div class="rsCompra"><span class="w"><b>${fechaCorta(u.f)} · ${D.supers[s] ? esc(D.supers[s].n) : ''}</b><small>${pr ? `${pr.pct}% con ${esc(entName(pr))}` : 'Sin promo'}</small></span><span class="rsM"><b>${fmt(u.m)}</b>${u.a ? `<small class="g">−${fmt(u.a)}</small>` : ''}</span><button class="lsX" type="button" data-rs-borrar="${esc(u.id || '')}|${u.f}|${u.m}|${s}" aria-label="Borrar compra">✕</button></div>`; }).join('')}</section>
+      <p class="muted" style="font-size:12px">El ahorro es el reintegro o descuento de cada promo según lo que anotaste. Se guardan los últimos 3 meses.</p>`;
+  }
+  // Anotar cualquier compra (con o sin promo) desde el resumen.
+  function abrirAnotarLibre(){
+    const sups = Object.keys(D.supers).filter(miSuper);
+    abrirSh(`<h2 id="shTit">Anotar una compra</h2>
+      <form class="shForm" id="libreForm">
+        <label for="lbSup" style="font-size:13px;font-weight:600">Súper</label>
+        <select id="lbSup">${sups.map(s => `<option value="${s}">${esc(D.supers[s].n)}</option>`).join('')}</select>
+        <label for="lbFecha" style="font-size:13px;font-weight:600">Día</label>
+        <input id="lbFecha" type="date" value="${iso(TODAY)}" max="${iso(TODAY)}">
+        <label for="lbMonto" style="font-size:13px;font-weight:600">¿Cuánto pagaste?</label>
+        <input id="lbMonto" type="text" inputmode="numeric" autocomplete="off" placeholder="Ej.: 45.000">
+        <label for="lbPromo" style="font-size:13px;font-weight:600">¿Usaste alguna promo?</label>
+        <select id="lbPromo"></select>
+        <p class="shOk" id="lbCalc" role="status"></p>
+        <button class="btn green" type="submit" style="justify-content:center;padding:12px 16px">Guardar</button>
+      </form>`);
+    promosLibre();
+  }
+  function promosLibre(){
+    const s = document.getElementById('lbSup').value, d = deIso(document.getElementById('lbFecha').value || iso(TODAY)), sel0 = document.getElementById('lbPromo').value;
+    const ps = D.promos.filter(pr => pr.sup.includes(s) && aplicaEn(pr, d) && pr.canal !== 'online' && match(pr).ok).sort((a, b) => b.pct - a.pct);
+    document.getElementById('lbPromo').innerHTML = '<option value="">Sin promo</option>' + ps.map(pr => `<option value="${esc(pr.id)}"${pr.id === sel0 ? ' selected' : ''}>${pr.pct}% con ${esc(entName(pr))}</option>`).join('');
+    calcLibre();
+  }
+  function reintegroLibre(){
+    const id = document.getElementById('lbPromo').value, pr = id && promoPorId(id), monto = Number(document.getElementById('lbMonto').value.replace(/\D/g, '')) || 0, d = deIso(document.getElementById('lbFecha').value || iso(TODAY));
+    if(!pr || !monto) return {pr, monto, a: 0, cap: false};
+    let tope = pr.tope && typeof pr.tope === 'object' ? pr.tope.m : Infinity;
+    if(conTope(pr)) tope = Math.max(0, pr.tope.m - usadoTope(pr, d));
+    const bruto = monto * pr.pct / 100;
+    return {pr, monto, a: Math.round(Math.min(bruto, tope)), cap: bruto > tope};
+  }
+  function calcLibre(){ const r = reintegroLibre(); document.getElementById('lbCalc').textContent = r.pr && r.monto ? `Reintegro: ${fmt(r.a)}${r.cap ? ' (llegás al tope)' : ''}` : ''; }
+  shBody.addEventListener('change', ev => { if(ev.target.closest('#libreForm') && /lbSup|lbFecha/.test(ev.target.id)) promosLibre(); else if(ev.target.id === 'lbPromo') calcLibre(); });
+  shBody.addEventListener('input', ev => { if(ev.target.id === 'lbMonto') calcLibre(); });
+  shBody.addEventListener('submit', ev => {
+    if(ev.target.id !== 'libreForm') return;
+    ev.preventDefault();
+    const r = reintegroLibre(); if(!r.monto) return;
+    const f = document.getElementById('lbFecha').value || iso(TODAY);
+    usos().push({id: r.pr ? r.pr.id : null, s: document.getElementById('lbSup').value, f, m: r.monto, a: r.a});
+    const corte = iso(addDays(TODAY, -100)); P.usos = usos().filter(u => u.f >= corte);
+    save(); evento('resumen-anotar', {promo: r.pr ? 'si' : 'no'}); cerrarSh(); rsMes = f.slice(0, 7); pintarResumen(); renderWeek();
+  });
+  // Excel: CSV con punto y coma (así lo abre bien el Excel en castellano) y BOM para los acentos.
+  function descargarResumen(){
+    const us = usos().filter(u => u.f.slice(0, 7) === rsMes).sort((a, b) => a.f.localeCompare(b.f));
+    const q = v => '"' + String(v).replace(/"/g, '""') + '"';
+    const filas = [['Fecha', 'Súper', 'Promo', 'Banco o billetera', 'Monto', 'Ahorro', 'Pagado']].concat(us.map(u => { const pr = u.id && promoPorId(u.id), s = supDeUso(u); return [u.f.split('-').reverse().join('/'), D.supers[s] ? D.supers[s].n : '', pr ? pr.pct + '%' : 'Sin promo', pr ? entName(pr) : '', u.m, u.a || 0, u.m - (u.a || 0)]; }));
+    const csv = '﻿' + filas.map(f => f.map(q).join(';')).join('\r\n');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], {type: 'text/csv;charset=utf-8'})); a.download = `deelo-${rsMes}.csv`;
+    document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    evento('resumen-excel');
+  }
+  document.getElementById('rsBody').addEventListener('click', ev => {
+    const m = ev.target.closest('[data-rsm]'); if(m){ rsMes = m.dataset.rsm; pintarResumen(); return; }
+    if(ev.target.closest('[data-rs-anotar]')){ abrirAnotarLibre(); return; }
+    if(ev.target.closest('[data-rs-excel]')){ descargarResumen(); return; }
+    const b = ev.target.closest('[data-rs-borrar]'); if(b){ const [id, f, mo, s] = b.dataset.rsBorrar.split('|'); const i = usos().findIndex(u => (u.id || '') === id && u.f === f && String(u.m) === mo && supDeUso(u) === s); if(i >= 0){ usos().splice(i, 1); save(); pintarResumen(); renderWeek(); } }
+  });
+  const cerrarRS = () => { document.getElementById('rsVer').hidden = true; if(document.getElementById('lsVer').hidden && document.getElementById('vsVer').hidden) document.body.classList.remove('conLista'); };
+  document.getElementById('rsCerrar').addEventListener('click', cerrarRS);
+  document.addEventListener('click', ev => { if(ev.target.closest('[data-resumen]')) abrirResumen(); });
+
+  // ---------- semana ideal (plan Pro) ----------
+  // Con el carrito y las tarjetas de la persona, arma en qué súper y qué día conviene comprar cada producto en los
+  // próximos 7 días, con como mucho N idas al súper. Usa las mismas cuentas que el Carrito (ofertas del súper, promos
+  // por cantidad, descuento del banco que no se suma con la oferta) y respeta lo que queda de cada tope (control de topes).
+  let siVisitas = store.get('deelo-si-visitas', 2);
+  const SI_MIN_AHORRO = 2000; // una ida más al súper tiene que ahorrar al menos esto
+  // Costo de una compra en el súper s el día d: total, descuento del banco y qué promo usa.
+  function costoVisita(s, d, lista, usadoPlan){
+    let sub = 0; const filas = [];
+    for(const x of lista){
+      const r = x.p.p[s]; if(!r || !r[2]) return null;
+      const [pr0, li0, m0] = conPromo(r, d);
+      const st = (!m0 || x.q < m0.n) ? pr0 * x.q : (() => { const g = Math.floor(x.q / m0.n) * m0.n; return g * m0.u + (x.q - g) * pr0; })();
+      sub += st; filas.push({st, base: (li0 || pr0) * x.q, oferta: li0 > 0 || (m0 && x.q >= m0.n)});
+    }
+    let best = null;
+    if(hasProfile()) for(const pr of D.promos){
+      if(!pr.sup.includes(s) || !aplicaEn(pr, d) || pr.canal === 'online' || !match(pr).ok) continue;
+      let B = 0, resto = 0;
+      for(const f of filas){ if(!f.oferta || f.base * (1 - pr.pct / 100) < f.st) B += f.base; else resto += f.st; }
+      if(pr.min && B < pr.min) continue;
+      const q = quedaTope(pr, d); let cap = q != null ? q : (pr.tope && typeof pr.tope === 'object' ? pr.tope.m : Infinity);
+      if(conTope(pr)) cap = Math.max(0, cap - (usadoPlan[pr.id] || 0)); // lo ya usado en otras idas de este plan
+      const v = Math.min(B * pr.pct / 100, cap);
+      if(v > 0 && (!best || resto + B - v < best.fin)) best = {pr, v, fin: resto + B - v};
+    }
+    return {s, d, sub, fin: best ? best.fin : sub, desc: best ? best.v : 0, pr: best && best.pr};
+  }
+  // Busca la mejor combinación de hasta k idas (súper + día) y a qué ida va cada producto.
+  function semanaIdeal(items, k){
+    const dias = [...Array(7)].map((_, i) => addDays(TODAY, i));
+    const sups = Object.keys(PX.supers).concat(PX.supers.coto ? [] : ['coto']).filter(s => miSuper(s) && D.supers[s]);
+    const idas = [];
+    for(const d of dias) for(const s of sups){ if(items.some(x => x.p.p[s] && x.p.p[s][2])) idas.push({s, d}); }
+    // Precio estimado de cada producto en cada ida (oferta del súper o banco, el mejor; sin topes), para repartir.
+    const est = idas.map(({s, d}) => {
+      const pctBanco = hasProfile() ? Math.max(0, ...D.promos.filter(pr => pr.sup.includes(s) && aplicaEn(pr, d) && pr.canal !== 'online' && match(pr).ok).map(pr => pr.pct)) : 0;
+      return items.map(x => { const r = x.p.p[s]; if(!r || !r[2]) return Infinity; const [p0, l0] = conPromo(r, d); return Math.min(p0, (l0 || p0) * (1 - pctBanco / 100)) * x.q; });
+    });
+    // Para que sea rápido en el celular: solo las idas más prometedoras (las más baratas para todo el carrito y la
+    // más barata para cada producto), como mucho 16.
+    const cand = new Set();
+    const totalEst = est.map(fila => fila.reduce((a, v) => a + (v < Infinity ? v : 0), 0) + fila.filter(v => v === Infinity).length * 1e9);
+    est.map((_, i) => i).sort((a, b) => totalEst[a] - totalEst[b]).slice(0, 10).forEach(i => cand.add(i));
+    items.forEach((_, j) => { let b = -1; est.forEach((f, i) => { if(f[j] < Infinity && (b < 0 || f[j] < est[b][j])) b = i; }); if(b >= 0) cand.add(b); });
+    const lista = [...cand].slice(0, 16);
+    const evaluar = idx => {
+      // Cada producto va a la ida donde sale más barato; las idas que quedan vacías no cuentan.
+      const grupos = idx.map(() => []), faltan = [];
+      items.forEach((x, j) => { let b = -1; idx.forEach((i, g) => { if(est[i][j] < Infinity && (b < 0 || est[i][j] < est[idx[b]][j])) b = g; }); if(b < 0) faltan.push(x); else grupos[b].push(x); });
+      const usado = {}, visitas = [];
+      const orden = idx.map((i, g) => ({i, g})).filter(o => grupos[o.g].length).sort((a, b) => idas[a.i].d - idas[b.i].d);
+      for(const o of orden){
+        const c = costoVisita(idas[o.i].s, idas[o.i].d, grupos[o.g], usado); if(!c) return;
+        if(c.pr && conTope(c.pr)) usado[c.pr.id] = (usado[c.pr.id] || 0) + c.desc;
+        visitas.push({...c, items: grupos[o.g]});
+      }
+      const total = visitas.reduce((a, v) => a + v.fin, 0);
+      const t = visitas.length; if(!t) return;
+      const m = porT[t];
+      if(!m || faltan.length < m.faltan.length || (faltan.length === m.faltan.length && total < m.total - 1)) porT[t] = {visitas, total, faltan};
+    };
+    const porT = {};
+    // Se prueban todas las combinaciones de 1 a k idas entre las candidatas.
+    const n = lista.length, K = Math.min(k, n);
+    for(let t = 1; t <= K; t++) (function combos(start, acc){ if(acc.length === t){ evaluar(acc); return; } for(let i = start; i < n; i++) combos(i + 1, acc.concat(lista[i])); })(0, []);
+    // Regla: una ida más se propone solo si consigue productos que faltaban o ahorra al menos SI_MIN_AHORRO.
+    let elegido = null;
+    for(let t = 1; t <= K; t++){
+      const c = porT[t]; if(!c) continue;
+      if(!elegido || c.faltan.length < elegido.faltan.length) { elegido = {...c, ahorroIda: elegido ? elegido.total - c.total : 0}; continue; }
+      if(c.faltan.length === elegido.faltan.length && elegido.total - c.total >= SI_MIN_AHORRO) elegido = {...c, ahorroIda: elegido.total - c.total};
+    }
+    if(elegido) elegido.pedidas = k;
+    return elegido;
+  }
+  // Referencia: todo hoy en el súper más conveniente (lo que muestra el Carrito).
+  function todoHoy(items){
+    let m = null;
+    for(const s of Object.keys(D.supers).filter(miSuper)){ const c = costoVisita(s, TODAY, items, {}); if(c && (!m || c.fin < m.fin)) m = c; }
+    return m;
+  }
+  function abrirSemanaIdeal(){
+    if(!lim().semana){ avisoLimite('semana'); return; }
+    if(!PX){ cargarPrecios().then(abrirSemanaIdeal); return; }
+    document.getElementById('siVer').hidden = false; document.body.classList.add('conLista');
+    evento('semana-ideal', {visitas: siVisitas});
+    pintarSemanaIdeal();
+  }
+  function pintarSemanaIdeal(){
+    const body = document.getElementById('siBody');
+    const items = cart().map(x => ({...x, p: PX.productos.find(p => p.e === x.e)})).filter(x => x.p);
+    const sel3 = `<div class="col" style="gap:6px"><span class="muted" style="font-size:13px;font-weight:600">¿Cuántas veces querés ir al súper esta semana?</span><div class="mineTog" role="group" aria-label="Idas al súper">${[1, 2, 3].map(n => `<button type="button" data-siv="${n}" aria-pressed="${siVisitas === n}">${n} ${n === 1 ? 'vez' : 'veces'}</button>`).join('')}</div></div>`;
+    if(!items.length){ body.innerHTML = `<p class="muted">Agregá productos al carrito desde Precios y deelo te arma la semana ideal: qué comprar en qué súper y qué día, con tus tarjetas.</p><button class="btn green" type="button" data-go="precios">Ir a Precios</button>`; return; }
+    body.innerHTML = sel3 + '<p class="muted">Calculando…</p>';
+    setTimeout(() => {
+      const plan = semanaIdeal(items, siVisitas), hoy = todoHoy(items);
+      if(!plan || !plan.visitas.length){ body.innerHTML = sel3 + '<p class="muted">No encontramos dónde comprar estos productos en tus súper.</p>'; return; }
+      const ahorro = hoy ? hoy.fin - plan.total : 0;
+      const nomDia = d => iso(d) === iso(TODAY) ? 'Hoy' : DIAS[isoDow(d)].charAt(0).toUpperCase() + DIAS[isoDow(d)].slice(1) + ' ' + d.getDate() + '/' + (d.getMonth() + 1);
+      body.innerHTML = sel3 + `
+        <div class="siRes"><span class="muted">Total de la semana</span><b>${fmt(plan.total)}</b>${ahorro >= 1 ? `<span class="g">Ahorrás ${fmt(ahorro)} frente a comprar todo hoy en ${esc(D.supers[hoy.s].n)} (${fmt(hoy.fin)})</span>` : `<span class="muted">Comprar todo junto ya es lo más conveniente.</span>`}</div>
+        ${plan.visitas.length > 1 && plan.ahorroIda >= 1 ? `<p class="siNota">Ir ${plan.visitas.length} veces te ahorra ${fmt(plan.ahorroIda)} más que hacer todo en ${plan.visitas.length === 2 ? 'una sola ida' : plan.visitas.length - 1 + ' idas'}.</p>` : ''}
+        ${plan.pedidas > plan.visitas.length ? `<p class="siNota">Con ${plan.pedidas} idas ahorrarías menos de ${fmt(SI_MIN_AHORRO)}, así que te armamos ${plan.visitas.length === 1 ? 'una sola' : plan.visitas.length}.</p>` : ''}
+        ${plan.visitas.map((v, i) => `<article class="siIda">
+          <header><span class="siN">${i + 1}</span><span class="w"><b>${nomDia(v.d)} · ${sbadge(v.s)} ${esc(D.supers[v.s].n)}</b><small>${v.pr ? `${v.pr.pct}% con ${esc(entName(v.pr))} · ahorrás ${fmt(v.desc)}` : 'Sin descuento del banco ese día'}</small></span><span class="siTot"><b>${fmt(v.fin)}</b>${v.desc ? `<s>${fmt(v.sub)}</s>` : ''}</span></header>
+          <ul>${v.items.map(x => `<li><span>${x.q} × ${esc(x.p.n)}</span></li>`).join('')}</ul>
+          ${sucHTML(v.s, 'cpSuc')}
+        </article>`).join('')}
+        ${plan.faltan.length ? `<p class="w" style="font-size:13px">No están en tus súper: ${esc(plan.faltan.map(x => x.p.n).join(', '))}.</p>` : ''}
+        <p class="muted" style="font-size:12px">Precios online y promos de los próximos 7 días con tus tarjetas. La oferta del súper y el descuento del banco no se suman: se toma el mayor. Respeta lo que te queda de cada tope según tu control de topes.</p>`;
+    }, 30);
+  }
+  document.getElementById('siBody').addEventListener('click', ev => { const b = ev.target.closest('[data-siv]'); if(b){ siVisitas = Number(b.dataset.siv); store.set('deelo-si-visitas', siVisitas); pintarSemanaIdeal(); } });
+  const cerrarSI = () => { document.getElementById('siVer').hidden = true; if(document.getElementById('lsVer').hidden && document.getElementById('vsVer').hidden) document.body.classList.remove('conLista'); };
+  document.getElementById('siCerrar').addEventListener('click', cerrarSI);
+  document.getElementById('siVer').addEventListener('click', ev => { if(ev.target.closest('[data-go]')) cerrarSI(); });
+  document.addEventListener('click', ev => { if(ev.target.closest('[data-semana-ideal]')) abrirSemanaIdeal(); });
+
+  // ---------- escanear código de barras (plan Pro) ----------
+  // Abre la cámara trasera y lee el código de barras (EAN-13, EAN-8, UPC). En Chrome y Android usa el lector del
+  // navegador (BarcodeDetector); donde no existe (iPhone), carga una librería la primera vez. Al leerlo, Precios
+  // muestra ese producto con el precio en tus súper y con tus tarjetas. La imagen no sale del celular.
+  let escStream = null, escTimer = null, escLib = null, escActivo = false;
+  const escVer = () => document.getElementById('escVer');
+  const escMsg = (t, html) => { document.getElementById('escMsg').innerHTML = html ? t : esc(t); };
+  // Variantes del código para encontrarlo en deelo (con o sin ceros adelante, UPC → EAN).
+  function buscarEan(code){
+    const c = String(code).replace(/\D/g, ''), sinCeros = c.replace(/^0+/, '');
+    const cands = new Set([c, sinCeros, sinCeros.padStart(13, '0'), sinCeros.padStart(8, '0'), '0' + c]);
+    return PX && PX.productos.find(p => cands.has(String(p.e)) || cands.has(String(p.e).replace(/^0+/, '')));
+  }
+  async function abrirEscaner(){
+    if(!lim().escanear){ avisoLimite('escanear'); return; }
+    escVer().hidden = false; document.body.classList.add('conLista');
+    document.getElementById('escManual').hidden = true;
+    escMsg('Apuntá al código de barras del producto.');
+    evento('escanear-abrir');
+    if(!PX) cargarPrecios().catch(() => {});
+    if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){ sinCamara('Este navegador no permite usar la cámara.'); return; }
+    try{
+      escStream = await navigator.mediaDevices.getUserMedia({video: {facingMode: {ideal: 'environment'}, width: {ideal: 1280}, height: {ideal: 720}}, audio: false});
+    }catch(e){ sinCamara(e && e.name === 'NotAllowedError' ? 'Para escanear, deelo necesita permiso para usar la cámara. Podés darlo desde la configuración del navegador.' : 'No pudimos abrir la cámara.'); return; }
+    const v = document.getElementById('escVideo'); v.srcObject = escStream; await v.play().catch(() => {});
+    escActivo = true;
+    try{
+      if('BarcodeDetector' in window){
+        const det = new BarcodeDetector({formats: ['ean_13', 'ean_8', 'upc_a', 'upc_e']});
+        const paso = async () => { if(!escActivo) return; try{ const r = await det.detect(v); if(r && r[0]) return leido(r[0].rawValue); }catch(e){} escTimer = setTimeout(paso, 180); };
+        paso();
+      } else {
+        escMsg('Cargando el lector…');
+        if(!escLib) escLib = new Promise((ok, mal) => { const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js'; s.integrity = 'sha384-BzBxP10ZE72aitqj5UMmUsbKFliP/DZqA8Wq+BNNhlIJDGoEd1tpkMYXOg9+n6sB'; s.crossOrigin = 'anonymous'; s.onload = () => ok(window.ZXing); s.onerror = mal; document.head.appendChild(s); });
+        const Z = await escLib; if(!escActivo) return;
+        const hints = new Map(); hints.set(Z.DecodeHintType.POSSIBLE_FORMATS, [Z.BarcodeFormat.EAN_13, Z.BarcodeFormat.EAN_8, Z.BarcodeFormat.UPC_A, Z.BarcodeFormat.UPC_E]);
+        // Cada 0,2 s se toma una foto del video y se busca el código (más confiable que el modo continuo de la librería).
+        const lector = new Z.MultiFormatReader(); lector.setHints(hints);
+        const cv = document.createElement('canvas'), cx = cv.getContext('2d', {willReadFrequently: true});
+        escMsg('Apuntá al código de barras del producto.');
+        const paso = () => {
+          if(!escActivo) return;
+          if(v.videoWidth){
+            cv.width = v.videoWidth; cv.height = v.videoHeight; cx.drawImage(v, 0, 0);
+            try{ const r = lector.decodeWithState(new Z.BinaryBitmap(new Z.HybridBinarizer(new Z.HTMLCanvasElementLuminanceSource(cv)))); if(r) return leido(r.getText()); }catch(e){}
+          }
+          escTimer = setTimeout(paso, 200);
+        };
+        paso();
+      }
+    }catch(e){ sinCamara('No pudimos iniciar el lector de códigos en este celular.'); }
+  }
+  function sinCamara(t){ cerrarCamara(); escMsg(t); document.getElementById('escManual').hidden = false; evento('escanear-sin-camara'); }
+  function cerrarCamara(){
+    escActivo = false; clearTimeout(escTimer);
+    if(escStream){ escStream.getTracks().forEach(t => t.stop()); escStream = null; }
+    const v = document.getElementById('escVideo'); if(v) v.srcObject = null;
+  }
+  function cerrarEscaner(){ cerrarCamara(); escVer().hidden = true; if(document.getElementById('lsVer').hidden && document.getElementById('vsVer').hidden && document.getElementById('hsVer').hidden) document.body.classList.remove('conLista'); }
+  async function leido(code){
+    cerrarCamara();
+    if(navigator.vibrate) try{ navigator.vibrate(60); }catch(e){}
+    if(!PX) await cargarPrecios().catch(() => {});
+    const p = buscarEan(code);
+    evento('escanear', {ok: p ? 'si' : 'no'});
+    if(p){ cerrarEscaner(); pxEsc = p.e; document.getElementById('pxQ').value = ''; show('precios'); renderPrecios(); window.scrollTo(0, 0); return; }
+    escMsg(`No encontramos el código <b>${esc(code)}</b> en deelo. Probá buscarlo por nombre o escaneá otro producto.`, true);
+    document.getElementById('escManual').hidden = false;
+  }
+  document.getElementById('pxScan').addEventListener('click', abrirEscaner);
+  document.getElementById('escCerrar').addEventListener('click', cerrarEscaner);
+  document.getElementById('escOtro').addEventListener('click', () => { cerrarCamara(); abrirEscaner(); });
+  document.getElementById('escForm').addEventListener('submit', ev => { ev.preventDefault(); const c = document.getElementById('escCodigo').value.replace(/\D/g, ''); if(c.length >= 8) leido(c); });
+  document.addEventListener('keydown', ev => { if(ev.key === 'Escape' && !escVer().hidden) cerrarEscaner(); });
+  document.addEventListener('visibilitychange', () => { if(document.hidden && escActivo) cerrarEscaner(); });
+  document.getElementById('pxList').addEventListener('click', ev => { if(ev.target.closest('[data-esc-limpiar]')){ pxEsc = null; renderPrecios(); } else if(ev.target.closest('[data-esc-otra]')) abrirEscaner(); });
+
+  // Control de topes en cada promo de Mi semana (Pro): cuánto usaste y cuánto queda, y anotar una compra.
+  function topeHTML(pr, s){
+    if(!conTope(pr)) return '';
+    if(!lim().topes) return `<button class="cpSuc" type="button" data-topes-pro>${ICO_TOPE}Controlá cuánto te queda del tope <span class="proTag">Pro</span></button>`;
+    const m = pr.tope.m, usado = usadoTope(pr, sel), queda = Math.max(0, m - usado), pct = Math.min(100, usado / m * 100), per = PERIODO_TXT[pr.tope.p];
+    return `<div class="tope">
+      <div class="topeTxt">${usado ? `${queda > 0 ? `Te quedan <b>${fmt(queda)}</b>` : '<b>Tope agotado</b>'} de ${fmt(m)} ${per}` : `Tope de ${fmt(m)} ${per}: todavía no anotaste compras`}</div>
+      <div class="meter"><i style="width:${pct}%"></i></div>
+      <div class="topeAcc"><button class="btn ghost sm" type="button" data-anotar="${esc(pr.id)}|${s || ''}">${ICO_TOPE}Anotar una compra</button>${usado ? `<button class="linkBtn" type="button" data-usos="${esc(pr.id)}">Ver compras (${usosDe(pr, sel).length})</button>` : ''}</div>
+    </div>`;
+  }
+  const ICO_TOPE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>';
+  const promoPorId = id => D.promos.find(p => p.id === id);
+  function abrirAnotar(arg){
+    const [id, sup] = String(arg).split('|'), pr = promoPorId(id); if(!pr) return;
+    const queda = quedaTope(pr, sel), def = Math.round(Math.min(gasto, queda != null ? queda / (pr.pct / 100) : gasto));
+    abrirSh(`<h2 id="shTit">Anotar una compra</h2><p>${pr.pct}% con ${esc(entName(pr))} en ${esc(pr.sup.map(s => D.supers[s].n).join(', '))}. Te quedan <b>${fmt(queda)}</b> de tope ${PERIODO_TXT[pr.tope.p]}.</p>
+      <form class="shForm" id="anotarForm" data-id="${esc(id)}" data-s="${esc(sup || pr.sup[0])}">
+        <label for="anMonto" style="font-size:13px;font-weight:600">¿Cuánto pagaste con la promo?</label>
+        <input id="anMonto" type="text" inputmode="numeric" autocomplete="off" value="${def.toLocaleString('es-AR')}">
+        <label for="anFecha" style="font-size:13px;font-weight:600">¿Qué día?</label>
+        <input id="anFecha" type="date" value="${iso(sel) > iso(TODAY) ? iso(TODAY) : iso(sel)}" max="${iso(TODAY)}">
+        <p class="shOk" id="anCalc" role="status"></p>
+        <button class="btn green" type="submit" style="justify-content:center;padding:12px 16px">Guardar</button>
+      </form>`);
+    calcAnotar();
+  }
+  function calcAnotar(){
+    const f = document.getElementById('anotarForm'); if(!f) return;
+    const pr = promoPorId(f.dataset.id), monto = Number(document.getElementById('anMonto').value.replace(/\D/g, '')) || 0, fe = document.getElementById('anFecha').value || iso(sel);
+    const queda = Math.max(0, pr.tope.m - usadoTope(pr, deIso(fe))), a = Math.min(monto * pr.pct / 100, queda);
+    document.getElementById('anCalc').textContent = monto ? `Reintegro: ${fmt(a)}${a < monto * pr.pct / 100 ? ' (llegás al tope)' : ''}` : '';
+  }
+  shBody.addEventListener('input', ev => { if(ev.target.closest('#anotarForm')) calcAnotar(); });
+  shBody.addEventListener('submit', ev => {
+    if(ev.target.id !== 'anotarForm') return;
+    ev.preventDefault();
+    const pr = promoPorId(ev.target.dataset.id), monto = Number(document.getElementById('anMonto').value.replace(/\D/g, '')) || 0, fe = document.getElementById('anFecha').value || iso(sel);
+    if(!pr || !monto) return;
+    const queda = Math.max(0, pr.tope.m - usadoTope(pr, deIso(fe)));
+    usos().push({id: pr.id, s: ev.target.dataset.s || pr.sup[0], f: fe, m: monto, a: Math.round(Math.min(monto * pr.pct / 100, queda))});
+    // Se guardan solo los últimos 3 meses de compras.
+    const corte = iso(addDays(TODAY, -100)); P.usos = usos().filter(u => u.f >= corte);
+    save(); evento('tope-anotar', {ent: pr.ent}); cerrarSh(); renderWeek();
+  });
+  function verUsos(id){
+    const pr = promoPorId(id); if(!pr) return;
+    const us = usosDe(pr, sel);
+    abrirSh(`<h2 id="shTit">Compras anotadas</h2><p>${pr.pct}% con ${esc(entName(pr))} · ${PERIODO_TXT[pr.tope.p]}</p>
+      <ul class="shItems">${us.map(u => `<li style="display:flex;justify-content:space-between;gap:8px"><span>${fechaCorta(u.f)} · ${fmt(u.m)} → <b>${fmt(u.a)}</b></span><button class="linkBtn" type="button" data-borrar-uso="${esc(id)}|${u.f}|${u.m}">Borrar</button></li>`).join('')}</ul>
+      <div class="shBtns"><button class="btn ghost" type="button" data-shcerrar>Listo</button></div>`);
+  }
+  document.addEventListener('click', ev => {
+    const a = ev.target.closest('[data-anotar]'); if(a){ abrirAnotar(a.dataset.anotar); return; }
+    const u = ev.target.closest('[data-usos]'); if(u){ verUsos(u.dataset.usos); return; }
+    if(ev.target.closest('[data-topes-pro]')){ avisoLimite('topes'); return; }
+    const b = ev.target.closest('[data-borrar-uso]'); if(b){ const [id, f, m] = b.dataset.borrarUso.split('|'); const i = usos().findIndex(x => x.id === id && x.f === f && String(x.m) === m); if(i >= 0){ usos().splice(i, 1); save(); renderWeek(); } verUsos(id); }
+  });
+
   // Lista del súper: se abre una lista guardada a pantalla completa y se van tildando los productos.
   // Lo tildado se guarda en la lista (l.ok), así no se pierde si se bloquea el celular.
   let lsVerId = null, lsWake = null;
@@ -3420,6 +4174,7 @@ details.others[open] summary{margin-bottom:10px}
     }).join('');
   }
   async function abrirLista(id){
+    if(!lim().modoLista){ avisoLimite('modoLista'); return; }
     lsVerId = id; evento('lista-modo-super'); if(!PX) await cargarPrecios().catch(() => {});
     document.getElementById('lsVer').hidden = false; document.body.classList.add('conLista'); pintarLista();
     try{ if(navigator.wakeLock) lsWake = await navigator.wakeLock.request('screen'); }catch(e){} // pantalla prendida mientras comprás
@@ -3459,15 +4214,18 @@ details.others[open] summary{margin-bottom:10px}
   }
 
   // ---------- navegación ----------
-  const VIEWS = ['hoy','precios','carrito','tarjetas','todas'];
+  const VIEWS = ['hoy','precios','carrito','tarjetas','todas','planes','mas'];
   function show(v){
-    if(!VIEWS.includes(v)) v = 'hoy';
+    if(!VIEWS.includes(v) || (v === 'planes' && !PLANES_ON)) v = 'hoy';
     VIEWS.forEach(x => document.getElementById('view-'+x).hidden = x !== v);
     document.body.dataset.vista = v;
     if(v === 'precios') renderPrecios();
     if(v === 'carrito') renderCarrito();
-    document.querySelectorAll('.deskNav button, .bottomNav button, .masMenu button').forEach(b => b.setAttribute('aria-current', b.dataset.go === v ? 'page' : 'false'));
-    document.querySelectorAll('[data-mas]').forEach(b => b.setAttribute('aria-current', ['tarjetas','todas'].includes(v) ? 'page' : 'false'));
+    if(v === 'planes') renderPlanes();
+    if(v === 'mas') renderMas();
+    // En el celular, la pestaña Más queda marcada también en las páginas a las que se llega desde ahí.
+    document.querySelectorAll('.deskNav button, .bottomNav button, .masMenu button').forEach(b => b.setAttribute('aria-current', b.dataset.go === v || (b.dataset.go === 'mas' && ['tarjetas','todas','planes'].includes(v)) ? 'page' : 'false'));
+    document.querySelectorAll('[data-mas]').forEach(b => b.setAttribute('aria-current', ['tarjetas','todas','planes'].includes(v) ? 'page' : 'false'));
     cerrarMas();
     if(location.hash.slice(1) !== v){ try{ history.replaceState(null, '', '#' + v); }catch(e){} }
     medir('page_view', {page_title: 'deelo · ' + v, page_location: location.origin + location.pathname + '#' + v});
@@ -3501,10 +4259,39 @@ details.others[open] summary{margin-bottom:10px}
 
   function renderAll(){ renderChrome(); renderWeek(); renderAllTable(); if(PX) renderPrecios(); pintarBadge(); if(!document.getElementById('view-carrito').hidden) renderCarrito(); }
   renderEnts(); renderAll();
+
+  // ---------- página Más (celular) ----------
+  function renderMas(){
+    const u = window.deeloUsuario, yo = window.deeloPlan ? window.deeloPlan.actual() : '';
+    const nPl = {gratis: 'Gratis', plus: 'Plus', pro: 'Pro'}[yo] || '';
+    const planTxt = !PLANES_ON ? '' : typeof enPromo === 'function' && enPromo() && !planPrueba() ? `Pro gratis hasta el 31/12` : nPl ? `Plan ${nPl}` : '';
+    document.getElementById('masCuenta').innerHTML = u
+      ? `<span class="masAv">${esc((u.nombre || u.email || '?').trim().charAt(0).toUpperCase())}</span><span class="masTx"><b>${esc(u.nombre || 'Tu cuenta')}</b><small>${esc(u.email || '')}</small>${planTxt ? `<span class="masPlan">${esc(planTxt)}</span>` : ''}</span><button class="btn ghost sm" type="button" data-cuenta>Mi cuenta</button>`
+      : `<span class="masAv vacio">${ICO_PERSONA}</span><span class="masTx"><b>Sin cuenta</b><small>Creá tu cuenta para guardar tus tarjetas y listas en todos tus dispositivos.</small>${planTxt ? `<span class="masPlan">${esc(planTxt)}</span>` : ''}</span><button class="btn green sm" type="button" data-cuenta>Ingresar</button>`;
+    document.getElementById('masResPro').hidden = !!lim().resumen;
+    document.getElementById('masSubPlan').textContent = planTxt ? planTxt + ' · ver qué incluye cada plan' : 'Qué incluye cada plan';
+    const n = Object.keys(P.ents || {}).length + (P.jubilado ? 1 : 0);
+    document.getElementById('masSubBill').textContent = n ? `${n} ${n === 1 ? 'banco o billetera' : 'bancos y billeteras'}${P.supers && P.supers.length ? ` · ${P.supers.length} súper` : ''}` : 'Elegí tus bancos, tarjetas y súper';
+    document.getElementById('masPie').textContent = `deelo (Beta) · promos actualizadas el ${D.actualizado.split('-').reverse().join('/')} · no está afiliado a ningún súper ni banco`;
+  }
+  const ICO_PERSONA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>';
+  document.getElementById('view-mas').addEventListener('click', ev => { if(ev.target.closest('[data-cuenta]')){ const b = document.getElementById('acctBtn'); if(b && !b.hidden) b.click(); else { abrirHola(); } } });
+  window.addEventListener('deelo:sesion', () => { if(!document.getElementById('view-mas').hidden) setTimeout(renderMas, 50); });
+  // ---------- ambiente de prueba ----------
+  // Fuera de deelo.ar (el ambiente de prueba privado) se muestra un aviso arriba y, si están los planes,
+  // un selector para probar la app con cada plan. En deelo.ar no aparece nada.
+  if(!/(^|\.)deelo\.ar$/.test(location.hostname)){
+    const bar = document.createElement('div'); bar.className = 'pruebaBar'; bar.setAttribute('role', 'note');
+    const planes = window.deeloPlan ? [['', 'Real'], ['gratis', 'Gratis'], ['plus', 'Plus'], ['pro', 'Pro']] : [];
+    let cur = ''; try{ cur = JSON.parse(localStorage.getItem('deelo-plan-prueba')) || ''; }catch(e){}
+    bar.innerHTML = `<b>Ambiente de prueba</b><span>Los cambios se ven acá antes que en deelo.ar.</span>${planes.length ? `<span class="pruebaPl">Plan: ${planes.map(([k, n]) => `<button type="button" data-pplan="${k}" aria-pressed="${cur === k}">${n}</button>`).join('')}</span>` : ''}`;
+    document.body.prepend(bar);
+    bar.addEventListener('click', ev => { const b = ev.target.closest('[data-pplan]'); if(!b) return; try{ if(b.dataset.pplan) localStorage.setItem('deelo-plan-prueba', JSON.stringify(b.dataset.pplan)); else localStorage.removeItem('deelo-plan-prueba'); }catch(e){} location.reload(); });
+  }
   window.deelo = {
     estado: () => ({perfil:P, gasto}),
     aplicar(d){
-      if(d && d.perfil && d.perfil.ents){ P = {ents:d.perfil.ents, jubilado:!!d.perfil.jubilado, online:!!d.perfil.online, supers:Array.isArray(d.perfil.supers) ? d.perfil.supers : [], carrito:Array.isArray(d.perfil.carrito) ? d.perfil.carrito : (P.carrito || []), listas:Array.isArray(d.perfil.listas) ? d.perfil.listas : (P.listas || []), listaActual:d.perfil.listaActual || null}; store.set(KEY, P); }
+      if(d && d.perfil && d.perfil.ents){ P = {ents:d.perfil.ents, jubilado:!!d.perfil.jubilado, online:!!d.perfil.online, supers:Array.isArray(d.perfil.supers) ? d.perfil.supers : [], carrito:Array.isArray(d.perfil.carrito) ? d.perfil.carrito : (P.carrito || []), listas:Array.isArray(d.perfil.listas) ? d.perfil.listas : (P.listas || []), listaActual:d.perfil.listaActual || null, usos:Array.isArray(d.perfil.usos) ? d.perfil.usos : (P.usos || [])}; store.set(KEY, P); }
       limpiarPerfil(); reAgregarRecibida();
       if(d && typeof d.gasto === 'number' && d.gasto > 0){ gasto = d.gasto; store.set(KEY+'-gasto', gasto); }
       renderEnts(); renderAll();
@@ -3546,7 +4333,7 @@ details.others[open] summary{margin-bottom:10px}
     {v:'precios', el:'.vsBtn', t:'VS similares', d:'Compará con otras marcas, misma presentación.', grupo:'Conocé deelo'},
     {v:'precios', el:'#pxList [data-cadd]', t:'Sumá al carrito', d:'Agregá los productos que vas a comprar.', grupo:'Conocé deelo'},
     {v:'carrito', el:'#view-carrito .secHead', t:'Tu carrito', d:'Te decimos en qué súper conviene hacer toda la compra. Guardala como lista para reusarla y tildarla en el súper.', grupo:'Conocé deelo'},
-    {v:null, el:'.bottomNav [data-mas], .deskNav [data-mas]', t:'Más', d:'Acá están Mi billetera, Todas las promos y este recorrido, por si querés verlo de nuevo.', grupo:'Conocé deelo'},
+    {v:null, el:'.bottomNav [data-go="mas"], .deskNav [data-mas]', t:'Más', d:'Acá están Mi billetera, tu plan, Todas las promos y la ayuda, con este recorrido por si querés verlo de nuevo.', grupo:'Conocé deelo'},
   ];
   let tourI = -1, tourLuz = null, tourBox = null;
   const espera = ms => new Promise(r => setTimeout(r, ms));

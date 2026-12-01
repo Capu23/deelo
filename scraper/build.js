@@ -228,7 +228,7 @@ fs.writeFileSync(path.join(ROOT, 'data/promos.json'), JSON.stringify(data, null,
 // Embebe los datos en la página y regenera index.html
 const appPath = path.join(ROOT, 'src/app.html');
 let app = fs.readFileSync(appPath, 'utf8');
-app = app.replace(/(<script id="promo-data" type="application\/json">\n)[\s\S]*?(\n<\/script>)/, (_, a, b) => a + JSON.stringify(data, null, 1) + b);
+app = app.replace(/(<script id="promo-data" type="application\/json">\n)[\s\S]*?(\n<\/script>)/, (_, a, b) => a + JSON.stringify(data, null, 1).replace(/</g, '\\u003c') + b);
 fs.writeFileSync(appPath, app);
 const cut = app.indexOf('</style>') + '</style>'.length;
 const head = fs.readFileSync(path.join(ROOT, 'src/head.html'), 'utf8'); // metadatos para Google y vista previa al compartir
