@@ -90,10 +90,14 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
         <button class="btn danger" id="aDel">${borrarPaso ? 'Sí, borrar mi cuenta y mis datos' : 'Borrar mi cuenta'}</button>
         ${borrarPaso ? '<p class="err">Esto borra tu cuenta y lo que guardaste. No se puede deshacer.</p>' : ''}
       </div>`;
-      $('aOut').onclick = async () => { await A.signOut(A.a); dlg.close(); };
+      $('aOut').onclick = async () => {
+        if (timer && window.deelo) { clearTimeout(timer); timer = null; const d = window.deelo.estado(); try { await F.setDoc(ref(user), { perfil: d.perfil, gasto: d.gasto, actualizado: F.serverTimestamp() }); } catch (e) {} }
+        await A.signOut(A.a); dlg.close();
+        if (window.deelo && window.deelo.salir) window.deelo.salir();
+      };
       $('aDel').onclick = async () => {
         if (!borrarPaso) { borrarPaso = 1; render(); return; }
-        try { await F.deleteDoc(ref(user)); await A.deleteUser(user); dlg.close(); }
+        try { clearTimeout(timer); timer = null; await F.deleteDoc(ref(user)); await A.deleteUser(user); dlg.close(); if (window.deelo && window.deelo.salir) window.deelo.salir(); }
         catch (e) { borrarPaso = 0; render({ t: msg(e) }); }
       };
       return;
