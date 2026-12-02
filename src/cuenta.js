@@ -93,11 +93,10 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
       $('aOut').onclick = async () => {
         if (timer && window.deelo) { clearTimeout(timer); timer = null; const d = window.deelo.estado(); try { await F.setDoc(ref(user), { perfil: d.perfil, gasto: d.gasto, actualizado: F.serverTimestamp() }); } catch (e) {} }
         await A.signOut(A.a); dlg.close();
-        if (window.deelo && window.deelo.salir) window.deelo.salir();
       };
       $('aDel').onclick = async () => {
         if (!borrarPaso) { borrarPaso = 1; render(); return; }
-        try { clearTimeout(timer); timer = null; await F.deleteDoc(ref(user)); await A.deleteUser(user); dlg.close(); if (window.deelo && window.deelo.salir) window.deelo.salir(); }
+        try { clearTimeout(timer); timer = null; await F.deleteDoc(ref(user)); await A.deleteUser(user); dlg.close(); }
         catch (e) { borrarPaso = 0; render({ t: msg(e) }); }
       };
       return;
@@ -163,14 +162,18 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
       window.deeloEvento(nuevo ? 'sign_up' : 'login', { method: metodo });
     }
     primera = false;
+    const CON_CUENTA = 'deelo-con-cuenta';
     if (!u) {
       window.deeloCuenta = null;
+      let tuvo = false; try { tuvo = !!localStorage.getItem(CON_CUENTA); localStorage.removeItem(CON_CUENTA); } catch (e) {}
+      if (tuvo && window.deelo && window.deelo.salir) window.deelo.salir();
       if (window.deeloPlan) window.deeloPlan.set(null);
       btn.classList.remove('in');
       btn.textContent = 'Ingresar';
       if (dlg.open) render();
       return;
     }
+    try { localStorage.setItem(CON_CUENTA, '1'); } catch (e) {}
     btn.classList.add('in');
     const ini = (u.displayName || u.email || '?').trim().charAt(0).toUpperCase();
     btn.innerHTML = `<span class="av">${esc(ini)}</span><span class="lbl">Mi cuenta</span>`; btn.setAttribute("aria-label", "Mi cuenta");
