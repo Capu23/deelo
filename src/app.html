@@ -780,7 +780,6 @@ body[data-vista="mas"] #foot{display:none}
         <div class="masMenu" id="mDesk" hidden><button data-go="tarjetas">Mi billetera</button><button data-go="planes">Planes</button><button data-resumen="1">Resumen del mes</button><button data-go="todas">Todas las promos</button><button data-tour="1">Cómo usar deelo</button><button data-share="deelo">Compartir deelo</button><button data-faq="1">Preguntas frecuentes</button><button data-comentar="1">Contanos qué mejorar</button></div></div>
     </nav>
     <div class="topRight">
-      <button class="profileBtn" id="profileBtn" data-go="tarjetas"></button>
       <button class="acctBtn" id="acctBtn" hidden aria-haspopup="dialog">Ingresar</button>
     </div>
   </header>
@@ -4259,8 +4258,8 @@ body[data-vista="mas"] #foot{display:none}
   // ---------- banners, perfil, footer ----------
   function renderChrome(){
     const ents = Object.keys(P.ents);
-    document.getElementById('profileBtn').setAttribute('aria-label', ents.length ? `Mi billetera: ${ents.length} ${ents.length === 1 ? 'banco o billetera' : 'bancos y billeteras'}` : 'Mi billetera: elegí tus bancos y billeteras');
-    document.getElementById('profileBtn').innerHTML = ents.length
+    if(document.getElementById('profileBtn')) document.getElementById('profileBtn').setAttribute('aria-label', ents.length ? `Mi billetera: ${ents.length} ${ents.length === 1 ? 'banco o billetera' : 'bancos y billeteras'}` : 'Mi billetera: elegí tus bancos y billeteras');
+    if(document.getElementById('profileBtn')) document.getElementById('profileBtn').innerHTML = ents.length
       ? `<span class="stack">${ents.slice(0,3).map(k => eb(k)).join('')}${ents.length > 3 ? `<i class="eb more" aria-hidden="true">+${ents.length - 3}</i>` : ''}</span><span class="lbl">${ents.length} ${ents.length === 1 ? 'medio' : 'medios'}</span>`
       : `<span class="eb" style="background:var(--green);color:var(--green-ink)">+</span><span class="lbl">Mi billetera</span>`;
     const b = [];
@@ -4347,8 +4346,17 @@ body[data-vista="mas"] #foot{display:none}
     document.body.prepend(bar);
     bar.addEventListener('click', ev => { const b = ev.target.closest('[data-pplan]'); if(!b) return; try{ if(b.dataset.pplan) localStorage.setItem('deelo-plan-prueba', JSON.stringify(b.dataset.pplan)); else localStorage.removeItem('deelo-plan-prueba'); }catch(e){} location.reload(); });
   }
+  // Datos personales guardados en este navegador: se borran al cerrar sesión (quedan en la cuenta).
+  const DATOS_LOCALES = [KEY, KEY + '-gasto', 'deelo-ubicacion', 'deelo-ubicacion-no', 'deelo-vs-semana', 'deelo-si-visitas', 'deelo-ga-perfil'];
   window.deelo = {
     estado: () => ({perfil:P, gasto}),
+    salir(){
+      try{ DATOS_LOCALES.forEach(k => localStorage.removeItem(k)); localStorage.setItem('deelo-hola-vista', 'false'); }catch(e){}
+      P = {ents:{}, jubilado:false, online:false}; gasto = 80000; miPos = null; recibida = null;
+      renderEnts(); renderAll(); show('hoy');
+      document.getElementById('holaLogin').hidden = false; document.getElementById('landing').hidden = false; document.getElementById('holaIntro').hidden = true;
+      hola.setAttribute('aria-labelledby', 'holaTitulo'); abrirHola(); hola.scrollTop = 0;
+    },
     aplicar(d){
       if(d && d.perfil && d.perfil.ents){ P = {ents:d.perfil.ents, jubilado:!!d.perfil.jubilado, online:!!d.perfil.online, supers:Array.isArray(d.perfil.supers) ? d.perfil.supers : [], carrito:Array.isArray(d.perfil.carrito) ? d.perfil.carrito : (P.carrito || []), listas:Array.isArray(d.perfil.listas) ? d.perfil.listas : (P.listas || []), listaActual:d.perfil.listaActual || null, usos:Array.isArray(d.perfil.usos) ? d.perfil.usos : (P.usos || [])}; store.set(KEY, P); }
       limpiarPerfil(); reAgregarRecibida();
