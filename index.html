@@ -518,6 +518,7 @@ details.others[open] summary{margin-bottom:10px}
 .escCam video{width:100%;height:100%;object-fit:cover;display:block}
 .escMarco{position:absolute;left:8%;right:8%;top:24%;bottom:24%;pointer-events:none;border:3px solid #46c48a;border-radius:12px;box-shadow:0 0 0 9999px rgba(13,18,32,.35)}
 .escCtl{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:8px}.escCtl button{font:inherit;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:rgba(13,18,32,.55);color:#fff;cursor:pointer}.escCtl button[aria-pressed="true"]{background:#fff;color:#0d1220}
+.escDiag{font:12px/1.4 ui-monospace,monospace;color:var(--ink2);background:var(--sunk);border-radius:8px;padding:8px 10px;word-break:break-word;white-space:pre-line}
 .escMsg{font-size:14.5px;color:var(--ink);text-align:center}
 .escForm{display:flex;gap:8px}.escForm input{flex:1;min-width:0;border:1px solid var(--rule);border-radius:11px;padding:10px 12px;font:inherit;font-size:16px;background:var(--bg);color:var(--ink)}
 .escBanner{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:var(--green-soft);border-radius:var(--r-sm);padding:10px 12px;font-size:14px;font-weight:600}
@@ -807,7 +808,6 @@ body[data-vista="mas"] #foot{display:none}
         <div class="masMenu" id="mDesk" hidden><button data-go="tarjetas">Mi billetera</button><button data-go="planes">Planes</button><button data-resumen="1">Resumen del mes</button><button data-go="todas">Todas las promos</button><button data-tour="1">Cómo usar deelo</button><button data-share="deelo">Compartir deelo</button><button data-faq="1">Preguntas frecuentes</button><button data-comentar="1">Contanos qué mejorar</button></div></div>
     </nav>
     <div class="topRight">
-      <button class="profileBtn" id="profileBtn" data-go="tarjetas"></button>
       <button class="acctBtn" id="acctBtn" hidden aria-haspopup="dialog">Ingresar</button>
     </div>
   </header>
@@ -988,6 +988,7 @@ body[data-vista="mas"] #foot{display:none}
     <header class="lsVerHead"><h2 id="escTit">Escanear código de barras</h2><button class="btn ghost sm" id="escCerrar" type="button">Cerrar</button></header>
     <div class="escCam"><video id="escVideo" playsinline muted></video><i class="escMarco" aria-hidden="true"></i><div class="escCtl"><button type="button" id="escZoom" aria-pressed="false" hidden>Zoom 2x</button><button type="button" id="escLuz" aria-pressed="false" hidden>Linterna</button></div></div>
     <p class="escMsg" id="escMsg" role="status"></p>
+    <p class="escDiag" id="escDiag" hidden></p>
     <div class="col" style="gap:10px" id="escManual" hidden>
       <form class="escForm" id="escForm"><label class="sr" for="escCodigo">Código de barras</label><input id="escCodigo" inputmode="numeric" autocomplete="off" placeholder="O escribí los números del código"><button class="btn green sm" type="submit">Buscar</button></form>
       <button class="btn ghost sm" id="escOtro" type="button" style="align-self:flex-start">Escanear otro</button>
@@ -4056,7 +4057,13 @@ body[data-vista="mas"] #foot{display:none}
     return (10 - s % 10) % 10 === chk;
   }
   // Un código cuenta cuando sale igual dos veces seguidas (y con el dígito verificador bien).
+  const escD = {lector: '', camara: '', ajustes: '', leidos: []};
+  function escDiag(){
+    if(EN_DEELO) return; const el = document.getElementById('escDiag'); el.hidden = false;
+    el.textContent = `Lector: ${escD.lector} · Cámara: ${escD.camara} · ${escD.ajustes}\nLecturas: ${escD.leidos.join(' ') || '—'}`;
+  }
   function candidato(code){
+    escD.leidos = [code + (eanValido(code) ? '' : '✗')].concat(escD.leidos).slice(0, 6); escDiag();
     if(!eanValido(code)){ escUltimo = null; escVeces = 0; return; }
     if(code === escUltimo) escVeces++; else { escUltimo = code; escVeces = 1; }
     if(escVeces >= (String(code).length === 8 ? 3 : 2)){ escUltimo = null; escVeces = 0; leido(code); return true; }
@@ -4076,6 +4083,7 @@ body[data-vista="mas"] #foot{display:none}
     escTrack = escStream && escStream.getVideoTracks()[0];
     const cap = escTrack && escTrack.getCapabilities ? escTrack.getCapabilities() : {};
     const av = [];
+    try{ const st = escTrack.getSettings(); escD.camara = (escTrack.label || '?') + ` ${st.width}×${st.height}`; escD.ajustes = `enfoque: ${(cap.focusMode || ['?']).join('/')} · zoom: ${cap.zoom ? cap.zoom.min + '–' + cap.zoom.max : 'no'} · linterna: ${cap.torch ? 'sí' : 'no'}`; }catch(e){}
     if((cap.focusMode || []).includes('continuous')) av.push({focusMode: 'continuous'});
     if(cap.zoom && cap.zoom.max >= 1.6) av.push({zoom: Math.min(2, cap.zoom.max)});
     if(av.length) try{ await escTrack.applyConstraints({advanced: av}); }catch(e){}
@@ -4110,10 +4118,10 @@ body[data-vista="mas"] #foot{display:none}
     };
     try{
       if('BarcodeDetector' in window){
-        const det = new BarcodeDetector({formats: ['ean_13', 'ean_8', 'upc_a']});
+        const det = new BarcodeDetector({formats: ['ean_13', 'ean_8', 'upc_a']}); escD.lector = 'navegador'; escD.leidos = []; escDiag();
         const paso = async () => {
           if(!escActivo) return;
-          try{ if(recorte()){ const r = (await det.detect(cv) || []).map(x => x.rawValue).filter(eanValido).sort((a, b) => b.length - a.length); if(r[0] && candidato(r[0])) return; } }catch(e){}
+          try{ if(recorte()){ const todos = (await det.detect(cv) || []).map(x => x.rawValue), r = todos.filter(eanValido).sort((a, b) => b.length - a.length); if(!r.length && todos[0]) candidato(todos[0]); if(r[0] && candidato(r[0])) return; } }catch(e){}
           escTimer = setTimeout(paso, 120);
         };
         paso();
@@ -4122,7 +4130,7 @@ body[data-vista="mas"] #foot{display:none}
         if(!escLib) escLib = new Promise((ok, mal) => { const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js'; s.integrity = 'sha384-BzBxP10ZE72aitqj5UMmUsbKFliP/DZqA8Wq+BNNhlIJDGoEd1tpkMYXOg9+n6sB'; s.crossOrigin = 'anonymous'; s.onload = () => ok(window.ZXing); s.onerror = mal; document.head.appendChild(s); });
         const Z = await escLib; if(!escActivo) return;
         const hints = new Map(); hints.set(Z.DecodeHintType.POSSIBLE_FORMATS, [Z.BarcodeFormat.EAN_13, Z.BarcodeFormat.EAN_8, Z.BarcodeFormat.UPC_A]); hints.set(Z.DecodeHintType.TRY_HARDER, true);
-        const lector = new Z.MultiFormatReader(); lector.setHints(hints);
+        const lector = new Z.MultiFormatReader(); lector.setHints(hints); escD.lector = 'librería'; escD.leidos = []; escDiag();
         escMsg('Poné el código dentro del recuadro, a unos 15 cm. Si se ve borroso, alejalo un poco.');
         const paso = () => {
           if(!escActivo) return;
@@ -4278,8 +4286,8 @@ body[data-vista="mas"] #foot{display:none}
   // ---------- banners, perfil, footer ----------
   function renderChrome(){
     const ents = Object.keys(P.ents);
-    document.getElementById('profileBtn').setAttribute('aria-label', ents.length ? `Mi billetera: ${ents.length} ${ents.length === 1 ? 'banco o billetera' : 'bancos y billeteras'}` : 'Mi billetera: elegí tus bancos y billeteras');
-    document.getElementById('profileBtn').innerHTML = ents.length
+    if(document.getElementById('profileBtn')) document.getElementById('profileBtn').setAttribute('aria-label', ents.length ? `Mi billetera: ${ents.length} ${ents.length === 1 ? 'banco o billetera' : 'bancos y billeteras'}` : 'Mi billetera: elegí tus bancos y billeteras');
+    if(document.getElementById('profileBtn')) document.getElementById('profileBtn').innerHTML = ents.length
       ? `<span class="stack">${ents.slice(0,3).map(k => eb(k)).join('')}${ents.length > 3 ? `<i class="eb more" aria-hidden="true">+${ents.length - 3}</i>` : ''}</span><span class="lbl">${ents.length} ${ents.length === 1 ? 'medio' : 'medios'}</span>`
       : `<span class="eb" style="background:var(--green);color:var(--green-ink)">+</span><span class="lbl">Mi billetera</span>`;
     const b = [];
@@ -4366,8 +4374,20 @@ body[data-vista="mas"] #foot{display:none}
     document.body.prepend(bar);
     bar.addEventListener('click', ev => { const b = ev.target.closest('[data-pplan]'); if(!b) return; try{ if(b.dataset.pplan) localStorage.setItem('deelo-plan-prueba', JSON.stringify(b.dataset.pplan)); else localStorage.removeItem('deelo-plan-prueba'); }catch(e){} location.reload(); });
   }
+  // Datos personales guardados en este navegador: se borran al cerrar sesión (quedan en la cuenta).
+  const DATOS_LOCALES = [KEY, KEY + '-gasto', 'deelo-ubicacion', 'deelo-ubicacion-no', 'deelo-vs-semana', 'deelo-si-visitas', 'deelo-ga-perfil'];
   window.deelo = {
     estado: () => ({perfil:P, gasto}),
+    vaciar(){
+      try{ DATOS_LOCALES.forEach(k => localStorage.removeItem(k)); }catch(e){}
+      P = {ents:{}, jubilado:false, online:false}; gasto = 80000; miPos = null; recibida = null;
+      renderEnts(); renderAll();
+    },
+    salir(){
+      this.vaciar(); store.set('deelo-hola-vista', false); show('hoy');
+      document.getElementById('holaLogin').hidden = false; document.getElementById('landing').hidden = false; document.getElementById('holaIntro').hidden = true;
+      hola.setAttribute('aria-labelledby', 'holaTitulo'); abrirHola(); hola.scrollTop = 0;
+    },
     aplicar(d){
       if(d && d.perfil && d.perfil.ents){ P = {ents:d.perfil.ents, jubilado:!!d.perfil.jubilado, online:!!d.perfil.online, supers:Array.isArray(d.perfil.supers) ? d.perfil.supers : [], carrito:Array.isArray(d.perfil.carrito) ? d.perfil.carrito : (P.carrito || []), listas:Array.isArray(d.perfil.listas) ? d.perfil.listas : (P.listas || []), listaActual:d.perfil.listaActual || null, usos:Array.isArray(d.perfil.usos) ? d.perfil.usos : (P.usos || [])}; store.set(KEY, P); }
       limpiarPerfil(); reAgregarRecibida();
@@ -4392,7 +4412,12 @@ body[data-vista="mas"] #foot{display:none}
     hola.scrollTop = 0;
     hola.setAttribute('aria-labelledby', 'holaIntroTit');
   }
-  window.addEventListener('deelo:sesion', ev => { if(ev.detail.sesion && !hola.hidden && document.getElementById('holaIntro').hidden){ if(hasProfile()) cerrarHola('hoy'); else abrirIntro(); } });
+  // Al ingresar desde la bienvenida: si la cuenta ya tiene billetera, directo a Mi semana; si no, a elegirla.
+  // Se decide cuando llegó el perfil de la cuenta (con un margen por si la base no responde).
+  let holaEspera = null;
+  const holaDecidir = () => { clearTimeout(holaEspera); holaEspera = null; if(!hola.hidden && window.deeloSesion){ if(hasProfile()) cerrarHola('hoy'); else if(document.getElementById('holaIntro').hidden) abrirIntro(); } };
+  window.addEventListener('deelo:sesion', ev => { if(ev.detail.sesion && !hola.hidden){ clearTimeout(holaEspera); holaEspera = setTimeout(holaDecidir, 6000); } });
+  window.addEventListener('deelo:perfil-cargado', holaDecidir);
 
   // ---------- recorrido guiado para usuarios nuevos ----------
   // Primero la configuración (súper y tarjetas) y después las funciones. Ilumina cada parte de la app con un globito.
@@ -4584,6 +4609,6 @@ body[data-vista="mas"] #foot{display:none}
 })();
 </script>
 
-<script type="module" src="/src/cuenta.js"></script>
+<script type="module" src="/src/cuenta.js?v=94d7a8d1"></script>
 </body>
 </html>

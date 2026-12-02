@@ -90,10 +90,13 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
         <button class="btn danger" id="aDel">${borrarPaso ? 'Sí, borrar mi cuenta y mis datos' : 'Borrar mi cuenta'}</button>
         ${borrarPaso ? '<p class="err">Esto borra tu cuenta y lo que guardaste. No se puede deshacer.</p>' : ''}
       </div>`;
-      $('aOut').onclick = async () => { await A.signOut(A.a); dlg.close(); };
+      $('aOut').onclick = async () => {
+        if (timer && window.deelo) { clearTimeout(timer); timer = null; const d = window.deelo.estado(); try { await F.setDoc(ref(user), { perfil: d.perfil, gasto: d.gasto, actualizado: F.serverTimestamp() }); } catch (e) {} }
+        await A.signOut(A.a); dlg.close();
+      };
       $('aDel').onclick = async () => {
         if (!borrarPaso) { borrarPaso = 1; render(); return; }
-        try { await F.deleteDoc(ref(user)); await A.deleteUser(user); dlg.close(); }
+        try { clearTimeout(timer); timer = null; await F.deleteDoc(ref(user)); await A.deleteUser(user); dlg.close(); }
         catch (e) { borrarPaso = 0; render({ t: msg(e) }); }
       };
       return;
@@ -159,14 +162,19 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
       window.deeloEvento(nuevo ? 'sign_up' : 'login', { method: metodo });
     }
     primera = false;
+    const CON_CUENTA = 'deelo-con-cuenta';
     if (!u) {
       window.deeloCuenta = null;
+      let tuvo = false; try { tuvo = !!localStorage.getItem(CON_CUENTA); localStorage.removeItem(CON_CUENTA); } catch (e) {}
+      if (tuvo && window.deelo && window.deelo.salir) window.deelo.salir();
       if (window.deeloPlan) window.deeloPlan.set(null);
       btn.classList.remove('in');
       btn.textContent = 'Ingresar';
       if (dlg.open) render();
       return;
     }
+    let deOtra = false; try { const prev = localStorage.getItem(CON_CUENTA); deOtra = !!prev && prev !== u.uid; localStorage.setItem(CON_CUENTA, u.uid); } catch (e) {}
+    if (deOtra && window.deelo && window.deelo.vaciar) window.deelo.vaciar();
     btn.classList.add('in');
     const ini = (u.displayName || u.email || '?').trim().charAt(0).toUpperCase();
     btn.innerHTML = `<span class="av">${esc(ini)}</span><span class="lbl">Mi cuenta</span>`; btn.setAttribute("aria-label", "Mi cuenta");
@@ -175,6 +183,7 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
       if (snap.exists() && snap.data().perfil) window.deelo && window.deelo.aplicar(snap.data());
       else if (window.deelo) { const d = window.deelo.estado(); await F.setDoc(ref(u), { perfil: d.perfil, gasto: d.gasto, actualizado: F.serverTimestamp() }); }
     } catch (e) { /* sin conexión a la base: se sigue usando lo local */ }
+    window.dispatchEvent(new CustomEvent('deelo:perfil-cargado'));
     // Plan pago (planes/{uid}): lo escribe el servidor de cobro; la página solo lo lee.
     try { const pl = await F.getDoc(F.doc(F.db, 'planes', u.uid)); if (window.deeloPlan) window.deeloPlan.set(pl.exists() ? pl.data() : null); } catch (e) {}
     window.deeloCuenta = { guardar };
