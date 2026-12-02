@@ -4378,10 +4378,13 @@ body[data-vista="mas"] #foot{display:none}
   const DATOS_LOCALES = [KEY, KEY + '-gasto', 'deelo-ubicacion', 'deelo-ubicacion-no', 'deelo-vs-semana', 'deelo-si-visitas', 'deelo-ga-perfil'];
   window.deelo = {
     estado: () => ({perfil:P, gasto}),
-    salir(){
-      try{ DATOS_LOCALES.forEach(k => localStorage.removeItem(k)); localStorage.setItem('deelo-hola-vista', 'false'); }catch(e){}
+    vaciar(){
+      try{ DATOS_LOCALES.forEach(k => localStorage.removeItem(k)); }catch(e){}
       P = {ents:{}, jubilado:false, online:false}; gasto = 80000; miPos = null; recibida = null;
-      renderEnts(); renderAll(); show('hoy');
+      renderEnts(); renderAll();
+    },
+    salir(){
+      this.vaciar(); store.set('deelo-hola-vista', false); show('hoy');
       document.getElementById('holaLogin').hidden = false; document.getElementById('landing').hidden = false; document.getElementById('holaIntro').hidden = true;
       hola.setAttribute('aria-labelledby', 'holaTitulo'); abrirHola(); hola.scrollTop = 0;
     },
@@ -4601,6 +4604,6 @@ body[data-vista="mas"] #foot{display:none}
 })();
 </script>
 
-<script type="module" src="/src/cuenta.js?v=8266c51a"></script>
+<script type="module" src="/src/cuenta.js?v=0b6252ef"></script>
 </body>
 </html>
