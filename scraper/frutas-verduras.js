@@ -98,7 +98,10 @@ function elegir(cands, it) {
         ...(await get(`${SUPERS[s]}/api/catalog_system/pub/products/search?ft=${encodeURIComponent(termino)}&_from=50&_to=99`) || [])];
       const cands = d.filter(p => /frut|verdu|hortaliz/i.test((p.categories || []).join(' '))).map(p => {
         const i = (p.items || [])[0] || {}, o = ((i.sellers || [])[0] || {}).commertialOffer || {};
-        return { nombre: p.productName, precio: Number(o.Price) || 0, medida: i.measurementUnit, disponible: (o.AvailableQuantity || 0) > 0, url: `${SUPERS[s]}/${p.linkText}/p` };
+        // Día publica el precio de la pieza entera cuando vende por pieza (p. ej. sandía de unos 3 kg: unitMultiplier 3).
+        // Jumbo, Disco, Vea y Carrefour informan el precio por kilo aunque el multiplicador sea 0,5 o 0,3.
+        const mult = s === 'dia' && i.measurementUnit === 'kg' && Number(i.unitMultiplier) > 1 ? Number(i.unitMultiplier) : 1;
+        return { nombre: p.productName, precio: (Number(o.Price) || 0) / mult, medida: i.measurementUnit, disponible: (o.AvailableQuantity || 0) > 0, url: `${SUPERS[s]}/${p.linkText}/p` };
       }).filter(c => c.precio > 0);
       const { elegido, otros } = elegir(cands, it);
       if (elegido) fila.p[s] = { precio: Math.round(elegido.pu * 100) / 100, nombre: elegido.nombre, url: elegido.url };
