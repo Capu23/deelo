@@ -4412,7 +4412,12 @@ body[data-vista="mas"] #foot{display:none}
     hola.scrollTop = 0;
     hola.setAttribute('aria-labelledby', 'holaIntroTit');
   }
-  window.addEventListener('deelo:sesion', ev => { if(ev.detail.sesion && !hola.hidden && document.getElementById('holaIntro').hidden){ if(hasProfile()) cerrarHola('hoy'); else abrirIntro(); } });
+  // Al ingresar desde la bienvenida: si la cuenta ya tiene billetera, directo a Mi semana; si no, a elegirla.
+  // Se decide cuando llegó el perfil de la cuenta (con un margen por si la base no responde).
+  let holaEspera = null;
+  const holaDecidir = () => { clearTimeout(holaEspera); holaEspera = null; if(!hola.hidden && window.deeloSesion){ if(hasProfile()) cerrarHola('hoy'); else if(document.getElementById('holaIntro').hidden) abrirIntro(); } };
+  window.addEventListener('deelo:sesion', ev => { if(ev.detail.sesion && !hola.hidden){ clearTimeout(holaEspera); holaEspera = setTimeout(holaDecidir, 6000); } });
+  window.addEventListener('deelo:perfil-cargado', holaDecidir);
 
   // ---------- recorrido guiado para usuarios nuevos ----------
   // Primero la configuración (súper y tarjetas) y después las funciones. Ilumina cada parte de la app con un globito.
@@ -4604,6 +4609,6 @@ body[data-vista="mas"] #foot{display:none}
 })();
 </script>
 
-<script type="module" src="/src/cuenta.js?v=0b6252ef"></script>
+<script type="module" src="/src/cuenta.js?v=94d7a8d1"></script>
 </body>
 </html>
