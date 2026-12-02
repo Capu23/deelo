@@ -173,7 +173,8 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
       if (dlg.open) render();
       return;
     }
-    try { localStorage.setItem(CON_CUENTA, '1'); } catch (e) {}
+    let deOtra = false; try { const prev = localStorage.getItem(CON_CUENTA); deOtra = !!prev && prev !== u.uid; localStorage.setItem(CON_CUENTA, u.uid); } catch (e) {}
+    if (deOtra && window.deelo && window.deelo.vaciar) window.deelo.vaciar();
     btn.classList.add('in');
     const ini = (u.displayName || u.email || '?').trim().charAt(0).toUpperCase();
     btn.innerHTML = `<span class="av">${esc(ini)}</span><span class="lbl">Mi cuenta</span>`; btn.setAttribute("aria-label", "Mi cuenta");
