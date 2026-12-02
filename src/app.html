@@ -3146,12 +3146,21 @@ body[data-vista="mas"] #foot{display:none}
   let PX = null, pxCat = '', pxDay = null, pxCargando = false; // con billetera configurada se usan siempre tus descuentos; sin billetera, precio de lista
   const normTxt = t => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   let pxProm = null;
+  // precios.json viene achicado (ver scraper/precios-compacto.js): se arman las fotos y los links completos.
+  function expandirPrecios(px){
+    const img = px.img || {};
+    for(const p of px.productos){
+      if(p.i && /^[a-z]:\d+$/.test(p.i) && img[p.i[0]]) p.i = img[p.i[0]] + p.i.slice(2) + '/p.jpg';
+      let ref = null;
+      for(const v of Object.values(p.p)){ if(typeof v[3] === 'string'){ if(ref === null) ref = v[3]; } else if(v[3] === 1 && ref !== null) v[3] = ref; }
+    }
+  }
   function cargarPrecios(){
     if(PX) return Promise.resolve();
     if(pxProm) return pxProm;
     pxCargando = true;
     pxProm = (async () => {
-      try{ const r = await fetch('data/precios.json', {cache:'no-cache'}); if(!r.ok) throw 0; PX = await r.json(); PX.productos.forEach(p => p.k = normTxt(p.n + ' ' + p.c)); }
+      try{ const r = await fetch('data/precios.json', {cache:'no-cache'}); if(!r.ok) throw 0; PX = await r.json(); expandirPrecios(PX); PX.productos.forEach(p => p.k = normTxt(p.n + ' ' + p.c)); }
       catch(e){ document.getElementById('pxSub').textContent = 'No pudimos cargar los precios. Probá recargar la página.'; document.getElementById('cxSub').textContent = 'No pudimos cargar los precios. Probá recargar la página.'; }
       pxCargando = false; if(PX && !document.getElementById('view-precios').hidden) renderPrecios();
     })();
