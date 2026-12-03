@@ -89,7 +89,7 @@ if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
   };
   // Frutas y verduras (canasta fija por kilo, de frutas-verduras.js) como una categoría más.
   console.log('frutas y verduras:', require('./sumar-fv').sumarFV(data));
-  fs.writeFileSync(path.join(ROOT, 'data/precios.json'), JSON.stringify(data));
+  fs.writeFileSync(path.join(ROOT, 'data/precios.json'), JSON.stringify(require('./precios-compacto').compactar(data)));
   if (Object.values(SKU_CENCOSUD).some(m => Object.keys(m).length)) fs.writeFileSync(path.join(ROOT, 'data/skus-cencosud.json'), JSON.stringify(SKU_CENCOSUD));
 
   // Historial: una foto chica por semana en data/historial/AAAA-MM-DD.json, base para "subió/bajó",
