@@ -308,6 +308,12 @@
    "marca": "Milka"
   },
   {
+   "ean": "7790040133587",
+   "nombre": "Alfajor mini torta Aguila 69 g",
+   "categoria": "Almacén",
+   "marca": "Aguila"
+  },
+  {
    "ean": "7798359560445",
    "nombre": "Alfajor negro Marley 80 grs",
    "categoria": "Almacén",
@@ -4100,6 +4106,12 @@
    "marca": "Cofler"
   },
   {
+   "ean": "7790580126735",
+   "nombre": "Tableta de chocolate Cofler Extra Chocotorta 46 grs",
+   "categoria": "Almacén",
+   "marca": "Cofler"
+  },
+  {
    "ean": "7790580124274",
    "nombre": "Tableta de chocolate Cofler Extra Cookies Cream 46 grs",
    "categoria": "Almacén",
@@ -5120,10 +5132,22 @@
    "marca": "Aquarius"
   },
   {
+   "ean": "7799155000333",
+   "nombre": "Agua saborizada de manzana Levité sin gas 2,25 lts",
+   "categoria": "Bebidas",
+   "marca": "Levité"
+  },
+  {
    "ean": "7790895641237",
    "nombre": "Agua saborizada de naranja Aquarius 1,5 lts",
    "categoria": "Bebidas",
    "marca": "Aquarius"
+  },
+  {
+   "ean": "7799155000340",
+   "nombre": "Agua saborizada de naranja Levité sin gas 2,25 lts",
+   "categoria": "Bebidas",
+   "marca": "Levité"
   },
   {
    "ean": "7790895640476",
@@ -5138,6 +5162,12 @@
    "marca": "Aquarius"
   },
   {
+   "ean": "7799155000463",
+   "nombre": "Agua saborizada de pera Levité sin gas 2,25 lts",
+   "categoria": "Bebidas",
+   "marca": "Levité"
+  },
+  {
    "ean": "7790895640490",
    "nombre": "Agua saborizada de pomelo Aquarius 1,5 lts",
    "categoria": "Bebidas",
@@ -5148,6 +5178,12 @@
    "nombre": "Agua saborizada de pomelo Aquarius 2,25 lts",
    "categoria": "Bebidas",
    "marca": "Aquarius"
+  },
+  {
+   "ean": "7799155000876",
+   "nombre": "Agua saborizada de pomelo Levité sin gas 2,25 lts",
+   "categoria": "Bebidas",
+   "marca": "Levité"
   },
   {
    "ean": "7799155001392",
@@ -5630,6 +5666,18 @@
    "marca": "Powerade"
   },
   {
+   "ean": "8008440222008",
+   "nombre": "Cerveza blanca Peroni porrón 330 ml",
+   "categoria": "Bebidas",
+   "marca": "Peroni"
+  },
+  {
+   "ean": "7798339251509",
+   "nombre": "Cerveza Guinnes Extra Stout 473 ml",
+   "categoria": "Bebidas",
+   "marca": "Guinnes"
+  },
+  {
    "ean": "7898953990157",
    "nombre": "Cerveza Lager Estrella Galicia en lata 473 ml",
    "categoria": "Bebidas",
@@ -5812,6 +5860,12 @@
   {
    "ean": "7790895012259",
    "nombre": "Gaseosa cola Coca Cola Zero 1,75 lts",
+   "categoria": "Bebidas",
+   "marca": "Coca Cola"
+  },
+  {
+   "ean": "7790895067570",
+   "nombre": "Gaseosa cola Coca Cola Zero 2,25 lts",
    "categoria": "Bebidas",
    "marca": "Coca Cola"
   },
@@ -7238,6 +7292,12 @@
    "marca": "Finca La Linda"
   },
   {
+   "ean": "7790762050124",
+   "nombre": "Vino tinto Malbec La Mascota 750 ml",
+   "categoria": "Bebidas",
+   "marca": "La Mascota"
+  },
+  {
    "ean": "7798123970098",
    "nombre": "Vino tinto Malbec Las Perdices 750 ml",
    "categoria": "Bebidas",
@@ -7929,13 +7989,13 @@
   },
   {
    "ean": "7791337007918",
-   "nombre": "Bebida a base de almendras sin azúcar Silk 1lt",
+   "nombre": "Bebida a base de almendras Silk sin azúcar 1 L",
    "categoria": "Lácteos y frescos",
    "marca": "Silk"
   },
   {
    "ean": "7791337007932",
-   "nombre": "Bebida a base de coco sin azúcar Silk 1 lt",
+   "nombre": "Bebida a base de coco Silk sin azúcar 1 L",
    "categoria": "Lácteos y frescos",
    "marca": "Silk"
   },
@@ -8060,36 +8120,6 @@
    "marca": "Tonadita"
   },
   {
-   "ean": "7791337010604",
-   "nombre": "Danette Flan con caramelo Pack 2 uni",
-   "categoria": "Lácteos y frescos",
-   "marca": "Danette"
-  },
-  {
-   "ean": "7791337010710",
-   "nombre": "Danette flan con dulce de leche Pack 2 uni",
-   "categoria": "Lácteos y frescos",
-   "marca": "Danette"
-  },
-  {
-   "ean": "7791337010574",
-   "nombre": "Danette postre crema americana Pack 2 uni",
-   "categoria": "Lácteos y frescos",
-   "marca": "Danette"
-  },
-  {
-   "ean": "7791337010598",
-   "nombre": "Danette postre sabor chocolate Pack 2 uni",
-   "categoria": "Lácteos y frescos",
-   "marca": "Danette"
-  },
-  {
-   "ean": "7791337010581",
-   "nombre": "Danette postre sabor dulce de leche Pack 2 uni",
-   "categoria": "Lácteos y frescos",
-   "marca": "Danette"
-  },
-  {
    "ean": "7790580504410",
    "nombre": "Dulce de batata Arcor 500 g.",
    "categoria": "Lácteos y frescos",
@@ -8130,6 +8160,30 @@
    "nombre": "Finlandia light sin sal agregada 290 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Finlandia"
+  },
+  {
+   "ean": "7791337010604",
+   "nombre": "Flan Danette con caramelo pack x2 95 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Danette"
+  },
+  {
+   "ean": "7791337010710",
+   "nombre": "Flan Danette con dulce de leche pack x2 95 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Danette"
+  },
+  {
+   "ean": "7791337010666",
+   "nombre": "Flan La Serenísima sabor vainilla pack x2 95 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010635",
+   "nombre": "Flan Ser con caramelo pack x2 95 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Ser"
   },
   {
    "ean": "7798334803208",
@@ -8258,12 +8312,6 @@
    "marca": "La Serenísima"
   },
   {
-   "ean": "7791337010666",
-   "nombre": "La Serenísima Flan vainilla 190 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
    "ean": "7790742172105",
    "nombre": "La Serenisima Protein Chocolate intenso 1L",
    "categoria": "Lácteos y frescos",
@@ -8283,13 +8331,13 @@
   },
   {
    "ean": "7791337007253",
-   "nombre": "Leche chocolatada ​Cindor 1 lt",
+   "nombre": "Leche chocolatada Cindor 1 L",
    "categoria": "Lácteos y frescos",
    "marca": "Cindor"
   },
   {
    "ean": "7791337007260",
-   "nombre": "Leche chocolatada ​Cindor 200 ml",
+   "nombre": "Leche chocolatada Cindor 200 ml",
    "categoria": "Lácteos y frescos",
    "marca": "Cindor"
   },
@@ -8372,20 +8420,20 @@
    "marca": "Tregar"
   },
   {
-   "ean": "7791337007802",
-   "nombre": "Leche fermentada Actimel sabor frutilla 100 cc.",
+   "ean": "7791337009424",
+   "nombre": "Leche fermentada Actimel Kids sabor frutilla 100 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Actimel"
   },
   {
-   "ean": "7791337009424",
-   "nombre": "Leche fermentada Kids sabor frutilla dulce Actimel 100 grs",
+   "ean": "7791337007802",
+   "nombre": "Leche fermentada Actimel sabor frutilla 100 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Actimel"
   },
   {
    "ean": "7791337007819",
-   "nombre": "Leche fermentada multifruta Actimel 100 g.",
+   "nombre": "Leche fermentada Actimel sabor multifruta 100 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Actimel"
   },
@@ -8577,57 +8625,93 @@
   },
   {
    "ean": "7791337008113",
-   "nombre": "Postre chocolate con crema Danette 100 grs",
+   "nombre": "Postre Danette sabor chocolate con crema 100 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Danette"
   },
   {
-   "ean": "7791337010703",
-   "nombre": "Postre Danette de pistacho pack x2 95 grs",
+   "ean": "7791337010598",
+   "nombre": "Postre Danette sabor chocolate pack x2 95 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Danette"
   },
   {
    "ean": "7791337009608",
-   "nombre": "Postre de chocolate Danette pack x4 95 g.",
+   "nombre": "Postre Danette sabor chocolate pack x4 95 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Danette"
+  },
+  {
+   "ean": "7791337010574",
+   "nombre": "Postre Danette sabor crema americana pack x2 95 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Danette"
+  },
+  {
+   "ean": "7791337008106",
+   "nombre": "Postre Danette sabor dulce de leche con crema 100 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Danette"
+  },
+  {
+   "ean": "7791337010581",
+   "nombre": "Postre Danette sabor dulce de leche pack x2 95 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Danette"
+  },
+  {
+   "ean": "7791337010703",
+   "nombre": "Postre Danette sabor pistacho pack x2 95 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Danette"
   },
   {
    "ean": "7791337010642",
-   "nombre": "Postre de chocolate La Serenísima pack x2 95 grs",
+   "nombre": "Postre La Serenísima sabor chocolate pack x2 95 grs",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337010628",
-   "nombre": "Postre de dulce de leche Ser Deli pack x2 95 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Ser"
   },
   {
    "ean": "7791337010659",
-   "nombre": "Postre de vainilla La Serenísima pack x2 95 grs",
+   "nombre": "Postre La Serenísima sabor vainilla pack x2 95 grs",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
   },
   {
-   "ean": "7791337008106",
-   "nombre": "Postre dulce de leche con crema Danette 100 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Danette"
-  },
-  {
    "ean": "7791337010611",
-   "nombre": "Postre Ser chocolate 190 grs",
+   "nombre": "Postre Ser sabor chocolate pack x2 95 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
   },
   {
-   "ean": "7791337010635",
-   "nombre": "Postre Ser flan con caramelo 190 grs",
+   "ean": "7791337010628",
+   "nombre": "Postre Ser sabor dulce de leche pack x2 95 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
+  },
+  {
+   "ean": "7791337010673",
+   "nombre": "Postre Serenito sabor dulce de leche pack x2 95 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Serenito"
+  },
+  {
+   "ean": "7791337008489",
+   "nombre": "Postre Serenito sabor vainilla con chocobombas 118 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Serenito"
+  },
+  {
+   "ean": "7791337008472",
+   "nombre": "Postre Serenito sabor vainilla con Rocklets 120 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Serenito"
+  },
+  {
+   "ean": "7791337010680",
+   "nombre": "Postre Serenito sabor vainilla pack x2 95 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Serenito"
   },
   {
    "ean": "7798338291520",
@@ -8649,21 +8733,21 @@
   },
   {
    "ean": "7791337061385",
-   "nombre": "Queso blanco balance Casancrem 290 grs",
+   "nombre": "Queso blanco Casancrem Balance 290 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Casancrem"
   },
   {
    "ean": "7791337061507",
-   "nombre": "Queso blanco balance Casancrem 500 grs",
+   "nombre": "Queso blanco Casancrem Balance 500 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Casancrem"
   },
   {
-   "ean": "7791337061439",
-   "nombre": "Queso blanco light La SerenÍsima Clásico 290 grs",
+   "ean": "7791337060944",
+   "nombre": "Queso blanco Casancrem light sin sal agregada 290 grs",
    "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
+   "marca": "Casancrem"
   },
   {
    "ean": "7791337061422",
@@ -8684,14 +8768,32 @@
    "marca": "Tregar"
   },
   {
-   "ean": "7791337061491",
-   "nombre": "Queso crema Casancrem clásico 500 grs",
+   "ean": "7791337061439",
+   "nombre": "Queso blanco untable La Serenísima light 290 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337009851",
+   "nombre": "Queso blanco untable La Serenísima light 460 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337009844",
+   "nombre": "Queso blanco untable La Serenísima original 460 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337061361",
+   "nombre": "Queso crema Casancrem clásico 290 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Casancrem"
   },
   {
-   "ean": "7791337061361",
-   "nombre": "Queso crema clásico Casancrem 290 grs",
+   "ean": "7791337061491",
+   "nombre": "Queso crema Casancrem clásico 500 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Casancrem"
   },
@@ -8756,12 +8858,6 @@
    "marca": "La Serenísima"
   },
   {
-   "ean": "7791337060944",
-   "nombre": "Queso Light sin sal agregada Casancrem 290 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Casancrem"
-  },
-  {
    "ean": "7794820903704",
    "nombre": "Queso mozzarella feteado Adler 144 grs",
    "categoria": "Lácteos y frescos",
@@ -8804,18 +8900,6 @@
    "marca": "Finlandia"
   },
   {
-   "ean": "7791337009844",
-   "nombre": "Queso Untable La SerenÍsima Clásico 460 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337009851",
-   "nombre": "Queso Untable La SerenÍsima Light 460 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
    "ean": "7790742321800",
    "nombre": "Queso untable light Finlandia pote 180 g.",
    "categoria": "Lácteos y frescos",
@@ -8856,36 +8940,6 @@
    "nombre": "Ricotta entera García bajo sodio en sachet 500 g.",
    "categoria": "Lácteos y frescos",
    "marca": "García"
-  },
-  {
-   "ean": "7791337010475",
-   "nombre": "Sachet yogur descremado frutilla La Serenísima Nutrición Activa 900 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337010468",
-   "nombre": "Sachet yogur descremado sabor vainilla La Serenísima Nutrición Activa 900 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337010376",
-   "nombre": "Sachet yogur entero sabor durazno La Serenísima Nutrición Activa 900 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337010215",
-   "nombre": "Sachet yogur entero sabor frutilla La Serenísima Nutrición Activa 900 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337010369",
-   "nombre": "Sachet yogur entero sabor vainilla La Serenísima Nutrición Activa 900 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
   },
   {
    "ean": "7798013100697",
@@ -8984,30 +9038,6 @@
    "marca": "Lario"
   },
   {
-   "ean": "7791337010673",
-   "nombre": "Serenito postre dulce de leche 190 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Serenito"
-  },
-  {
-   "ean": "7791337010680",
-   "nombre": "Serenito postre vainilla 190 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Serenito"
-  },
-  {
-   "ean": "7791337008489",
-   "nombre": "Serenito postre vainilla con chocobombas 118 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Serenito"
-  },
-  {
-   "ean": "7791337008472",
-   "nombre": "Serenito postre vainilla con rocklets 120 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Serenito"
-  },
-  {
    "ean": "7790070622020",
    "nombre": "Tapa para empanada criolla La salteña mas crocantes 12 uni",
    "categoria": "Lácteos y frescos",
@@ -9057,15 +9087,21 @@
   },
   {
    "ean": "7791337007666",
-   "nombre": "Yogur batido con cereales con miel Ser 166 grs",
+   "nombre": "Yogur batido con cereales y miel Ser 166 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
   },
   {
-   "ean": "7791337010772",
-   "nombre": "Yogur batido con proteínas sabor vainilla caramel 175 grs",
+   "ean": "7791337008663",
+   "nombre": "Yogur batido Danonino sabor frutilla 80,5 grs",
    "categoria": "Lácteos y frescos",
-   "marca": "Ser"
+   "marca": "Danonino"
+  },
+  {
+   "ean": "7791337008656",
+   "nombre": "Yogur batido Danonino sabor vainilla 80,5 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Danonino"
   },
   {
    "ean": "7798136870675",
@@ -9081,133 +9117,217 @@
   },
   {
    "ean": "7791337008236",
-   "nombre": "Yogur batido frutilla Gran Compra 120 grs",
+   "nombre": "Yogur batido Gran Compra sabor frutilla 120 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Gran Compra"
+  },
+  {
+   "ean": "7791337008212",
+   "nombre": "Yogur batido Gran Compra sabor vainilla 120 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Gran Compra"
   },
   {
    "ean": "7791337008571",
-   "nombre": "Yogur batido sabor frutos rojos Ser Calci+ 120 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Ser"
-  },
-  {
-   "ean": "7791337007208",
-   "nombre": "Yogur batido sabor natural Ser 300 grs",
+   "nombre": "Yogur batido Ser Calci+ sabor frutos rojos 120 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
   },
   {
    "ean": "7791337008564",
-   "nombre": "Yogur batido sabor vainilla Ser Calci+ 120 grs",
+   "nombre": "Yogur batido Ser Calci+ sabor vainilla 120 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
   },
   {
    "ean": "7791337009677",
-   "nombre": "Yogur batido Ser PRO + con proteínas sabor frutos rojos 175 grs",
+   "nombre": "Yogur batido Ser PRO+ 15 g de proteínas sabor frutos rojos 175 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
   },
   {
    "ean": "7791337009660",
-   "nombre": "Yogur batido Ser PRO+ con proteínas sabor natural 175 grs",
+   "nombre": "Yogur batido Ser PRO+ 15 g de proteínas sabor natural 175 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
   },
   {
-   "ean": "7791337008212",
-   "nombre": "Yogur batido vainilla Gran Compra 120 grs",
+   "ean": "7791337010772",
+   "nombre": "Yogur batido Ser PRO+ 15 g de proteínas sabor vainilla caramel 175 grs",
    "categoria": "Lácteos y frescos",
-   "marca": "Gran Compra"
+   "marca": "Ser"
+  },
+  {
+   "ean": "7791337008670",
+   "nombre": "Yogur bebible Danonino sabor frutilla 100 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Danonino"
+  },
+  {
+   "ean": "7791337008694",
+   "nombre": "Yogur bebible Danonino sabor frutilla 185 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Danonino"
   },
   {
    "ean": "7791337008687",
-   "nombre": "Yogur bebible Danonino de vainilla en botella 100 ml",
+   "nombre": "Yogur bebible Danonino sabor vainilla 100 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Danonino"
+  },
+  {
+   "ean": "7791337008700",
+   "nombre": "Yogur bebible Danonino sabor vainilla 185 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Danonino"
   },
   {
    "ean": "7791337009684",
-   "nombre": "Yogur bebible entero de frutilla Gran Compra 900 g.",
+   "nombre": "Yogur bebible Gran Compra sabor frutilla 900 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Gran Compra"
   },
   {
    "ean": "7791337009691",
-   "nombre": "Yogur bebible entero de vainilla Gran Compra 900 g.",
+   "nombre": "Yogur bebible Gran Compra sabor vainilla 900 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Gran Compra"
   },
   {
-   "ean": "7791337009639",
-   "nombre": "Yogur bebible sabor frutilla Ser 900 grs",
+   "ean": "7791337010475",
+   "nombre": "Yogur bebible La Serenísima descremado sabor frutilla sachet 900 grs",
    "categoria": "Lácteos y frescos",
-   "marca": "Ser"
+   "marca": "La Serenísima"
   },
   {
-   "ean": "7791337009622",
-   "nombre": "Yogur bebible sabor vainilla Ser 900 grs",
+   "ean": "7791337010468",
+   "nombre": "Yogur bebible La Serenísima descremado sabor vainilla sachet 900 grs",
    "categoria": "Lácteos y frescos",
-   "marca": "Ser"
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010376",
+   "nombre": "Yogur bebible La Serenísima entero sabor durazno sachet 900 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010512",
+   "nombre": "Yogur bebible La Serenísima entero sabor frutilla sachet 1,3 kg",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010215",
+   "nombre": "Yogur bebible La Serenísima entero sabor frutilla sachet 900 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010505",
+   "nombre": "Yogur bebible La Serenísima entero sabor vainilla sachet 1,3 kg",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010369",
+   "nombre": "Yogur bebible La Serenísima entero sabor vainilla sachet 900 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
   },
   {
    "ean": "7791337010765",
-   "nombre": "Yogur Bebible Ser Pro+ con proteínas sabor banana 190 grs",
+   "nombre": "Yogur bebible Ser PRO+ 15 g de proteínas sabor banana 190 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
   },
   {
    "ean": "7791337009820",
-   "nombre": "Yogur bebible Ser PRO+ con proteínas sabor frutillas y arándanos 190 grs",
+   "nombre": "Yogur bebible Ser PRO+ 15 g de proteínas sabor frutilla y arándanos 190 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
   },
   {
    "ean": "7791337939813",
-   "nombre": "Yogur bebible Ser PRO+ con proteínas sabor vainilla 190 grs",
+   "nombre": "Yogur bebible Ser PRO+ 15 g de proteínas sabor vainilla 190 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Ser"
+  },
+  {
+   "ean": "7791337009639",
+   "nombre": "Yogur bebible Ser sabor frutilla 900 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Ser"
+  },
+  {
+   "ean": "7791337009622",
+   "nombre": "Yogur bebible Ser sabor vainilla 900 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
   },
   {
    "ean": "7791337008588",
-   "nombre": "Yogur colchón sabor frutilla dulce Ser 175 grs",
+   "nombre": "Yogur con colchón Ser sabor frutilla 175 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
   },
   {
-   "ean": "7791337010437",
-   "nombre": "Yogur Cremoso Entero Durazno La Serenísima Nutrición Activa 120 grs",
+   "ean": "7791337010291",
+   "nombre": "Yogur cremoso con cereales La Serenísima descremado 157 grs",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
   },
   {
-   "ean": "7791337010260",
-   "nombre": "Yogur Cremoso Entero Frutilla La Serenísima Nutrición Activa 120 grs",
+   "ean": "7791337010444",
+   "nombre": "Yogur cremoso con cereales La Serenísima entero 159 grs",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
   },
   {
-   "ean": "7791337010406",
-   "nombre": "Yogur Cremoso Entero Frutilla La Serenísima Nutrición Activa 480 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337010208",
-   "nombre": "Yogur Cremoso Entero Vainilla La Serenísima Nutrición Activa 120 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337010390",
-   "nombre": "Yogur Cremoso Entero Vainilla La Serenísima Nutrición Activa 480 grs",
+   "ean": "7791337010451",
+   "nombre": "Yogur cremoso con Rocklets La Serenísima entero 164 grs",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
   },
   {
    "ean": "7791337010314",
-   "nombre": "Yogur Cremoso Frutilla Descremado La Serenísima Nutrición Activa 120grs",
+   "nombre": "Yogur cremoso La Serenísima descremado sabor frutilla 120 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010307",
+   "nombre": "Yogur cremoso La Serenísima descremado sabor vainilla 120 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010437",
+   "nombre": "Yogur cremoso La Serenísima entero sabor durazno 120 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010260",
+   "nombre": "Yogur cremoso La Serenísima entero sabor frutilla 120 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010406",
+   "nombre": "Yogur cremoso La Serenísima entero sabor frutilla pack x4 120 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010208",
+   "nombre": "Yogur cremoso La Serenísima entero sabor vainilla 120 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010390",
+   "nombre": "Yogur cremoso La Serenísima entero sabor vainilla pack x4 120 grs",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
   },
@@ -9216,54 +9336,6 @@
    "nombre": "Yogur cremoso Milkaut sabor natural en pote 180 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Milkaut"
-  },
-  {
-   "ean": "7791337010727",
-   "nombre": "Yogur cremoso sabor natural La Serenísima Nutrición Activa 120 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337010307",
-   "nombre": "Yogur Cremoso Vainilla Descremado La Serenísima Nutrición Activa 120 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337008663",
-   "nombre": "Yogur Danonino Batido Sabor Frutilla 80,5 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Danonino"
-  },
-  {
-   "ean": "7791337008656",
-   "nombre": "Yogur Danonino Batido Sabor Vainilla 80,5 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Danonino"
-  },
-  {
-   "ean": "7791337008670",
-   "nombre": "Yogur Danonino Bebible Sabor Frutilla 100 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Danonino"
-  },
-  {
-   "ean": "7791337008694",
-   "nombre": "Yogur Danonino bebible Sabor Frutilla 185 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Danonino"
-  },
-  {
-   "ean": "7791337008700",
-   "nombre": "Yogur Danonino bebible Sabor Vainilla 185 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Danonino"
-  },
-  {
-   "ean": "7791337010291",
-   "nombre": "Yogur Descremado Cremoso con cereales La Serenísima Nutrición Activa 157 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
   },
   {
    "ean": "7793913013559",
@@ -9288,18 +9360,6 @@
    "nombre": "Yogur descremado natural Milkaut tetra 950 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Milkaut"
-  },
-  {
-   "ean": "7791337010444",
-   "nombre": "Yogur entero cremoso con cereales La Serenísima Nutrición Activa 159 grs (yogur 145g + cereal 14g)",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337010451",
-   "nombre": "Yogur entero cremoso con Rocklets La Serenísima Nutrición Activa 164 grs (yogur 140 grs + cereal 24 grs)",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
   },
   {
    "ean": "7794820903056",
@@ -9344,18 +9404,6 @@
    "marca": "Dahi"
   },
   {
-   "ean": "7791337010338",
-   "nombre": "Yogur firme descremado sabor frutilla La Serenísima Nutrición Activa 190 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337010321",
-   "nombre": "Yogur firme descremado sabor vainilla La Serenísima Nutrición Activa 190 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
    "ean": "7794820903247",
    "nombre": "Yogur firme enteo Milkaut de vainilla en pote 180 g.",
    "categoria": "Lácteos y frescos",
@@ -9368,38 +9416,50 @@
    "marca": "Milkaut"
   },
   {
+   "ean": "7791337010338",
+   "nombre": "Yogur firme La Serenísima descremado sabor frutilla 190 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010321",
+   "nombre": "Yogur firme La Serenísima descremado sabor vainilla 190 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
    "ean": "7791337010413",
-   "nombre": "Yogur Firme Entero Sabor Frutilla La Serenísima Nutrición Activa 120 grs",
+   "nombre": "Yogur firme La Serenísima entero sabor frutilla 120 grs",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
   },
   {
    "ean": "7791337010185",
-   "nombre": "Yogur firme entero sabor frutilla La Serenísima Nutrición Activa 190 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337010192",
-   "nombre": "Yogur firme entero sabor vainilla La Serenísima Nutrición Activa 190 grs",
+   "nombre": "Yogur firme La Serenísima entero sabor frutilla 190 grs",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
   },
   {
    "ean": "7791337010420",
-   "nombre": "Yogur Firme Entero Vainilla La Serenísima Nutrición Activa 120 grs",
+   "nombre": "Yogur firme La Serenísima entero sabor vainilla 120 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010192",
+   "nombre": "Yogur firme La Serenísima entero sabor vainilla 190 grs",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
   },
   {
    "ean": "7791337007864",
-   "nombre": "Yogur firme sabor frutilla Ser 190 grs",
+   "nombre": "Yogur firme Ser sabor frutilla 190 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
   },
   {
    "ean": "7791337007246",
-   "nombre": "Yogur firme sabor vainilla Ser 190 grs",
+   "nombre": "Yogur firme Ser sabor vainilla 190 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
   },
@@ -9410,14 +9470,14 @@
    "marca": "Yogurísimo"
   },
   {
-   "ean": "7791337010826",
-   "nombre": "Yogur griego bebible Yogurisímo sabor frutilla 190 grs",
+   "ean": "7791337010833",
+   "nombre": "Yogur griego bebible Yogurísimo sabor frutilla 900 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
   {
-   "ean": "7791337010833",
-   "nombre": "Yogur griego bebible Yogurísimo sabor frutilla 900 grs",
+   "ean": "7791337010826",
+   "nombre": "Yogur griego bebible Yogurísimo sabor frutilla botellita 190 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
@@ -9429,13 +9489,19 @@
   },
   {
    "ean": "7791337010147",
-   "nombre": "Yogur Griego con Arándanos Yogurísimo 125 grs",
+   "nombre": "Yogur griego con arándanos Yogurísimo 125 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Yogurísimo"
+  },
+  {
+   "ean": "7791337010802",
+   "nombre": "Yogur griego con cereales Yogurísimo 162 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
   {
    "ean": "7791337009974",
-   "nombre": "Yogur Griego con Frutilla Yogurísimo 125 grs",
+   "nombre": "Yogur griego con frutilla Yogurísimo 125 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
@@ -9447,61 +9513,55 @@
   },
   {
    "ean": "7791337010932",
-   "nombre": "Yogur griego firme natural Yogurísimo pote 180 grs",
+   "nombre": "Yogur griego firme natural Yogurísimo 180 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
   {
    "ean": "7791337010918",
-   "nombre": "Yogur griego firme Yogurísimo sabor frutilla pote 180 grs",
+   "nombre": "Yogur griego firme Yogurísimo sabor frutilla 180 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
   {
    "ean": "7791337010925",
-   "nombre": "Yogur griego firme Yogurísimo sabor vainilla pote 180 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Yogurísimo"
-  },
-  {
-   "ean": "7791337010802",
-   "nombre": "Yogur griego natural con cereales Yogurisímo 162 grs",
+   "nombre": "Yogur griego firme Yogurísimo sabor vainilla 180 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
   {
    "ean": "7791337009981",
-   "nombre": "Yogur Griego natural endulzado Yogurísimo 190 grs",
+   "nombre": "Yogur griego natural Yogurísimo endulzado 190 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
   {
    "ean": "7791337010000",
-   "nombre": "Yogur Griego natural endulzado Yogurísimo 300 grs",
+   "nombre": "Yogur griego natural Yogurísimo endulzado 300 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
   {
    "ean": "7791337009998",
-   "nombre": "Yogur Griego natural sin endulzar Yogurísimo 190 grs",
+   "nombre": "Yogur griego natural Yogurísimo sin endulzar 190 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
   {
    "ean": "7791337010017",
-   "nombre": "Yogur Griego natural sin endulzar Yogurísimo 300 grs",
+   "nombre": "Yogur griego natural Yogurísimo sin endulzar 300 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
   {
    "ean": "7791337009943",
-   "nombre": "Yogur Griego sabor frutilla Yogurísimo 140 grs",
+   "nombre": "Yogur griego Yogurísimo sabor frutilla 140 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
   {
    "ean": "7791337009950",
-   "nombre": "Yogur Griego sabor vainilla Yogurísimo 140 grs",
+   "nombre": "Yogur griego Yogurísimo sabor vainilla 140 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
@@ -9524,22 +9584,22 @@
    "marca": "Tregar"
   },
   {
+   "ean": "7791337010727",
+   "nombre": "Yogur natural La Serenísima cremoso 120 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337007208",
+   "nombre": "Yogur natural Ser batido 300 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Ser"
+  },
+  {
    "ean": "7793913013993",
    "nombre": "Yogur natural sin azúcar Tregar en pote 280 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Tregar"
-  },
-  {
-   "ean": "7791337010512",
-   "nombre": "Yogur sachet entero sabor frutilla La Serenísima Nutrición Activa 1300 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337010505",
-   "nombre": "Yogur sachet entero sabor vainilla La Serenísima Nutrición Activa 1300 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
   },
   {
    "ean": "7791290796362",
@@ -10000,6 +10060,12 @@
   {
    "ean": "7790520025753",
    "nombre": "Insecticida Raid mata cucarachas cebos 6 uni",
+   "categoria": "Limpieza",
+   "marca": "Raid"
+  },
+  {
+   "ean": "7790520997623",
+   "nombre": "Insecticida Raid Mata Moscas y Mosquitos Nueva Fórmula x2 más rápido en Aerosol 370 ml",
    "categoria": "Limpieza",
    "marca": "Raid"
   },
@@ -10740,6 +10806,12 @@
    "nombre": "Mata polillas y larvas Raid en aerosol 360 cc.",
    "categoria": "Limpieza",
    "marca": "Raid"
+  },
+  {
+   "ean": "7790117001702",
+   "nombre": "Paño para superficies delicadas Skay 24x28 cm 40 u.",
+   "categoria": "Limpieza",
+   "marca": "Skay"
   },
   {
    "ean": "7790250015536",
@@ -12944,12 +13016,6 @@
    "marca": "Elvive"
   },
   {
-   "ean": "7509552902389",
-   "nombre": "Mascarilla Elvive Hidra Hialuronico 300 grs",
-   "categoria": "Perfumería",
-   "marca": "Elvive"
-  },
-  {
    "ean": "7509552902822",
    "nombre": "Mascarilla Elvive RT5 Keratin 300 grs",
    "categoria": "Perfumería",
@@ -13672,12 +13738,6 @@
   {
    "ean": "7500435138000",
    "nombre": "Shampoo Head & Shoulders purificación capilar 375 cc.",
-   "categoria": "Perfumería",
-   "marca": "Head & Shoulders"
-  },
-  {
-   "ean": "7500435148061",
-   "nombre": "Shampoo Head & Shoulders sensitive 375 cc.",
    "categoria": "Perfumería",
    "marca": "Head & Shoulders"
   },
@@ -15170,12 +15230,6 @@
    "marca": "Milka"
   },
   {
-   "ean": "7790040133587",
-   "nombre": "Alfajor mini torta Aguila 69 g",
-   "categoria": "Almacén",
-   "marca": "Aguila"
-  },
-  {
    "ean": "7790040133570",
    "nombre": "Alfajor mini torta Aguila choco blanco 69 g.",
    "categoria": "Almacén",
@@ -16060,12 +16114,6 @@
   {
    "ean": "7798343751736",
    "nombre": "Barra de cereal íntegra AFA de chocolate banana y dulce de leche 41 grs",
-   "categoria": "Almacén",
-   "marca": "Integra"
-  },
-  {
-   "ean": "7798343751729",
-   "nombre": "Barra de cereal Íntegra AFA doble chocolate 41 grs",
    "categoria": "Almacén",
    "marca": "Integra"
   },
@@ -18464,6 +18512,12 @@
    "marca": "Full Mani"
   },
   {
+   "ean": "77928894",
+   "nombre": "Chocolate Sapito sabor chocolatoso 10 g.",
+   "categoria": "Almacén",
+   "marca": "Sapito"
+  },
+  {
    "ean": "77983992",
    "nombre": "Chocolate SHOT blanco con maní 35 g.",
    "categoria": "Almacén",
@@ -20066,6 +20120,12 @@
    "marca": "KUKINA"
   },
   {
+   "ean": "7798360810072",
+   "nombre": "Galletita Kukina Anillos Vainilla X180g",
+   "categoria": "Almacén",
+   "marca": "KUKINA"
+  },
+  {
    "ean": "7798360810218",
    "nombre": "Galletita Kukina Chocolate Relleno Americana 65 Gr",
    "categoria": "Almacén",
@@ -20154,12 +20214,6 @@
    "nombre": "Galletitas anillitos 9 de Oro vainilla 180 g.",
    "categoria": "Almacén",
    "marca": "9 De Oro"
-  },
-  {
-   "ean": "7798360810072",
-   "nombre": "Galletitas Anillos Sabor Vainilla 180 Grs Kukina",
-   "categoria": "Almacén",
-   "marca": "KUKINA"
   },
   {
    "ean": "7790040152946",
@@ -21028,6 +21082,12 @@
   {
    "ean": "7790580716806",
    "nombre": "Galletitas snacks Saladix de calabresa 100 grs",
+   "categoria": "Almacén",
+   "marca": "Saladix"
+  },
+  {
+   "ean": "7790040155633",
+   "nombre": "Galletitas snacks Saladix sabor cheddar estuche 90 grs",
    "categoria": "Almacén",
    "marca": "Saladix"
   },
@@ -23852,6 +23912,24 @@
    "marca": "Krachitos"
   },
   {
+   "ean": "8410223908991",
+   "nombre": "Palitos de turrón caramel choco El Almendro 50 grs",
+   "categoria": "Almacén",
+   "marca": "El Almendro"
+  },
+  {
+   "ean": "8410223908984",
+   "nombre": "Palitos de turrón caramel y sal El Almendro 50 grs",
+   "categoria": "Almacén",
+   "marca": "El Almendro"
+  },
+  {
+   "ean": "8410223908977",
+   "nombre": "Palitos de turrón tradicional El Almendro 50 grs",
+   "categoria": "Almacén",
+   "marca": "El Almendro"
+  },
+  {
    "ean": "7790310985533",
    "nombre": "Palitos sabor a queso Pehuamar 620 g.",
    "categoria": "Almacén",
@@ -24078,6 +24156,12 @@
    "nombre": "Pan doble integral Doña Noly 540 g.",
    "categoria": "Almacén",
    "marca": "Noly"
+  },
+  {
+   "ean": "7790040127265",
+   "nombre": "Pan dulce Arcor tipo madrileño con chips 400 g.",
+   "categoria": "Almacén",
+   "marca": "Arcor"
   },
   {
    "ean": "7793890261974",
@@ -25098,12 +25182,6 @@
    "nombre": "Premezcla para pan Dicomere sin gluten 450 grs",
    "categoria": "Almacén",
    "marca": "Dicomere"
-  },
-  {
-   "ean": "7799037070058",
-   "nombre": "Premezcla para pan y pizza Chacabuco sin tacc 400 g.",
-   "categoria": "Almacén",
-   "marca": "Chacabuco"
   },
   {
    "ean": "7790580126049",
@@ -26794,12 +26872,6 @@
   {
    "ean": "7790580126261",
    "nombre": "Tableta de chocolate Cofler Extra Chocotorta 165 grs",
-   "categoria": "Almacén",
-   "marca": "Cofler"
-  },
-  {
-   "ean": "7790580126735",
-   "nombre": "Tableta de chocolate Cofler Extra Chocotorta 46 grs",
    "categoria": "Almacén",
    "marca": "Cofler"
   },
@@ -29294,6 +29366,12 @@
    "marca": "Estrella Baby"
   },
   {
+   "ean": "7790064104969",
+   "nombre": "Pañal Estrella caricias de algodón mediano x 44 uni",
+   "categoria": "Bebés",
+   "marca": "Estrella"
+  },
+  {
    "ean": "7794626013799",
    "nombre": "Pañal Huggies Classic talle G 60 uni",
    "categoria": "Bebés",
@@ -29488,12 +29566,6 @@
   {
    "ean": "7794626015533",
    "nombre": "Pañales Huggies Talle XG Protect Plus 30 uni",
-   "categoria": "Bebés",
-   "marca": "Huggies"
-  },
-  {
-   "ean": "7794626015540",
-   "nombre": "Pañales Huggies Talle XXG Protect Plus 30 uni",
    "categoria": "Bebés",
    "marca": "Huggies"
   },
@@ -30290,12 +30362,6 @@
    "marca": "Levité"
   },
   {
-   "ean": "7799155000333",
-   "nombre": "Agua saborizada de manzana Levité sin gas 2,25 lts",
-   "categoria": "Bebidas",
-   "marca": "Levité"
-  },
-  {
    "ean": "7798062548648",
    "nombre": "Agua saborizada de naranja Levité 1,5 lts",
    "categoria": "Bebidas",
@@ -30314,12 +30380,6 @@
    "marca": "Levité"
   },
   {
-   "ean": "7799155000340",
-   "nombre": "Agua saborizada de naranja Levité sin gas 2,25 lts",
-   "categoria": "Bebidas",
-   "marca": "Levité"
-  },
-  {
    "ean": "7798062540253",
    "nombre": "Agua saborizada de pera Levité 1,5 lts",
    "categoria": "Bebidas",
@@ -30328,12 +30388,6 @@
   {
    "ean": "7798062540260",
    "nombre": "Agua saborizada de pera Levité 500 ml",
-   "categoria": "Bebidas",
-   "marca": "Levité"
-  },
-  {
-   "ean": "7799155000463",
-   "nombre": "Agua saborizada de pera Levité sin gas 2,25 lts",
    "categoria": "Bebidas",
    "marca": "Levité"
   },
@@ -30358,12 +30412,6 @@
   {
    "ean": "7790315100177",
    "nombre": "Agua saborizada de pomelo Levité cero 500 ml",
-   "categoria": "Bebidas",
-   "marca": "Levité"
-  },
-  {
-   "ean": "7799155000876",
-   "nombre": "Agua saborizada de pomelo Levité sin gas 2,25 lts",
    "categoria": "Bebidas",
    "marca": "Levité"
   },
@@ -30698,6 +30746,12 @@
    "marca": "Suerox"
   },
   {
+   "ean": "7798420160857",
+   "nombre": "Bebida hidratante Suerox limonada 630 ml",
+   "categoria": "Bebidas",
+   "marca": "Suerox"
+  },
+  {
    "ean": "7798140257424",
    "nombre": "Bebida hidratante Suerox manzana 630 ml",
    "categoria": "Bebidas",
@@ -30770,6 +30824,12 @@
    "marca": "Powerade"
   },
   {
+   "ean": "7798420160864",
+   "nombre": "Bebida isotónica Suerox sabor naranja dulce 630 ml",
+   "categoria": "Bebidas",
+   "marca": "Suerox"
+  },
+  {
    "ean": "7798383430028",
    "nombre": "Bebida Yaci Frutos Rojos Lata",
    "categoria": "Bebidas",
@@ -30790,6 +30850,12 @@
   {
    "ean": "7798091030299",
    "nombre": "Cerveza artesanal Antares Honey 473 ml",
+   "categoria": "Bebidas",
+   "marca": "Antares"
+  },
+  {
+   "ean": "7798091030329",
+   "nombre": "Cerveza artesanal Antares Kolsch 473 ml",
    "categoria": "Bebidas",
    "marca": "Antares"
   },
@@ -30836,6 +30902,18 @@
    "marca": "Brahma"
   },
   {
+   "ean": "8008440249227",
+   "nombre": "Cerveza blanca Dry Asahi porrón 330 ml",
+   "categoria": "Bebidas",
+   "marca": "Asahi"
+  },
+  {
+   "ean": "8711406000564",
+   "nombre": "Cerveza blanca Dubbel La Trappe 330 ml",
+   "categoria": "Bebidas",
+   "marca": "La Trappe"
+  },
+  {
    "ean": "7793147570866",
    "nombre": "Cerveza blanca Golsch 473 ml",
    "categoria": "Bebidas",
@@ -30852,12 +30930,6 @@
    "nombre": "Cerveza blanca Miller Genuine Draft 473 ml",
    "categoria": "Bebidas",
    "marca": "Miller"
-  },
-  {
-   "ean": "8008440222008",
-   "nombre": "Cerveza blanca Peroni porrón 330 ml",
-   "categoria": "Bebidas",
-   "marca": "Peroni"
   },
   {
    "ean": "7792798009107",
@@ -30930,12 +31002,6 @@
    "nombre": "Cerveza Flying Fish Limón porrón 340 ml",
    "categoria": "Bebidas",
    "marca": "Flying Fish"
-  },
-  {
-   "ean": "7798339251509",
-   "nombre": "Cerveza Guinnes Extra Stout 473 ml",
-   "categoria": "Bebidas",
-   "marca": "Guinnes"
   },
   {
    "ean": "7793147570743",
@@ -31076,6 +31142,12 @@
    "marca": "Patagonia"
   },
   {
+   "ean": "8711406022207",
+   "nombre": "Cerveza rubia Quadrupel La Trappe 330 ml",
+   "categoria": "Bebidas",
+   "marca": "La Trappe"
+  },
+  {
    "ean": "7793147570286",
    "nombre": "Cerveza rubia Santa Fé 473 ml",
    "categoria": "Bebidas",
@@ -31134,12 +31206,6 @@
    "nombre": "Clericó fizz Del Valle 720 cc.",
    "categoria": "Bebidas",
    "marca": "Del Valle"
-  },
-  {
-   "ean": "7790895067570",
-   "nombre": "Coca-cola Zero 2,25 Lt",
-   "categoria": "Bebidas",
-   "marca": "COCA COLA"
   },
   {
    "ean": "7790260006043",
@@ -31334,12 +31400,6 @@
    "marca": "Salentein"
   },
   {
-   "ean": "7798074869328",
-   "nombre": "Estuche vino Malbec Salentein 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Salentein"
-  },
-  {
    "ean": "7790577007931",
    "nombre": "Estuche vino tinto Blend Cabernet Malbec Rutini 750 ml x2 uni",
    "categoria": "Bebidas",
@@ -31408,6 +31468,12 @@
   {
    "ean": "7791540053191",
    "nombre": "Frizante italian limonata Frizze 1 l.",
+   "categoria": "Bebidas",
+   "marca": "Frizze"
+  },
+  {
+   "ean": "7791540000966",
+   "nombre": "Frizzante Frizze Mango Party botella 1 lt",
    "categoria": "Bebidas",
    "marca": "Frizze"
   },
@@ -32420,6 +32486,12 @@
    "marca": "Pura Frutta"
   },
   {
+   "ean": "7798290581837",
+   "nombre": "Jugo natural Smudis ananá banana y frutilla brick 500 cc.",
+   "categoria": "Bebidas",
+   "marca": "Smudis"
+  },
+  {
    "ean": "7798290581820",
    "nombre": "Jugo natural Smudis de ananá bañaña y frutilla brick 1 lt",
    "categoria": "Bebidas",
@@ -32452,6 +32524,12 @@
   {
    "ean": "7798290581745",
    "nombre": "Jugo natural Smudis naranja brick 500 cc.",
+   "categoria": "Bebidas",
+   "marca": "Smudis"
+  },
+  {
+   "ean": "7798290581783",
+   "nombre": "Jugo natural Smudis naranja frutilla 500 cc.",
    "categoria": "Bebidas",
    "marca": "Smudis"
   },
@@ -32814,6 +32892,12 @@
    "nombre": "Sidra La farruca  etiqueta blanca en botella 710 cc.",
    "categoria": "Bebidas",
    "marca": "La Farruca"
+  },
+  {
+   "ean": "7790119011389",
+   "nombre": "Sidra Naranjo Spritz 1888 Cocktails 473 ml",
+   "categoria": "Bebidas",
+   "marca": "1888"
   },
   {
    "ean": "7790154008641",
@@ -33846,12 +33930,6 @@
    "nombre": "Vino Petit Verdot Numina 750 ml",
    "categoria": "Bebidas",
    "marca": "Numina"
-  },
-  {
-   "ean": "7790314066290",
-   "nombre": "Vino Resero Blanco Dulce 1lt Brk",
-   "categoria": "Bebidas",
-   "marca": "RESERO"
   },
   {
    "ean": "7798108834179",
@@ -35600,12 +35678,6 @@
    "marca": "La Celia"
   },
   {
-   "ean": "7790762050124",
-   "nombre": "Vino tinto Malbec La Mascota 750 ml",
-   "categoria": "Bebidas",
-   "marca": "La Mascota"
-  },
-  {
    "ean": "7798348710028",
    "nombre": "Vino tinto Malbec La Papay en botella 750 ml",
    "categoria": "Bebidas",
@@ -35928,12 +36000,6 @@
    "nombre": "Vino tinto Malbec Ruca Malen Cap II 750 ml",
    "categoria": "Bebidas",
    "marca": "Ruca Malen"
-  },
-  {
-   "ean": "7790577000338",
-   "nombre": "Vino tinto Malbec Rutini gran apartado en botella 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Rutini"
   },
   {
    "ean": "7790577009904",
@@ -38366,20 +38432,20 @@
    "marca": "CASTELL"
   },
   {
-   "ean": "7791337009790",
-   "nombre": "Actimel sabor naranja vitamina C 100 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Actimel"
-  },
-  {
    "ean": "7791620187860",
    "nombre": "Alimento en pan para untar Manty 200 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Manty"
   },
   {
+   "ean": "714604075783",
+   "nombre": "Alimento vegetal en hebras Cheddar Provolone Feclices Las Vacas 150 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Felices Las Vacas"
+  },
+  {
    "ean": "7793913013450",
-   "nombre": "Arroz con Leche Clásico 180 Grs Tregar",
+   "nombre": "Arroz Con Leche Tregar Clasico 180gr",
    "categoria": "Lácteos y frescos",
    "marca": "TREGAR"
   },
@@ -38403,19 +38469,19 @@
   },
   {
    "ean": "7791337007901",
-   "nombre": "Bebida a base de almendras endulzada Silk 1lt",
+   "nombre": "Bebida a base de almendras Silk original endulzada 1 L",
    "categoria": "Lácteos y frescos",
    "marca": "Silk"
   },
   {
    "ean": "7791337007956",
-   "nombre": "Bebida a base de almendras sabor chocolate endulzada Silk 1 lt",
+   "nombre": "Bebida a base de almendras Silk sabor chocolate endulzada 1 L",
    "categoria": "Lácteos y frescos",
    "marca": "Silk"
   },
   {
    "ean": "7791337007949",
-   "nombre": "Bebida a base de almendras sabor vainilla sin azúcar Silk 1 lt",
+   "nombre": "Bebida a base de almendras Silk sabor vainilla sin azúcar 1 L",
    "categoria": "Lácteos y frescos",
    "marca": "Silk"
   },
@@ -38684,6 +38750,12 @@
    "marca": "Manzoni"
   },
   {
+   "ean": "7791337009882",
+   "nombre": "Flan Danette sabor vainilla pack x4 95 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Danette"
+  },
+  {
    "ean": "7791058002445",
    "nombre": "Flan Manfrey sin huevo 120 g.",
    "categoria": "Lácteos y frescos",
@@ -38913,7 +38985,7 @@
   },
   {
    "ean": "7791337010888",
-   "nombre": "Leche chocolatada Cindor choco y avellanas 1 lt",
+   "nombre": "Leche chocolatada Cindor sabor avellanas 1 L",
    "categoria": "Lácteos y frescos",
    "marca": "Cindor"
   },
@@ -39012,6 +39084,12 @@
    "nombre": "Leche entera larga vida Manfrey 1 l.",
    "categoria": "Lácteos y frescos",
    "marca": "Manfrey"
+  },
+  {
+   "ean": "7791337009790",
+   "nombre": "Leche fermentada Actimel sabor naranja con vitamina C 100 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Actimel"
   },
   {
    "ean": "7790742358400",
@@ -39254,6 +39332,12 @@
    "marca": "Amici"
   },
   {
+   "ean": "7891000410066",
+   "nombre": "Nutren Protein RTD Sabor Vainilla 260 ml",
+   "categoria": "Lácteos y frescos",
+   "marca": "Nestlé"
+  },
+  {
    "ean": "7790079022616",
    "nombre": "Paleta cocida Paladini feteada fetas finas 200 g.",
    "categoria": "Lácteos y frescos",
@@ -39296,6 +39380,12 @@
    "marca": "Campo Austral"
   },
   {
+   "ean": "7791337009868",
+   "nombre": "Postre Danette sabor dulce de leche pack x4 95 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Danette"
+  },
+  {
    "ean": "7790787087174",
    "nombre": "Postre de chocolate Ilolay kids 120 g.",
    "categoria": "Lácteos y frescos",
@@ -39306,18 +39396,6 @@
    "nombre": "Postre de vainilla ilolay con confites 110 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Ilolay"
-  },
-  {
-   "ean": "7791337009868",
-   "nombre": "Postre dulce de leche Danette pack x4 95 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Danette"
-  },
-  {
-   "ean": "7791337009882",
-   "nombre": "Postre flan sabor vainilla Danette pack x4 95 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Danette"
   },
   {
    "ean": "7790787087181",
@@ -40298,6 +40376,18 @@
    "marca": "Dahi"
   },
   {
+   "ean": "7791337009400",
+   "nombre": "Yogur bebible Activia sabor ciruela sachet 900 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Activia"
+  },
+  {
+   "ean": "7791337009394",
+   "nombre": "Yogur bebible Activia sabor manzana y frutilla sachet 900 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Activia"
+  },
+  {
    "ean": "7790787960552",
    "nombre": "Yogur bebible descremado de frutilla Ilolay en sachet 900 g.",
    "categoria": "Lácteos y frescos",
@@ -40316,6 +40406,18 @@
    "marca": "Milkaut"
   },
   {
+   "ean": "7791337010499",
+   "nombre": "Yogur bebible La Serenísima deslactosado sabor frutilla sachet 900 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337010482",
+   "nombre": "Yogur bebible La Serenísima deslactosado sabor vainilla sachet 900 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
    "ean": "7790787960521",
    "nombre": "Yogur bebible parcialmente descremado de vainilla Ilolay en sachet 900 g.",
    "categoria": "Lácteos y frescos",
@@ -40329,27 +40431,15 @@
   },
   {
    "ean": "7791337007192",
-   "nombre": "Yogur bebible sabor frutilla Ser 190 grs",
+   "nombre": "Yogur bebible Ser sabor frutilla 190 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
   },
   {
    "ean": "7791337007185",
-   "nombre": "Yogur bebible sabor multifruta Ser 190 grs",
+   "nombre": "Yogur bebible Ser sabor multifruta 190 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Ser"
-  },
-  {
-   "ean": "7791337009400",
-   "nombre": "Yogur bebible sachet ciruela​ Activia 900 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Activia"
-  },
-  {
-   "ean": "7791337009394",
-   "nombre": "Yogur bebible sachet manzana frutilla Activia 900 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Activia"
   },
   {
    "ean": "7798338250312",
@@ -40719,13 +40809,13 @@
   },
   {
    "ean": "7791337010796",
-   "nombre": "Yogur Firme Entero Sabor Frutilla La Serenísima Nutrición Activa 480 grs",
+   "nombre": "Yogur firme La Serenísima entero sabor frutilla pack x4 120 grs",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
   },
   {
    "ean": "7791337010789",
-   "nombre": "Yogur Firme Entero Sabor Vainilla La Serenísima Nutrición Activa 480 grs",
+   "nombre": "Yogur firme La Serenísima entero sabor vainilla pack x4 120 grs",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
   },
@@ -40737,19 +40827,19 @@
   },
   {
    "ean": "7791337010895",
-   "nombre": "Yogur griego bebible Yogurísimo sabor frutilla 1100 grs",
+   "nombre": "Yogur griego bebible Yogurísimo sabor frutilla 1,1 kg",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
   {
    "ean": "7791337010901",
-   "nombre": "Yogur griego bebible Yogurísimo sabor vainilla 1100 grs",
+   "nombre": "Yogur griego bebible Yogurísimo sabor vainilla 1,1 kg",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
   {
    "ean": "7791337010840",
-   "nombre": "Yogur griego bebible Yogurisímo sabor vainilla 190 grs",
+   "nombre": "Yogur griego bebible Yogurísimo sabor vainilla botellita 190 grs",
    "categoria": "Lácteos y frescos",
    "marca": "Yogurísimo"
   },
@@ -40812,18 +40902,6 @@
    "nombre": "Yogur plant bas colchón de frutos de bosque Felices las Vacas 125 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Felices Las Vacas"
-  },
-  {
-   "ean": "7791337010499",
-   "nombre": "Yogur Sachet Deslactosado Frutilla La Serenísima Nutrición Activa 900 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
-   "ean": "7791337010482",
-   "nombre": "Yogur sachet deslactosado sabor vainilla La Serenísima Nutrición Activa 900 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
   },
   {
    "ean": "7793913013573",
@@ -42206,12 +42284,6 @@
    "marca": "Raid"
   },
   {
-   "ean": "7790520997623",
-   "nombre": "Insecticida Raid Mata Moscas y Mosquitos Nueva Fórmula x2 más rápido en Aerosol 370 ml",
-   "categoria": "Limpieza",
-   "marca": "Raid"
-  },
-  {
    "ean": "7790520997432",
    "nombre": "Insecticida Raid moscas y mosquitos liquido electrico aparato + repuesto 32,9 ml",
    "categoria": "Limpieza",
@@ -43488,12 +43560,6 @@
    "nombre": "Paño para pisos Media Naranja x 1 uni",
    "categoria": "Limpieza",
    "marca": "Media Naranja"
-  },
-  {
-   "ean": "7790117001702",
-   "nombre": "Paño para superficies delicadas Skay 24x28 cm 40 u.",
-   "categoria": "Limpieza",
-   "marca": "Skay"
   },
   {
    "ean": "7794440005345",
@@ -49280,12 +49346,6 @@
    "marca": "Bic"
   },
   {
-   "ean": "7501843503350",
-   "nombre": "Máquina de afeitar Bic Flex3 2 uni",
-   "categoria": "Perfumería",
-   "marca": "Bic"
-  },
-  {
    "ean": "7501843502926",
    "nombre": "Máquina de afeitar Bic sensitive soleil clic 5 uni",
    "categoria": "Perfumería",
@@ -49478,12 +49538,6 @@
    "marca": "Dove"
   },
   {
-   "ean": "7791293050485",
-   "nombre": "Máscara de tratamiento Tresemmé hidratación Pro Activa 300 ml",
-   "categoria": "Perfumería",
-   "marca": "Tresemmé"
-  },
-  {
    "ean": "7500435253024",
    "nombre": "Mascarilla Capilar Suavidad y Brillo Rosa Mosqueta Herbal Essences 300 ml",
    "categoria": "Perfumería",
@@ -49510,6 +49564,12 @@
   {
    "ean": "7509552876437",
    "nombre": "Mascarilla Elvive Hialuronico Pure 300 g",
+   "categoria": "Perfumería",
+   "marca": "Elvive"
+  },
+  {
+   "ean": "7509552902389",
+   "nombre": "Mascarilla Elvive Hidra Hialuronico 300 grs",
    "categoria": "Perfumería",
    "marca": "Elvive"
   },
@@ -49592,12 +49652,6 @@
    "marca": "Nestlé"
   },
   {
-   "ean": "7891000410066",
-   "nombre": "Nutren Protein RTD Sabor Vainilla 260 ml",
-   "categoria": "Perfumería",
-   "marca": "Nestlé"
-  },
-  {
    "ean": "7500435171212",
    "nombre": "Óleo argan Herbal Essences 100 ml",
    "categoria": "Perfumería",
@@ -49620,12 +49674,6 @@
    "nombre": "Pack cepillo y crema dental Colgate Sensitive 1 uni",
    "categoria": "Perfumería",
    "marca": "Colgate"
-  },
-  {
-   "ean": "7790064104969",
-   "nombre": "Pañal Estrella caricias de algodón mediano x 44 uni",
-   "categoria": "Perfumería",
-   "marca": "Estrella"
   },
   {
    "ean": "7794626011160",
@@ -49908,6 +49956,12 @@
    "nombre": "Pasta Dental Kolynos Frescura 90 g.",
    "categoria": "Perfumería",
    "marca": "Kolynos"
+  },
+  {
+   "ean": "7798364400538",
+   "nombre": "Pasta dental multibeneficios Meraki 5 en 1 90 grs",
+   "categoria": "Perfumería",
+   "marca": "Meraki"
   },
   {
    "ean": "7793100130236",
@@ -50792,10 +50846,28 @@
    "marca": "Off"
   },
   {
+   "ean": "7790520031679",
+   "nombre": "Repelente en crema Skinly Pro Repara Off 200 ml",
+   "categoria": "Perfumería",
+   "marca": "Skinly"
+  },
+  {
+   "ean": "7790520031662",
+   "nombre": "Repelente en spray Skinly Pro Humecta Off 100 ml",
+   "categoria": "Perfumería",
+   "marca": "Skinly"
+  },
+  {
    "ean": "7790520025814",
    "nombre": "Repelente Fuyi moscas y mosquitos aerosol 170 ml",
    "categoria": "Perfumería",
    "marca": "Fuyi"
+  },
+  {
+   "ean": "7790520031655",
+   "nombre": "Repelente locion Skinly Pro Humecta Off 100 ml",
+   "categoria": "Perfumería",
+   "marca": "Skinly"
   },
   {
    "ean": "7790520009494",
@@ -50886,6 +50958,12 @@
    "nombre": "Serum capilar OGX leche de coco 118 g.",
    "categoria": "Perfumería",
    "marca": "OGX"
+  },
+  {
+   "ean": "4006000156903",
+   "nombre": "Sérum Cellular con ácido hialurónico Nivea 30 ml",
+   "categoria": "Perfumería",
+   "marca": "Nivea"
   },
   {
    "ean": "7790033342156",
@@ -51448,6 +51526,12 @@
   {
    "ean": "7500435148047",
    "nombre": "Shampoo Head & Shoulders sensitive 180 cc.",
+   "categoria": "Perfumería",
+   "marca": "Head & Shoulders"
+  },
+  {
+   "ean": "7500435148061",
+   "nombre": "Shampoo Head & Shoulders sensitive 375 cc.",
    "categoria": "Perfumería",
    "marca": "Head & Shoulders"
   },

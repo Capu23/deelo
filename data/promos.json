@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-30",
- "periodo": "Noviembre 2026",
+ "actualizado": "2026-12-03",
+ "periodo": "Diciembre 2026",
  "vigencia": {
   "desde": "2020-06-01",
   "hasta": "2027-01-01"
@@ -330,6 +330,49 @@
  },
  "promos": [
   {
+   "id": "modo-disco-56",
+   "ent": "modo",
+   "sup": [
+    "disco"
+   ],
+   "dias": [
+    5,
+    6
+   ],
+   "pct": 20,
+   "tope": {
+    "m": 25000,
+    "p": "mes"
+   },
+   "medio": "Pagando con MODO, débito o crédito en un pago",
+   "tj": [],
+   "bancos": [
+    "nacion",
+    "galicia",
+    "santander",
+    "bbva",
+    "macro",
+    "icbc",
+    "ciudad",
+    "patagonia",
+    "supervielle",
+    "comafi",
+    "credicoop",
+    "hipotecario",
+    "provincia",
+    "columbia"
+   ],
+   "conf": "oficial",
+   "fu": [
+    "of-cenco"
+   ],
+   "origen": "cencosud",
+   "vig": {
+    "desde": "2026-06-01",
+    "hasta": "2027-01-01"
+   }
+  },
+  {
    "id": "naranjax-jumbo-vea-disco-dia-2",
    "ent": "naranjax",
    "sup": [
@@ -356,68 +399,10 @@
    "origen": "cencosud",
    "vig": {
     "desde": "2025-02-01",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
    },
    "nota": "Según tu plan o segmento: 20% (tope $3.000), 25% (tope $9.500), 30% (tope $12.000).",
    "hasta": true
-  },
-  {
-   "id": "hipotecario-disco-jumbo-2-presencial",
-   "ent": "hipotecario",
-   "sup": [
-    "disco",
-    "jumbo"
-   ],
-   "dias": [
-    2
-   ],
-   "pct": 25,
-   "tope": {
-    "m": 15000,
-    "p": "mes"
-   },
-   "medio": "Débito desde App Hipotecario o MODO",
-   "tj": [],
-   "canal": "presencial",
-   "conf": "oficial",
-   "fu": [
-    "of-cenco"
-   ],
-   "origen": "cencosud",
-   "vig": {
-    "desde": "2024-12-01",
-    "hasta": "2026-12-01"
-   }
-  },
-  {
-   "id": "supervielle-vea-disco-jumbo-2-presencial-jubilado",
-   "ent": "supervielle",
-   "sup": [
-    "vea",
-    "disco",
-    "jumbo"
-   ],
-   "dias": [
-    2
-   ],
-   "pct": 25,
-   "tope": {
-    "m": 25000,
-    "p": "mes"
-   },
-   "medio": "Débito de jubilados Supervielle",
-   "tj": [],
-   "canal": "presencial",
-   "req": "jubilado",
-   "conf": "oficial",
-   "fu": [
-    "of-cenco"
-   ],
-   "origen": "cencosud",
-   "vig": {
-    "desde": "2023-02-01",
-    "hasta": "2026-12-01"
-   }
   },
   {
    "id": "anses-jumbo-3-presencial-jubilado",
@@ -458,8 +443,8 @@
    "dias": [
     3
    ],
-   "pct": 20,
-   "tope": "app",
+   "pct": 19.97,
+   "tope": null,
    "medio": "Tarjeta de crédito Cenco Pay",
    "tj": [],
    "canal": "online",
@@ -470,7 +455,7 @@
    "origen": "cencosud",
    "vig": {
     "desde": "2025-04-08",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
    }
   },
   {
@@ -483,10 +468,7 @@
     2
    ],
    "pct": 10,
-   "tope": {
-    "m": 5000,
-    "p": "semana"
-   },
+   "tope": "app",
    "medio": "Jubilados y mayores de 60, presentando la tarjeta del súper (cualquier medio)",
    "tj": [],
    "canal": "presencial",
@@ -527,7 +509,49 @@
    }
   },
   {
-   "id": "cencopay-vea-disco-jumbo-1-presencial",
+   "id": "modo-vea-5",
+   "ent": "modo",
+   "sup": [
+    "vea"
+   ],
+   "dias": [
+    5
+   ],
+   "pct": 20,
+   "tope": {
+    "m": 25000,
+    "p": "mes"
+   },
+   "medio": "Pagando con MODO, débito o crédito en un pago",
+   "tj": [],
+   "bancos": [
+    "nacion",
+    "galicia",
+    "santander",
+    "bbva",
+    "macro",
+    "icbc",
+    "ciudad",
+    "patagonia",
+    "supervielle",
+    "comafi",
+    "credicoop",
+    "hipotecario",
+    "provincia",
+    "columbia"
+   ],
+   "conf": "oficial",
+   "fu": [
+    "of-cenco"
+   ],
+   "origen": "cencosud",
+   "vig": {
+    "desde": "2026-07-01",
+    "hasta": "2027-01-01"
+   }
+  },
+  {
+   "id": "cencopay-vea-disco-jumbo-1",
    "ent": "cencopay",
    "sup": [
     "vea",
@@ -540,11 +564,10 @@
    "pct": 25,
    "tope": {
     "m": 15000,
-    "p": "mes"
+    "p": "compra"
    },
    "medio": "Cenco Pay Cuenta",
    "tj": [],
-   "canal": "presencial",
    "conf": "oficial",
    "fu": [
     "of-cenco"
@@ -552,7 +575,7 @@
    "origen": "cencosud",
    "vig": {
     "desde": "2026-05-08",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
    }
   },
   {
@@ -595,11 +618,11 @@
    "origen": "cencosud",
    "vig": {
     "desde": "2026-06-09",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
    }
   },
   {
-   "id": "cencopay-jumbo-vea-disco-56-presencial",
+   "id": "cencopay-jumbo-vea-disco-56",
    "ent": "cencopay",
    "sup": [
     "jumbo",
@@ -610,14 +633,13 @@
     5,
     6
    ],
-   "pct": 40,
+   "pct": 39.93,
    "tope": {
     "m": 15000,
-    "p": "dia"
+    "p": null
    },
    "medio": "Cenco Pay Cuenta",
    "tj": [],
-   "canal": "presencial",
    "conf": "oficial",
    "fu": [
     "of-cenco"
@@ -625,7 +647,32 @@
    "origen": "cencosud",
    "vig": {
     "desde": "2026-08-01",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
+   }
+  },
+  {
+   "id": "cencopay-vea-disco-jumbo-3",
+   "ent": "cencopay",
+   "sup": [
+    "vea",
+    "disco",
+    "jumbo"
+   ],
+   "dias": [
+    3
+   ],
+   "pct": 25,
+   "tope": null,
+   "medio": "Tarjeta de crédito Cenco Pay",
+   "tj": [],
+   "conf": "oficial",
+   "fu": [
+    "of-cenco"
+   ],
+   "origen": "cencosud",
+   "vig": {
+    "desde": "2026-12-01",
+    "hasta": "2027-01-01"
    }
   },
   {
@@ -652,8 +699,8 @@
    ],
    "origen": "carrefour",
    "vig": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
+    "desde": "2026-12-01",
+    "hasta": "2027-01-01"
    }
   },
   {
@@ -677,31 +724,7 @@
    "origen": "carrefour",
    "vig": {
     "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   }
-  },
-  {
-   "id": "mercadopago-carrefour-5",
-   "ent": "mercadopago",
-   "sup": [
-    "carrefour"
-   ],
-   "dias": [
-    5
-   ],
-   "pct": 10,
-   "tope": null,
-   "medio": "QR Mercado Pago con dinero en cuenta",
-   "tj": [],
-   "nota": "Exclusivo con dinero en cuenta.",
-   "conf": "oficial",
-   "fu": [
-    "of-carrefour"
-   ],
-   "origen": "carrefour",
-   "vig": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
    }
   },
   {
@@ -731,7 +754,31 @@
    "origen": "carrefour",
    "vig": {
     "desde": "2026-09-01",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
+   }
+  },
+  {
+   "id": "mercadopago-carrefour-5",
+   "ent": "mercadopago",
+   "sup": [
+    "carrefour"
+   ],
+   "dias": [
+    5
+   ],
+   "pct": 10,
+   "tope": null,
+   "medio": "QR Mercado Pago con dinero en cuenta",
+   "tj": [],
+   "nota": "Exclusivo con dinero en cuenta.",
+   "conf": "oficial",
+   "fu": [
+    "of-carrefour"
+   ],
+   "origen": "carrefour",
+   "vig": {
+    "desde": "2026-09-01",
+    "hasta": "2027-01-01"
    }
   },
   {
@@ -756,7 +803,7 @@
    "origen": "carrefour",
    "vig": {
     "desde": "2026-09-01",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
    }
   },
   {
@@ -780,7 +827,7 @@
    "origen": "carrefour",
    "vig": {
     "desde": "2026-09-01",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
    }
   },
   {
@@ -808,7 +855,7 @@
    "origen": "carrefour",
    "vig": {
     "desde": "2026-09-01",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
    },
    "hasta": true
   },
@@ -833,7 +880,7 @@
    "origen": "carrefour",
    "vig": {
     "desde": "2026-09-01",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
    }
   },
   {
@@ -858,7 +905,7 @@
    "origen": "carrefour",
    "vig": {
     "desde": "2025-09-01",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
    }
   },
   {
@@ -883,7 +930,7 @@
    "origen": "carrefour",
    "vig": {
     "desde": "2026-09-01",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
    }
   },
   {
@@ -903,15 +950,15 @@
    "medio": "Tarjeta de debito y crédito Visa del Banco Patagonia",
    "tj": [],
    "canal": "online",
-   "nota": "Según tu plan o segmento: 15% (tope $10.000), 20% (tope $15.000), 25% (tope $20.000), 30% (tope $20.000), 35% (tope $25.000).",
+   "nota": "Según tu plan o segmento: 20% (tope $15.000), 25% (tope $20.000), 35% (tope $25.000).",
    "conf": "oficial",
    "fu": [
     "of-carrefour"
    ],
    "origen": "carrefour",
    "vig": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
+    "desde": "2026-12-01",
+    "hasta": "2027-01-01"
    },
    "hasta": true
   },
@@ -940,8 +987,8 @@
    ],
    "origen": "carrefour",
    "vig": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
+    "desde": "2026-12-01",
+    "hasta": "2027-01-01"
    }
   },
   {
@@ -970,8 +1017,8 @@
    ],
    "origen": "carrefour",
    "vig": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
+    "desde": "2026-12-01",
+    "hasta": "2027-01-01"
    }
   },
   {
@@ -1127,31 +1174,6 @@
    "origen": "dia"
   },
   {
-   "id": "anses-coto-1234-presencial-jubilado",
-   "ent": "anses",
-   "sup": [
-    "coto"
-   ],
-   "dias": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "pct": 10,
-   "tope": null,
-   "medio": "En un pago con tarjetas de crédito y débito.",
-   "tj": [],
-   "canal": "presencial",
-   "nota": "Sin tope de reintegro.",
-   "req": "jubilado",
-   "conf": "oficial",
-   "fu": [
-    "of-coto-dia"
-   ],
-   "origen": "coto-vigentes"
-  },
-  {
    "id": "columbia-coto-4-presencial",
    "ent": "columbia",
    "sup": [
@@ -1274,6 +1296,28 @@
    "origen": "coto-vigentes"
   },
   {
+   "id": "icbc-coto-4-presencial-plan-sueldo",
+   "ent": "icbc",
+   "sup": [
+    "coto"
+   ],
+   "dias": [
+    4
+   ],
+   "pct": 25,
+   "tope": null,
+   "medio": "En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
+   "tj": [],
+   "canal": "presencial",
+   "nota": "Sin tope de reintegro. Valido para el 03/12/2026.",
+   "req": "Plan sueldo",
+   "conf": "oficial",
+   "fu": [
+    "of-coto-dia"
+   ],
+   "origen": "coto-vigentes"
+  },
+  {
    "id": "credicoop-coto-2-presencial",
    "ent": "credicoop",
    "sup": [
@@ -1380,6 +1424,31 @@
    "origen": "coto-vigentes"
   },
   {
+   "id": "anses-coto-1234-presencial-jubilado",
+   "ent": "anses",
+   "sup": [
+    "coto"
+   ],
+   "dias": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "pct": 10,
+   "tope": null,
+   "medio": "En un pago con tarjetas de crédito y débito.",
+   "tj": [],
+   "canal": "presencial",
+   "nota": "Sin tope de reintegro.",
+   "req": "jubilado",
+   "conf": "oficial",
+   "fu": [
+    "of-coto-dia"
+   ],
+   "origen": "coto-vigentes"
+  },
+  {
    "id": "naranjax-coto-2-presencial",
    "ent": "naranjax",
    "sup": [
@@ -1451,54 +1520,6 @@
    "origen": "coto-vigentes"
   },
   {
-   "id": "icbc-coto-1-online",
-   "ent": "icbc",
-   "sup": [
-    "coto"
-   ],
-   "dias": [
-    1
-   ],
-   "pct": 20,
-   "tope": {
-    "m": 15000,
-    "p": "compra"
-   },
-   "medio": "En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
-   "tj": [],
-   "canal": "online",
-   "nota": "Tope de reintegro de $15.000 por transacción.",
-   "conf": "oficial",
-   "fu": [
-    "of-coto-dia"
-   ],
-   "origen": "coto-vigentes"
-  },
-  {
-   "id": "ciudad-coto-1-online",
-   "ent": "ciudad",
-   "sup": [
-    "coto"
-   ],
-   "dias": [
-    1
-   ],
-   "pct": 25,
-   "tope": {
-    "m": 30000,
-    "p": "compra"
-   },
-   "medio": "En un pago con tarjetas de crédito Visa, Mastercard y Cabal",
-   "tj": [],
-   "canal": "online",
-   "nota": "Tope de reintegro $30.000. En compras en un pago. Aplica en los productos sin oferta,",
-   "conf": "oficial",
-   "fu": [
-    "of-coto-dia"
-   ],
-   "origen": "coto-vigentes"
-  },
-  {
    "id": "comunidadcoto-coto-3-online",
    "ent": "comunidadcoto",
    "sup": [
@@ -1541,6 +1562,30 @@
    "origen": "coto-vigentes"
   },
   {
+   "id": "icbc-coto-1-online",
+   "ent": "icbc",
+   "sup": [
+    "coto"
+   ],
+   "dias": [
+    1
+   ],
+   "pct": 20,
+   "tope": {
+    "m": 15000,
+    "p": "compra"
+   },
+   "medio": "En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
+   "tj": [],
+   "canal": "online",
+   "nota": "Tope de reintegro de $15.000 por transacción.",
+   "conf": "oficial",
+   "fu": [
+    "of-coto-dia"
+   ],
+   "origen": "coto-vigentes"
+  },
+  {
    "id": "patagonia-coto-4-online",
    "ent": "patagonia",
    "sup": [
@@ -1558,6 +1603,30 @@
    "tj": [],
    "canal": "online",
    "nota": "Tope de reintegro $25.000 por transacción.",
+   "conf": "oficial",
+   "fu": [
+    "of-coto-dia"
+   ],
+   "origen": "coto-vigentes"
+  },
+  {
+   "id": "ciudad-coto-1-online",
+   "ent": "ciudad",
+   "sup": [
+    "coto"
+   ],
+   "dias": [
+    1
+   ],
+   "pct": 25,
+   "tope": {
+    "m": 30000,
+    "p": "compra"
+   },
+   "medio": "En un pago con tarjetas de crédito Visa, Mastercard y Cabal",
+   "tj": [],
+   "canal": "online",
+   "nota": "Tope de reintegro $30.000. En compras en un pago. Aplica en los productos sin oferta,",
    "conf": "oficial",
    "fu": [
     "of-coto-dia"
@@ -1678,88 +1747,93 @@
    "hasta": true
   },
   {
-   "id": "cotoapp-coto-mie",
-   "ent": "cotoapp",
-   "sup": [
-    "coto"
-   ],
-   "dias": [
-    3
-   ],
-   "pct": 25,
-   "tope": null,
-   "medio": "Pagando con la SuperApp de Coto, cualquier medio",
-   "tj": [],
-   "conf": "media",
-   "fu": [
-    "of-coto"
-   ],
-   "canal": "presencial",
-   "nota": "Está en los legales de Coto pero no en su lista de descuentos vigentes: confirmalo en la app.",
-   "vig": {
-    "desde": "2026-11-01",
-    "hasta": "2026-11-30"
-   }
-  },
-  {
-   "id": "bna-jub-5",
-   "ent": "nacion",
-   "sup": [
-    "carrefour",
-    "disco",
-    "vea",
-    "coto"
-   ],
-   "dias": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "pct": 5,
-   "tope": {
-    "m": 5000,
-    "p": "semana",
-    "extra": "y $20.000 por mes"
-   },
-   "medio": "BNA+ MODO, adicional a otras promos",
-   "tj": [],
-   "conf": "media",
-   "fu": [
-    "eldestape-bna",
-    "mdz-jub"
-   ],
-   "req": "jubilado",
-   "vig": {
-    "desde": "2026-11-01",
-    "hasta": "2026-11-30"
-   }
-  },
-  {
-   "id": "galicia-gen",
-   "ent": "galicia",
+   "id": "ciudad-coto-2026-12-122026-12-13",
+   "ent": "ciudad",
    "sup": [
     "coto"
    ],
    "dias": [],
-   "pct": 25,
-   "hasta": true,
-   "tope": {
-    "m": 20000,
-    "p": "mes"
-   },
-   "medio": "Tarjetas Galicia (Éminent tiene % más altos)",
-   "tj": [],
-   "conf": "baja",
-   "fu": [
-    "cs-galicia"
+   "fechas": [
+    "2026-12-12",
+    "2026-12-13"
    ],
-   "nota": "Las notas hablan de hasta 25% y 18 cuotas; en los sitios oficiales de los súper solo aparecen MODO y Visa NFC para Galicia.",
-   "vig": {
-    "desde": "2026-11-01",
-    "hasta": "2026-11-30"
-   }
+   "pct": 20,
+   "tope": null,
+   "medio": "BANCO CIUDAD 2° FIN DE SEMANA",
+   "tj": [],
+   "conf": "oficial",
+   "fu": [
+    "of-coto"
+   ],
+   "origen": "coto"
+  },
+  {
+   "id": "modo-coto-2026-12-052026-12-06-presencial",
+   "ent": "modo",
+   "sup": [
+    "coto"
+   ],
+   "dias": [],
+   "fechas": [
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "pct": 20,
+   "tope": {
+    "m": 5000,
+    "p": "compra"
+   },
+   "medio": "BANCO SUPERVIELLE MODO 1° FIN DE SEMANA",
+   "tj": [],
+   "canal": "presencial",
+   "conf": "oficial",
+   "fu": [
+    "of-coto"
+   ],
+   "origen": "coto"
+  },
+  {
+   "id": "icbc-coto-2026-12-262026-12-27-presencial",
+   "ent": "icbc",
+   "sup": [
+    "coto"
+   ],
+   "dias": [],
+   "fechas": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "pct": 20,
+   "tope": null,
+   "medio": "BANCO ICBC FIN DE SEMANA",
+   "tj": [],
+   "canal": "presencial",
+   "conf": "oficial",
+   "fu": [
+    "of-coto"
+   ],
+   "origen": "coto"
+  },
+  {
+   "id": "credicoop-coto-2026-12-19-presencial",
+   "ent": "credicoop",
+   "sup": [
+    "coto"
+   ],
+   "dias": [],
+   "fechas": [
+    "2026-12-19"
+   ],
+   "pct": 30,
+   "tope": null,
+   "medio": "BANCO CREDICOOP FIN DE SEMANA",
+   "tj": [],
+   "canal": "presencial",
+   "conf": "oficial",
+   "fu": [
+    "of-coto"
+   ],
+   "origen": "coto"
   }
  ]
 }
