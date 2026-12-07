@@ -1028,7 +1028,7 @@ body[data-vista="mas"] #foot{display:none}
 
 <script id="promo-data" type="application/json">
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-07",
  "periodo": "Diciembre 2026",
  "vigencia": {
   "desde": "2020-06-01",
@@ -1705,6 +1705,48 @@ body[data-vista="mas"] #foot{display:none}
    }
   },
   {
+   "id": "modo-vea-1",
+   "ent": "modo",
+   "sup": [
+    "vea"
+   ],
+   "dias": [
+    1
+   ],
+   "pct": 25,
+   "tope": {
+    "m": 25000,
+    "p": "compra"
+   },
+   "medio": "Pagando con MODO, débito o crédito en un pago",
+   "tj": [],
+   "bancos": [
+    "nacion",
+    "galicia",
+    "santander",
+    "bbva",
+    "macro",
+    "icbc",
+    "ciudad",
+    "patagonia",
+    "supervielle",
+    "comafi",
+    "credicoop",
+    "hipotecario",
+    "provincia",
+    "columbia"
+   ],
+   "conf": "oficial",
+   "fu": [
+    "of-cenco"
+   ],
+   "origen": "cencosud",
+   "vig": {
+    "desde": "2026-12-07",
+    "hasta": "2026-12-08"
+   }
+  },
+  {
    "id": "carrefourbanco-carrefour-4-online",
    "ent": "carrefourbanco",
    "sup": [
@@ -1730,6 +1772,35 @@ body[data-vista="mas"] #foot{display:none}
    "vig": {
     "desde": "2026-12-01",
     "hasta": "2027-01-01"
+   }
+  },
+  {
+   "id": "mercadopago-carrefour-2026-12-07-online",
+   "ent": "mercadopago",
+   "sup": [
+    "carrefour"
+   ],
+   "dias": [],
+   "pct": 20,
+   "tope": {
+    "m": 15000,
+    "p": null
+   },
+   "medio": "Mercado Pago",
+   "tj": [],
+   "canal": "online",
+   "nota": "Tope de devolución: $15.000",
+   "fechas": [
+    "2026-12-07"
+   ],
+   "conf": "oficial",
+   "fu": [
+    "of-carrefour"
+   ],
+   "origen": "carrefour",
+   "vig": {
+    "desde": "2026-12-07",
+    "hasta": "2026-12-08"
    }
   },
   {
@@ -2325,21 +2396,33 @@ body[data-vista="mas"] #foot{display:none}
    "origen": "coto-vigentes"
   },
   {
-   "id": "icbc-coto-4-presencial-plan-sueldo",
-   "ent": "icbc",
+   "id": "visanfc-coto-4-presencial",
+   "ent": "visanfc",
    "sup": [
     "coto"
    ],
    "dias": [
     4
    ],
-   "pct": 25,
+   "pct": 30,
    "tope": null,
-   "medio": "En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
+   "medio": "En compras presenciales pagando desde tu celular CON VISA DÉBITO NFC con Bancos seleccionados.",
    "tj": [],
    "canal": "presencial",
-   "nota": "Sin tope de reintegro. Valido para el 03/12/2026.",
-   "req": "Plan sueldo",
+   "nota": "Sin tope de reintegro.",
+   "bancos": [
+    "galicia",
+    "macro",
+    "santander",
+    "supervielle",
+    "comafi",
+    "patagonia",
+    "naranjax",
+    "provincia"
+   ],
+   "tjb": [
+    "debito"
+   ],
    "conf": "oficial",
    "fu": [
     "of-coto-dia"
@@ -2790,31 +2873,6 @@ body[data-vista="mas"] #foot{display:none}
    "tope": null,
    "medio": "BANCO CIUDAD 2° FIN DE SEMANA",
    "tj": [],
-   "conf": "oficial",
-   "fu": [
-    "of-coto"
-   ],
-   "origen": "coto"
-  },
-  {
-   "id": "modo-coto-2026-12-052026-12-06-presencial",
-   "ent": "modo",
-   "sup": [
-    "coto"
-   ],
-   "dias": [],
-   "fechas": [
-    "2026-12-05",
-    "2026-12-06"
-   ],
-   "pct": 20,
-   "tope": {
-    "m": 5000,
-    "p": "compra"
-   },
-   "medio": "BANCO SUPERVIELLE MODO 1° FIN DE SEMANA",
-   "tj": [],
-   "canal": "presencial",
    "conf": "oficial",
    "fu": [
     "of-coto"
