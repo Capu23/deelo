@@ -1922,12 +1922,6 @@
    "marca": "Sonrisas"
   },
   {
-   "ean": "7790040133471",
-   "nombre": "Galletitas frambuesa rellenas Sonrisas x3 324 grs",
-   "categoria": "Almacén",
-   "marca": "Sonrisas"
-  },
-  {
    "ean": "7790040136069",
    "nombre": "Galletitas Hogareñas 7 semillas 189 g.",
    "categoria": "Almacén",
@@ -7760,12 +7754,6 @@
    "marca": "Blenders"
   },
   {
-   "ean": "7798304840868",
-   "nombre": "Bocadito helado Chomp chocolate pote 180 g",
-   "categoria": "Congelados",
-   "marca": "Chomp"
-  },
-  {
    "ean": "7790070035950",
    "nombre": "Bocaditos de pollo Patitas 1 kg + 100 g gratis",
    "categoria": "Congelados",
@@ -8124,12 +8112,6 @@
    "nombre": "Café listo para tomar Nescafé Capuccino 270 ml",
    "categoria": "Lácteos y frescos",
    "marca": "Nescafé"
-  },
-  {
-   "ean": "7891000473689",
-   "nombre": "Café listo para tomar Starbucks Frappuccino 280 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Starbucks"
   },
   {
    "ean": "7790580134341",
@@ -17906,6 +17888,12 @@
    "marca": "Billiken"
   },
   {
+   "ean": "77944405",
+   "nombre": "Caramelos Menthoplus ácido cereza 27.2 g.",
+   "categoria": "Almacén",
+   "marca": "Menthoplus"
+  },
+  {
    "ean": "77958662",
    "nombre": "Caramelos Menthoplus menta 29.4 g.",
    "categoria": "Almacén",
@@ -20916,6 +20904,12 @@
    "nombre": "Galletitas Edra surtidas bolsa 300 g.",
    "categoria": "Almacén",
    "marca": "Edra"
+  },
+  {
+   "ean": "7790040133471",
+   "nombre": "Galletitas frambuesa rellenas Sonrisas x3 324 grs",
+   "categoria": "Almacén",
+   "marca": "Sonrisas"
   },
   {
    "ean": "7790045001188",
@@ -28838,12 +28832,6 @@
    "marca": "La Tranquera"
   },
   {
-   "ean": "7790070509109",
-   "nombre": "Yerba mate Nobleza Gaucha suave 500 g.",
-   "categoria": "Almacén",
-   "marca": "Nobleza Gaucha"
-  },
-  {
    "ean": "7793750009821",
    "nombre": "Yerba mate Piporé tradicional clásica 1 kg.",
    "categoria": "Almacén",
@@ -30018,12 +30006,6 @@
    "nombre": "Puré mix frutal Zummy pouch 90 g",
    "categoria": "Bebés",
    "marca": "Zummy"
-  },
-  {
-   "ean": "7798181641428",
-   "nombre": "Sancor Bebé 1 ADV Brick 500 ml",
-   "categoria": "Bebés",
-   "marca": "Sancor"
   },
   {
    "ean": "7798181641466",
@@ -34406,12 +34388,6 @@
    "marca": "Callia"
   },
   {
-   "ean": "7797942007770",
-   "nombre": "Vino rose dulce natural Wampa en botella 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Wampa"
-  },
-  {
    "ean": "7791203003389",
    "nombre": "Vino Rosé Finca La Linda 750 ml",
    "categoria": "Bebidas",
@@ -37352,6 +37328,12 @@
    "marca": "Vegabundancia"
   },
   {
+   "ean": "7798304840868",
+   "nombre": "Bocadito helado Chomp chocolate pote 180 g",
+   "categoria": "Congelados",
+   "marca": "Chomp"
+  },
+  {
    "ean": "7798304840844",
    "nombre": "Bocadito helado Chomp crema tofee pote 180 g",
    "categoria": "Congelados",
@@ -38732,6 +38714,12 @@
    "marca": "La Serenísima"
   },
   {
+   "ean": "7891000473689",
+   "nombre": "Bebida Lactea Starbucks Frappuccino Caramel 28",
+   "categoria": "Lácteos y frescos",
+   "marca": "STARBUCKS"
+  },
+  {
    "ean": "7790890070049",
    "nombre": "Bebida vegetal base almendras barista Amande tetra 1 lt",
    "categoria": "Lácteos y frescos",
@@ -38796,6 +38784,12 @@
    "nombre": "Burrata Arrivata 250 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Arrivata"
+  },
+  {
+   "ean": "7891000474303",
+   "nombre": "Café listo para tomar Nescafé Latte 270 ml",
+   "categoria": "Lácteos y frescos",
+   "marca": "Nescafé"
   },
   {
    "ean": "7891000474266",
@@ -38902,6 +38896,12 @@
   {
    "ean": "7794211005048",
    "nombre": "Dulce de batata Manzoni con chocolate 500 g.",
+   "categoria": "Lácteos y frescos",
+   "marca": "Manzoni"
+  },
+  {
+   "ean": "7794211005307",
+   "nombre": "Dulce de batata Manzoni dietético vainilla 500 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Manzoni"
   },
