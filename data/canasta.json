@@ -8234,12 +8234,6 @@
    "marca": "Nescafé"
   },
   {
-   "ean": "7891000473689",
-   "nombre": "Café listo para tomar Starbucks Frappuccino 280 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Starbucks"
-  },
-  {
    "ean": "7790580134341",
    "nombre": "Crema de avellanas Águila nut 290 g",
    "categoria": "Lácteos y frescos",
@@ -18452,6 +18446,12 @@
    "marca": "Milka"
   },
   {
+   "ean": "7790580109882",
+   "nombre": "Chocolate Águila extra fino 60% cacao 150 g",
+   "categoria": "Almacén",
+   "marca": "Águila"
+  },
+  {
    "ean": "7790580101879",
    "nombre": "Chocolate amargo con naranja 60% Aguila 70 grs",
    "categoria": "Almacén",
@@ -23402,6 +23402,12 @@
    "marca": "Inalpa"
   },
   {
+   "ean": "7790580153854",
+   "nombre": "Mix de chocolates Aguila Selección Extra 168 grs",
+   "categoria": "Almacén",
+   "marca": "Aguila"
+  },
+  {
    "ean": "7798224212226",
    "nombre": "Mix de especias surtidas La Parmesana en sobre 15 grs",
    "categoria": "Almacén",
@@ -27298,6 +27304,12 @@
   {
    "ean": "7622210678171",
    "nombre": "Tableta de chocolate Milka strawb cheesecake 300 g.",
+   "categoria": "Almacén",
+   "marca": "Milka"
+  },
+  {
+   "ean": "7622202257599",
+   "nombre": "Tableta de chocolate Milka whole nuts 95 grs",
    "categoria": "Almacén",
    "marca": "Milka"
   },
@@ -38910,6 +38922,12 @@
    "nombre": "Bebida lactea La serenísima vainilla sachet 900 cc.",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
+  },
+  {
+   "ean": "7891000473689",
+   "nombre": "Bebida Lactea Starbucks Frappuccino Caramel 28",
+   "categoria": "Lácteos y frescos",
+   "marca": "STARBUCKS"
   },
   {
    "ean": "7790890070049",
