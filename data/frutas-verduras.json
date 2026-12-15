@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-15",
  "items": [
   {
    "id": "banana",
@@ -22,7 +22,7 @@
      "url": "https://www.vea.com.ar/banana-ecuador-x-kg-2/p"
     },
     "carrefour": {
-     "precio": 1890,
+     "precio": 1999,
      "nombre": "Banana selección x kg.",
      "url": "https://www.carrefour.com.ar/banana-seleccion-x-kg-719074/p"
     },
@@ -32,7 +32,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/banana-x-kg-90110/p"
     },
     "coto": {
-     "precio": 1999,
+     "precio": 1699.15,
      "nombre": "Banana Cavendish X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000446-00000446-200"
     }
@@ -69,7 +69,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/manzana-roja-x-kg-90039/p"
     },
     "coto": {
-     "precio": 3499,
+     "precio": 2974.15,
      "nombre": "Manzana Red . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000529-00000529-200"
     }
@@ -91,7 +91,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/manzana-verde-x-kg-90112/p"
     },
     "coto": {
-     "precio": 4499,
+     "precio": 3824.15,
      "nombre": "Manzana.G.Smith . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000527-00000527-200"
     }
@@ -108,7 +108,7 @@
      "url": "https://www.jumbo.com.ar/naranja-oferta-x-1-kg/p"
     },
     "disco": {
-     "precio": 2499,
+     "precio": 2899,
      "nombre": "Naranja Ombligo Elegida Por Kg",
      "url": "https://www.disco.com.ar/naranja-ombligo-elegida-por-kg-2/p"
     },
@@ -172,17 +172,17 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 2999,
+     "precio": 3299,
      "nombre": "Limón X Kg",
      "url": "https://www.jumbo.com.ar/limon-x-kg/p"
     },
     "disco": {
-     "precio": 2999,
+     "precio": 3299,
      "nombre": "Limón X Kg",
      "url": "https://www.disco.com.ar/limon-x-kg/p"
     },
     "vea": {
-     "precio": 2499,
+     "precio": 2999,
      "nombre": "Limón X Kg",
      "url": "https://www.vea.com.ar/limon-x-kg/p"
     },
@@ -192,7 +192,7 @@
      "url": "https://www.carrefour.com.ar/limon-x-kg-8312/p"
     },
     "dia": {
-     "precio": 2990,
+     "precio": 3290,
      "nombre": "Limón x Kg.",
      "url": "https://diaonline.supermercadosdia.com.ar/limon-x-kg-90114/p"
     },
@@ -224,17 +224,17 @@
      "url": "https://www.vea.com.ar/pera-packhan-elegida-por-kg-2/p"
     },
     "carrefour": {
-     "precio": 3899,
+     "precio": 3499,
      "nombre": "Pera x kg.",
      "url": "https://www.carrefour.com.ar/pera-x-kg/p"
     },
     "dia": {
-     "precio": 3290,
+     "precio": 3490,
      "nombre": "Pera x Kg.",
      "url": "https://diaonline.supermercadosdia.com.ar/pera-x-kg-90113/p"
     },
     "coto": {
-     "precio": 2999,
+     "precio": 2549.15,
      "nombre": "Pera D'Anjou X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00059439-00059439-200"
     }
@@ -251,9 +251,9 @@
      "url": "https://www.jumbo.com.ar/pomelo-rosado-por-kg-2/p"
     },
     "disco": {
-     "precio": 1899,
-     "nombre": "Pomelo Rosado Por Kg",
-     "url": "https://www.disco.com.ar/pomelo-rosado-por-kg-2/p"
+     "precio": 1999,
+     "nombre": "Pomelo Ruby Star X Kg",
+     "url": "https://www.disco.com.ar/pomelo-ruby-star-x-kg-2/p"
     },
     "vea": {
      "precio": 1899,
@@ -266,9 +266,9 @@
      "url": "https://diaonline.supermercadosdia.com.ar/pomelo-x-kg-90115/p"
     },
     "coto": {
-     "precio": 1699,
-     "nombre": "Pomelo Rojo . Xkg",
-     "url": "https://www.coto.com.ar/productos/_/R-00000549-00000549-200"
+     "precio": 1444.15,
+     "nombre": "Pomelo Rosado . Xkg",
+     "url": "https://www.coto.com.ar/productos/_/R-00000693-00000693-200"
     }
    }
   },
@@ -286,6 +286,11 @@
      "precio": 14999,
      "nombre": "Kiwi Elegido X Kg",
      "url": "https://www.disco.com.ar/kiwi-elegido-x-kg-2/p"
+    },
+    "vea": {
+     "precio": 13999,
+     "nombre": "Kiwi Elegido X Kg",
+     "url": "https://www.vea.com.ar/kiwi-elegido-x-kg-2/p"
     },
     "carrefour": {
      "precio": 9999,
@@ -310,9 +315,9 @@
      "url": "https://www.jumbo.com.ar/uva-negra-x-kg-2/p"
     },
     "disco": {
-     "precio": 14999,
-     "nombre": "Uva Negra X Kg",
-     "url": "https://www.disco.com.ar/uva-negra-x-kg-2/p"
+     "precio": 19999,
+     "nombre": "Uva Blanca X Kg",
+     "url": "https://www.disco.com.ar/uva-blanca-x-kg-3/p"
     },
     "vea": {
      "precio": 12999,
@@ -321,8 +326,8 @@
     },
     "carrefour": {
      "precio": 11999,
-     "nombre": "Uva roja x kg.",
-     "url": "https://www.carrefour.com.ar/uva-roja-x-kg-19031/p"
+     "nombre": "Uva rosada x kg.",
+     "url": "https://www.carrefour.com.ar/uva-rosada-x-kg/p"
     },
     "dia": {
      "precio": 11990,
@@ -330,7 +335,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/uvas-x-kg-90142/p"
     },
     "coto": {
-     "precio": 11999,
+     "precio": 10199.15,
      "nombre": "Uva Negra importada x Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00011806-00011806-200"
     }
@@ -352,22 +357,22 @@
      "url": "https://www.disco.com.ar/durazno-amarillo-especial-por-kg/p"
     },
     "vea": {
-     "precio": 7499,
-     "nombre": "Durazno Amarillo Especial Por Kg",
-     "url": "https://www.vea.com.ar/durazno-amarillo-especial-por-kg/p"
+     "precio": 3999,
+     "nombre": "Durazno Amarillo Común S/e 1 Kg",
+     "url": "https://www.vea.com.ar/durazno-amarillo-comun-s-e-1-kg-2/p"
     },
     "carrefour": {
-     "precio": 5999,
+     "precio": 7999,
      "nombre": "Durazno x kg.",
      "url": "https://www.carrefour.com.ar/durazno-x-kg-10732/p"
     },
     "dia": {
-     "precio": 6590,
+     "precio": 7490,
      "nombre": "Durazno x Kg.",
      "url": "https://diaonline.supermercadosdia.com.ar/durazno-x-kg-90135/p"
     },
     "coto": {
-     "precio": 8999,
+     "precio": 7649.15,
      "nombre": "Durazno Amarillo Grande X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000702-00000702-200"
     }
@@ -379,24 +384,19 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 3999,
+     "precio": 6999,
      "nombre": "Ciruela Comun X 1 Kg",
      "url": "https://www.jumbo.com.ar/ciruela-comun-x-1-kg-2/p"
     },
     "disco": {
-     "precio": 3999,
+     "precio": 6999,
      "nombre": "Ciruela Comun X 1 Kg",
      "url": "https://www.disco.com.ar/ciruela-comun-x-1-kg-2/p"
     },
     "vea": {
-     "precio": 3999,
+     "precio": 6999,
      "nombre": "Ciruela Comun X 1 Kg",
      "url": "https://www.vea.com.ar/ciruela-comun-x-1-kg-2/p"
-    },
-    "carrefour": {
-     "precio": 12999,
-     "nombre": "Ciruela x kg.",
-     "url": "https://www.carrefour.com.ar/ciruela-x-kg/p"
     },
     "dia": {
      "precio": 8990,
@@ -416,9 +416,14 @@
    "u": "kg",
    "p": {
     "disco": {
-     "precio": 12999,
+     "precio": 6999,
      "nombre": "Frutilla Por Kg",
      "url": "https://www.disco.com.ar/frutilla-por-kg-2/p"
+    },
+    "vea": {
+     "precio": 6499,
+     "nombre": "Frutilla Por Kg",
+     "url": "https://www.vea.com.ar/frutilla-por-kg-2/p"
     },
     "dia": {
      "precio": 11980,
@@ -438,24 +443,24 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 4899,
-     "nombre": "Melón Amarillo Por Kg",
-     "url": "https://www.jumbo.com.ar/melon-amarillo-por-kg-2/p"
+     "precio": 3999,
+     "nombre": "Melón Blanco Por Kg",
+     "url": "https://www.jumbo.com.ar/melon-blanco-por-kg-3/p"
     },
     "disco": {
-     "precio": 4899,
-     "nombre": "Melón Amarillo Por Kg",
-     "url": "https://www.disco.com.ar/melon-amarillo-por-kg-2/p"
+     "precio": 3999,
+     "nombre": "Melón Blanco Por Kg",
+     "url": "https://www.disco.com.ar/melon-blanco-por-kg-3/p"
     },
     "vea": {
-     "precio": 4699,
-     "nombre": "Melón Blanco Por Kg",
-     "url": "https://www.vea.com.ar/melon-blanco-por-kg-3/p"
+     "precio": 3314.99,
+     "nombre": "Melón X Kg",
+     "url": "https://www.vea.com.ar/melon-x-kg-2/p"
     },
     "carrefour": {
-     "precio": 2999,
-     "nombre": "Melón blanco x kg.",
-     "url": "https://www.carrefour.com.ar/melon-blanco-x-kg/p"
+     "precio": 4499,
+     "nombre": "Melón amarillo x kg.",
+     "url": "https://www.carrefour.com.ar/melon-amarillo-x-kg-8332/p"
     },
     "dia": {
      "precio": 1563.33,
@@ -463,7 +468,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/melon-x-kg-90136/p"
     },
     "coto": {
-     "precio": 3999,
+     "precio": 3399.15,
      "nombre": "Melón Amarillo X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000538-00000538-200"
     }
@@ -495,12 +500,12 @@
      "url": "https://www.carrefour.com.ar/sandia-x-kg-38178-8337/p"
     },
     "dia": {
-     "precio": 1330,
+     "precio": 1096.67,
      "nombre": "Sandía x Kg.",
      "url": "https://diaonline.supermercadosdia.com.ar/sandia-x-kg-90192/p"
     },
     "coto": {
-     "precio": 999,
+     "precio": 789.65,
      "nombre": "Sandia Nacional Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000456-00000456-200"
     }
@@ -566,32 +571,32 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 4299,
+     "precio": 2999,
      "nombre": "Tomate Redondo Grande Por Kg",
      "url": "https://www.jumbo.com.ar/tomate-redondo-grande-por-kg-2/p"
     },
     "disco": {
-     "precio": 4299,
+     "precio": 2999,
      "nombre": "Tomate Redondo Grande Por Kg",
      "url": "https://www.disco.com.ar/tomate-redondo-grande-por-kg-2/p"
     },
     "vea": {
-     "precio": 3999,
-     "nombre": "Tomate Redondo Por Kg",
-     "url": "https://www.vea.com.ar/tomate-redondo-por-kg-2/p"
+     "precio": 2899,
+     "nombre": "Tomate Redondo Grande Por Kg",
+     "url": "https://www.vea.com.ar/tomate-redondo-grande-por-kg-2/p"
     },
     "carrefour": {
-     "precio": 3990,
+     "precio": 3290,
      "nombre": "Tomate x kg.",
      "url": "https://www.carrefour.com.ar/tomate-x-kg/p"
     },
     "dia": {
-     "precio": 4690,
+     "precio": 3990,
      "nombre": "Tomate Redondo x Kg.",
      "url": "https://diaonline.supermercadosdia.com.ar/tomate-redondo-x-kg-90127/p"
     },
     "coto": {
-     "precio": 3499,
+     "precio": 2499,
      "nombre": "Tomate Red X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000684-00000684-200"
     }
@@ -603,32 +608,27 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 6799,
+     "precio": 4799,
      "nombre": "Tomate Perita Por Kg",
      "url": "https://www.jumbo.com.ar/tomate-perita-por-kg-4/p"
     },
     "disco": {
-     "precio": 6799,
+     "precio": 4799,
      "nombre": "Tomate Perita Por Kg",
      "url": "https://www.disco.com.ar/tomate-perita-por-kg-4/p"
     },
     "vea": {
-     "precio": 6599,
+     "precio": 4599,
      "nombre": "Tomate Perita Por Kg",
      "url": "https://www.vea.com.ar/tomate-perita-por-kg-4/p"
     },
-    "carrefour": {
-     "precio": 5290,
-     "nombre": "Tomate perita x kg.",
-     "url": "https://www.carrefour.com.ar/tomate-perita-x-kg/p"
-    },
     "dia": {
-     "precio": 6890,
+     "precio": 5990,
      "nombre": "Tomate Perita x Kg.",
      "url": "https://diaonline.supermercadosdia.com.ar/tomate-perita-x-kg-90074/p"
     },
     "coto": {
-     "precio": 5299,
+     "precio": 3999,
      "nombre": "Tomate Perit . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000683-00000683-200"
     }
@@ -640,22 +640,22 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 2199,
+     "precio": 1999,
      "nombre": "Papa Cepillada Granel Por Kg",
      "url": "https://www.jumbo.com.ar/papa-cepillada-granel-por-kg-2/p"
     },
     "disco": {
-     "precio": 2199,
+     "precio": 1999,
      "nombre": "Papa Cepillada Granel Por Kg",
      "url": "https://www.disco.com.ar/papa-cepillada-granel-por-kg-2/p"
     },
     "vea": {
-     "precio": 2199,
+     "precio": 1999,
      "nombre": "Papa Cepillada Granel Por Kg",
      "url": "https://www.vea.com.ar/papa-cepillada-granel-por-kg-2/p"
     },
     "carrefour": {
-     "precio": 2299,
+     "precio": 1999,
      "nombre": "Papa cepillada x kg.",
      "url": "https://www.carrefour.com.ar/papa-cepillada-x-kg/p"
     },
@@ -665,7 +665,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/papa-negra-x-kg-90094/p"
     },
     "coto": {
-     "precio": 2499,
+     "precio": 2299,
      "nombre": "Papa Blanca . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000695-00000695-200"
     }
@@ -677,22 +677,22 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 3699,
+     "precio": 3499,
      "nombre": "Batata  Por Kg",
      "url": "https://www.jumbo.com.ar/batata-por-kg-2/p"
     },
     "disco": {
-     "precio": 3699,
+     "precio": 3499,
      "nombre": "Batata  Por Kg",
      "url": "https://www.disco.com.ar/batata-por-kg-2/p"
     },
     "vea": {
-     "precio": 3499,
+     "precio": 3299,
      "nombre": "Batata  Por Kg",
      "url": "https://www.vea.com.ar/batata-por-kg-2/p"
     },
     "carrefour": {
-     "precio": 2999,
+     "precio": 3099,
      "nombre": "Batata x kg.",
      "url": "https://www.carrefour.com.ar/batata-x-kg/p"
     },
@@ -702,7 +702,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/batata-x-kg-90062/p"
     },
     "coto": {
-     "precio": 3499,
+     "precio": 2974.15,
      "nombre": "Batata X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00072041-00072041-200"
     }
@@ -714,27 +714,27 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 1999,
+     "precio": 1599,
      "nombre": "Cebolla Superior Por Kg",
      "url": "https://www.jumbo.com.ar/cebolla-superior-por-kg/p"
     },
     "disco": {
-     "precio": 1999,
+     "precio": 1599,
      "nombre": "Cebolla Superior Por Kg",
      "url": "https://www.disco.com.ar/cebolla-superior-por-kg/p"
     },
     "vea": {
-     "precio": 1799,
+     "precio": 1599,
      "nombre": "Cebolla Superior Por Kg",
      "url": "https://www.vea.com.ar/cebolla-superior-por-kg/p"
     },
     "carrefour": {
-     "precio": 1789,
+     "precio": 1689,
      "nombre": "Cebolla x kg.",
      "url": "https://www.carrefour.com.ar/cebolla-x-kg/p"
     },
     "coto": {
-     "precio": 1999,
+     "precio": 1699,
      "nombre": "Cebolla A Granel X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000602-00000602-200"
     }
@@ -746,22 +746,22 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 4299,
+     "precio": 3699,
      "nombre": "Cebolla Morada Por Kg",
      "url": "https://www.jumbo.com.ar/cebolla-morada-por-kg-2/p"
     },
     "disco": {
-     "precio": 4299,
+     "precio": 3699,
      "nombre": "Cebolla Morada Por Kg",
      "url": "https://www.disco.com.ar/cebolla-morada-por-kg-2/p"
     },
     "vea": {
-     "precio": 3999,
+     "precio": 3499,
      "nombre": "Cebolla Morada Por Kg",
      "url": "https://www.vea.com.ar/cebolla-morada-por-kg-2/p"
     },
     "carrefour": {
-     "precio": 3499,
+     "precio": 3299,
      "nombre": "Cebolla morada x kg.",
      "url": "https://www.carrefour.com.ar/cebolla-morada-x-kg/p"
     },
@@ -783,24 +783,19 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 1999,
+     "precio": 1699,
      "nombre": "Zanahoria Por Kg",
      "url": "https://www.jumbo.com.ar/zanahoria-por-kg-4/p"
     },
     "disco": {
-     "precio": 1999,
+     "precio": 1699,
      "nombre": "Zanahoria Por Kg",
      "url": "https://www.disco.com.ar/zanahoria-por-kg-4/p"
     },
     "vea": {
-     "precio": 1799,
+     "precio": 1699,
      "nombre": "Zanahoria Por Kg",
      "url": "https://www.vea.com.ar/zanahoria-por-kg-4/p"
-    },
-    "carrefour": {
-     "precio": 1399,
-     "nombre": "Zanahoria x kg.",
-     "url": "https://www.carrefour.com.ar/zanahoria-x-kg-630573/p"
     },
     "dia": {
      "precio": 1390,
@@ -820,17 +815,17 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 4899,
-     "nombre": "Lechuga Morada Por Kg",
-     "url": "https://www.jumbo.com.ar/lechuga-morada-por-kg-4/p"
+     "precio": 3299,
+     "nombre": "Lechuga Capuchina Por Kg",
+     "url": "https://www.jumbo.com.ar/lechuga-capuchina-por-kg-2/p"
     },
     "disco": {
-     "precio": 2499,
+     "precio": 3299,
      "nombre": "Lechuga Capuchina Por Kg",
      "url": "https://www.disco.com.ar/lechuga-capuchina-por-kg-2/p"
     },
     "vea": {
-     "precio": 2499,
+     "precio": 2999,
      "nombre": "Lechuga Capuchina Por Kg",
      "url": "https://www.vea.com.ar/lechuga-capuchina-por-kg-2/p"
     },
@@ -845,9 +840,9 @@
      "url": "https://diaonline.supermercadosdia.com.ar/lechuga-x-kg-90079/p"
     },
     "coto": {
-     "precio": 2999,
-     "nombre": "Lechuga Francesa X Kg",
-     "url": "https://www.coto.com.ar/productos/_/R-00000650-00000650-200"
+     "precio": 2299,
+     "nombre": "Lechuga Capuchina X Kg",
+     "url": "https://www.coto.com.ar/productos/_/R-00000648-00000648-200"
     }
    }
   },
@@ -867,12 +862,12 @@
      "url": "https://www.disco.com.ar/zapallito-redondo-por-kg-2/p"
     },
     "vea": {
-     "precio": 2199,
-     "nombre": "Zapallito Largo Por Kg",
-     "url": "https://www.vea.com.ar/zapallito-largo-por-kg-4/p"
+     "precio": 1599,
+     "nombre": "Zapallito Redondo Por Kg",
+     "url": "https://www.vea.com.ar/zapallito-redondo-por-kg-2/p"
     },
     "carrefour": {
-     "precio": 2499,
+     "precio": 2299,
      "nombre": "Zapallito largo x kg.",
      "url": "https://www.carrefour.com.ar/zapallito-largo-x-kg/p"
     },
@@ -882,7 +877,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/zapallito-redondo-x-kg-90121/p"
     },
     "coto": {
-     "precio": 1299,
+     "precio": 1104.15,
      "nombre": "Zapallito Largo X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000690-00000690-200"
     }
@@ -894,24 +889,24 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 2999,
-     "nombre": "Zapallo Inglés Por Kg",
-     "url": "https://www.jumbo.com.ar/zapallo-ingles-por-kg-2/p"
+     "precio": 2699,
+     "nombre": "Zapallo Coreano Por Kg",
+     "url": "https://www.jumbo.com.ar/zapallo-coreano-por-kg/p"
     },
     "disco": {
-     "precio": 2999,
-     "nombre": "Zapallo Inglés Por Kg",
-     "url": "https://www.disco.com.ar/zapallo-ingles-por-kg-2/p"
+     "precio": 2699,
+     "nombre": "Zapallo Coreano Por Kg",
+     "url": "https://www.disco.com.ar/zapallo-coreano-por-kg/p"
     },
     "vea": {
-     "precio": 2799,
-     "nombre": "Zapallo Inglés Por Kg",
-     "url": "https://www.vea.com.ar/zapallo-ingles-por-kg-2/p"
+     "precio": 2499,
+     "nombre": "Zapallo Coreano Por Kg",
+     "url": "https://www.vea.com.ar/zapallo-coreano-por-kg/p"
     },
     "carrefour": {
-     "precio": 2399,
-     "nombre": "Zapallo japones cabutian x kg",
-     "url": "https://www.carrefour.com.ar/zapallo-japones-cabutian-x-kg-718894/p"
+     "precio": 1999,
+     "nombre": "Zapallo anco x kg",
+     "url": "https://www.carrefour.com.ar/zapallo-anco-x-kg-718888/p"
     },
     "dia": {
      "precio": 996,
@@ -931,17 +926,22 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 3299,
+     "precio": 4599,
      "nombre": "Berenjena Negra Por Kg",
      "url": "https://www.jumbo.com.ar/berenjena-negra-por-kg-2/p"
     },
     "disco": {
-     "precio": 3299,
+     "precio": 4599,
      "nombre": "Berenjena Negra Por Kg",
      "url": "https://www.disco.com.ar/berenjena-negra-por-kg-2/p"
     },
-    "carrefour": {
+    "vea": {
      "precio": 4399,
+     "nombre": "Berenjena Negra Por Kg",
+     "url": "https://www.vea.com.ar/berenjena-negra-por-kg-2/p"
+    },
+    "carrefour": {
+     "precio": 3590,
      "nombre": "Berenjena negra x kg.",
      "url": "https://www.carrefour.com.ar/berenjena-negra-x-kg-2/p"
     },
@@ -951,9 +951,9 @@
      "url": "https://diaonline.supermercadosdia.com.ar/berenjena-x-kg-90179/p"
     },
     "coto": {
-     "precio": 2999,
-     "nombre": "Berenjena x kg",
-     "url": "https://www.coto.com.ar/productos/_/R-00000593-00000593-200"
+     "precio": 2804.15,
+     "nombre": "Berenjena Veteada x Kg",
+     "url": "https://www.coto.com.ar/productos/_/R-00000795-00000795-200"
     }
    }
   },
@@ -963,17 +963,22 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 8999,
+     "precio": 10999,
      "nombre": "Pimiento Rojo Por Kg",
      "url": "https://www.jumbo.com.ar/pimiento-rojo-por-kg/p"
     },
     "disco": {
-     "precio": 8999,
+     "precio": 10999,
      "nombre": "Pimiento Rojo Por Kg",
      "url": "https://www.disco.com.ar/pimiento-rojo-por-kg/p"
     },
+    "vea": {
+     "precio": 10499,
+     "nombre": "Pimiento Rojo Por Kg",
+     "url": "https://www.vea.com.ar/pimiento-rojo-por-kg/p"
+    },
     "carrefour": {
-     "precio": 7399,
+     "precio": 8999,
      "nombre": "Pimiento rojo x kg",
      "url": "https://www.carrefour.com.ar/pimiento-rojo-x-kg-2/p"
     },
@@ -983,7 +988,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/morron-rojo-x-kg-90123/p"
     },
     "coto": {
-     "precio": 5999,
+     "precio": 5499,
      "nombre": "Pimiento Rojo Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000671-00000671-200"
     }
@@ -995,14 +1000,19 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 5799,
+     "precio": 5599,
      "nombre": "Pimiento Verde Por Kg",
      "url": "https://www.jumbo.com.ar/pimiento-verde-por-kg-4/p"
     },
     "disco": {
-     "precio": 5799,
+     "precio": 5599,
      "nombre": "Pimiento Verde Por Kg",
      "url": "https://www.disco.com.ar/pimiento-verde-por-kg-4/p"
+    },
+    "vea": {
+     "precio": 5299,
+     "nombre": "Pimiento Verde Por Kg",
+     "url": "https://www.vea.com.ar/pimiento-verde-por-kg-4/p"
     },
     "dia": {
      "precio": 4990,
@@ -1010,7 +1020,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/morron-verde-x-kg-90124/p"
     },
     "coto": {
-     "precio": 3399,
+     "precio": 3824.15,
      "nombre": "Pimiento Verde Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000672-00000672-200"
     }
@@ -1022,22 +1032,22 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 2299,
+     "precio": 1999,
      "nombre": "Pepino Por Kg",
      "url": "https://www.jumbo.com.ar/pepino-por-kg-2/p"
     },
     "disco": {
-     "precio": 2299,
+     "precio": 1999,
      "nombre": "Pepino Por Kg",
      "url": "https://www.disco.com.ar/pepino-por-kg-2/p"
     },
     "vea": {
-     "precio": 2199,
+     "precio": 1899,
      "nombre": "Pepino Por Kg",
      "url": "https://www.vea.com.ar/pepino-por-kg-2/p"
     },
     "carrefour": {
-     "precio": 2999,
+     "precio": 2299,
      "nombre": "Pepino x kg.",
      "url": "https://www.carrefour.com.ar/pepino-x-kg-8391/p"
     },
@@ -1047,7 +1057,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/pepino-x-kg-90145/p"
     },
     "coto": {
-     "precio": 1499,
+     "precio": 1019.15,
      "nombre": "Pepino . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000665-00000665-200"
     }
@@ -1067,16 +1077,6 @@
      "precio": 1499,
      "nombre": "Choclo X Unidad",
      "url": "https://www.disco.com.ar/choclo-x-unidad/p"
-    },
-    "vea": {
-     "precio": 1399,
-     "nombre": "Choclo X Unidad",
-     "url": "https://www.vea.com.ar/choclo-x-unidad/p"
-    },
-    "carrefour": {
-     "precio": 1690,
-     "nombre": "Choclo x uni",
-     "url": "https://www.carrefour.com.ar/choclo-x-uni/p"
     }
    }
   },
@@ -1085,23 +1085,28 @@
    "n": "Brócoli",
    "u": "kg",
    "p": {
+    "jumbo": {
+     "precio": 6299,
+     "nombre": "Brócoli",
+     "url": "https://www.jumbo.com.ar/brocoli-4/p"
+    },
     "disco": {
-     "precio": 5899,
+     "precio": 6299,
      "nombre": "Brócoli",
      "url": "https://www.disco.com.ar/brocoli-4/p"
     },
     "vea": {
-     "precio": 5499,
+     "precio": 5999,
      "nombre": "Brócoli",
      "url": "https://www.vea.com.ar/brocoli-4/p"
     },
     "carrefour": {
-     "precio": 5899,
+     "precio": 4499,
      "nombre": "Brócoli x kg.",
      "url": "https://www.carrefour.com.ar/brocoli-x-kg/p"
     },
     "coto": {
-     "precio": 3699,
+     "precio": 5299,
      "nombre": "Brocoli X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000598-00000598-200"
     }
@@ -1113,27 +1118,22 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 3999,
+     "precio": 4299,
      "nombre": "Coliflór Por Kg",
      "url": "https://www.jumbo.com.ar/coliflor-x-kg/p"
     },
     "disco": {
-     "precio": 3999,
+     "precio": 4299,
      "nombre": "Coliflór Por Kg",
      "url": "https://www.disco.com.ar/coliflor-x-kg/p"
     },
     "vea": {
-     "precio": 3699,
+     "precio": 3999,
      "nombre": "Coliflór Por Kg",
      "url": "https://www.vea.com.ar/coliflor-x-kg/p"
     },
-    "carrefour": {
-     "precio": 3999,
-     "nombre": "Coliflor x kg.",
-     "url": "https://www.carrefour.com.ar/coliflor-x-kg/p"
-    },
     "coto": {
-     "precio": 3499,
+     "precio": 3399.15,
      "nombre": "Coliflor X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000619-00000619-200"
     }
@@ -1145,17 +1145,17 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 2499,
+     "precio": 2199,
      "nombre": "Repollo Blanco Por Kg",
      "url": "https://www.jumbo.com.ar/repollo-blanco-por-kg/p"
     },
     "disco": {
-     "precio": 2499,
+     "precio": 2199,
      "nombre": "Repollo Blanco Por Kg",
      "url": "https://www.disco.com.ar/repollo-blanco-por-kg/p"
     },
     "vea": {
-     "precio": 2199,
+     "precio": 1999,
      "nombre": "Repollo Blanco Por Kg",
      "url": "https://www.vea.com.ar/repollo-blanco-por-kg/p"
     },
@@ -1170,7 +1170,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/repollo-x-kg-90144/p"
     },
     "coto": {
-     "precio": 1999,
+     "precio": 1699.15,
      "nombre": "Repollo Blanco X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000678-00000678-200"
     }
@@ -1182,17 +1182,17 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 2799,
+     "precio": 2299,
      "nombre": "Remolacha Por Kg",
      "url": "https://www.jumbo.com.ar/remolacha-por-kg-2/p"
     },
     "disco": {
-     "precio": 2799,
+     "precio": 2299,
      "nombre": "Remolacha Por Kg",
      "url": "https://www.disco.com.ar/remolacha-por-kg-2/p"
     },
     "vea": {
-     "precio": 2599,
+     "precio": 2299,
      "nombre": "Remolacha Por Kg",
      "url": "https://www.vea.com.ar/remolacha-por-kg-2/p"
     },
@@ -1207,7 +1207,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/remolacha-x-kg-90125/p"
     },
     "coto": {
-     "precio": 1999,
+     "precio": 1699.15,
      "nombre": "Remolacha X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000677-00000677-200"
     }
