@@ -656,6 +656,12 @@
    "marca": "Exquisita"
   },
   {
+   "ean": "7790070432995",
+   "nombre": "Bizcochuelo Exquisita de limón en caja 540 g.",
+   "categoria": "Almacén",
+   "marca": "Exquisita"
+  },
+  {
    "ean": "7790070432988",
    "nombre": "Bizcochuelo Exquisita de naranja en caja 540 g.",
    "categoria": "Almacén",
@@ -792,6 +798,12 @@
    "nombre": "Café en saquitos La Virginia caja x 20 uni",
    "categoria": "Almacén",
    "marca": "La Virginia"
+  },
+  {
+   "ean": "8445292738323",
+   "nombre": "Café instantáneo Dolca Origenes dp 160 grs",
+   "categoria": "Almacén",
+   "marca": "Dolca"
   },
   {
    "ean": "7790150100806",
@@ -1934,6 +1946,12 @@
    "marca": "Sonrisas"
   },
   {
+   "ean": "7790040133471",
+   "nombre": "Galletitas frambuesa rellenas Sonrisas x3 324 grs",
+   "categoria": "Almacén",
+   "marca": "Sonrisas"
+  },
+  {
    "ean": "7790040136069",
    "nombre": "Galletitas Hogareñas 7 semillas 189 g.",
    "categoria": "Almacén",
@@ -3032,6 +3050,12 @@
    "marca": "Nestlé"
   },
   {
+   "ean": "7891000368893",
+   "nombre": "Nestlé diplomata chocolate con castañas 80 grs",
+   "categoria": "Almacén",
+   "marca": "Nestlé"
+  },
+  {
    "ean": "7891000368626",
    "nombre": "Nestlé Galak chocolate blanco 80 grs",
    "categoria": "Almacén",
@@ -3216,6 +3240,12 @@
    "nombre": "Pan de papa para hamburguesa Bimbo Artesano 4 uni",
    "categoria": "Almacén",
    "marca": "Artesano"
+  },
+  {
+   "ean": "7793890262650",
+   "nombre": "Pan de papa para hamburguesa Fargo bolsa 4 uni",
+   "categoria": "Almacén",
+   "marca": "Fargo"
   },
   {
    "ean": "7790606000421",
@@ -5828,12 +5858,6 @@
    "marca": "Antares"
   },
   {
-   "ean": "7898953990157",
-   "nombre": "Cerveza Lager Estrella Galicia en lata 473 ml",
-   "categoria": "Bebidas",
-   "marca": "Estrella Galicia"
-  },
-  {
    "ean": "7798339251523",
    "nombre": "Cerveza Lager Guinnes Hop House 13 en lata 473 ml",
    "categoria": "Bebidas",
@@ -6770,6 +6794,12 @@
    "marca": "Cusenier"
   },
   {
+   "ean": "4067700014559",
+   "nombre": "Licor fino Jagermeister a base de hierbas 700 ml",
+   "categoria": "Bebidas",
+   "marca": "Jagermeister"
+  },
+  {
    "ean": "7792410504324",
    "nombre": "Licor Tía María Café 690 cc",
    "categoria": "Bebidas",
@@ -6980,6 +7010,12 @@
    "marca": "Dilema"
   },
   {
+   "ean": "7790314080500",
+   "nombre": "Vino blanco dulce Resero 1 lt",
+   "categoria": "Bebidas",
+   "marca": "Resero"
+  },
+  {
    "ean": "7797942007534",
    "nombre": "Vino blanco dulce Tardio de Putruele en botella 500 ml",
    "categoria": "Bebidas",
@@ -7038,6 +7074,12 @@
    "nombre": "Vino blanco Termidor 2021 1 l.",
    "categoria": "Bebidas",
    "marca": "Termidor"
+  },
+  {
+   "ean": "7790314003233",
+   "nombre": "Vino blanco Toro 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Toro"
   },
   {
    "ean": "7790093521768",
@@ -7100,6 +7142,12 @@
    "marca": "Putruele"
   },
   {
+   "ean": "7798108833691",
+   "nombre": "Vino Rosé de Syrah Callia 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Callia"
+  },
+  {
    "ean": "7798081661533",
    "nombre": "Vino Rosé Reserva La Celia 750 ml",
    "categoria": "Bebidas",
@@ -7142,6 +7190,12 @@
    "marca": "Benjamín"
   },
   {
+   "ean": "7790314079689",
+   "nombre": "Vino tinto Cabernet Dilema 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Dilema"
+  },
+  {
    "ean": "7798074865931",
    "nombre": "Vino tinto Cabernet Franc Malbec Barrel Blend Salentein 750 ml",
    "categoria": "Bebidas",
@@ -7166,7 +7220,19 @@
    "marca": "Rutini"
   },
   {
+   "ean": "7790240107500",
+   "nombre": "Vino tinto Cabernet Sauvignon Alaris 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Alaris"
+  },
+  {
    "ean": "7790240042085",
+   "nombre": "Vino tinto Cabernet Sauvignon Alma Mora 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Alma Mora"
+  },
+  {
+   "ean": "7791540048500",
    "nombre": "Vino tinto Cabernet Sauvignon Alma Mora 750 ml",
    "categoria": "Bebidas",
    "marca": "Alma Mora"
@@ -7262,6 +7328,12 @@
    "marca": "Resero"
   },
   {
+   "ean": "7790314079122",
+   "nombre": "Vino tinto clásico Resero 700 ml",
+   "categoria": "Bebidas",
+   "marca": "Resero"
+  },
+  {
    "ean": "7790314079849",
    "nombre": "Vino tinto clásico Toro en botella 1 lt",
    "categoria": "Bebidas",
@@ -7284,6 +7356,12 @@
    "nombre": "Vino tinto de verano Dadá en lata 355 ml",
    "categoria": "Bebidas",
    "marca": "Dadá"
+  },
+  {
+   "ean": "7790703204968",
+   "nombre": "Vino tinto Don Valentín Lacrado 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Don Valentín"
   },
   {
    "ean": "7791728248265",
@@ -7682,6 +7760,12 @@
    "marca": "Suter"
   },
   {
+   "ean": "7790240092011",
+   "nombre": "Vino tinto Malbec Trapiche Medalla 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Trapiche"
+  },
+  {
    "ean": "7790240098969",
    "nombre": "Vino tinto Malbec Trapiche Origen 750 ml",
    "categoria": "Bebidas",
@@ -7710,6 +7794,12 @@
    "nombre": "Vino tinto Malbes Pascual Toso 750 ml",
    "categoria": "Bebidas",
    "marca": "Pascual Toso"
+  },
+  {
+   "ean": "7798130463286",
+   "nombre": "Vino tinto orgánico Malbec Artesano 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Artesano de Argento"
   },
   {
    "ean": "7790314057014",
@@ -7866,6 +7956,12 @@
    "nombre": "Whisky nacional Blenders pride en botella 1 lt",
    "categoria": "Bebidas",
    "marca": "Blenders"
+  },
+  {
+   "ean": "7798304840868",
+   "nombre": "Bocadito helado Chomp chocolate pote 180 g",
+   "categoria": "Congelados",
+   "marca": "Chomp"
   },
   {
    "ean": "7790070035950",
@@ -8196,6 +8292,18 @@
    "nombre": "Alimento veg  beb  La Serenísima almendra s azúcar 1000 cc",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
+  },
+  {
+   "ean": "714604075783",
+   "nombre": "Alimento vegetal en hebras Cheddar Provolone Feclices Las Vacas 150 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Felices Las Vacas"
+  },
+  {
+   "ean": "714604075776",
+   "nombre": "Alimento vegetal en hebras Reggianito Felices Las Vacas 150 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "Felices Las Vacas"
   },
   {
    "ean": "7793913013474",
@@ -8606,6 +8714,12 @@
    "marca": "La Serenísima"
   },
   {
+   "ean": "7790742437709",
+   "nombre": "Leche en polvo Protein La Serenisima 400 grs",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
    "ean": "7790742192301",
    "nombre": "Leche entera Casanto 3 ultra para sachet 1 l.",
    "categoria": "Lácteos y frescos",
@@ -8798,18 +8912,6 @@
    "marca": "Tonadita"
   },
   {
-   "ean": "7791620187761",
-   "nombre": "Margarina Danica soft light en pote 200 g.",
-   "categoria": "Lácteos y frescos",
-   "marca": "Dánica"
-  },
-  {
-   "ean": "7791620187778",
-   "nombre": "Margarina dorada Danica en pote 210 g.",
-   "categoria": "Lácteos y frescos",
-   "marca": "Dánica"
-  },
-  {
    "ean": "7790079001031",
    "nombre": "Mortadela Paladini mini 300 g.",
    "categoria": "Lácteos y frescos",
@@ -8988,6 +9090,12 @@
    "nombre": "Queso blanco untable La Serenísima original 460 grs",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
+  },
+  {
+   "ean": "763571763643",
+   "nombre": "Queso cheddar en fetas Felices las Vacas 150 g.",
+   "categoria": "Lácteos y frescos",
+   "marca": "Felices Las Vacas"
   },
   {
    "ean": "7791337061361",
@@ -9574,6 +9682,12 @@
   {
    "ean": "7794820903056",
    "nombre": "Yogur entero Milkaut de vainilla 0 lactosa 900 g.",
+   "categoria": "Lácteos y frescos",
+   "marca": "Milkaut"
+  },
+  {
+   "ean": "7794820902844",
+   "nombre": "Yogur entero Milkaut de vainilla con cereales en pote 155 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Milkaut"
   },
@@ -13676,6 +13790,12 @@
    "marca": "Elvive"
   },
   {
+   "ean": "7509552928877",
+   "nombre": "Sérum Elvive Glycolic Gloss 100 ml",
+   "categoria": "Perfumería",
+   "marca": "Elvive"
+  },
+  {
    "ean": "7891150101777",
    "nombre": "Sérum oleo Sedal toque de seda 60 ml",
    "categoria": "Perfumería",
@@ -14970,6 +15090,12 @@
    "nombre": "Aceto reducción Lira pet 500 cc",
    "categoria": "Almacén",
    "marca": "Lira"
+  },
+  {
+   "ean": "7791620188140",
+   "nombre": "Adereso salsa cheddar Dánica 220 grs",
+   "categoria": "Almacén",
+   "marca": "Dánica"
   },
   {
    "ean": "7794000009394",
@@ -16430,6 +16556,18 @@
    "marca": "Integra"
   },
   {
+   "ean": "7798446310151",
+   "nombre": "Barra proteica choco maní Entrenuts 45 grs",
+   "categoria": "Almacén",
+   "marca": "Entrenuts"
+  },
+  {
+   "ean": "7798446310168",
+   "nombre": "Barra proteica frutilla deli Entrenuts 45 grs",
+   "categoria": "Almacén",
+   "marca": "Entrenuts"
+  },
+  {
    "ean": "7798342151957",
    "nombre": "Barra proteica NotProtein Crunchy Chocomani 35 grs",
    "categoria": "Almacén",
@@ -16512,6 +16650,12 @@
    "nombre": "Bicarbonato de sodio Alicante bolsa 50 g.",
    "categoria": "Almacén",
    "marca": "Alicante"
+  },
+  {
+   "ean": "7798224212530",
+   "nombre": "Bicarbonato de sodio La Parmesana 50 grs",
+   "categoria": "Almacén",
+   "marca": "La Parmesana"
   },
   {
    "ean": "7792184003399",
@@ -16690,12 +16834,6 @@
   {
    "ean": "7790070416544",
    "nombre": "Bizcochuelo de vainilla Exquisita Edición Argentina 635 grs",
-   "categoria": "Almacén",
-   "marca": "Exquisita"
-  },
-  {
-   "ean": "7790070432995",
-   "nombre": "Bizcochuelo Exquisita de limón en caja 540 g.",
    "categoria": "Almacén",
    "marca": "Exquisita"
   },
@@ -17334,12 +17472,6 @@
    "nombre": "Café en saquitos La Virginia más aroma caja x 20 uni",
    "categoria": "Almacén",
    "marca": "La Virginia"
-  },
-  {
-   "ean": "8445292738323",
-   "nombre": "Café instantáneo Dolca Origenes dp 160 grs",
-   "categoria": "Almacén",
-   "marca": "Dolca"
   },
   {
    "ean": "7790150100462",
@@ -18960,6 +19092,12 @@
    "nombre": "Cintitas entrerianas original Rianitos 140 g.",
    "categoria": "Almacén",
    "marca": "Rianitos"
+  },
+  {
+   "ean": "7798132920183",
+   "nombre": "Coctel De 4 Frutas Copa De Oro 820 Gr",
+   "categoria": "Almacén",
+   "marca": "Copa de Oro"
   },
   {
    "ean": "7501059240605",
@@ -21066,12 +21204,6 @@
    "nombre": "Galletitas Edra surtidas bolsa 300 g.",
    "categoria": "Almacén",
    "marca": "Edra"
-  },
-  {
-   "ean": "7790040133471",
-   "nombre": "Galletitas frambuesa rellenas Sonrisas x3 324 grs",
-   "categoria": "Almacén",
-   "marca": "Sonrisas"
   },
   {
    "ean": "7790045001188",
@@ -23690,12 +23822,6 @@
    "marca": "Nescafé"
   },
   {
-   "ean": "8445291082236",
-   "nombre": "Nescafé Dolca Original 170 grs",
-   "categoria": "Almacén",
-   "marca": "Dolca"
-  },
-  {
    "ean": "8445291082113",
    "nombre": "Nescafé Dolca Suave 100 grs",
    "categoria": "Almacén",
@@ -23908,12 +24034,6 @@
   {
    "ean": "7891000437209",
    "nombre": "Nestlé Chocotrio Pasta de maní 90 grs",
-   "categoria": "Almacén",
-   "marca": "Nestlé"
-  },
-  {
-   "ean": "7891000368893",
-   "nombre": "Nestlé diplomata chocolate con castañas 80 grs",
    "categoria": "Almacén",
    "marca": "Nestlé"
   },
@@ -24620,12 +24740,6 @@
    "marca": "Schar"
   },
   {
-   "ean": "7793890262650",
-   "nombre": "Pan Para Hamburguesas De Papa X 210 Gr Fargo",
-   "categoria": "Almacén",
-   "marca": "FARGO"
-  },
-  {
    "ean": "7793890259087",
    "nombre": "Pan para pancho Bimbo 6 uni",
    "categoria": "Almacén",
@@ -24830,6 +24944,12 @@
    "marca": "Lays"
   },
   {
+   "ean": "7790040153172",
+   "nombre": "Papas fritas sabor original Saladix 130 grs",
+   "categoria": "Almacén",
+   "marca": "Saladix"
+  },
+  {
    "ean": "7790040153158",
    "nombre": "Papas fritas Saladix sabor cheddar 72 grs",
    "categoria": "Almacén",
@@ -24906,6 +25026,12 @@
    "nombre": "Pasta de maní Maní king crunch sin tacc 350 g.",
    "categoria": "Almacén",
    "marca": "Maní King"
+  },
+  {
+   "ean": "7798446310090",
+   "nombre": "Pasta de maní Protein Entrenuts Cookies Cream 370 grs",
+   "categoria": "Almacén",
+   "marca": "Entrenuts"
   },
   {
    "ean": "7792390621202",
@@ -25122,6 +25248,12 @@
    "nombre": "Pimientón La campagnola en sobre 48 g.",
    "categoria": "Almacén",
    "marca": "La Campagnola"
+  },
+  {
+   "ean": "7791936002512",
+   "nombre": "Pionono tradiconal Lyvián 180 grs",
+   "categoria": "Almacén",
+   "marca": "Lyvián"
   },
   {
    "ean": "7792430903831",
@@ -29006,6 +29138,12 @@
    "marca": "La Tranquera"
   },
   {
+   "ean": "7790070509109",
+   "nombre": "Yerba mate Nobleza Gaucha suave 500 g.",
+   "categoria": "Almacén",
+   "marca": "Nobleza Gaucha"
+  },
+  {
    "ean": "7793750009821",
    "nombre": "Yerba mate Piporé tradicional clásica 1 kg.",
    "categoria": "Almacén",
@@ -29878,6 +30016,12 @@
   {
    "ean": "7794626015533",
    "nombre": "Pañales Huggies Talle XG Protect Plus 30 uni",
+   "categoria": "Bebés",
+   "marca": "Huggies"
+  },
+  {
+   "ean": "7794626015540",
+   "nombre": "Pañales Huggies Talle XXG Protect Plus 30 uni",
    "categoria": "Bebés",
    "marca": "Huggies"
   },
@@ -31266,6 +31410,12 @@
    "nombre": "Cerveza Kunstmann Ipa 473 ml",
    "categoria": "Bebidas",
    "marca": "Bárbara"
+  },
+  {
+   "ean": "7898953990157",
+   "nombre": "Cerveza Lager Estrella Galicia en lata 473 ml",
+   "categoria": "Bebidas",
+   "marca": "Estrella Galicia"
   },
   {
    "ean": "7898953990140",
@@ -33122,12 +33272,6 @@
    "marca": "Jagermeister"
   },
   {
-   "ean": "4067700014559",
-   "nombre": "Licor fino Jagermeister a base de hierbas 700 ml",
-   "categoria": "Bebidas",
-   "marca": "Jagermeister"
-  },
-  {
    "ean": "8004400070375",
    "nombre": "Licor Sambuca Borghetti 700 cc.",
    "categoria": "Bebidas",
@@ -33210,6 +33354,18 @@
    "nombre": "Ron Malibu 750 cc.",
    "categoria": "Bebidas",
    "marca": "Malibu"
+  },
+  {
+   "ean": "7790119011396",
+   "nombre": "Sidra 1888 Lemon Spritz Lat",
+   "categoria": "Bebidas",
+   "marca": "1888"
+  },
+  {
+   "ean": "7790119011389",
+   "nombre": "Sidra 1888 Naranjo Spritz Lat",
+   "categoria": "Bebidas",
+   "marca": "1888"
   },
   {
    "ean": "7790154008627",
@@ -33560,6 +33716,12 @@
    "marca": "Esmeralda"
   },
   {
+   "ean": "7790314080173",
+   "nombre": "Vino blanco chardonnay Estancia Mendoza 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Estancia Mendoza"
+  },
+  {
    "ean": "7798000213553",
    "nombre": "Vino blanco Chardonnay Fabre Montmayou 750 ml",
    "categoria": "Bebidas",
@@ -33812,12 +33974,6 @@
    "marca": "Alma Mora"
   },
   {
-   "ean": "7790314080173",
-   "nombre": "Vino blanco dulce chenin chardonnay Estancia Mendoza 750 cc.",
-   "categoria": "Bebidas",
-   "marca": "Estancia Mendoza"
-  },
-  {
    "ean": "7790314080043",
    "nombre": "Vino blanco dulce Chenin finca Magnolia 750 ml",
    "categoria": "Bebidas",
@@ -33912,12 +34068,6 @@
    "nombre": "Vino blanco dulce Pico de oro birck 1 lt",
    "categoria": "Bebidas",
    "marca": "Pico De Oro"
-  },
-  {
-   "ean": "7790314080500",
-   "nombre": "Vino blanco dulce Resero 1 lt",
-   "categoria": "Bebidas",
-   "marca": "Resero"
   },
   {
    "ean": "7790314063954",
@@ -34142,12 +34292,6 @@
    "marca": "Suter"
   },
   {
-   "ean": "7790314003233",
-   "nombre": "Vino blanco Toro 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Toro"
-  },
-  {
    "ean": "7790070760678",
    "nombre": "Vino blanco Torrentés Benjamín 750 ml",
    "categoria": "Bebidas",
@@ -34344,6 +34488,12 @@
    "nombre": "Vino Petit Verdot Numina 750 ml",
    "categoria": "Bebidas",
    "marca": "Numina"
+  },
+  {
+   "ean": "7790314066290",
+   "nombre": "Vino Resero Blanco Dulce 1lt Brk",
+   "categoria": "Bebidas",
+   "marca": "RESERO"
   },
   {
    "ean": "7798108834179",
@@ -34566,12 +34716,6 @@
    "nombre": "Vino rose Conclave Nocturno en botella 750 ml",
    "categoria": "Bebidas",
    "marca": "Conclave Nocturno"
-  },
-  {
-   "ean": "7798108833691",
-   "nombre": "Vino Rosé de Syrah Callia 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Callia"
   },
   {
    "ean": "7791203003389",
@@ -34800,12 +34944,6 @@
    "nombre": "Vino tinto Cabernet Casillero del Diablo 750 ml",
    "categoria": "Bebidas",
    "marca": "Casillero del Diablo"
-  },
-  {
-   "ean": "7790314079689",
-   "nombre": "Vino tinto Cabernet Dilema 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Dilema"
   },
   {
    "ean": "7798101650028",
@@ -35046,18 +35184,6 @@
    "nombre": "Vino tinto Cabernet Sauvignon Álamos Selección de Viñedos 750 ml",
    "categoria": "Bebidas",
    "marca": "Alamos"
-  },
-  {
-   "ean": "7790240107500",
-   "nombre": "Vino tinto Cabernet Sauvignon Alaris 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Alaris"
-  },
-  {
-   "ean": "7791540048500",
-   "nombre": "Vino tinto Cabernet Sauvignon Alma Mora 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Alma Mora"
   },
   {
    "ean": "7790975017020",
@@ -35348,6 +35474,12 @@
    "marca": "Santa Julia"
   },
   {
+   "ean": "7790984004998",
+   "nombre": "Vino tinto cabernet sauvignon Muñeco rebelde en botella 750 cc.",
+   "categoria": "Bebidas",
+   "marca": "Muñeco Rebelde"
+  },
+  {
    "ean": "7790070760814",
    "nombre": "Vino tinto Cabernet Sauvignon Nieto Senetiner 750 ml",
    "categoria": "Bebidas",
@@ -35582,12 +35714,6 @@
    "marca": "No Tan Santos"
   },
   {
-   "ean": "7790314079122",
-   "nombre": "Vino tinto clásico Resero 700 ml",
-   "categoria": "Bebidas",
-   "marca": "Resero"
-  },
-  {
    "ean": "7790577000024",
    "nombre": "Vino tinto clásico San Felipe 750 ml",
    "categoria": "Bebidas",
@@ -35610,12 +35736,6 @@
    "nombre": "Vino tinto Don nicanor cabernet franc 750 cc",
    "categoria": "Bebidas",
    "marca": "Don Nicanor"
-  },
-  {
-   "ean": "7790703204968",
-   "nombre": "Vino tinto Don Valentín Lacrado 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Don Valentín"
   },
   {
    "ean": "7798108834193",
@@ -35796,6 +35916,12 @@
    "nombre": "Vino tinto Malbec Cabernet Franc H.J Fabre 750 ml",
    "categoria": "Bebidas",
    "marca": "Hj"
+  },
+  {
+   "ean": "7798141877089",
+   "nombre": "Vino tinto Malbec Cabernet Franc La Celia 750 ml",
+   "categoria": "Bebidas",
+   "marca": "La Celia"
   },
   {
    "ean": "7798130464757",
@@ -36398,6 +36524,12 @@
    "marca": "Ruca Malen"
   },
   {
+   "ean": "7790577000338",
+   "nombre": "Vino tinto Malbec Rutini gran apartado en botella 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Rutini"
+  },
+  {
    "ean": "7790577009904",
    "nombre": "Vino tinto Malbec Rutini gualtallary en botella 750 ml",
    "categoria": "Bebidas",
@@ -36490,12 +36622,6 @@
   {
    "ean": "7790240096774",
    "nombre": "Vino tinto Malbec Trapiche impuro 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Trapiche"
-  },
-  {
-   "ean": "7790240092011",
-   "nombre": "Vino tinto Malbec Trapiche Medalla 750 ml",
    "categoria": "Bebidas",
    "marca": "Trapiche"
   },
@@ -36708,12 +36834,6 @@
    "nombre": "Vino tinto orgánico Cabernet Sauvignon Tilia 750 ml",
    "categoria": "Bebidas",
    "marca": "Tilia"
-  },
-  {
-   "ean": "7798130463286",
-   "nombre": "Vino tinto orgánico Malbec Artesano 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Artesano de Argento"
   },
   {
    "ean": "7794450947918",
@@ -37538,12 +37658,6 @@
    "marca": "Vegabundancia"
   },
   {
-   "ean": "7798304840868",
-   "nombre": "Bocadito helado Chomp chocolate pote 180 g",
-   "categoria": "Congelados",
-   "marca": "Chomp"
-  },
-  {
    "ean": "7798304840844",
    "nombre": "Bocadito helado Chomp crema tofee pote 180 g",
    "categoria": "Congelados",
@@ -38030,6 +38144,12 @@
    "marca": "GEORGALOS"
   },
   {
+   "ean": "7790380090038",
+   "nombre": "Helado Sabor Mantecol Bombón x 1 Un 180 Grs Georgalos",
+   "categoria": "Congelados",
+   "marca": "GEORGALOS"
+  },
+  {
    "ean": "7790380090083",
    "nombre": "Helado Toddy Pote 250 Gr Georgalos",
    "categoria": "Congelados",
@@ -38420,6 +38540,12 @@
    "marca": "Nutree"
   },
   {
+   "ean": "7798259439896",
+   "nombre": "Medallones proteico Vegabundancia porotos aduki y semillas de girasol 240 grs",
+   "categoria": "Congelados",
+   "marca": "Vegabundancia"
+  },
+  {
    "ean": "7798342151964",
    "nombre": "Mila con semillas NotChicken 110 grs",
    "categoria": "Congelados",
@@ -38554,6 +38680,12 @@
   {
    "ean": "7790360971135",
    "nombre": "Palitos de pollo Swift 260 g.",
+   "categoria": "Congelados",
+   "marca": "Swift"
+  },
+  {
+   "ean": "7790360986443",
+   "nombre": "Palitos de pollo Swift 400 grs",
    "categoria": "Congelados",
    "marca": "Swift"
   },
@@ -38840,22 +38972,16 @@
    "marca": "Karinat"
   },
   {
+   "ean": "763571763650",
+   "nombre": "Alimento A Base De Almendras Feta Danbo 150 Gr Felices Las Vacas",
+   "categoria": "Lácteos y frescos",
+   "marca": "FELICES LAS VACAS"
+  },
+  {
    "ean": "7791620187860",
    "nombre": "Alimento en pan para untar Manty 200 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Manty"
-  },
-  {
-   "ean": "714604075783",
-   "nombre": "Alimento vegetal en hebras Cheddar Provolone Feclices Las Vacas 150 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Felices Las Vacas"
-  },
-  {
-   "ean": "714604075776",
-   "nombre": "Alimento vegetal en hebras Reggianito Felices Las Vacas 150 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "Felices Las Vacas"
   },
   {
    "ean": "7793913013450",
@@ -38920,6 +39046,12 @@
   {
    "ean": "7790742665010",
    "nombre": "Bebida lactea La serenísima vainilla sachet 900 cc.",
+   "categoria": "Lácteos y frescos",
+   "marca": "La Serenísima"
+  },
+  {
+   "ean": "7790742661494",
+   "nombre": "Bebida lactea sabor alfajor La Serenísima 900 ml",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
   },
@@ -39230,6 +39362,12 @@
    "marca": "Kamar"
   },
   {
+   "ean": "7798334803161",
+   "nombre": "Hummus Kyros de poroto negro sin tacc 230 g.",
+   "categoria": "Lácteos y frescos",
+   "marca": "Kyros"
+  },
+  {
    "ean": "7790079019159",
    "nombre": "Jamón cocido feteado L'Abratto seleccionado 125 g.",
    "categoria": "Lácteos y frescos",
@@ -39470,12 +39608,6 @@
    "marca": "La Serenísima"
   },
   {
-   "ean": "7790742437709",
-   "nombre": "Leche en polvo Protein La Serenisima 400 grs",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Serenísima"
-  },
-  {
    "ean": "7798338291933",
    "nombre": "Leche entera 3% fortificada UAT Las 3 Niñas brick 200 ml",
    "categoria": "Lácteos y frescos",
@@ -39640,6 +39772,18 @@
   {
    "ean": "7791620187754",
    "nombre": "Margarina Danica equilibrio en pote 220 g.",
+   "categoria": "Lácteos y frescos",
+   "marca": "Dánica"
+  },
+  {
+   "ean": "7791620187761",
+   "nombre": "Margarina Danica soft light en pote 200 g.",
+   "categoria": "Lácteos y frescos",
+   "marca": "Dánica"
+  },
+  {
+   "ean": "7791620187778",
+   "nombre": "Margarina dorada Danica en pote 210 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Dánica"
   },
@@ -39984,12 +40128,6 @@
    "nombre": "Queso capricho Wapi 150 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Wapi"
-  },
-  {
-   "ean": "763571763643",
-   "nombre": "Queso cheddar en fetas Felices las Vacas 150 g.",
-   "categoria": "Lácteos y frescos",
-   "marca": "Felices Las Vacas"
   },
   {
    "ean": "7790742167101",
@@ -41158,12 +41296,6 @@
   {
    "ean": "7794820903216",
    "nombre": "Yogur entero Milkaut de vainilla brick 950 g.",
-   "categoria": "Lácteos y frescos",
-   "marca": "Milkaut"
-  },
-  {
-   "ean": "7794820902844",
-   "nombre": "Yogur entero Milkaut de vainilla con cereales en pote 155 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Milkaut"
   },
@@ -42786,6 +42918,12 @@
    "nombre": "Jabón líquido Ariel ropa delicada hipoalergenica pouch 3 lts",
    "categoria": "Limpieza",
    "marca": "Ariel"
+  },
+  {
+   "ean": "7791290796843",
+   "nombre": "Jabón Líquido Concentrado para Diluir Granby Baja Espuma Rosas 500 ml",
+   "categoria": "Limpieza",
+   "marca": "Granby"
   },
   {
    "ean": "7798124362243",
@@ -46526,6 +46664,12 @@
    "marca": "Colgate"
   },
   {
+   "ean": "7798364400316",
+   "nombre": "Cepillo Dental de Bambú Limpieza Profunda Duro x 1 Un Meraki",
+   "categoria": "Perfumería",
+   "marca": "MERAKI"
+  },
+  {
    "ean": "7798364400422",
    "nombre": "Cepillo dental de bambú Meraki medio pack 2 uni",
    "categoria": "Perfumería",
@@ -47220,6 +47364,12 @@
    "nombre": "Crema de regeneración intensiva Nivea urea con glicerina y provitamina B5 400 ml",
    "categoria": "Perfumería",
    "marca": "Nivea"
+  },
+  {
+   "ean": "7500435122764",
+   "nombre": "Crema dental 4 en 1 Oral B 70 g.",
+   "categoria": "Perfumería",
+   "marca": "Oral B"
   },
   {
    "ean": "7896009499128",
@@ -49910,6 +50060,12 @@
    "marca": "Dove"
   },
   {
+   "ean": "7791293050485",
+   "nombre": "Máscara de tratamiento Tresemmé hidratación Pro Activa 300 ml",
+   "categoria": "Perfumería",
+   "marca": "Tresemmé"
+  },
+  {
    "ean": "7500435261067",
    "nombre": "Mascarilla capilar Molecular Pantene 270 ml",
    "categoria": "Perfumería",
@@ -51340,12 +51496,6 @@
   {
    "ean": "7790033342156",
    "nombre": "Sérum Collagen Lifter 100 ml",
-   "categoria": "Perfumería",
-   "marca": "Elvive"
-  },
-  {
-   "ean": "7509552928877",
-   "nombre": "Sérum Elvive Glycolic Gloss 100 ml",
    "categoria": "Perfumería",
    "marca": "Elvive"
   },
