@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T01:24:06.580Z",
+ "generado": "2026-12-16T17:04:03.365Z",
  "fuentes": {
   "cencosud": {
    "ok": true,
@@ -11,11 +11,11 @@
   },
   "dia": {
    "ok": true,
-   "n": 13
+   "n": 14
   },
   "cotoVigentes": {
    "ok": true,
-   "n": 32
+   "n": 33
   },
   "coto": {
    "ok": true,
@@ -623,6 +623,29 @@
    "super": [
     "dia"
    ],
+   "titulo": "MP 15%",
+   "bancos": [
+    "Mercado Pago"
+   ],
+   "pct": 15,
+   "dias": [
+    3
+   ],
+   "tope": "desconocido",
+   "min": null,
+   "vigencia": {
+    "desde": "2026-12-14",
+    "hasta": "2026-12-27"
+   },
+   "online": null,
+   "texto": "MIÉRCOLES 16 Y 23 DE DICIEMBRE: QR: CAMPAÑA NÚMERO 14210693. BENEFICIO VÁLIDO EN MERCADO PAGO DE ARGENTINA (I) DEL 14/12/2026 00:01 AL 27/12/2026 23:59, INCLUYENDO AMBAS FECHAS; O (II) MIENTRAS DURE EL STOCK DE CUPONES; O (III) HASTA ALCANZAR LA CANTIDAD DE $ 500000000 EN DESCUENTOS CONCEDIDOS A LOS USUARIOS, LO QUE SUCEDA PRIMERO, PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE GESTIÓN DE PAGOS DE MERCADO PAGO, OPERADO POR MERCADOPAGO.COM REPRESENTACIONES LTDA. (“MERCADO PAGO”) EN LAS APPS DE MERCADO PAGO. EL BENEFICIO CONSISTE EN 15% EN PRODUCTOS O SERVICIOS SELECCIONADOS, EL LÍMITE DE DESCUENTO DEL BENEFICIO ES DE $ 1999999 POR USUARIO DE MERCADO PAGO, CON UN PAGO MÍNIMO DE $ 35000. ESTA CAMPAÑA NO SE APLICA A PRODUCTOS 1P (VENDIDOS POR MERCADO LIBRE). DESCUENTO NO CUMULATIVO CON OTRAS PROMOCIONES Y/O BENEFICIOS VIGENTES EN LOS COMERCIOS. MERCADO PAGO NO ES UNA INSTITUCIÓN FINANCIERA. LOS FONDOS EN CUENTAS DE PAGO NO SON INGRESOS GARANTIZADOS. MERCADOLIBRE S.R.L. ARIAS 3751 PISO 7MO, 1430 CIUDAD AUTÓNOMA DE BUENOS AIRES, ARGENTINA. ONLINE: CAMPAÑA NÚMERO 14881206. BENEFICIO VÁLIDO EN MERCADO PAGO DE ARGENTINA (I) DEL 14/12/2026 00:01 AL 27/12/2026 23:59, INCLUYENDO AMBAS FECHAS; O (II) MIENTRAS DURE EL STOCK DE CUPONES; O (III) HASTA ALCANZAR LA CANTIDAD DE $ 20000000 EN DESCUENTOS CONCEDIDOS A LOS USUARIOS, LO QUE SUCEDA PRIMERO, PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE GESTIÓN DE PAGOS DE MERCADO PAGO, OPERADO POR MERCADOPAGO.COM REPRESENTACIONES LTDA. (“MERCADO PAG",
+   "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
+  },
+  {
+   "fuente": "dia",
+   "super": [
+    "dia"
+   ],
    "titulo": "Naranja Z lunes",
    "bancos": [
     "Naranja"
@@ -949,20 +972,20 @@
    "super": [
     "coto"
    ],
-   "id": "658",
+   "id": "728",
    "icono": "logo_comunidad.png",
    "descripcion": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
-   "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+   "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro. Vigencia para el 16/12/2026.",
    "diasTexto": "Miercoles",
-   "titulo": "comunidad 15%",
-   "pct": 15,
+   "titulo": "comunidad 20%",
+   "pct": 20,
    "dias": [
     3
    ],
    "tope": "desconocido",
    "min": null,
    "online": "solo-presencial",
-   "texto": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+   "texto": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro. Vigencia para el 16/12/2026.",
    "url": "https://www.coto.com.ar/descuentos"
   },
   {
@@ -1337,6 +1360,27 @@
    "min": null,
    "online": "solo-online",
    "texto": "PLAN SUELDO En un pago con tarjetas de crédito Visa, Mastercard y Visa débito. Tope de Reintegro de $20.000 por transacción. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "661",
+   "icono": "logo_comunidad.png",
+   "descripcion": "En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
+   "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+   "diasTexto": "Miercoles",
+   "titulo": "comunidad 20%",
+   "pct": 20,
+   "dias": [
+    3
+   ],
+   "tope": "desconocido",
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
    "url": "https://www.coto.com.ar/descuentos"
   },
   {
