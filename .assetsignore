@@ -22,3 +22,6 @@ data/promos-cencosud.json
 data/frutas-verduras.json
 data/historial/2*.json
 firestore.rules
+# Instrucciones para Claude y configuración de GitHub Pages: no se publican
+CLAUDE.md
+_config.yml
