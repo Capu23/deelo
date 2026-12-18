@@ -1,0 +1,3 @@
+# GitHub Pages (Jekyll): archivos del repo que no se publican en deelo.ar.
+exclude:
+  - CLAUDE.md
