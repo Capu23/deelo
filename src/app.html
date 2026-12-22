@@ -444,6 +444,7 @@ dialog#authDlg::backdrop,dialog#shDlg::backdrop{background:rgba(12,18,32,.55);ba
 
 .empty{background:var(--paper);border:1px dashed var(--rule);border-radius:var(--r);padding:20px;text-align:center;color:var(--ink2);font-size:14px}
 details.others{background:transparent}
+.falta{border:1px solid var(--rule);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--sunk)}.falta h2{font-size:17px}.falta .fq{display:flex;align-items:center;gap:8px;font-weight:600;font-size:16px}.falta p{font-size:14px;color:var(--ink2);line-height:1.45}.falta p b{color:var(--green-text)}.falta .fn{font-size:12.5px;color:var(--ink3)}
 details.others summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;border-radius:var(--r);border:1px dashed var(--rule);font-weight:600;font-size:14px;color:var(--ink2)}
 details.others summary::-webkit-details-marker{display:none}
 details.others[open] summary{margin-bottom:10px}
@@ -811,6 +812,7 @@ body[data-vista="mas"] #foot{display:none}
           <div class="secHead"><h2 id="listTitle"></h2><span class="count" id="listCount"></span></div>
           <ul class="list" id="list"></ul>
           <div id="others"></div>
+          <div id="falta"></div>
         </section>
       </div>
       <aside class="aside">
@@ -2918,6 +2920,39 @@ body[data-vista="mas"] #foot{display:none}
     } else O.innerHTML = '';
   }
 
+  // "La tarjeta que te falta": de los bancos y billeteras que la persona no tiene, el que más le sumaría en un mismo
+  // día de los próximos 7 días para el monto que gasta. No cuenta promos con requisitos (jubilados, plan sueldo),
+  // solo online ni las de una fuente que no se pudo leer. Es una cuenta propia: nadie paga por aparecer acá.
+  const FALTA_MIN = 3000;
+  function tarjetaQueFalta(){
+    if(!Object.keys(P.ents).length) return null;
+    const dias = [...Array(7)].map((_, i) => addDays(TODAY, i)).filter(inVig), sirve = pr => !pr.req && !pr.viejo && pr.canal !== 'online';
+    const mejorDe = (d, extra) => {
+      let m = null; const antes = P.ents; if(extra) P.ents = {...P.ents, [extra]: {cards: Object.keys(D.tarjetas)}};
+      try{ for(const pr of D.promos){ if(!aplicaEn(pr, d) || (extra && !sirve(pr))) continue; const k = match(pr); if(!k.ok || (extra && !(pr.ent === extra || (k.via || []).includes(extra)))) continue; const s = pr.sup.find(miSuper); if(!s) continue; const a = ahorro(pr, gasto, d); if(!m || a.v > m.v) m = {v: a.v, pr, s, unsure: a.unsure}; } }
+      finally{ P.ents = antes; }
+      return m;
+    };
+    const base = dias.map(d => (mejorDe(d) || {v: 0}).v); let best = null;
+    for(const [k, e] of Object.entries(D.entidades)){
+      if(P.ents[k] || !['banco', 'billetera', 'tarjeta'].includes(e.t)) continue;
+      const gs = dias.map((d, i) => { const m = mejorDe(d, k); return m && {...m, d, k, mas: m.v - base[i], antes: base[i]}; }).filter(x => x && !x.unsure && x.mas >= FALTA_MIN).sort((a, b) => b.mas - a.mas);
+      if(!gs.length) continue;
+      const g = gs[0], peso = x => x.mas + (COMUNES.includes(x.k) ? 1 : 0) + (D.entidades[x.k].t === 'billetera' ? .5 : 0);
+      if(!best || peso(g) > peso(best)) best = g;
+    }
+    return best;
+  }
+  function renderFalta(){
+    const el = document.getElementById('falta'), x = tarjetaQueFalta(); if(!x){ el.innerHTML = ''; return; }
+    const modo = x.pr.ent === 'modo', nom = modo ? 'Un banco con MODO' : D.entidades[x.k].n, sups = x.pr.sup.filter(miSuper).map(s => D.supers[s].n), dia = iso(x.d) === iso(TODAY) ? 'Hoy' : 'El ' + DIAS[isoDow(x.d)] + ' ' + x.d.getDate();
+    el.innerHTML = `<section class="falta" aria-labelledby="faltaT"><h2 id="faltaT">La tarjeta que te falta</h2>
+      <div class="fq">${eb(modo ? 'modo' : x.k, 'lg')}<span>${esc(nom)}</span></div>
+      <p>${esc(dia)}, ${x.pr.hasta ? 'hasta ' : ''}${x.pr.pct}% en ${esc(sups.join(', '))}. Con una compra de ${fmt(gasto)} ahorrarías ${fmt(x.v)}: ${x.antes ? `<b>${fmt(x.mas)} más</b> que con las tarjetas que ya tenés` : '<b>con las que ya tenés, ese día no hay descuento</b>'}.</p>
+      <p class="fn">${esc(x.pr.medio)}.${modo ? ' Funciona con ' + esc(x.pr.bancos.slice(0, 5).map(b => D.entidades[b].n).join(', ')) + ' y otros.' : ''} Antes de pedirla, fijate qué cuesta mantenerla. Es una cuenta nuestra: nadie nos paga por recomendarla.</p>
+    </section>`.replace('..', '.');
+  }
+
   function renderTiles(){
     const days = [...Array(7)].map((_,i) => addDays(weekStart, i));
     const html = Object.keys(D.supers).filter(miSuper).map(s => {
@@ -2936,7 +2971,7 @@ body[data-vista="mas"] #foot{display:none}
     const g = document.getElementById('gasto'); if(document.activeElement !== g) g.value = gasto.toLocaleString('es-AR');
   }
 
-  function renderWeek(){ uid = 0; renderDays(); const o = optionsFor(sel); renderHero(o); renderList(o); renderTiles(); renderQuick(); }
+  function renderWeek(){ uid = 0; renderDays(); const o = optionsFor(sel); renderHero(o); renderList(o); renderFalta(); renderTiles(); renderQuick(); }
 
   // ---------- render: tarjetas ----------
   function renderSupPrefs(){
@@ -4212,7 +4247,7 @@ body[data-vista="mas"] #foot{display:none}
   document.getElementById('nextWeek').addEventListener('click', () => { weekStart = addDays(weekStart, 7); sel = addDays(sel, 7); renderWeek(); });
   document.getElementById('gasto').addEventListener('input', ev => {
     const v = Number(ev.target.value.replace(/\D/g, '')) || 0; gasto = v; store.set(KEY+'-gasto', gasto); sync();
-    const o = optionsFor(sel); uid = 0; renderHero(o); renderList(o); renderQuick();
+    const o = optionsFor(sel); uid = 0; renderHero(o); renderList(o); renderFalta(); renderQuick();
   });
   document.getElementById('gasto').addEventListener('blur', ev => { ev.target.value = gasto.toLocaleString('es-AR'); });
   window.addEventListener('hashchange', () => show(vistaDelHash()));
