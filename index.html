@@ -2948,7 +2948,7 @@ body[data-vista="mas"] #foot{display:none}
     } else O.innerHTML = '';
   }
 
-  // "La tarjeta que te falta": de los bancos y billeteras que la persona no tiene, el que más le sumaría en un mismo
+  // "Con esta tarjeta ahorrarías más": de los bancos y billeteras que la persona no tiene, el que más le sumaría en un mismo
   // día de los próximos 7 días para el monto que gasta. No cuenta promos con requisitos (jubilados, plan sueldo),
   // solo online ni las de una fuente que no se pudo leer. Es una cuenta propia: nadie paga por aparecer acá.
   const FALTA_MIN = 3000;
@@ -2974,7 +2974,7 @@ body[data-vista="mas"] #foot{display:none}
   function renderFalta(){
     const el = document.getElementById('falta'), x = tarjetaQueFalta(); if(!x){ el.innerHTML = ''; return; }
     const modo = x.pr.ent === 'modo', nom = modo ? 'Un banco con MODO' : D.entidades[x.k].n, sups = x.pr.sup.filter(miSuper).map(s => D.supers[s].n), dia = iso(x.d) === iso(TODAY) ? 'Hoy' : 'El ' + DIAS[isoDow(x.d)] + ' ' + x.d.getDate();
-    el.innerHTML = `<section class="falta" aria-labelledby="faltaT"><h2 id="faltaT">La tarjeta que te falta</h2>
+    el.innerHTML = `<section class="falta" aria-labelledby="faltaT"><h2 id="faltaT">Con esta tarjeta ahorrarías más</h2>
       <div class="fq">${eb(modo ? 'modo' : x.k, 'lg')}<span>${esc(nom)}</span></div>
       <p>${esc(dia)}, ${x.pr.hasta ? 'hasta ' : ''}${x.pr.pct}% en ${esc(sups.join(', '))}. Con una compra de ${fmt(gasto)} ahorrarías ${fmt(x.v)}: ${x.antes ? `<b>${fmt(x.mas)} más</b> que con las tarjetas que ya tenés` : '<b>con las que ya tenés, ese día no hay descuento</b>'}.</p>
       <p class="fn">${esc(x.pr.medio)}.${modo ? ' Funciona con ' + esc(x.pr.bancos.slice(0, 5).map(b => D.entidades[b].n).join(', ')) + ' y otros.' : ''} Antes de pedirla, fijate qué cuesta mantenerla. Es una cuenta nuestra: nadie nos paga por recomendarla.</p>
