@@ -49,6 +49,7 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
   // Acciones de ingreso que usa la pantalla de inicio (bienvenida) de la página.
   window.deeloAuth = {
     msg,
+    abrir(m){ modo = m === 'crear' ? 'crear' : 'ingresar'; borrarPaso = 0; render(); dlg.showModal(); },
     async google(){
       const prov = new A.GoogleAuthProvider();
       try { await A.signInWithPopup(A.a, prov); }
@@ -68,7 +69,7 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
     uid: user ? user.uid : null, fecha: F.serverTimestamp(),
   });
   window.dispatchEvent(new CustomEvent('deelo:auth-listo'));
-  btn.addEventListener('click', () => { borrarPaso = 0; render(); dlg.showModal(); });
+  btn.addEventListener('click', () => { modo = 'ingresar'; borrarPaso = 0; render(); dlg.showModal(); });
 
   const ref = u => F.doc(F.db, 'users', u.uid);
   let timer = null;
@@ -118,7 +119,7 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
         <button class="linkBtn" id="aMode">${crear ? 'Ya tengo cuenta' : 'Crear una cuenta'}</button>
         ${crear ? '' : '<button class="linkBtn" id="aReset">Olvidé mi contraseña</button>'}
       </div>
-      <p style="font-size:12px">Al continuar aceptás el <a href="/acerca.html">aviso legal y la política de privacidad</a>.</p>
+      <p style="font-size:12px">Al continuar aceptás los <a href="/acerca.html#terminos">términos de uso</a> y la <a href="/acerca.html#privacidad">política de privacidad</a>.</p>
     </div>`;
     $('aMode').onclick = () => { modo = crear ? 'ingresar' : 'crear'; render(); };
     $('aG').onclick = async () => {

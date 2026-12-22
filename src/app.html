@@ -444,6 +444,7 @@ dialog#authDlg::backdrop,dialog#shDlg::backdrop{background:rgba(12,18,32,.55);ba
 
 .empty{background:var(--paper);border:1px dashed var(--rule);border-radius:var(--r);padding:20px;text-align:center;color:var(--ink2);font-size:14px}
 details.others{background:transparent}
+.guardaBill{border:1.5px solid var(--green);background:var(--green-soft);border-radius:var(--r);padding:14px 16px;display:flex;flex-direction:column;gap:12px}.guardaBill h2{font-size:16px}.guardaBill p{font-size:14px;color:var(--ink2);line-height:1.45;margin-top:2px}.guardaBill .gbB{display:flex;gap:8px;flex-wrap:wrap}.guardaBill .btn{min-height:40px}
 .falta{border:1px solid var(--rule);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--sunk)}.falta h2{font-size:17px}.falta .fq{display:flex;align-items:center;gap:8px;font-weight:600;font-size:16px}.falta p{font-size:14px;color:var(--ink2);line-height:1.45}.falta p b{color:var(--green-text)}.falta .fn{font-size:12.5px;color:var(--ink3)}
 details.others summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;border-radius:var(--r);border:1px dashed var(--rule);font-weight:600;font-size:14px;color:var(--ink2)}
 details.others summary::-webkit-details-marker{display:none}
@@ -808,6 +809,7 @@ body[data-vista="mas"] #foot{display:none}
           <div class="money"><span>$</span><input id="gasto" inputmode="numeric" autocomplete="off"></div>
           <div class="quick" id="quick"></div>
         </div>
+        <div id="guardaBill" hidden></div>
         <section class="col" style="gap:12px">
           <div class="secHead"><h2 id="listTitle"></h2><span class="count" id="listCount"></span></div>
           <ul class="list" id="list"></ul>
@@ -2920,6 +2922,23 @@ body[data-vista="mas"] #foot{display:none}
     } else O.innerHTML = '';
   }
 
+  // "Guardá tu billetera": invita a crear la cuenta a quien ya eligió con qué paga y no tiene sesión.
+  // Solo cuando se confirmó que no hay sesión (deeloSesion === false). "Ahora no" lo esconde 14 días.
+  function renderGuarda(){
+    const el = document.getElementById('guardaBill'), no = store.get('deelo-guarda-no', 0);
+    const ver = Object.keys(P.ents).length > 0 && window.deeloSesion === false && !!(window.deeloAuth && window.deeloAuth.abrir) && !(no && Date.now() - no < 14 * 864e5);
+    if(ver === !el.hidden) return;
+    el.hidden = !ver;
+    el.innerHTML = ver ? `<section class="guardaBill" aria-labelledby="gbT"><div><h2 id="gbT">Guardá tu billetera</h2><p>Creá tu cuenta gratis y no la perdés si cambiás de celular.</p></div><div class="gbB"><button class="btn green" type="button" data-guarda="si">Crear cuenta</button><button class="btn ghost" type="button" data-guarda="no">Ahora no</button></div></section>` : '';
+    if(ver) evento('guarda-billetera-ver');
+  }
+  document.getElementById('guardaBill').addEventListener('click', ev => {
+    const b = ev.target.closest('[data-guarda]'); if(!b) return;
+    evento('guarda-billetera-' + (b.dataset.guarda === 'si' ? 'crear' : 'ahora-no'));
+    if(b.dataset.guarda === 'si') window.deeloAuth.abrir('crear');
+    else { store.set('deelo-guarda-no', Date.now()); renderGuarda(); document.getElementById('gasto').scrollIntoView({block: 'nearest'}); }
+  });
+  window.addEventListener('deelo:sesion', renderGuarda);
   // "Con esta tarjeta ahorrarías más": de los bancos y billeteras que la persona no tiene, el que más le sumaría en un mismo
   // día de los próximos 7 días para el monto que gasta. No cuenta promos con requisitos (jubilados, plan sueldo),
   // solo online ni las de una fuente que no se pudo leer. Es una cuenta propia: nadie paga por aparecer acá.
@@ -2971,7 +2990,7 @@ body[data-vista="mas"] #foot{display:none}
     const g = document.getElementById('gasto'); if(document.activeElement !== g) g.value = gasto.toLocaleString('es-AR');
   }
 
-  function renderWeek(){ uid = 0; renderDays(); const o = optionsFor(sel); renderHero(o); renderList(o); renderFalta(); renderTiles(); renderQuick(); }
+  function renderWeek(){ uid = 0; renderDays(); const o = optionsFor(sel); renderHero(o); renderGuarda(); renderList(o); renderFalta(); renderTiles(); renderQuick(); }
 
   // ---------- render: tarjetas ----------
   function renderSupPrefs(){
@@ -4286,7 +4305,7 @@ body[data-vista="mas"] #foot{display:none}
     bar.addEventListener('click', ev => { const b = ev.target.closest('[data-pplan]'); if(!b) return; try{ if(b.dataset.pplan) localStorage.setItem('deelo-plan-prueba', JSON.stringify(b.dataset.pplan)); else localStorage.removeItem('deelo-plan-prueba'); }catch(e){} location.reload(); });
   }
   // Datos personales guardados en este navegador: se borran al cerrar sesión (quedan en la cuenta).
-  const DATOS_LOCALES = [KEY, KEY + '-gasto', 'deelo-ubicacion', 'deelo-ubicacion-no', 'deelo-vs-semana', 'deelo-si-visitas', 'deelo-ga-perfil'];
+  const DATOS_LOCALES = [KEY, KEY + '-gasto', 'deelo-ubicacion', 'deelo-ubicacion-no', 'deelo-vs-semana', 'deelo-si-visitas', 'deelo-ga-perfil', 'deelo-guarda-no'];
   window.deelo = {
     estado: () => ({perfil:P, gasto}),
     vaciar(){
