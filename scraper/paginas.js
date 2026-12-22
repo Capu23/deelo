@@ -8,6 +8,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const SITIO = 'https://deelo.ar';
 const GA_ID = 'G-K91SZSCVKH';
+const verCookies = require('crypto').createHash('sha1').update(require('fs').readFileSync(require('path').join(__dirname, '../src/cookies.js'))).digest('hex').slice(0, 8);
 const D = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/promos.json'), 'utf8'));
 
 // Direcciones de cada página (fijas: si cambian, se pierde lo que Google ya conoce).
@@ -127,7 +128,7 @@ function pagina({ ruta, titulo, desc, h1, lead, miga, cuerpo, ref }) {
 <style>${CSS}</style>
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <script>/* Estadísticas solo en deelo.ar (no en el ambiente de prueba) */if(/(^|\\.)deelo\\.ar$/.test(location.hostname)){var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.setAttribute("data-goatcounter","https://deelo.goatcounter.com/count");document.head.appendChild(g);}</script>
-<script>if(/(^|\\.)deelo\\.ar$/.test(location.hostname)){var t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtag/js?id=${GA_ID}';document.head.appendChild(t);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','${GA_ID}',{allow_google_signals:false,allow_ad_personalization_signals:false});}</script>
+<script>if(/(^|\\.)deelo\\.ar$/.test(location.hostname)&&!(function(){try{return localStorage.getItem('deelo-cookies')==='no'}catch(e){}})()){var t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtag/js?id=${GA_ID}';document.head.appendChild(t);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','${GA_ID}',{allow_google_signals:false,allow_ad_personalization_signals:false});}</script>
 </head>
 <body>
 <div class="wrap">
@@ -140,6 +141,7 @@ ${cuerpo}
 ${enlaces()}
   <p class="legal">Promos de la semana ${rango} (${mesTxt}), tomadas de las páginas oficiales de cada súper, banco y billetera. Actualizado el ${actualizado}. Las condiciones pueden cambiar: confirmá en la app de tu banco o billetera antes de pagar. deelo no está afiliado a ningún súper, banco ni billetera. <a href="/acerca.html">Cómo funciona y privacidad</a>.</p>
 </div>
+<script src="/src/cookies.js?v=${verCookies}" defer></script>
 </body>
 </html>
 `;
