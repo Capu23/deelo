@@ -735,7 +735,7 @@ body[data-vista="mas"] #foot{display:none}
       <p class="hNota" id="holaSinAuth" hidden>El ingreso funciona en deelo.ar. Acá podés seguir sin cuenta.</p>
     </div>
     <button class="hSkip" id="holaSkip" type="button">Seguir sin cuenta →</button>
-    <p class="hLegal">Al continuar aceptás el <a href="/acerca.html">aviso legal y la política de privacidad</a>. deelo no está afiliado a ningún súper ni banco.</p>
+    <p class="hLegal">Al continuar aceptás los <a href="/acerca.html#terminos">términos de uso</a> y la <a href="/acerca.html#privacidad">política de privacidad</a>. deelo no está afiliado a ningún súper ni banco.</p>
     <a class="lMas" href="#landing" id="lMasBtn">¿Qué es deelo? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
   </div>
   <div class="holaIn landing" id="landing" aria-labelledby="lTit">
@@ -2710,7 +2710,8 @@ body[data-vista="mas"] #foot{display:none}
   // listas y carritos. No se mandan mails, nombres ni datos de tarjetas. Sin GA_ID no se carga nada.
   // El ID sale de Firebase → Configuración del proyecto → Integraciones → Google Analytics (G-XXXXXXXXXX).
   // Solo en deelo.ar: en el ambiente de prueba no se mide nada.
-  var GA_ID = /(^|\.)deelo\.ar$/.test(location.hostname) ? 'G-K91SZSCVKH' : '';
+  var GA_ID = /(^|\.)deelo\.ar$/.test(location.hostname) && !sinCookies() ? 'G-K91SZSCVKH' : ''; // sinCookies: rechazó el aviso (src/cookies.js)
+  function sinCookies(){ try{ return localStorage.getItem('deelo-cookies') === 'no'; }catch(e){ return false; } }
   function ga(){ if(!GA_ID) return; window.dataLayer = window.dataLayer || []; window.dataLayer.push(arguments); }
   if(GA_ID){
     const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID; document.head.appendChild(s);
@@ -4201,7 +4202,7 @@ body[data-vista="mas"] #foot{display:none}
     document.getElementById('banners').innerHTML = b.join('');
     document.getElementById('foot').innerHTML = `<span>Actualizado el ${D.actualizado.split('-').reverse().join('/')} desde los sitios oficiales de cada súper (se actualiza solo los lunes y miércoles). Algunas promos salen de notas de prensa. <a href="/descuentos/">Descuentos de la semana por súper y por banco</a>.</span>
       <span><b>✓ Oficial</b>: figura en el sitio del súper. <b>Confirmar en app</b>: solo notas de prensa. <b>Verificar</b>: una sola fuente o dato viejo. El ahorro es una estimación para una compra; los topes mensuales o semanales se comparten entre compras.</span>
-      <span>deelo no está afiliado a ningún supermercado, banco ni billetera. Las marcas pertenecen a sus dueños. <a href="/acerca.html">Cómo funciona, aviso legal y privacidad</a>.</span>`;
+      <span>deelo no está afiliado a ningún supermercado, banco ni billetera. Las marcas pertenecen a sus dueños. <a href="/acerca.html">Cómo funciona, términos y privacidad</a>.</span>`;
   }
 
   // ---------- navegación ----------
@@ -4514,5 +4515,6 @@ body[data-vista="mas"] #foot{display:none}
 </script>
 
 <script type="module" src="/src/cuenta.js?v=94d7a8d1"></script>
+<script src="/src/cookies.js?v=da4fb832" defer></script>
 </body>
 </html>
