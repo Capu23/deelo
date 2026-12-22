@@ -220,6 +220,11 @@ const vigencia = {
   desde: fechasVig.reduce((a, v) => (v.desde < a ? v.desde : a), hoy).slice(0, 7) + '-01',
   hasta: fechasVig.reduce((a, v) => (v.hasta > a ? v.hasta : a), hoy),
 };
+// Las promos sin fecha de fin valen hasta la próxima lectura: que el período no termine antes por no haber otras con fecha.
+if (promos.some(p => !p.vig && !p.fechas)) {
+  const margen = new Date(Date.parse(hoy) + 14 * 864e5).toISOString().slice(0, 10);
+  if (margen > vigencia.hasta) vigencia.hasta = margen;
+}
 const meses = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
 const data = {
   actualizado: hoy,

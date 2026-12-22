@@ -312,6 +312,8 @@ body.conLista{overflow:hidden}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 body.conHola{overflow:hidden}
 body[data-vista="tarjetas"] #banners{display:none}
+/* En Precios y Carrito ya se avisa la fecha de los precios de Coto */
+body:is([data-vista="precios"],[data-vista="carrito"]) #banners .soloCoto{display:none}
 
 /* ---------- cuenta ---------- */
 .topRight{display:flex;align-items:center;gap:8px;flex:none}
@@ -1037,7 +1039,7 @@ body[data-vista="mas"] #foot{display:none}
  "periodo": "Diciembre 2026",
  "vigencia": {
   "desde": "2020-06-01",
-  "hasta": "2027-01-01"
+  "hasta": "2027-01-05"
  },
  "estado": {
   "cencosud": "ok",
@@ -4258,8 +4260,9 @@ body[data-vista="mas"] #foot{display:none}
     const caidas = [...new Set(Object.entries(D.estado || {}).filter(([,v]) => v !== 'ok').map(([k]) => ({cotoVigentes:'coto', 'coto-vigentes':'coto'}[k] || k)))];
     const nomF = k => k === 'cencosud' ? 'Jumbo, Disco y Vea' : D.supers[k] ? D.supers[k].n : k, conPromos = k => D.promos.some(p => p.sup.some(s => s === k || (k === 'cencosud' && ['jumbo','disco','vea'].includes(s))));
     const ant = caidas.filter(conPromos), sin = caidas.filter(k => !conPromos(k));
-    if(ant.length) b.push(`<div class="banner warn"><span class="grow">No pudimos actualizar ${esc(ant.map(nomF).join(', '))} en la última corrida: mostramos sus promos anteriores.</span></div>`);
-    if(sin.length) b.push(`<div class="banner warn"><span class="grow">Por ahora no podemos leer las promos de ${esc(sin.map(nomF).join(', '))}. Fijate en su web o en el local antes de ir.</span></div>`);
+    const soloCoto = caidas.every(k => k === 'coto') ? ' soloCoto' : '';
+    if(ant.length) b.push(`<div class="banner warn${soloCoto}"><span class="grow">No pudimos actualizar ${esc(ant.map(nomF).join(', '))} en la última corrida: mostramos sus promos anteriores.</span></div>`);
+    if(sin.length) b.push(`<div class="banner warn${soloCoto}"><span class="grow">Por ahora no podemos leer las promos de ${esc(sin.map(nomF).join(', '))}. Fijate en su web o en el local antes de ir.</span></div>`);
     if(iso(TODAY) > VIG.hasta) b.push(`<div class="banner warn"><span class="grow">Las promos cargadas son de <b>${esc(D.periodo)}</b> y ya vencieron. Se actualizan al empezar el mes.</span></div>`);
     if(!hasProfile()) b.push(`<div class="banner"><span class="grow"><b>Elegí con qué pagás</b> y te mostramos solo tus descuentos, con lo que ahorrás en pesos.</span><button class="btn green" data-go="tarjetas">Elegir</button></div>`);
     document.getElementById('banners').innerHTML = b.join('');
