@@ -19,7 +19,7 @@ function parseTope(txt) {
   const m = t.match(/(?:TOPE|REEMBOLSO M[ÁA]XIMO|REINTEGRO M[ÁA]XIMO)([^$]{0,90})\$\s?([\d.]+(?:,\d+)?)([^;]{0,60})/);
   if (m) {
     const tail = m[1] + ' ' + m[3];
-    const p = /SEMANA/.test(tail) ? 'semana' : /MES|MENSUAL/.test(tail) ? 'mes' : /TRANSACCI|COMPRA|TICKET/.test(tail) ? 'compra' : /D[ÍI]A\b/.test(tail) ? 'dia' : null;
+    const p = /SEMANA/.test(tail) ? 'semana' : /MES|MENSUAL/.test(tail) ? 'mes' : /TRANSACCI|COMPRA|TICKET/.test(tail) ? 'compra' : /D[ÍI]A\b|DIARIO/.test(tail) ? 'dia' : null;
     return { m: num(m[2]), p };
   }
   if (/SIN TOPE/.test(t)) return null;
@@ -97,12 +97,23 @@ async function cencosud() {
 // ---------- Carrefour ----------
 async function carrefour() {
   const ahora = new Date().toISOString().slice(0, 19);
-  const vars = Buffer.from(JSON.stringify({ where: `active=true AND ((active_from < ${ahora}) AND (active_to > ${ahora}))`, account: 'carrefourar' })).toString('base64');
-  const ext = { persistedQuery: { version: 1, sha256Hash: 'e3aa1d96402d80dbca5c2c9dbcb7ff859970db0ccfdb64e583fb8a9b1bbff49e', sender: 'valtech.carrefourar-bank-promotions@0.x', provider: 'vtex.store-graphql@2.x' }, variables: vars };
+  // La página pide las promos con un identificador que cambia cuando Carrefour actualiza su web (pasó el 15/12 y
+  // dejó de andar): se lee del código de la página en cada corrida. Si no aparece, se usa el último conocido.
+  const app = 'valtech.carrefourar-bank-promotions';
+  let hash = 'a0d4b1a173de19eaa40b6dc09774b09b05873b4a9a4f25bc7714130ae3207526';
+  try {
+    const ver = (await getText('https://www.carrefour.com.ar/descuentos-bancarios')).match(/valtech\.carrefourar-bank-promotions@(\d+\.\d+\.\d+)/)[1];
+    const js = await getText(`https://carrefourar.vtexassets.com/_v/public/assets/v1/published/${app}@${ver}/public/react/BanksPromotions.min.js`);
+    hash = js.match(/bankPromotions @runtimeMeta\(hash: \\?"([a-f0-9]{64})/)[1];
+  } catch (e) { console.log('carrefour: no se pudo leer el identificador de la página, se usa el último conocido (' + e.message + ')'); }
+  const ext = { persistedQuery: { version: 1, sha256Hash: hash, sender: app + '@0.x', provider: app + '@0.x' }, variables: Buffer.from('{}').toString('base64') };
   const url = 'https://www.carrefour.com.ar/_v/public/graphql/v1?workspace=master&maxAge=short&appsEtag=remove&domain=store&locale=es-AR&operationName=GetPromotions&variables=%7B%7D&extensions=' + encodeURIComponent(JSON.stringify(ext));
   const d = JSON.parse(await getText(url));
-  const docs = d.data.documents.map(doc => Object.fromEntries(doc.fields.map(f => [f.key, f.value])));
-  return docs.filter(x => x.discount_percentage).map(x => {
+  if (!d.data) throw new Error('Carrefour: ' + ((d.errors || [])[0] || {}).message);
+  const docs = (d.data.bankPromotions || d.data.documents).map(doc => Object.fromEntries(doc.fields.map(f => [f.key, f.value])));
+  // Ahora vienen todas (también las viejas y las que no arrancaron): solo las activas de hoy.
+  const vigente = x => x.active !== 'false' && (!x.active_from || x.active_from.slice(0, 19) <= ahora) && (!x.active_to || x.active_to.slice(0, 19) >= ahora);
+  return docs.filter(x => x.discount_percentage && vigente(x)).map(x => {
     const formatos = ['hyper', 'market', 'express', 'maxi', 'ecommerce'].filter(k => x[k] === 'true');
     return {
       fuente: 'carrefour', super: ['carrefour'], id: x.id, titulo: clean(x.title), subtitulo: clean(x.sub_title), validText: clean(x.validText), img: x.img_card || '', pct: Number(x.discount_percentage),
@@ -227,7 +238,7 @@ async function cotoVigentes() {
   fs.mkdirSync(outDir, { recursive: true });
   const res = { generado: new Date().toISOString(), fuentes: {}, promos: [] };
   for (const [name, fn] of Object.entries({ cencosud, carrefour, dia, cotoVigentes, coto })) {
-    try { const l = await fn(); res.promos.push(...l); res.fuentes[name] = { ok: true, n: l.length }; }
+    try { const l = await fn(); if (!l.length) throw new Error('la fuente respondió pero sin promos'); res.promos.push(...l); res.fuentes[name] = { ok: true, n: l.length }; }
     catch (e) { res.fuentes[name] = { ok: false, error: e.message }; }
     console.log(name, JSON.stringify(res.fuentes[name]));
   }
