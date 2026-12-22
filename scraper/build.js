@@ -61,7 +61,7 @@ function fechasDeTexto(txt, anioMes) {
 
 const out = [];
 const skipped = [];
-const SELECCION = /productos seleccionados|secciones? (galletitas|bebidas)/i;
+const SELECCION = /productos seleccionados|secciones? (galletitas|bebidas)|en galletitas,[^.]{0,140}seleccionad/i;
 const SOLO_CUOTAS = t => /cuotas (sin|cero) inter/i.test(t) && !/\d+ ?% ?(de )?(descuento|ahorro|reintegro|cashback)/i.test(t);
 const sinTope = t => /sin tope/i.test(t);
 function medioDefault(ent, txt) {
@@ -74,12 +74,14 @@ function add(p, src) {
   p.conf = 'oficial';
   p.fu = [FUENTE[src.fuente]];
   p.origen = src.fuente;
+  p.visto = hoy; // último día en que se leyó de la fuente
   if (src.vigencia && src.vigencia.hasta) p.vig = { desde: src.vigencia.desde || hoy, hasta: src.vigencia.hasta };
   out.push(p);
 }
 
 for (const x of raw.promos) {
   if (!x.pct || x.pct >= 100) continue;
+  x.pct = Math.round(x.pct); // Cenco Pay publica 19,97% o 24,90%: en su legal son 20% y 25%
   const canal = x.online === 'solo-online' ? 'online' : x.online === 'solo-presencial' ? 'presencial' : undefined;
   if (x.fuente === 'coto-vigentes') {
     const ent = entidad(x.icono) || entidad(x.descripcion);
@@ -121,11 +123,12 @@ for (const x of raw.promos) {
     add(p, x);
   } else if (x.fuente === 'carrefour') {
     if (/cuotas sin inter/i.test(x.titulo)) continue;
+    if ((x.formatos || []).length === 1 && x.formatos[0] === 'maxi') continue; // solo Carrefour Maxi (mayorista)
     const ent = entidad(x.img + ' ' + x.titulo) || entidad(x.subtitulo);
     const anioMes = (x.vigencia && x.vigencia.desde || hoy).slice(0, 7);
     const fechas = fechasDeTexto(x.validText, hoy.slice(0, 7)) || fechasDeTexto(x.validText, anioMes);
     const p = { ent, sup: ['carrefour'], dias: fechas ? [] : x.dias, pct: x.pct, tope: sinTope(x.titulo + ' ' + x.subtitulo) && !/tope de \$/i.test(x.subtitulo) ? null : tope(x.tope), min: x.min || undefined, medio: medioDefault(ent, clean(x.titulo.replace(/^\d+ ?% de (descuento|ahorro)( en (un|1) pago)?( con| en tu compra( con)?)?/i, '').replace(/¡sin tope!\.?|\. y si sos jubilado.*$/gi, ''))), tj: [], canal, nota: clean(x.subtitulo.replace(/ver exclu[a-z]+ en el legal\.?/gi, '')) };
-    if (ent === 'provincia') p.tope = null;
+    if (ent === 'provincia' && sinTope(x.titulo)) p.tope = null; // Cuenta DNI: el tope del texto es solo para jubilados
     if (ent === 'mercadopago' && /dinero en cuenta/i.test(x.subtitulo)) p.medio = 'QR Mercado Pago con dinero en cuenta';
     p.medio = p.medio.replace(/^(tu compra )?(del super )?pagando con /i, '').replace(/\s*y si sos jubilado.*$/i, '');
     if (fechas) p.fechas = fechas;
@@ -189,7 +192,11 @@ let promos = final.filter(p => !p._merged);
 // Fuentes que fallaron: se conservan sus promos de la corrida anterior.
 const fallidas = Object.entries(raw.fuentes).filter(([, v]) => !v.ok).map(([k]) => k);
 if (prev && fallidas.length) {
-  for (const f of fallidas) promos.push(...prev.promos.filter(p => p.origen === f).map(p => ({ ...p, viejo: true })));
+  // Se guardan mientras no hayan vencido; las que no tienen fecha de fin, hasta 14 días desde la última lectura.
+  const ORIGEN = { cotoVigentes: 'coto-vigentes' }; // el nombre de la fuente no siempre es el que llevan sus promos
+  const limite = new Date(Date.parse(hoy) - 14 * 864e5).toISOString().slice(0, 10);
+  const sirve = p => p.vig ? p.vig.hasta >= hoy : (p.visto || prev.actualizado) >= limite;
+  for (const f of fallidas) promos.push(...prev.promos.filter(p => p.origen === (ORIGEN[f] || f) && sirve(p)).map(p => ({ ...p, visto: p.visto || prev.actualizado, viejo: true })));
 }
 
 // Ids estables y orden
