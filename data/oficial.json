@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T14:03:00.360Z",
+ "generado": "2026-12-23T13:37:11.015Z",
  "fuentes": {
   "cencosud": {
    "ok": true,
@@ -7,19 +7,19 @@
   },
   "carrefour": {
    "ok": true,
-   "n": 29
+   "n": 30
   },
   "dia": {
    "ok": true,
    "n": 15
   },
   "cotoVigentes": {
-   "ok": false,
-   "error": "web de Coto caída (503)"
+   "ok": true,
+   "n": 34
   },
   "coto": {
-   "ok": false,
-   "error": "web de Coto caída (503)"
+   "ok": true,
+   "n": 24
   }
  },
  "promos": [
@@ -655,6 +655,35 @@
    ],
    "online": null,
    "texto": "No incluye Electro, Bazar ni Textil . Tope de devolución por evento por cliente de $20.000 · Sábado 26 Diciembre · PROMOCIÓN VÁLIDA EL SÁBADO 19 Y SÁBADO 26 DE DICIEMBRE DE 2026 EXCLUSIVAMENTE. PARA COMPRAS REALIZADAS A TRAVÉS DE TARJETAS DE CRÉDITO VISA Y MASTERCARD DEL BANCO PROVINCIA EN TODAS LAS TIENDAS HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS DEL PAÍS Y EN CARREFOUR.COM.AR. NO VÁLIDO EN CARREFOUR MAXI. LA NÓMINA DE ADHERIDOS SE PODRÁ CONSULTAR EN WWW.BANCOPROVINCIA.COM.AR. BONIFICACIÓN DEL 25%. EN UN PAGO CON TARJETAS DE CRÉDITO VISA Y/Ó MASTERCARD, CON TOPE DE REINTEGRO POR EVENTO POR CLIENTE DE $20.000 VÁLIDA ÚNICAMENTE PARA VENTA MINORISTA. SE EXCLUYEN DE LA PROMOCIÓN ELECTRO, BAZAR, TEXTIL, CAJAS NAVIDEÑAS, OFERTÓN POR BULTO, PACK FAMILIAR, “PRECIO SÚPER BAJO” NI PRODUCTO DE LA CAMPAÑA “BAJAMOS LOS PRECIOS”. PARA MÁS INFORMACIÓN CONSULTE EN EL SITIO WEB DE SU ENTIDAD BANCARIA. ACUMULABLE CON PRODUCTOS EN OFERTA. LA PROMOCIÓN NO APLICA A COMPRAS REALIZADAS CON CUENTA DNI MEDIANTE LA LECTURA DEL CÓDIGO QR DE MERCADO PAGO U OTRAS BILLETERAS DIGITALES NI LAS ABONADAS CON TARJETA DE CRÉDITO VISA Y/O MASTERCARD Y/O VISA DÉBITO O TRANSFERENCIAS A TRAVÉS DE LA APLICACIÓN. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO CONTADO EN CONCORDANCIA CON RESOLUCIÓN 51 Y 240 /2017 MINISTERIO DE PRODUCCIÓN DE LA NACIÓN SECRETARÍA DE COMERCIO. EJEMPLOS REPRESENTATIVOS: 1 QUIEN REALICE UNA COMPRA DE $10.000. RECIBIRÁ UN REINTEGRO DE $2.500. 2 QUIEN REALICE UNA COM",
+   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
+  },
+  {
+   "fuente": "carrefour",
+   "super": [
+    "carrefour"
+   ],
+   "id": "243cd19d-7639-413d-9e82-586ac0dbc156",
+   "titulo": "10% Acumulable pagando desde tu app",
+   "subtitulo": "tope 10.000 por banco por mes. Minimo compra: 20.000",
+   "validText": "Miércoles 23 y 30 Diciembre",
+   "img": "logo-modo.jpg",
+   "pct": 10,
+   "dias": [
+    3
+   ],
+   "tope": "desconocido",
+   "min": null,
+   "vigencia": {
+    "desde": "2026-12-23",
+    "hasta": "2026-12-31"
+   },
+   "formatos": [
+    "hyper",
+    "market",
+    "express"
+   ],
+   "online": null,
+   "texto": "tope 10.000 por banco por mes. Minimo compra: 20.000 · Miércoles 23 y 30 Diciembre · PROMOCIÓN VÁLIDA EN ARGENTINA LOS DÍAS 23/12/2026 Y 30/12/2026 EN CARREFOUR HIPERMERCADOS, CARREFOUR MARKET Y CARREFOUR EXPRESS. NO VÁLIDO EN CARREFOUR MAXI NI EN CARREFOUR.COM.AR. PLAY DIGITAL S.A., CUIT 30_71682943_6, LA PAMPA 1445 13°, CABA. PARA MÁS INFORMACIÓN, CONDICIONES Y/Ó LIMITACIONES APLICABLES, CONSULTÁ EN WWW.MODO.COM.AR/PROMOS",
    "url": "https://www.carrefour.com.ar/descuentos-bancarios"
   },
   {
@@ -1850,6 +1879,1262 @@
    "online": "solo-presencial",
    "texto": "PROMOCIÓN VIGENTE DESDE EL 01/01/2026 AL 31/12/2026 PARA COMPRAS CON TARJETAS DE CREDITO VISA Y MASTERCARD Y VISA DEBITO DEL BANCO DE CORRIENTES, LOS DIAS MIERCOLES Y JUEVES, SE BONIFICARÁ EL 5% (CINCO PORCIENTO) (VER COMERCIOS) SOBRE EL MONTO TOTAL DE LA COMPRA, EN HASTA 3 CUOTAS SIN INTERES SIN TOPE DE REINTEGRO. ADICIONALMENTE ABONANDO EXCLUSIVAMENTE DESDE MAS BANCO EN COMERCIOS ADHERIDOS, SE BONIFICARÁ EL 30% CON TOPE DE REINTEGRO DE $20.000 POR MES Y POR CUENTA. PARA QUE LA BONIFICACIÓN IMPACTE CORRECTAMENTE, EL CLIENTE DEBE TENER ELEGIDA UNA CUENTA FAVORITA DEL BANCO DE CORRIENTES QUE PERMITA RECIBIR CRÉDITOS. CFTEA: 0%. COSTO FINANCIERO TOTAL EFECTIVA ANUAL. TASA NOMINAL ANUAL 0,00%. TASA EFECTIVA ANUAL: 0,00% EN TODOS LOS CASOS, LA BONIFICACIÓN SE VERA REFLEJADA COMO UN CRÉDITO EN EL PRIMER O SEGUNDO RESUMEN DE CUENTA (DE TARJETA DE CRÉDITO) QUE SE EMITA CON POSTERIORIDAD A LA FECHA DE COMPRA. EL 30% RESTANTE SE REINTEGRA DENTRO DE LOS 30 DIAS DE REALIZADA LA COMPRA EN LA CUENTA DEL BCSA ELEGIDA COMO FAVORITA. PROMOCIÓN NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. PROMOCION SOLO VALIDA EN COMERCIOS ADHERIDOS A LA MISMA. NO APLICA A PAGOS A TRAVÉS DE BILLETERAS VIRTUALES Y/O PLATAFORMAS DE PAGO ONLINE (POR EJEMPLO, ZOCO, TODO PAGO, MERCADO PAGO, UALÁ, ETC.). NO APLICA PROMOCION PARA VENTAS REALIZAS EN PLANES NACIONALES.",
    "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "542",
+   "icono": "logo_beneficios_anses.png",
+   "descripcion": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "",
+   "titulo": "beneficios_anses 10%",
+   "pct": 10,
+   "dias": [],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito. Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "631",
+   "icono": "logo_columbia_1.png",
+   "descripcion": "En un pago con tarjetas de crédito Visa y Mastercard.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Jueves",
+   "titulo": "columbia_1 30%",
+   "pct": 30,
+   "dias": [
+    4
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "En un pago con tarjetas de crédito Visa y Mastercard. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "658",
+   "icono": "logo_comunidad.png",
+   "descripcion": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
+   "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+   "diasTexto": "Miercoles",
+   "titulo": "comunidad 20%",
+   "pct": 20,
+   "dias": [
+    3
+   ],
+   "tope": "desconocido",
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "630",
+   "icono": "logo_modo.png",
+   "descripcion": "Exclusivo en sucursales. Pagando con QR desde la app de tu banco o app MODO",
+   "observacion": "Sin tope de reintegro. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+   "diasTexto": "Martes",
+   "titulo": "modo 25%",
+   "pct": 25,
+   "dias": [
+    2
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Pagando con QR desde la app de tu banco o app MODO Sin tope de reintegro. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "633",
+   "icono": "logo_ciudad1.png",
+   "descripcion": "Exclusivo en sucursales. Pagando con MODO desde la app de Ciudad con tarjetas de crédito del banco",
+   "observacion": "Tope de reintegro $30.000. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Lunes",
+   "titulo": "ciudad1 25%",
+   "pct": 25,
+   "dias": [
+    1
+   ],
+   "tope": {
+    "m": 30000,
+    "p": null
+   },
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Pagando con MODO desde la app de Ciudad con tarjetas de crédito del banco Tope de reintegro $30.000. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "652",
+   "icono": "logo_mercadopago.png",
+   "descripcion": "Exclusivo en sucursales. Utilizando todos los medios de pago dentro de la app",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "Viernes",
+   "titulo": "mercadopago 25%",
+   "pct": 25,
+   "dias": [
+    5
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Utilizando todos los medios de pago dentro de la app Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "716",
+   "icono": "logo_visa1.png",
+   "descripcion": "Exclusivo en sucursales. En compras presenciales pagando desde tu celular CON VISA DÉBITO NFC con Bancos seleccionados.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "Jueves",
+   "titulo": "visa1 30%",
+   "pct": 30,
+   "dias": [
+    4
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. En compras presenciales pagando desde tu celular CON VISA DÉBITO NFC con Bancos seleccionados. Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "638",
+   "icono": "logo_credicoop.png",
+   "descripcion": "Exclusivo en sucursales. Abonando con tarjetas de débito y crédito Cabal y crédito Visa Credicoop exclusivo desde APP BANCA CREDICOOP con MODO.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal",
+   "diasTexto": "Martes",
+   "titulo": "credicoop 30%",
+   "pct": 30,
+   "dias": [
+    2
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Abonando con tarjetas de débito y crédito Cabal y crédito Visa Credicoop exclusivo desde APP BANCA CREDICOOP con MODO. Sin tope de reintegro. Aplican exclusiones. Ver legal",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "637",
+   "icono": "logo_icbc_1.png",
+   "descripcion": "Exclusivo en sucursales. En un pago con tarjetas de Visa débito.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Jueves",
+   "titulo": "icbc_1 20%",
+   "pct": 20,
+   "dias": [
+    4
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. En un pago con tarjetas de Visa débito. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "640",
+   "icono": "logo_columbia_1.png",
+   "descripcion": "Exclusivo en sucursales. Pagando con MODO desde la app de Columbia con tarjetas de débito y crédito del banco",
+   "observacion": "Sin tope de reintegro. No acumula con promo Modo martes. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+   "diasTexto": "Martes",
+   "titulo": "columbia_1 30%",
+   "pct": 30,
+   "dias": [
+    2
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Pagando con MODO desde la app de Columbia con tarjetas de débito y crédito del banco Sin tope de reintegro. No acumula con promo Modo martes. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "649",
+   "icono": "logo_jubiladosypensionados.png",
+   "descripcion": "Exclusivo en sucursales. En un pago con todos los medios de pago, presentando DNI",
+   "observacion": "Para todos los jubilados y pensionados, en un pago con todos los medios de pago presentando DNI. Aplican exclusiones. Ver legal.",
+   "diasTexto": "Jueves",
+   "titulo": "jubiladosypensionados 15%",
+   "pct": 15,
+   "dias": [
+    4
+   ],
+   "tope": "desconocido",
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. En un pago con todos los medios de pago, presentando DNI Para todos los jubilados y pensionados, en un pago con todos los medios de pago presentando DNI. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "642",
+   "icono": "logo_comafi2.png",
+   "descripcion": "Exclusivo en sucursales. Pagando con MODO desde la app de Comafi con tarjetas de débito y crédito del banco",
+   "observacion": "Sin tope de reintegro. No acumula con promo Modo martes. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+   "diasTexto": "Martes",
+   "titulo": "comafi2 35%",
+   "pct": 35,
+   "dias": [
+    2
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Pagando con MODO desde la app de Comafi con tarjetas de débito y crédito del banco Sin tope de reintegro. No acumula con promo Modo martes. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "628",
+   "icono": "logo_beneficios_anses.png",
+   "descripcion": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "De Lunes a Jueves",
+   "titulo": "beneficios_anses 10%",
+   "pct": 10,
+   "dias": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito. Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "629",
+   "icono": "logo_beneficios_anses.png",
+   "descripcion": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "",
+   "titulo": "beneficios_anses 10%",
+   "pct": 10,
+   "dias": [],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito. Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "653",
+   "icono": "logo_ciudadania_portena.png",
+   "descripcion": "Exclusivo en sucursales. Programa ciudadanía porteña",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "Martes y Jueves",
+   "titulo": "ciudadania_portena 15%",
+   "pct": 15,
+   "dias": [
+    2,
+    4
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Programa ciudadanía porteña Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "667",
+   "icono": "logo_naranjax2.png",
+   "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+   "observacion": "Tope de reintegro $12.000 por semana para clientes adheridos a Plan Épico de NaranjaX",
+   "diasTexto": "Martes",
+   "titulo": "naranjax2 30%",
+   "pct": 30,
+   "dias": [
+    2
+   ],
+   "tope": {
+    "m": 12000,
+    "p": "semana"
+   },
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA. Tope de reintegro $12.000 por semana para clientes adheridos a Plan Épico de NaranjaX",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "665",
+   "icono": "logo_naranjax2.png",
+   "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+   "observacion": "Tope de reintegro $ 9.500 por semana para clientes adheridos a Plan Turbo de NaranjaX",
+   "diasTexto": "Martes",
+   "titulo": "naranjax2 25%",
+   "pct": 25,
+   "dias": [
+    2
+   ],
+   "tope": {
+    "m": 9500,
+    "p": "semana"
+   },
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA. Tope de reintegro $ 9.500 por semana para clientes adheridos a Plan Turbo de NaranjaX",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "663",
+   "icono": "logo_naranjax2.png",
+   "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+   "observacion": "Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
+   "diasTexto": "Martes",
+   "titulo": "naranjax2 20%",
+   "pct": 20,
+   "dias": [
+    2
+   ],
+   "tope": {
+    "m": 3000,
+    "p": "semana"
+   },
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA. Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "731",
+   "icono": "logo_comafi2.png",
+   "descripcion": "Exclusivo en sucursales. Pagando con QR Mastercard desde la app de del banco o app MODO",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "Miercoles",
+   "titulo": "comafi2 30%",
+   "pct": 30,
+   "dias": [
+    3
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Pagando con QR Mastercard desde la app de del banco o app MODO Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "632",
+   "icono": "logo_columbia_1.png",
+   "descripcion": "En un pago con tarjetas de crédito Visa y Mastercard.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Jueves",
+   "titulo": "columbia_1 30%",
+   "pct": 30,
+   "dias": [
+    4
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas de crédito Visa y Mastercard. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "651",
+   "icono": "logo_icbc_1.png",
+   "descripcion": "PLAN SUELDO En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
+   "observacion": "Tope de Reintegro de $20.000 por transacción. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Lunes",
+   "titulo": "icbc_1 30%",
+   "pct": 30,
+   "dias": [
+    1
+   ],
+   "tope": {
+    "m": 20000,
+    "p": "compra"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "PLAN SUELDO En un pago con tarjetas de crédito Visa, Mastercard y Visa débito. Tope de Reintegro de $20.000 por transacción. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "662",
+   "icono": "logo_comunidad.png",
+   "descripcion": "En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
+   "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+   "diasTexto": "Miercoles",
+   "titulo": "comunidad 20%",
+   "pct": 20,
+   "dias": [
+    3
+   ],
+   "tope": "desconocido",
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "673",
+   "icono": "Personal_pay.png",
+   "descripcion": "En un pago con Tarjetas prepagas Visa de PERSONAL PAY",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "Martes",
+   "titulo": "Personal_pay 25%",
+   "pct": 25,
+   "dias": [
+    2
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con Tarjetas prepagas Visa de PERSONAL PAY Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "650",
+   "icono": "logo_icbc_1.png",
+   "descripcion": "En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
+   "observacion": "Tope de reintegro de $15.000 por transacción. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Lunes",
+   "titulo": "icbc_1 20%",
+   "pct": 20,
+   "dias": [
+    1
+   ],
+   "tope": {
+    "m": 15000,
+    "p": "compra"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas de crédito Visa, Mastercard y Visa débito. Tope de reintegro de $15.000 por transacción. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "648",
+   "icono": "logo_patagonia2.png",
+   "descripcion": "En un pago con tarjetas crédito y débito Visa",
+   "observacion": "Tope de reintegro $25.000 por transacción. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Jueves",
+   "titulo": "patagonia2 20%",
+   "pct": 20,
+   "dias": [
+    4
+   ],
+   "tope": {
+    "m": 25000,
+    "p": "compra"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas crédito y débito Visa Tope de reintegro $25.000 por transacción. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "672",
+   "icono": "logo_tci.png",
+   "descripcion": "En un pago con tarjetas de crédito TCI",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "Martes",
+   "titulo": "tci 20%",
+   "pct": 20,
+   "dias": [
+    2
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas de crédito TCI Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "636",
+   "icono": "logo_ciudad1.png",
+   "descripcion": "En un pago con tarjetas de crédito Visa, Mastercard y Cabal",
+   "observacion": "Tope de reintegro $30.000. En compras en un pago. Aplica en los productos sin oferta, aplican excluidos, ver legales.",
+   "diasTexto": "Lunes",
+   "titulo": "ciudad1 25%",
+   "pct": 25,
+   "dias": [
+    1
+   ],
+   "tope": {
+    "m": 30000,
+    "p": "compra"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas de crédito Visa, Mastercard y Cabal Tope de reintegro $30.000. En compras en un pago. Aplica en los productos sin oferta, aplican excluidos, ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "657",
+   "icono": "logo_supervielle2.png",
+   "descripcion": "SGTO IDENTITÉ En un pago con tarjetas de crédito Visa y Mastercard.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Martes",
+   "titulo": "supervielle2 25%",
+   "pct": 25,
+   "dias": [
+    2
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "SGTO IDENTITÉ En un pago con tarjetas de crédito Visa y Mastercard. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "656",
+   "icono": "logo_supervielle2.png",
+   "descripcion": "En un pago con tarjetas de crédito Visa y Mastercard, y con tarjetas de débito Visa.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Martes",
+   "titulo": "supervielle2 20%",
+   "pct": 20,
+   "dias": [
+    2
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas de crédito Visa y Mastercard, y con tarjetas de débito Visa. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "643",
+   "icono": "logo_credicoop.png",
+   "descripcion": "En un pago con tarjetas de crédito Cabal y Débito Cabal",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal",
+   "diasTexto": "Martes",
+   "titulo": "credicoop 30%",
+   "pct": 30,
+   "dias": [
+    2
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas de crédito Cabal y Débito Cabal Sin tope de reintegro. Aplican exclusiones. Ver legal",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "641",
+   "icono": "logo_comafi2.png",
+   "descripcion": "En un pago con tarjetas crédito y débito Visa",
+   "observacion": "Cartera general con tope de reintegro $ 15.000 por transacción, para Segmento Unico tope de reintegro $ 25.000 por transacción. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Martes",
+   "titulo": "comafi2 35%",
+   "pct": 35,
+   "dias": [
+    2
+   ],
+   "tope": {
+    "m": 15000,
+    "p": "compra"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas crédito y débito Visa Cartera general con tope de reintegro $ 15.000 por transacción, para Segmento Unico tope de reintegro $ 25.000 por transacción. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "668",
+   "icono": "logo_naranjax2.png",
+   "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+   "observacion": "Tope de reintegro $12.000 por semana para clientes adheridos a Plan Épico de NaranjaX",
+   "diasTexto": "Martes",
+   "titulo": "naranjax2 30%",
+   "pct": 30,
+   "dias": [
+    2
+   ],
+   "tope": {
+    "m": 12000,
+    "p": "semana"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA. Tope de reintegro $12.000 por semana para clientes adheridos a Plan Épico de NaranjaX",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "666",
+   "icono": "logo_naranjax2.png",
+   "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+   "observacion": "Tope de reintegro $ 9.500 por semana para clientes adheridos a Plan Turbo de NaranjaX",
+   "diasTexto": "Martes",
+   "titulo": "naranjax2 25%",
+   "pct": 25,
+   "dias": [
+    2
+   ],
+   "tope": {
+    "m": 9500,
+    "p": "semana"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA. Tope de reintegro $ 9.500 por semana para clientes adheridos a Plan Turbo de NaranjaX",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "664",
+   "icono": "logo_naranjax2.png",
+   "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+   "observacion": "Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
+   "diasTexto": "Martes",
+   "titulo": "naranjax2 20%",
+   "pct": 20,
+   "dias": [
+    2
+   ],
+   "tope": {
+    "m": 3000,
+    "p": "semana"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA. Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO CIUDAD LUNES – PRESENCIAL",
+   "pct": 25,
+   "dias": [
+    1
+   ],
+   "fechas": [],
+   "adicional": null,
+   "tope": {
+    "m": 30000,
+    "p": "compra"
+   },
+   "min": null,
+   "vigencia": null,
+   "online": "solo-presencial",
+   "texto": "25% DE DESCUENTO - TARJETAS DE CRÉDITO DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA LOS DÍAS LUNES DESDE EL 01 DE DICIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026 VÁLIDO PARA CLIENTES QUE REALICEN COMPRAS PRESENCIALES EN SUCURSALES DE COTO DE C.A.B.A., BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE MEDIANTE LA MODALIDAD DE PAGO CON “QR” A TRAVÉS DE “MODO” A TRAVÉS DE APP BUEPP Y APP CIUDAD EN UN PAGO CON LA TARJETA DE CRÉDITO VISA Y/O MASTERCARD Y/O CABAL QUE FORMEN PARTE DE UN PAQUETE DE PRODUCTOS DEL BANCO. NO APLICA A TARJETAS CORPORATIVAS. TOPE DE REINTEGRO $30.000 POR TRANSACCIÓN. SE OTORGARÁ UN 25% DE AHORRO SOBRE AQUELLOS PRODUCTOS QUE NO ESTÉN ALCANZADOS POR ACUERDOS DEL GOBIERNO Y/U OTRAS PROMOCIONES VIGENTES. EL CONSUMO Y LOS REINTEGROS SE VERÁN REFLEJADOS EN LA CUENTA ASOCIADA A MODO DENTRO DE LOS 30 DÍAS DE REALIZADA LA COMPRA. ES CONDICIÓN NECESARIA TENER UNA CUENTA CIUDAD PROPIA ADHERIDA A MODO. SÓLO VÁLIDO PARA CLIENTES QUE SE ENCUENTREN AL DÍA EN SUS PRODUCTOS. EXCLUSIONES: DESCUENTOS NO VÁLIDOS PARA COMPRAS ONLINE (COTO.COM.AR). DESCUENTOS NO VÁLIDOS PARA COMPRAS EN CUOTAS CON TARJETAS DE CRÉDITO EMITIDAS EN EL EXTERIOR, PAGOS EFECTUADOS CON TECNOLOGÍA “NFC”, TARJETAS DE COMPRA Y/U ORDEN DE COMPRA Y/O SIMILARES EMITIDAS POR COTO, COMPRAS ABONADAS EN EUROS DOLARES NI TICKETS NI TARJETAS DE PROGRAMAS DE AYUDA SOCIAL. DESCUENTOS NO APLICABLES SOBRE PRODUCTOS INCLUIDOS EN PROGRAMAS DE PRECIOS DEL GOBIERNO Y/O APLICABLES POR NORMATIVA VIGENTE. DESCUENTOS NO VÁLIDOS",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO CIUDAD LUNES – ONLINE",
+   "pct": 25,
+   "dias": [
+    1
+   ],
+   "fechas": [],
+   "adicional": null,
+   "tope": {
+    "m": 30000,
+    "p": "compra"
+   },
+   "min": null,
+   "vigencia": null,
+   "online": "solo-online",
+   "texto": "25% DE DESCUENTO - TARJETAS DE CRÉDITO DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA LOS DÍAS LUNES DESDE EL EL 01 DE DICIEMBRE HASTA EL 31 DE DICIEMBRE DE VÁLIDO PARA COMPRAS ONLINE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. PROMOCIÓN VÁLIDA PARA TODOS LOS LUNES DE DICIEMBRE 2026. PARA LA COMPRA EN UN PAGO CON TARJETAS DE CRÉDITO VISA, MASTERCARD Y CABAL EMITIDAS POR EL BANCO CIUDAD. ALCANZA A LA TOTALIDAD DE LOS RUBROS (EXCEPTO EXCLUSIONES). REEMBOLSO MÁXIMO: $ 30.000 (PESOS TREINTA MIL) POR TRANSACCIÓN. ABONANDO CON TARJETAS DE CRÉDITO VISA Y TARJETAS DE CRÉDITO MASTERCARD DE BANCO CIUDAD DE BUENOS AIRES EL REINTEGRO SE VERÁ REFLEJADO EN EL PRIMER O SEGUNDO RESUMEN POSTERIOR AL DE LA FECHA DE COMPRA. ABONANDO CON TARJETAS DE CRÉDITO CABAL EL DESCUENTO SE HARÁ EFECTIVO POR LÍNEA DE CAJAS. SÓLO VÁLIDO PARA CLIENTES QUE SE ENCUENTREN AL DÍA EN SUS PRODUCTOS. QUEDAN EXCLUIDAS DE LA PROMOCIÓN LAS TARJETAS CORPORATIVAS. EXCLUSIONES: DESCUENTOS NO VÁLIDOS PARA COMPRAS EN CUOTAS CON TARJETAS DE CRÉDITO EMITIDAS EN EL EXTERIOR, PAGOS EFECTUADOS CON TECNOLOGÍA “NFC”, TARJETAS DE COMPRA Y/U ORDEN DE COMPRA Y/O SIMILARES EMITIDAS POR COTO, COMPRAS ABONADAS EN EUROS DOLARES NI TICKETS NI TARJETAS DE PROGRAMAS DE AYUDA SOCIAL. DESCUENTOS NO APLICABLES SOBRE PRODUCTOS INCLUIDOS EN PROGRAMAS DE PRECIOS DEL GOBIERNO Y/O APLICABLES POR NORMATIVA VIGENTE. DESCUENTOS NO VÁLIDOS PARA COMPRAS EN LOS PATIOS DE COMIDAS, COTO EXPRESSO, COTO BAR, ZONA JUEGOS Y ESTACIONAMIENTO PROPIO, NI COMPRAS EN",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO CIUDAD 2° FIN DE SEMANA – PRESENCIAL Y ONLINE",
+   "pct": 20,
+   "dias": [],
+   "fechas": [
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "adicional": null,
+   "tope": null,
+   "min": null,
+   "vigencia": null,
+   "online": null,
+   "texto": "20% DE DESCUENTO - TARJETAS DE DÉBITO DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA DESDE EL SÁBADO 12 DE DICIEMBRE HASTA EL DOMINGO 13 DE DICIEMBRE DE 2026 VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS, SANTA FE Y COMPRAS ONLINE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. DESCUENTO VÁLIDO PARA EL DIA SABADO 12 DE DICIEMBRE HASTA EL DOMINGO 13 DE DICIEMBRE DE 2026. LA PRESENTE PROMOCIÓN ES VÁLIDA EN EL ÁMBITO DE LA REPÚBLICA ARGENTINA PARA TODOS LOS CLIENTES DEL BANCO CIUDAD QUE REALICEN COMPRAS CON LA TARJETA DE DÉBITO VISA Y MAESTRO. 20% DE DESCUENTO SIN TOPE DE DEVOLUCIÓN POR CUENTA. VÁLIDO EN LOS SUPERMERCADOS COTO. EL DESCUENTO OPERARÁ DE LA SIGUIENTE MANERA: PARA LAS TARJETAS MAESTRO Y PARA LAS TARJETAS VISA DÉBITO EL DESCUENTO SE ACREDITARÁ EN LA CUENTA VINCULADA A LA TARJETA DENTRO DE LOS 45 (CUARENTA Y CINCO) DÍAS SIGUIENTES DE REALIZADA LA COMPRA. SÓLO VÁLIDO PARA CLIENTES QUE SE ENCUENTREN AL DÍA EN SUS PRODUCTOS. EXCLUSIONES: DESCUENTOS NO VÁLIDOS PARA COMPRAS EN CUOTAS CON TARJETAS DE CRÉDITO EMITIDAS EN EL EXTERIOR, PAGOS EFECTUADOS CON TECNOLOGÍA “NFC”, TARJETAS DE COMPRA Y/U ORDEN DE COMPRA Y/O SIMILARES EMITIDAS POR COTO, COMPRAS ABONADAS EN EUROS DOLARES NI TICKETS NI TARJETAS DE PROGRAMAS DE AYUDA SOCIAL. DESCUENTOS NO APLICABLES SOBRE PRODUCTOS INCLUIDOS EN PROGRAMAS DE PRECIOS DEL GOBIERNO Y/O APLICABLES POR NORMATIVA VIGENTE. DESCUENTOS NO VÁLIDOS PARA COMPRAS EN LOS PATIOS DE COMIDAS, COTO EXPRESSO, COTO BAR, ZONA JUEGO",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BENEFICIO ANSES – EXCLUSIVO COMPRAS PRESENCIALES",
+   "pct": 10,
+   "dias": [],
+   "fechas": [],
+   "adicional": null,
+   "tope": null,
+   "min": null,
+   "vigencia": null,
+   "online": "solo-presencial",
+   "texto": "10% DE DESCUENTO – TARJETAS DE CRÉDITO Y DÉBITO DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA DE LUNES A JUEVES DESDE EL 01 DE DICIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026. VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. DESCUENTO VÁLIDO DE LUNES A JUEVES DEL MES DE DICIEMBRE DE 2026. 10% DE DESCUENTO PARA COMPRAS ABONADAS CON TARJETAS DE DÉBITO Y TARJETAS DE CRÉDITO, EXCLUSIVO PARA BENEFICIARIOS ANSES, QUE PRESENTEN SU DNI AL MOMENTO DE EFECTUAR LA COMPRA, EN CUALQUIERA DE LAS SUCURSALES DE LOS “SUPERMERCADOS E HIPERMERCADOS COTO”. SIN TOPE DE REINTEGRO. EL DESCUENTO CORRESPONDIENTE SE REALIZARÁ EN LÍNEA DE CAJAS, SOBRE EL PRECIO DE CONTADO. EXCLUSIONES: DESCUENTOS NO VÁLIDOS PARA COMPRAS ONLINE (COTO.COM.AR). DESCUENTOS NO VÁLIDOS PARA COMPRAS EN CUOTAS CON TARJETAS DE CRÉDITO EMITIDAS EN EL EXTERIOR, DESCUENTOS NO VALIDOS PARA TARJETAS PREPAGAS, PAGOS EFECTUADOS CON TECNOLOGÍA “NFC”, TARJETAS DE COMPRA Y/U ORDEN DE COMPRA Y/O SIMILARES EMITIDAS POR COTO, COMPRAS ABONADAS EN EUROS DOLARES NI TICKETS NI TARJETAS DE PROGRAMAS DE AYUDA SOCIAL. DESCUENTOS NO APLICABLES SOBRE PRODUCTOS INCLUIDOS EN PROGRAMAS DE PRECIOS DEL GOBIERNO Y/O APLICABLES POR NORMATIVA VIGENTE. DESCUENTOS NO VÁLIDOS PARA COMPRAS EN LOS PATIOS DE COMIDAS, COTO EXPRESSO, COTO BAR, ZONA JUEGOS Y ESTACIONAMIENTO PROPIO, NI COMPRAS EN CUOTAS CON TARJETAS DE CRÉDITO EMITIDAS EN EL EXTERIOR. NO INCLUYE ELECTRODOMÉSTICOS, NEUMÁT",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "25% DESCUENTO – SUPERAPP – PRESENCIAL",
+   "pct": 25,
+   "dias": [
+    3
+   ],
+   "fechas": [],
+   "adicional": null,
+   "tope": null,
+   "min": null,
+   "vigencia": null,
+   "online": "solo-presencial",
+   "texto": "DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA TODOS LOS MIÉRCOLES DE DICIEMBRE DESDE EL 01 DE DICIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026. PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. PROMOCIÓN VÁLIDA EN UN PAGO ABONANDO CON SUPERAPP DE COTO CON CUALQUIER MEDIO DE PAGO, ALCANZA A LA TOTALIDAD DE LOS RUBROS (EXCEPTO EXCLUIDOS). SIN TOPE DE REINTEGRO. EL REINTEGRO SE VERÁ REFLEJADO EN LÍNEA DE CAJAS. EXCLUSIONES: DESCUENTOS NO VÁLIDOS PARA COMPRAS ONLINE (COTO.COM.AR). DESCUENTOS NO VÁLIDOS PARA COMPRAS EN CUOTAS CON TARJETAS DE CRÉDITO EMITIDAS EN EL EXTERIOR, PAGOS EFECTUADOS CON TECNOLOGÍA “NFC”, TARJETAS DE COMPRA Y/U ORDEN DE COMPRA Y/O SIMILARES EMITIDAS POR COTO, COMPRAS ABONADAS EN EUROS DOLARES NI TICKETS NI TARJETAS DE PROGRAMAS DE AYUDA SOCIAL. DESCUENTOS NO APLICABLES SOBRE PRODUCTOS INCLUIDOS EN PROGRAMAS DE PRECIOS DEL GOBIERNO Y/O APLICABLES POR NORMATIVA VIGENTE. DESCUENTOS NO VÁLIDOS PARA COMPRAS EN LOS PATIOS DE COMIDAS, COTO EXPRESSO, COTO BAR, ZONA JUEGOS Y ESTACIONAMIENTO PROPIO, NI COMPRAS EN CUOTAS CON TARJETAS DE CRÉDITO EMITIDAS EN EL EXTERIOR. NO INCLUYE ELECTRODOMÉSTICOS, NEUMÁTICOS NI RODADOS. NO INCLUYE PRODUCTOS DE BODEGAS CATENA ZAPATA, NICOLA CATENA, BODEGA ERNESTO CATENA (ALMA NEGRA, PADRILLOS, ANIMAL, ENEMIGO Y GRAN ENEMIGO), MALBEC DV CATENA BOT X 1,5LT, MALBEC LA RIOJA DV CATENA, MALBEC SALTA DV CATENA, SAINT FELICIEN, NICASIA, TILIA, BODEGA LA RURAL (RUTINI, TR",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO SUPERVIELLE MODO 1° FIN DE SEMANA – EXCLUSIVO COMPRAS PRESENCIALES",
+   "pct": 20,
+   "dias": [
+    6,
+    7
+   ],
+   "fechas": [
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "adicional": null,
+   "tope": {
+    "m": 5000,
+    "p": "compra"
+   },
+   "min": null,
+   "vigencia": null,
+   "online": "solo-presencial",
+   "texto": "DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA LOS DÍAS SÁBADO 05 DE DICIEMBRE HASTA EL DOMINGO 06 DE DICIEMBRE DE 2026. VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. CARTERA CONSUMO. BANCO SUPERVIELLE S.A., RECONQUISTA 330, C.A.B.A., CUIT 33-50000517-9, INSCRIP. I.G.J. N° 23, F° 502, L. 45, T° A DE ESTATUTOS NAC. (“EL BANCO”). VIGENTE EN LA REPÚBLICA ARGENTINA LOS DÍAS SÁBADO 05 Y DOMINGO 06 DE DICIEMBRE DE 2026 PARA CLIENTES QUE REALICEN COMPRAS PRESENCIALES EN LOCALES DE SUPERMERCADOS COTO DE TODO EL PAÍS ABONADAS EN 1 (UN) PAGO MEDIANTE LA MODALIDAD DE PAGO CON “QR” A TRAVÉS DE “MODO” DESDE APP SUPERVIELLE, APP SUPERVIELLE JUBILADOS O APP MODO CON LAS TARJETAS DE CRÉDITO VISA Y/O MASTERCARD QUE FORMEN PARTE DE UN PAQUETE DE PRODUCTOS DEL BANCO. SE OTORGARÁ UN 20% DE REINTEGRO CON TOPE POR CLIENTE POR EL TOTAL DE LA PROMOCIÓN (CONSIDERANDO LA SUMA DE LOS CONSUMOS REALIZADOS EN CUALQUIERA DE LOS LOCALES ADHERIDOS): $10.000 PARA TARJETAS CLASSIC/INTERNACIONAL Y GOLD (“CG”). LOS CLIENTES QUE TENGAN TARJETAS PLATINUM Y STIGNATURE/BLACK (“IDT”), RECIBIRÁN UN 5% ADICIONAL CON TOPE POR PROMOCIÓN DE $5.000. EJ.: CG: PARA UNA COMPRA CON QR DE $40.000, SE REINTEGRARÁ EL 20% DEL PRECIO, ES DECIR, $8.000. EL CONSUMO Y EL REINTEGRO SE VERÁN REFLEJADOS EN LA CUENTA ASOCIADA A MODO DENTRO DE LOS 30 DÍAS DE REALIZADA LA COMPRA. IDT: PARA UNA COMPRA CON QR DE $40.000, SE REINTEGRARÁ EL 20% DEL PRECIO, E",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO SUPERVIELLE MARTES – EXCLUSIVO COMPRAS ONLINE",
+   "pct": 20,
+   "dias": [],
+   "fechas": [],
+   "adicional": null,
+   "tope": null,
+   "min": null,
+   "vigencia": null,
+   "online": "solo-online",
+   "texto": "CARTERA CONSUMO. BANCO SUPERVIELLE S.A., RECONQUISTA 330, C.A.B.A., CUIT 33-50000517-9, INSCRIP. I.G.J. N° 23, F° 502, L. 45, T° A DE ESTATUTOS NAC. (“EL BANCO”). VIGENTE LOS MARTES DEL 01 DE DICIEMBRE AL 31 DE DICIEMBRE DE 2026 PARA COMPRAS ONLINE CON LA TARJETA DE DÉBITO VISA (“LA TD”) Y LAS TARJETAS DE CRÉDITO VISA Y/O MASTERCARD (“LAS TC”) QUE FORMEN PARTE DE UN PAQUETE DE PRODUCTOS DEL BANCO. LA PROMOCIÓN NO ES APLICABLE A TARJETAS CORPORATIVAS. SE ENCUENTRAN EXCLUÍDAS DE LA PROMOCIÓN LAS TARJETAS ANSES Y DE PROGRAMAS DE AYUDA SOCIAL. SIN TOPE DE REINTEGRO. SE OTORGARÁ UN 20% DE AHORRO PARA LAS TD Y LAS TC CLASSIC/INTERNACIONAL Y GOLD (“CG”), Y UN 25% DE AHORRO PARA LAS TC PLATINUM Y SIGNATURE/BLACK (“IDT”). EJ.: CG: PARA UNA COMPRA DE $50.000 EN 1 (UN) PAGO SE REALIZARÁ UN DESCUENTO VÍA REINTEGRO DEL 20% SOBRE AQUELLOS PRODUCTOS QUE NO ESTÉN ALCANZADOS POR ACUERDOS DEL GOBIERNO Y/U OTRAS PROMOCIONES. EL CONSUMO DE $50.000 Y EL REINTEGRO CORRESPONDIENTE PODRÁ VERSE REFLEJADO EN LA CUENTA RELACIONADA CON LA TD A LOS 30 DÍAS DE REALIZADA LA COMPRA O EN EL 1ER O 2DO RESUMEN POSTERIOR A LA COMPRA PARA LOS PAGOS CON TC. IDT: PARA UNA COMPRA DE $50.000 EN 1 (UN) PAGO SE REALIZARÁ UN DESCUENTO VÍA REINTEGRO DEL 25% SOBRE AQUELLOS PRODUCTOS QUE NO ESTÉN ALCANZADOS POR ACUERDOS DEL GOBIERNO Y/U OTRAS PROMOCIONES. EL CONSUMO DE $50.000 Y EL REINTEGRO CORRESPONDIENTE PODRÁ VERSE REFLEJADO EN LA CUENTA RELACIONADA CON LA TD A LOS 30 DÍAS DE REALIZADA LA COMPRA O EN EL 1ER O 2DO RESU",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO ICBC JUEVES – EXCLUSIVO COMPRAS PRESENCIALES",
+   "pct": 20,
+   "dias": [
+    4
+   ],
+   "fechas": [],
+   "adicional": null,
+   "tope": {
+    "m": 1000,
+    "p": "compra"
+   },
+   "min": null,
+   "vigencia": null,
+   "online": "solo-presencial",
+   "texto": "20% DE DESCUENTO - TARJETAS DE DÉBITO DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA LOS DÍAS JUEVES DESDE EL 01 DE DICIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026 VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. DESCUENTO PARA CARTERA DE CONSUMO VÁLIDO LOS DÍAS JUEVES DE DICIEMBRE DE 2026: 20% DE AHORRO CON VISA DÉBITO ICBC PARA COMPRAS EN TODOS LOS PRODUCTOS EN SUCURSALES DE LA CADENA COTO. SIN TOPE DE REINTEGRO. POR LA COMPRA DE $ 1.000 EN PRODUCTOS INCLUÍDOS EN LA PROMOCIÓN SE LE REINTEGRARÁN $ 200. EL BENEFICIO ES EXCLUSIVO PARA EL TARJETAHABIENTE ICBC. LOS REINTEGROS SE VERÁN ACREDITADOS DENTRO DE LOS 90 DÍAS POSTERIORES DE REALIZADA LA COMPRA EN EXTRACTO DE CUENTA PARA VISA DÉBITO. SÓLO PODRÁN PARTICIPAR DE LA PROMOCIÓN AQUELLOS CLIENTES QUE SE ENCUENTREN AL DÍA EN SUS PRODUCTOS. NO VÁLIDO PARA COMPRAS MAYORISTAS NI PARA TARJETAS VISA BUSINESS, VISA DISTRIBUTION, VISA PURCHASING, VISA PURCHASING CAMPO, CORPORATE, CORPORATE SIGNATURE, RECARGABLE EMPRESA Y VISA CUENTA CENTRAL. NO VÁLIDO PARA CLIENTES QUE POSEAN COMO ÚNICO PRODUCTO CAJA DE AHORRO EN PESOS EN ICBC. PARA MAS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES CONSULTE EN HTTPS://WWW.BENEFICIOS.ICBC.COM.AR. INDUSTRIAL AND COMMERCIAL BANK OF CHINA (ARGENTINA) S.A.U. ES UNA SOCIEDAD ANÓNIMA UNIPERSONAL BAJO LA LEY ARGENTINA. SU ACCIONISTA LIMITA SU RESPONSABILIDAD AL CAPITAL APORTADO. FLORIDA 99, CABA. CUIT 30709447846. EXCLUSIONES",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO ICBC FIN DE SEMANA – EXCLUSIVO COMPRAS PRESENCIALES",
+   "pct": 20,
+   "dias": [
+    6,
+    7
+   ],
+   "fechas": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "adicional": null,
+   "tope": {
+    "m": 1000,
+    "p": "compra"
+   },
+   "min": null,
+   "vigencia": null,
+   "online": "solo-presencial",
+   "texto": "20% DE DESCUENTO - TARJETAS DE CRÉDITO DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA LOS DÍAS SÁBADO 26 DE DICIEMBRE Y DOMINGO 27 DE DICIEMBRE DE 2026 VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. PROPUESTA PARA CARTERA DE CONSUMO VÁLIDA EN LA REPÚBLICA ARGENTINA LOS DÍAS SÁBADO 26 DE DICIEMBRE Y DOMINGO 27 DE DICIEMBRE DE 2026. 20% DE AHORRO EN UN PAGO CON TARJETAS DE CRÉDITO VISA ICBC Y MASTERCARD ICBC PARA COMPRAS EN TODOS LOS PRODUCTOS (EXCEPTO EL RUBRO ELECTRODOMÉSTICOS) EN SUCURSALES ADHERIDAS DE LA CADENA COTO. SIN TOPE DE REINTEGRO. POR LA COMPRA DE $ 1.000 EN PRODUCTOS INCLUIDOS EN LA PROMOCIÓN SE LE REINTEGRARÁN $ 200. EL BENEFICIO ES EXCLUSIVO PARA EL TARJETA HABIENTE ICBC. PARA COMPRAS CON TARJETAS VISA CRÉDITO ICBC Y TARJETAS MASTERCARD ICBC LOS REINTEGROS SE VERÁN ACREDITADOS DENTRO DE LOS 90 DÍAS CORRIDOS POSTERIORES A LA FECHA DE REALIZADA LA COMPRA EN EL RESUMEN DE TARJETA. SÓLO PODRÁN PARTICIPAR DE LA PROMOCIÓN AQUELLOS CLIENTES QUE SE ENCUENTREN AL DÍA EN SUS PRODUCTOS. NO VÁLIDO PARA COMPRAS MAYORISTAS NI PARA TARJETAS VISA BUSINESS, VISA DISTRIBUTION, VISA PURCHASING, VISA PURCHASING CAMPO, CORPORATE, CORPORATE SIGNATURE, RECARGABLE EMPRESA Y VISA CUENTA CENTRAL. NO VÁLIDO PARA CLIENTES QUE POSEAN COMO ÚNICO PRODUCTO CAJA DE AHORRO EN PESOS EN ICBC. PARA MÁS INFORMACIÓN Y CONOCER CONDICIONES Y LIMITACIONES APLICABLES CONSULTE EN HTTPS://WWW.BENEFICIOS.ICBC.COM.AR. IND",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO ICBC 20% DE DESCUENTO – EXCLUSIVO COMPRAS ONLINE",
+   "pct": 20,
+   "dias": [
+    1
+   ],
+   "fechas": [],
+   "adicional": null,
+   "tope": {
+    "m": 15000,
+    "p": "compra"
+   },
+   "min": null,
+   "vigencia": null,
+   "online": "solo-online",
+   "texto": "TARJETAS DE CRÉDITO Y DÉBITO DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA LOS DÍAS LUNES DESDE EL 01 DE DICIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026 VÁLIDO PARA COMPRAS ONLINE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. PROMOCIÓN VÁLIDA PARA LAS COMPRAS REALIZADAS LOS DÍAS LUNES DE DICIEMBRE DEL 2026: 20% DE AHORRO CON TARJETAS DE CRÉDITO VISA Y MASTERCARD ICBC EN UN SOLO PAGO Y VISA DÉBITO ICBC PARA COMPRAS ONLINE EN TODOS LOS PRODUCTOS INCLUIDOS EN LA PROMOCIÓN, SALVO EXCLUSIONES. TOPE DE REINTEGRO $ 15.000 POR TRANSACCIÓN. EJEMPLO: POR LA COMPRA DE $ 1.000 EN PRODUCTOS INCLUIDOS EN LA PROMOCIÓN SE LE REINTEGRARAN $ 200. EL BENEFICIO ES EXCLUSIVO PARA EL TARJETAHABIENTE ICBC. LOS REINTEGROS SE VERÁN ACREDITADOS DENTRO DE LOS 90 DÍAS POSTERIORES A LA FECHA DE REALIZADA LA COMPRA EN RESUMEN DE TARJETA PARA TARJETAS DE CRÉDITO, Y EN EXTRACTO DE CUENTA PARA VISA DÉBITO. SÓLO PODRÁN PARTICIPAR DE LA PROMOCIÓN AQUELLOS CLIENTES QUE SE ENCUENTREN AL DÍA EN SUS PRODUCTOS. NO VÁLIDO PARA COMPRAS MAYORISTAS NI PARA TARJETAS VISA BUSINESS, VISA DISTRIBUTION, VISA PURCHASING, VISA PURCHASING CAMPO, CORPORATE, CORPORATE SIGNATURE, RECARGABLE EMPRESA Y VISA CUENTA CENTRAL. NO VALIDO PARA CLIENTES QUE POSEAN COMO ÚNICO PRODUCTO CAJA DE AHORRO EN PESOS EN ICBC. PARA MAS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES CONSULTE EN HTTPS://WWW.BENEFICIOS.ICBC.COM.AR/. INDUSTRIAL AND COMMERCIAL BANK OF CHINA (ARGENTINA) S.A.U. ES UNA SOCIEDAD ANÓNIMA UNIPERSONAL BAJO LA LEY ARGENTINA. SU AC",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO ICBC 30% DE DESCUENTO PLAN SUELDO – EXCLUSIVO COMPRAS ONLINE",
+   "pct": 30,
+   "dias": [
+    1
+   ],
+   "fechas": [],
+   "adicional": null,
+   "tope": {
+    "m": 20000,
+    "p": "compra"
+   },
+   "min": null,
+   "vigencia": null,
+   "online": "solo-online",
+   "texto": "TARJETAS DE CRÉDITO Y DÉBITO DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA LOS DÍAS LUNES DESDE EL 01 DE DICIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026. VÁLIDO PARA COMPRAS ONLINE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. PROMOCIÓN VÁLIDA PARA LAS COMPRAS REALIZADAS LOS DÍAS LUNES DE DICIEMBRE DEL 2026: 30% DE AHORRO CON TARJETAS VISA Y MASTERCARD ICBC EN UN SOLO PAGO Y VISA DÉBITO ICBC. EXCLUSIVO PARA CLIENTES QUE HAYAN DEPOSITADO SU SUELDO EN LOS ÚLTIMOS 90 DÍAS. PARA COMPRAS ONLINE EN TODOS LOS PRODUCTOS INCLUIDOS EN LA PROMOCIÓN (EXCEPTO EXCLUSIONES). TOPE DE REINTEGRO $ 20.000 POR TRANSACCIÓN. LOS REINTEGROS SE VERÁN ACREDITADOS DENTRO DE LOS 90 DÍAS POSTERIORES A LA FECHA DE REALIZADA LA COMPRA EN RESUMEN DE TARJETA PARA TARJETAS DE CRÉDITO, Y EN EXTRACTO DE CUENTA PARA VISA DÉBITO. SÓLO PODRÁN PARTICIPAR DE LA PROMOCIÓN AQUELLOS CLIENTES QUE SE ENCUENTREN AL DÍA EN SUS PRODUCTOS. NO VÁLIDO PARA COMPRAS MAYORISTAS NI PARA TARJETAS VISA BUSINESS, VISA DISTRIBUTION, VISA PURCHASING, VISA PURCHASING CAMPO, CORPORATE, CORPORATE SIGNATURE, RECARGABLE EMPRESA Y VISA CUENTA CENTRAL. NO VÁLIDO PARA CLIENTES QUE POSEAN COMO ÚNICO PRODUCTO CAJA DE AHORRO EN PESOS EN ICBC. PARA MAS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES CONSULTE EN HTTPS://WWW.BENEFICIOS.ICBC.COM.AR/. INDUSTRIAL AND COMMERCIAL BANK OF CHINA (ARGENTINA) S.A.U. ES UNA SOCIEDAD ANÓNIMA UNIPERSONAL BAJO LA LEY ARGENTINA. SU ACCIONISTA LIMITA SU RESPONSABILIDAD AL CAPITAL APORTADO EXCLUSIONES: DESCUENTOS NO ",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO COMAFI MODO – EXCLUSIVO COMPRAS PRESENCIALES",
+   "pct": 30,
+   "dias": [],
+   "fechas": [],
+   "adicional": null,
+   "tope": null,
+   "min": null,
+   "vigencia": {
+    "desde": "2026-12-23",
+    "hasta": "2026-12-24"
+   },
+   "online": "solo-presencial",
+   "texto": "OFERTA EXCLUSIVA PARA LA CARTERA DE CONSUMO. PROMOCIÓN VÁLIDA LOS MIÉRCOLES 23/12/2026 Y JUEVES 24/12/2026 ABONANDO A TRAVÉS DE MODO EN UN PAGO CON TARJETAS DE CRÉDITO MASTERCARD EMITIDAS POR BANCO COMAFI. SIN TOPE DE REINTEGRO. SE OTORGARÁ UN 30% DE DESCUENTO ABONANDO A TRAVÉS DE MODO. QUEDAN EXCLUIDAS AQUELLAS TARJETAS DE CRÉDITO CREDIAL, BUSINESS, CORPORATIVAS Y TARJETAS DE DÉBITO EMITIDAS EN ARGENTINA POR BANCO COMAFI. SE ACREDITARÁN HASTA LOS 30 DÍAS EN LA CUENTA DEL BANCO UTILIZADO EN EL PAGO. SÓLO VÁLIDO PARA AQUELLOS CLIENTES QUE SE ENCUENTREN AL DÍA EN SUS PRODUCTOS Y SEAN TITULARES DE UNA CAJA DE AHORRO EN PESOS EN BANCO COMAFI. PARA COMPRAS REALIZADAS POR ADICIONALES CON TARJETA DE CRÉDITO DE BANCO COMAFI, EL REINTEGRO SIEMPRE SE ACREDITARÁ EN LA CAJA DE AHORRO EN PESOS QUE EL TITULAR PRINCIPAL DE LA TARJETA DE CRÉDITO TENGA EN BANCO COMAFI. EL BENEFICIO NO SERÁ APLICADO EN AQUELLAS COMPRAS REALIZADAS A TRAVÉS DE MERCADOPAGO. CONSULTAR LOCALES ADHERIDOS Y MEDIOS DE PAGO HABILITADOS EN WWW.TEVABIEN.COM. BANCO COMAFI NO SE RESPONSABILIZA POR LOS CUPONES PRESENTADOS POR LOS ESTABLECIMIENTOS FUERA DE TÉRMINO, ASÍ COMO TAMPOCO PROMOCIONA NI GARANTIZA LOS COMERCIOS, LOS PRODUCTOS Y/O SERVICIOS O LA CALIDAD DE LOS MISMOS. EL BENEFICIO NO SERÁ APLICADO PARA AQUELLAS COMPRAS REALIZADAS CON PLAN GOBIERNO. BANCO COMAFI S.A. CON DOMICILIO EN AV. ROQUE SÁENZ PEÑA 660, PISO 3, CUIT 30-604731018 EXCLUSIONES: DESCUENTOS NO VÁLIDOS PARA COMPRAS ONLINE (COTO.COM.AR). DESCUENTOS NO V",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO COMAFI MARTES – ONLINE",
+   "pct": 35,
+   "dias": [
+    2
+   ],
+   "fechas": [],
+   "adicional": null,
+   "tope": {
+    "m": 15000,
+    "p": "compra"
+   },
+   "min": null,
+   "vigencia": null,
+   "online": "solo-online",
+   "texto": "35% DE DESCUENTO - TARJETAS DE CRÉDITO Y DÉBITO DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA LOS DÍAS MARTES DESDE EL 01 DE DICIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026VÁLIDO PARA COMPRAS ONLINE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. DESCUENTO VÁLIDO EN TODAS LAS SUCURSALES COTO DE LA REPÚBLICA ARGENTINA PARA LAS COMPRAS EN UN PAGO ABONADAS LOS DÍAS MARTES DE DICIEMBRE DE 2026 CON TARJETAS VISA DÉBITO Y TARJETAS DE CRÉDITO VISA Y MASTERCARD DEL BANCO COMAFI PERTENECIENTES A CLIENTES QUE SEAN ADEMÁS TITULARES DE SERVICIOS DE CUENTA COMAFI AHORRO, GLOBAL, CLASSIC PREMIUM Y/O PLATINUM EN TODOS LOS PRODUCTOS (EXCEPTO EXCLUÍDOS). TOPE DE DEVOLUCIÓN: $ 15.000 POR TRANSACCIÓN. ABONANDO CON TARJETAS VISA DÉBITO Y TARJETAS DE CRÉDITO VISA Y MASTERCARD DEL BANCO COMAFI PERTENECIENTES A CLIENTES QUE ADEMÁS SEAN TITULARES DE SERVICIOS DE CUENTA COMAFI UNICO EL TOPE DE DEVOLUCIÓN SERÁ DE $ 25.000 POR TRANSACCIÓN. QUEDAN EXCLUÍDAS TODAS AQUELLAS TARJETAS DE DÉBITO EMITIDAS A TRAVÉS DE PLANES SOCIALES ANSES. EL REINTEGRO DEL 35% SE HARÁ EFECTIVO DENTRO DE LOS 40 DÍAS POSTERIORES DE REALIZADA LA COMPRA A TRAVÉS DE UN CRÉDITO EN LA CUENTA DONDE SE REALIZÓ EL CONSUMO. LA BONIFICACIÓN PARA LAS COMPRAS EFECTUADAS CON TARJETA DE CRÉDITO SE VERÁ REFLEJADA HASTA EN LOS 2 RESÚMENES SIGUIENTES AL QUE SE REFLEJE LA/S TRANSACCIÓN/ES. SÓLO VÁLIDO PARA CLIENTES QUE SE ENCUENTREN AL DÍA EN SUS PRODUCTOS. EJEMPLO: POR LA COMPRA DE $ 1.000 DE PRODUCTOS INCLUÍDOS EN LA PROMOCIÓN SE LE REINTEGRARÁN $ 350.",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO PATAGONIA JUEVES – EXCLUSIVO COMPRAS ONLINE",
+   "pct": 20,
+   "dias": [
+    4
+   ],
+   "fechas": [],
+   "adicional": null,
+   "tope": {
+    "m": 25000,
+    "p": "mes"
+   },
+   "min": null,
+   "vigencia": {
+    "desde": "2026-12-01",
+    "hasta": "2026-12-31"
+   },
+   "online": "solo-online",
+   "texto": "20% DE DESCUENTO CON TARJETAS DE DÉBITO DEL BANCO PATAGONIA DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA LOS DÍAS JUEVES DESDE EL 01 DE DICIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026. VÁLIDO PARA COMPRAS ONLINE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. PROMOCIÓN VÁLIDA EN LA REPÚBLICA ARGENTINA PARA LAS COMPRAS REALIZADAS LOS DÍAS JUEVES DESDE EL 01/12/2026 AL 31/12/2026, CON TODAS LAS TARJETAS DE DÉBITO Y CRÉDITO VISA EMITIDAS POR BANCO PATAGONIA S.A. SE BONIFICARÁ EL 20% SOBRE EL IMPORTE TOTAL DE LA COMPRA PARA TODOS LOS PRODUCTOS (EXCEPTO EXCLUÍDOS). TOPE DE DEVOLUCIÓN $ 25.000 POR CUENTA POR MES. EL IMPORTE BONIFICADO POR LAS COMPRAS EFECTUADAS CON TARJETAS DE DÉBITO SE ACREDITARÁ EN LA CUENTA DE DÉBITO DENTRO DE LOS 10 DÍAS HÁBILES DE REALIZADA LA OPERACIÓN. BANCO PATAGONIA NO SE RESPONSABILIZA POR LOS CUPONES PRESENTADOS FUERA DE LA FECHA DE VIGENCIA DE LA PROMOCIÓN. EL IMPORTE BONIFICADO POR LAS COMPRAS EFECTUADAS CON TARJETAS DE CRÉDITO SE VERÁ REFLEJADA HASTA EN LOS 2 RESÚMENES SIGUIENTES AL QUE SE REFLEJE LA/S TRANSACCIÓN/ES. BANCO PATAGONIA NO SE RESPONSABILIZA POR LOS CUPONES PRESENTADOS FUERA DE LA FECHA DE VIGENCIA DE LA PROMOCIÓN. LOS ACCIONISTAS DE BANCO PATAGONIA S.A. LIMITAN SU RESPONSABILIDAD A LA INTEGRACIÓN DE LAS ACCIONES SUSCRIPTAS. LEY 25.738. EXCLUSIONES: DESCUENTOS NO VÁLIDOS PARA COMPRAS EN CUOTAS CON TARJETAS DE CRÉDITO EMITIDAS EN EL EXTERIOR, PAGOS EFECTUADOS CON TECNOLOGÍA “NFC”, TARJETAS DE COMPRA Y/U ORDEN DE COMPRA Y/O SIMILARES EMITIDAS POR C",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO COLUMBIA JUEVES – PRESENCIAL + COMPRAS ONLINE",
+   "pct": 30,
+   "dias": [
+    4
+   ],
+   "fechas": [],
+   "adicional": null,
+   "tope": null,
+   "min": null,
+   "vigencia": {
+    "desde": "2026-12-01",
+    "hasta": "2026-12-31"
+   },
+   "online": null,
+   "texto": "30% DE DESCUENTO - TARJETAS DE CRÉDITO DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA LOS DÍAS JUEVES DESDE EL 01 DE DICIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026 VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE Y COMPRAS ONLINE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. CARTERA DE CONSUMO. DESCUENTO VÁLIDO PARA LOS DÍAS JUEVES DESDE EL 01/12/2026 HASTA EL 31/12/2026. VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS, SANTA FE Y COMPRAS ONLINE. CONSULTE DOMICILIOS DE LAS SUCURSALES EN WWW.COTO.COM.AR O LLAMANDO A FONOCOTO 0800-888-4848. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. PARA COMPRAS EN UN PAGO REALIZADAS EN SUCURSALES DE COTO CICSA UBICADAS EN EL TERRITORIO DE LA REPÚBLICA ARGENTINA, CON LAS TARJETAS DE CRÉDITO COLUMBIA VISA Y MASTERCARD, EN TODOS LOS PRODUCTOS (EXCEPTO EXCLUÍDOS). SIN TOPE DE REINTEGRO. PARA COMPRAS CON TARJETA DE CRÉDITO VISA Y TARJETA MASTERCARD, LA BONIFICACIÓN SE VERÁ REFLEJADA HASTA EN LOS 2 RESÚMENES SIGUIENTES AL QUE SE REFLEJE LA/S TRANSACCIÓN/ES. EJEMPLO: SI CONSUMIS $ 1.000 DE PRODUCTOS INCLUIDOS EN COTO SE TE BONIFICARÁ $ 300. LA BONIFICACIÓN SE OTORGARÁ SIEMPRE QUE LA TARJETA SE ENCUENTRE HABILITADA, Y LA CUENTA NO SE ENCUENTRE EN MORA Y/O BLOQUEADA POR MOTIVOS ADMINISTRATIVOS. BANCO COLUMBIA S.A. NO SE RESPONSABILIZA POR LAS TRANSACCIONES PRESENTADAS FUERA DE TÉRMINO POR EL ESTABLECIMIENTO ADHERIDO. EXCLUSIONES: DESCUENTOS NO VÁLIDOS PARA COMPRAS EN CUOTAS CON TARJE",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO COLUMBIA MODO – EXCLUSIVO COMPRAS PRESENCIALES",
+   "pct": 5,
+   "dias": [
+    2
+   ],
+   "fechas": [],
+   "adicional": 25,
+   "tope": null,
+   "min": null,
+   "vigencia": {
+    "desde": "2026-12-01",
+    "hasta": "2026-12-31"
+   },
+   "online": "solo-presencial",
+   "texto": "5% DE DESCUENTO ADICIONAL - TARJETAS DE CRÉDITO Y DÉBITO COLUMBIA CARTERA DE CONSUMO. VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. DESCUENTO VÁLIDO LOS DÍAS MARTES DESDE EL 01/12/2026 HASTA 31/12/2026 ABONANDO A TRAVÉS DE MODO EN UN PAGO CON TARJETAS DE CRÉDITO COLUMBIA VISA Y MASTERCARD, Y TARJETA DE DÉBITO COLUMBIA VISA DÉBITO. SIN TOPE DE REINTEGRO. SE OTORGARÁ UN 5% DE AHORRO ADICIONAL AL 25% DE LA CAMPAÑA HTTPS://WWW.MODO.COM.AR/PROMOS/COTO-NOVIEMBRE26 TOTALIZANDO UN 30% DE DESCUENTO ABONANDO A TRAVÉS DE MODO. PARA COMPRAS CON TARJETA DE CRÉDITO VISA Y TARJETA MASTERCARD, LA BONIFICACIÓN SE VERÁ REFLEJADA HASTA EN LOS 2 RESÚMENES SIGUIENTES AL QUE SE REFLEJE LA/S TRANSACCIÓN/ES. PARA LAS COMPRAS REALIZADAS CON TARJETA VISA DÉBITO SE ACREDITARÁN HASTA LOS 30 DÍAS EN LA CUENTA DEL BANCO UTILIZADO EN EL PAGO. SÓLO VÁLIDO PARA AQUELLOS CLIENTES QUE SE ENCUENTREN AL DÍA EN SUS PRODUCTOS Y SEAN TITULARES DE UNA CAJA DE AHORRO EN PESOS EN BANCO COLUMBIA. EL BENEFICIO NO SERÁ APLICADO EN AQUELLAS COMPRAS REALIZADAS A TRAVÉS DE MERCADOPAGO. LA BONIFICACIÓN SE OTORGARÁ SIEMPRE QUE LA TARJETA SE ENCUENTRE HABILITADA, Y LA CUENTA NO SE ENCUENTRE EN MORA Y/O BLOQUEADA POR MOTIVOS ADMINISTRATIVOS. BANCO COLUMBIA S.A. NO SE RESPONSABILIZA POR LAS TRANSACCIONES PRESENTADAS FUERA DE TÉRMINO POR EL ESTABLECIMIENTO ADHERIDO. EXCLUSIONES: DESCUENTOS NO VÁLIDOS PARA COMPRAS ONLINE (COTO.COM.AR). DESC",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "TARJETA NARANJA X MARTES – PRESENCIAL + COMPRAS ONLINE",
+   "pct": 20,
+   "dias": [
+    2
+   ],
+   "fechas": [],
+   "adicional": null,
+   "tope": {
+    "m": 3000,
+    "p": "semana"
+   },
+   "min": null,
+   "vigencia": null,
+   "online": null,
+   "texto": "TARJETA DE CRÉDITO NARANJA X - TARJETA DE DÉBITO NARANJA X VISA PROMOCIÓN VÁLIDA LOS DÍAS MARTES DE MES DE DICIEMBRE 2026, O HASTA AGOTAR UN STOCK TOTAL DE 80.000 REINTEGROS, LO QUE OCURRA PRIMERO. EL BENEFICIO CONSISTE EN UN REINTEGRO (CASHBACK) PARA LAS COMPRAS REALIZADAS CON TARJETA DE CRÉDITO NARANJAX Y TARJETA DE DÉBITO VISA NARANJAX EN TODOS LOS COMERCIOS ADHERIDOS A LA 'PROMO SUPERMERCADO NX', APLICANDO EL SIGUIENTE DESCUENTO Y TOPE SEGÚN EL PLAN DEL USUARIO: (1) PLAN INICIAL: 20% DE DESCUENTO CON TOPE DE $3.000 POR SEMANA. (2) PLAN TURBO: 25% DE DESCUENTO CON TOPE DE $9.500 POR SEMANA. (3) PLAN ÉPICO: 30% DE DESCUENTO CON TOPE DE $12.000 POR SEMANA. EL MONTO REINTEGRADO SE ACREDITARÁ ÚNICAMENTE EN TU CUENTA NARANJA X DENTRO DE LOS 10 DÍAS POSTERIORES A LA FECHA DE LA COMPRA. ESTA PROMOCIÓN ES VÁLIDA SOLO EN LOS COMERCIOS ADHERIDOS Y NO APLICA PARA COMPRAS REALIZADAS CON NARANJA VISA, NARANJA MASTERCARD, NARANJA AMEX, NI PARA TRANSACCIONES EFECTUADAS EN AGRUPADORES Y BILLETERAS VIRTUALES QUE NO SEAN NARANJA X. NARANJA X SE RESERVA EL DERECHO DE SUSPENDER O MODIFICAR LA PROMOCIÓN POR CAUSAS DE FUERZA MAYOR, NOTIFICÁNDOLO A TRAVÉS DE LA APLICACIÓN NARANJA X. LA CUENTA NARANJA X ES ADMINISTRADA POR NARANJA DIGITAL COMPAÑÍA FINANCIERA S.A.U., CUIT 30-71663964-5, TTE. GRAL. JUAN D. PERÓN 430, PISO 19, CABA. LA TARJETA DE CRÉDITO NARANJA X ES EMITIDA POR TARJETA NARANJA S.A.U., CUIT 30-68537634-9, LA TABLADA 451, CIUDAD DE CÓRDOBA",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "DESCUENTOS VIERNES",
+   "pct": 25,
+   "dias": [],
+   "fechas": [],
+   "adicional": null,
+   "tope": null,
+   "min": 150000,
+   "vigencia": null,
+   "online": null,
+   "texto": "DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA EL 18 DE DICIEMBRE DE 2026 VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. (1) BENEFICIO VÁLIDO EXCLUSIVAMENTE EN LA REPÚBLICA ARGENTINA PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE PROCESAMIENTO DE PAGOS DE MERCADO PAGO OPERADO POR MERCADOLIBRE S.R.L. (“MERCADO PAGO”) A TRAVÉS DEL ESCANEO DEL CÓDIGO QR CON LA APP DE MERCADO PAGO (LA “APP”), UTILIZANDO TODOS LOS MEDIOS DE PAGO DENTRO DE LA APP. EL BENEFICIO CONSISTE EN UN 25% DE DESCUENTO, SIN TOPE DE REINTEGRO, EN LAS COMPRAS EN TODAS LAS SUCURSALES DE COTO C.I.C.S.A (EL “BENEFICIO”). EL BENEFICIO ESTARÁ A CARGO DE COTO C.I.C.S.A Y SE REALIZARÁ EN LÍNEA DE CAJAS SOBRE EL PRECIO DE CONTADO. INCLUYE ELECTRODOMÉSTICOS, NEUMÁTICOS Y RODADOS. MERCADO PAGO NO ES UNA ENTIDAD FINANCIERA. LOS FONDOS EN CUENTAS DE PAGO NO SON DEPÓSITOS GARANTIZADOS. MERCADOLIBRE S.R.L. CUIT 30-70308853-4, CASEROS 3039, PISO 2º, CABA”. APLICAN EXCLUSIONES. (2) VALIDO EN COMPRAS A PARTIR DE $150.000 PAGANDO CON QR DE MERCADO PAGO. CFTNA: COSTO FINANCIERO TOTAL NOMINAL ANUAL. CFTNA:0%. TASA FIJA NOMINAL Y EFECTIVA ANUAL 0%. VÁLIDO PARA COMPRAS DESDE $150.000 CON LA TARJETA DE CRÉDITO MERCADO PAGO EN UN QR DE MERCADO PAGO. OTORGAMIENTO DE LA TARJETA SUJETO A EVALUACIÓN CREDITICIA. MÁS INFORMACIÓN CONSULTÁ EN MERCADOPAGO.COM.AR/CUENTA. (3) EL DESCUENTO DEL 15% SE EFECTUARÁ SOBRE EL PRECIO ANTERIOR EN LINEAS DE CAJA ABONANDO",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "DESCUENTOS SÁBADO Y DOMINGO",
+   "pct": 15,
+   "dias": [],
+   "fechas": [],
+   "adicional": null,
+   "tope": null,
+   "min": 150000,
+   "vigencia": null,
+   "online": null,
+   "texto": "DESCUENTOS VÁLIDOS EN LA REPÚBLICA ARGENTINA DESDE EL 19 HASTA EL 20 DE DICIEMBRE DE 2026 VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. (1) BENEFICIO VÁLIDO EXCLUSIVAMENTE EN LA REPÚBLICA ARGENTINA PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE PROCESAMIENTO DE PAGOS DE MERCADO PAGO OPERADO POR MERCADOLIBRE S.R.L. (“MERCADO PAGO”) A TRAVÉS DEL ESCANEO DEL CÓDIGO QR CON LA APP DE MERCADO PAGO (LA “APP”), UTILIZANDO TODOS LOS MEDIOS DE PAGO DENTRO DE LA APP. EL BENEFICIO CONSISTE EN UN 15% DE DESCUENTO, SIN TOPE DE REINTEGRO, EN LAS COMPRAS EN TODAS LAS SUCURSALES DE COTO C.I.C.S.A (EL “BENEFICIO”). EL BENEFICIO ESTARÁ A CARGO DE COTO C.I.C.S.A Y SE REALIZARÁ EN LÍNEA DE CAJAS SOBRE EL PRECIO DE CONTADO. INCLUYE ELECTRODOMÉSTICOS, NEUMÁTICOS Y RODADOS. MERCADO PAGO NO ES UNA ENTIDAD FINANCIERA. LOS FONDOS EN CUENTAS DE PAGO NO SON DEPÓSITOS GARANTIZADOS. MERCADOLIBRE S.R.L. CUIT 30-70308853-4, CASEROS 3039, PISO 2º, CABA”. APLICAN EXCLUSIONES. (2) VALIDO EN COMPRAS A PARTIR DE $150.000 PAGANDO CON QR DE MERCADO PAGO. CFTNA: COSTO FINANCIERO TOTAL NOMINAL ANUAL. CFTNA:0%. TASA FIJA NOMINAL Y EFECTIVA ANUAL 0%. VÁLIDO PARA COMPRAS DESDE $150.000 CON LA TARJETA DE CRÉDITO MERCADO PAGO EN UN QR DE MERCADO PAGO. OTORGAMIENTO DE LA TARJETA SUJETO A EVALUACIÓN CREDITICIA. MÁS INFORMACIÓN CONSULTÁ EN MERCADOPAGO.COM.AR/CUENTA. (3) VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDO",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO CREDICOOP MODO – EXCLUSIVO COMPRAS PRESENCIALES",
+   "pct": 30,
+   "dias": [
+    4
+   ],
+   "fechas": [],
+   "adicional": null,
+   "tope": null,
+   "min": null,
+   "vigencia": null,
+   "online": "solo-presencial",
+   "texto": "TÉRMINOS Y CONDICIONES LA PROMOCIÓN ESTARÁ VIGENTE EN LA CIUDAD AUTÓNOMA DE BUENOS AIRES, GRAN BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RIOS Y SANTA FE, EXCLUSIVAMENTE EN TODAS LAS SUCURSALES FÍSICAS DE COTO (“COTO”) (EL “TERRITORIO”) TODOS LOS DIAS JUEVES, DESDE EL 03 DE DICIEMBRE DE 2026 HASTA EL 31 DE DICIEMBRE DE 2026 (LA “VIGENCIA”). PODRÁN PARTICIPAR EN ESTA PROMOCIÓN LAS PERSONAS HUMANAS QUE CUMPLAN CON LOS SIGUIENTES REQUISITOS: (I) TENGAN CAPACIDAD LEGAL PARA CONTRATAR EN EL TERRITORIO, (II) SEAN TITULARES Y/O ADICIONALES DE UNA TARJETA VISA (EMITIDA EN ARGENTINA), DÉBITO O PREPAGA, HABILITADA PARA PAGOS CON “COMUNICACIÓN DE CAMPO CERCANO” O “NEAR FIELD COMMUNICATION” (“NFC”, POR SUS SIGLAS EN INGLÉS) (LA “TARJETA VISA”); (III) UTILICEN LA TARJETA VISA A TRAVÉS DE ALGUNA DE LAS SIGUIENTES BILLETERAS DIGITALES (LAS “BILLETERAS NFC”): - APPLE PAY (EN CASO DE TENER UN DISPOSITIVO IOS) - GOOGLE PAY, MODO CONTACTLESS, LA APLICACIÓN DE BILLETERA GALICIA. LA PROMOCIÓN NO APLICA PARA PAGOS REALIZADOS MEDIANTE CÓDIGOS DE RESPUESTA RÁPIDA (“QR”). NO PODRÁN PARTICIPAR DE LA PROMOCIÓN: (A) PERSONAS JURÍDICAS; (B) QUIENES QUE NO CUMPLAN CON ESTOS TÉRMINOS. ENTIDADES EMISORAS HABILITADAS PARA ESTA PROMOCIÓN: PARA PARTICIPAR EN LA PROMOCIÓN, LOS PARTICIPANTES DEBERÁN REALIZAR LOS PAGOS EXCLUSIVAMENTE CON TARJETAS VISA DE DÉBITO Y/O PREPAGA EMITIDAS POR ALGUNA DE LAS SIGUIENTES ENTIDADES, SEGÚN LA PLATAFORMA UTILIZADA: PARA APPLE PAY: BANCO MACRO, BANCO SUPERVIELLE, BANCO SANTA FE, NAR",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO CREDICOOP – EXCLUSIVO COMPRAS ONLINE",
+   "pct": 30,
+   "dias": [
+    2
+   ],
+   "fechas": [],
+   "adicional": null,
+   "tope": null,
+   "min": null,
+   "vigencia": {
+    "desde": "2026-12-01",
+    "hasta": "2026-12-31"
+   },
+   "online": "solo-online",
+   "texto": "30% DE DESCUENTO - TARJETAS DE CRÉDITO Y DÉBITO CABAL EXCLUSIVO CARTERA DE CONSUMO. DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA LOS DÍAS MARTES DEL 01/12/2026 AL 31/12/2026. VÁLIDO PARA COMPRAS ONLINE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. PROMOCIÓN VÁLIDA PARA LAS COMPRAS REALIZADAS LOS DÍAS MARTES DEL 01/12/2026 AL 31/12/2026. PARA COMPRAS ABONADAS EN UN PAGO CON TARJETAS DE CRÉDITO Y DÉBITO CABAL DEL BANCO CREDICOOP. SIN TOPE DE REINTEGRO. EXCEPTO AGROCABAL Y CABAL MAYORISTA. EL REINTEGRO SE VERÁ REFLEJADO AL MOMENTO DEL PAGO. EXCLUSIONES: DESCUENTOS NO VÁLIDOS PARA COMPRAS EN CUOTAS CON TARJETAS DE CRÉDITO EMITIDAS EN EL EXTERIOR, PAGOS EFECTUADOS CON TECNOLOGÍA “NFC”, TARJETAS DE COMPRA Y/U ORDEN DE COMPRA Y/O SIMILARES EMITIDAS POR COTO, COMPRAS ABONADAS EN EUROS DOLARES NI TICKETS NI TARJETAS DE PROGRAMAS DE AYUDA SOCIAL. DESCUENTOS NO APLICABLES SOBRE PRODUCTOS INCLUIDOS EN PROGRAMAS DE PRECIOS DEL GOBIERNO Y/O APLICABLES POR NORMATIVA VIGENTE. DESCUENTOS NO VÁLIDOS PARA COMPRAS EN LOS PATIOS DE COMIDAS, COTO EXPRESSO, COTO BAR, ZONA JUEGOS Y ESTACIONAMIENTO PROPIO, NI COMPRAS EN CUOTAS CON TARJETAS DE CRÉDITO EMITIDAS EN EL EXTERIOR. NO INCLUYE ELECTRODOMÉSTICOS, NEUMÁTICOS NI RODADOS. NO INCLUYE PRODUCTOS DE BODEGAS CATENA ZAPATA, NICOLA CATENA, BODEGA ERNESTO CATENA (ALMA NEGRA, PADRILLOS, ANIMAL, ENEMIGO Y GRAN ENEMIGO), MALBEC DV CATENA BOT X 1,5LT, MALBEC LA RIOJA DV CATENA, MALBEC SALTA DV CATENA, SAINT FELICIEN, NICASIA, TILIA, BODEGA LA RURAL (RUTINI, ",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "BANCO CREDICOOP FIN DE SEMANA – PRESENCIAL",
+   "pct": 30,
+   "dias": [
+    6
+   ],
+   "fechas": [
+    "2026-12-19"
+   ],
+   "adicional": null,
+   "tope": {
+    "m": 5000,
+    "p": "compra"
+   },
+   "min": null,
+   "vigencia": null,
+   "online": "solo-presencial",
+   "texto": "30% DE DESCUENTO –CABAL MODO DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA LOS DÍAS SÁBADO 19 DE DICIEMBRE HASTA EL 20 DE DICIEMBRE DE 2026 VÁLIDO PARA CLIENTES QUE REALICEN COMPRAS PRESENCIALES ABONADAS EXCLUSIVAMENTE A TRAVÉS DE QR MODO EN UN PAGO CON TARJETAS DE CRÉDITO Y TARJETAS DE DÉBITO CABAL DEL BANCO CREDICOOP EN SUCURSALES DE COTO DE C.A.B.A., BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE. CARTERA GENERAL: SE BONIFICARÁ EL 30% SOBRE EL IMPORTE DE LA COMPRA PARA TODOS LOS PRODUCTOS (EXCEPTO EXCLUÍDOS, NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES). SIN TOPE DE REINTEGRO. SEGMENTO ASALARIADO: 10% ADICIONAL CON TOPE DE REINTEGRO DE $5.000 POR USUARIO PARA COMPRAS ABONADAS EN UN PAGO A TRAVÉS DE QR MODO CON TARJETA DE CRÉDITO Y DÉBITO CABAL. LA BONIFICACIÓN SE VERÁ REFLEJADA HASTA LOS 30 DÍAS EN LA CUENTA DEL BANCO. SÓLO VÁLIDO PARA AQUELLOS CLIENTES QUE SE ENCUENTREN AL DÍA EN SUS PRODUCTOS Y SEAN TITULARES DE UNA CAJA DE AHORRO EN PESOS EN BANCO CREDICOOP. EL BENEFICIO NO SERÁ APLICADO EN AQUELLAS COMPRAS REALIZADAS A TRAVÉS DE MERCADOPAGO. LA BONIFICACIÓN SE OTORGARÁ SIEMPRE QUE LA TARJETA SE ENCUENTRE HABILITADA, Y LA CUENTA NO SE ENCUENTRE EN MORA Y/O BLOQUEADA POR MOTIVOS ADMINISTRATIVOS. BANCO CREDICOOP NO SE RESPONSABILIZA POR LAS TRANSACCIONES PRESENTADAS FUERA DE TÉRMINO POR EL ESTABLECIMIENTO ADHERIDO. EXCLUSIONES: DESCUENTOS NO VÁLIDOS PARA COMPRAS ONLINE (COTO.COM.AR). DESCUENTOS NO VÁLIDOS PARA COMPRAS EN CUOTAS CON TARJETAS DE CRÉDITO EMITIDAS EN EL E",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "PERSONAL PAY MARTES – EXCLUSIVO COMPRAS ONLINE",
+   "pct": 25,
+   "dias": [
+    2
+   ],
+   "fechas": [],
+   "adicional": null,
+   "tope": null,
+   "min": null,
+   "vigencia": {
+    "desde": "2026-12-01",
+    "hasta": "2026-12-31"
+   },
+   "online": "solo-online",
+   "texto": "25% DE DESCUENTO CON TARJETAS PREPAGA VISA DE PERSONAL PAY DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA LOS DÍAS MARTES DESDE EL 01 DE DICIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026. VÁLIDO PARA COMPRAS ONLINE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. PROMOCIÓN VÁLIDA EN LA REPÚBLICA ARGENTINA PARA LAS COMPRAS REALIZADAS LOS DÍAS MARTES DESDE EL 01/12/2026 AL 31/12/2026, CON LAS TARJETAS PREPAGA VISA DE PERSONAL PAY SE BONIFICARÁ EL 25% SOBRE EL IMPORTE TOTAL DE LA COMPRA PARA TODOS LOS PRODUCTOS (EXCEPTO EXCLUÍDOS). SIN TOPE DE REINTEGRO. EL DESCUENTO SE APLICARÁ EN LÍNEA DE CAJA, AL MOMENTO DE REALIZAR EL PAGO. EXCLUSIVO EN COTO.COM.AR. MICRO SISTEMAS S.A. SE LIMITA A OFRECER SERVICIOS DE PAGO Y NO SE ENCUENTRA AUTORIZADA A OPERAR COMO ENTIDAD FINANCIERA POR EL BANCO CENTRAL DE LA REPÚBLICA ARGENTINA. LOS FONDOS DEPOSITADOS EN CUENTAS DE PAGO NO CONSTITUYEN DEPÓSITOS EN UNA ENTIDAD FINANCIERA, NI CUENTAN CON NINGUNA DE LAS GARANTÍAS QUE TALES DEPÓSITOS PUEDEN GOZAR DE ACUERDO CON LA LEGISLACIÓN Y REGLAMENTACIÓN APLICABLES EN MATERIA DE DEPÓSITOS EN ENTIDADES FINANCIERAS. EXCLUSIONES: DESCUENTOS NO VÁLIDOS PARA COMPRAS EN CUOTAS CON TARJETAS DE CRÉDITO EMITIDAS EN EL EXTERIOR, TARJETAS DE COMPRA Y/U ORDEN DE COMPRA Y/O SIMILARES EMITIDAS POR COTO, COMPRAS ABONADAS EN EUROS DOLARES NI TICKETS NI TARJETAS DE PROGRAMAS DE AYUDA SOCIAL. DESCUENTOS NO APLICABLES SOBRE PRODUCTOS INCLUIDOS EN PROGRAMAS DE PRECIOS DEL GOBIERNO Y/O APLICABLES POR NORMATIVA VIGENTE. DESCUENTOS NO VÁLID",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
+  },
+  {
+   "fuente": "coto",
+   "super": [
+    "coto"
+   ],
+   "titulo": "MERCADO PAGO JUGUETERÍA",
+   "pct": 40,
+   "dias": [],
+   "fechas": [],
+   "adicional": null,
+   "tope": null,
+   "min": null,
+   "vigencia": null,
+   "online": null,
+   "texto": "DESCUENTOS VÁLIDOS EN LA REPÚBLICA ARGENTINA PARA EL SÁBADO 12 Y DOMINGO 13 DE DICIEMBRE DE 2026, SÁBADO 19 Y DOMINGO 20 DE DICIEMBRE DE 2026 Y SÁBADO 02 Y DOMINGO 03 DE ENERO DE 2027. VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. BENEFICIO VÁLIDO EXCLUSIVAMENTE EN LA REPÚBLICA ARGENTINA PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE PROCESAMIENTO DE PAGOS DE MERCADO PAGO OPERADO POR MERCADOLIBRE S.R.L. (“MERCADO PAGO”) A TRAVÉS DEL ESCANEO DEL CÓDIGO QR CON LA APP DE MERCADO PAGO (LA “APP”), UTILIZANDO TODOS LOS MEDIOS DE PAGO DENTRO DE LA APP. EL BENEFICIO CONSISTE EN UN 40% DE DESCUENTO, SIN TOPE DE REINTEGRO, EN LAS COMPRAS DE PRODUCTOS DE JUGUETERÍA Y RODADOS SELECCIONADOS, EN TODAS LAS SUCURSALES DE COTO C.I.C.S.A (EL “BENEFICIO”). EL BENEFICIO ESTARÁ A CARGO DE COTO C.I.C.S.A Y SE REALIZARÁ EN LÍNEA DE CAJAS SOBRE EL PRECIO DE CONTADO. MERCADO PAGO NO ES UNA ENTIDAD FINANCIERA. LOS FONDOS EN CUENTAS DE PAGO NO SON DEPÓSITOS GARANTIZADOS. MERCADOLIBRE S.R.L. CUIT 30-70308853-4, CASEROS 3039, PISO 2º, CABA”. EXCLUSIONES: DESCUENTOS NO VÁLIDOS PARA COMPRAS ONLINE (COTO.COM.AR). OFERTAS NO VÁLIDAS PARA COMPRAS EN CUOTAS CON TARJETAS DE CRÉDITO EMITIDAS EN EL EXTERIOR, PAGOS EFECTUADOS CON TECNOLOGÍA “NFC”, TARJETAS DE COMPRA Y/U ORDEN DE COMPRA Y/O SIMILARES EMITIDAS POR COTO, COMPRAS ABONADAS EN EUROS, DOLARES, TICKETS O ABONADAS MEDIANTE BILLETERAS VIRTUALES, NI TARJETAS DE PROGRA",
+   "url": "https://www.coto.com.ar/terminos-descuentos"
   }
  ]
 }
