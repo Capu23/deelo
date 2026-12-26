@@ -104,6 +104,14 @@ if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
   const supsH = Object.keys(data.supers);
   const hist = { fecha: data.actualizado, tipo: 'lista', supers: supsH, p: {} };
   for (const x of out) hist.p[x.e] = supsH.map(s => { const v = x.p[s]; return v ? Math.round((v[1] > 0 ? v[1] : v[0]) * 100) / 100 : 0; });
+  // Frutas y verduras: no tienen código de barras común; van con su código propio (fv-banana…), por kilo o por unidad.
+  try {
+    const fv = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/frutas-verduras.json'), 'utf8')).items;
+    for (const x of data.productos) if (x.e.startsWith('fv-')) {
+      const it = fv.find(i => 'fv-' + i.id === x.e);
+      if (it) hist.p[x.e] = supsH.map(s => x.p[s] && it.p[s] ? it.p[s].lista || it.p[s].precio : 0);
+    }
+  } catch (e) { console.log('historial de frutas y verduras: falló,', e.message); }
   // Una foto por semana, de lunes a lunes: se guarda en la actualización del lunes. Si el lunes falló, la del
   // día siguiente cubre esa semana (así no queda un hueco). Las demás actualizaciones no tocan el historial.
   const dirH = path.join(ROOT, 'data/historial');
