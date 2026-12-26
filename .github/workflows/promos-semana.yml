@@ -1,6 +1,6 @@
 # Promos de fin de semana de Jumbo, Disco y Vea (3x2, "2do al 50%", "−25%"): según sus fechas arrancan los
 # viernes (de viernes a domingo). Este workflow las lee el viernes temprano y las aplica a los precios, sin volver
-# a recorrer los catálogos (eso es lunes y miércoles). También se puede correr a mano desde Actions.
+# a recorrer los catálogos (eso es todos los días a las 3:07). También se puede correr a mano desde Actions.
 name: "deelo: promos de fin de semana"
 
 on:

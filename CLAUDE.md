@@ -60,7 +60,7 @@ en `src/app.html`).
 ## Tareas automáticas (hora de Argentina)
 | Tarea | Cuándo | Archivo |
 |---|---|---|
-| Actualización completa de promos y precios | Lunes y miércoles 3:07 | `promos.yml` |
+| Actualización completa de promos y precios | Todos los días 3:07 | `promos.yml` |
 | Promos de fin de semana (Jumbo, Disco, Vea) | Viernes 6:17 | `promos-semana.yml` |
 | Control de precios contra las webs | Todos los días 12:23 | `control.yml` |
 | Catálogo de Coto | Al subir a la rama `coto-semanal` | `coto.yml` |
