@@ -14,6 +14,9 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 // Coto no es VTEX: sus precios salen de su web (ver scraper/coto-lee.js).
 const { cotoOf, cotoInfo } = require('./coto-lee')(ROOT);
 const { promosCencosud, aplicarPromo } = require('./promos-lee')(ROOT);
+// Súper que hoy no se pudieron leer: se conservan sus precios anteriores.
+const { fallidos, previos, desde } = require('./lecturas').leerFallas();
+if (fallidos.length) console.log('Se conservan los precios anteriores de:', fallidos.join(', '));
 if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
 
 (async () => {
@@ -58,6 +61,7 @@ if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
       if (r.sku && SKU_CENCOSUD[s]) SKU_CENCOSUD[s][p.ean] = r.sku;
       if (!img && r.img) img = r.img.replace(/-\d+-\d+\//, '-200-200/');
     }
+    for (const s of fallidos) if (!precios[s] && previos[s][p.ean]) precios[s] = previos[s][p.ean];
     if (cotoOf[p.ean]) precios.coto = cotoOf[p.ean];
     // Validación: si un súper tiene un precio absurdo frente a los demás (menos de un tercio o más del triple
     // de la mediana), suele ser un error de carga (otra presentación, precio por unidad, etc.): se descarta.
@@ -82,6 +86,7 @@ if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
     ...(cotoInfo ? { coto: cotoInfo } : {}),
     nota: 'Precios online de cada súper (pueden variar por sucursal). Formato de p: [precio, precio de lista si hay rebaja, disponible, slug].',
     sinPrecio: errores,
+    ...(fallidos.length ? { fallas: desde } : {}), // súper sin lectura nueva → fecha de sus precios
     // g: índice en grupos (subcategoría) · t: [tamaño, 'g' | 'ml' | 'u'] · v: índice en claves (tipo y variantes)
     claves,
     grupos: grupos.map(x => x.replace(/^c:/, '').split('/').filter(Boolean).pop() || x),
@@ -99,6 +104,14 @@ if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
   const supsH = Object.keys(data.supers);
   const hist = { fecha: data.actualizado, tipo: 'lista', supers: supsH, p: {} };
   for (const x of out) hist.p[x.e] = supsH.map(s => { const v = x.p[s]; return v ? Math.round((v[1] > 0 ? v[1] : v[0]) * 100) / 100 : 0; });
+  // Frutas y verduras: no tienen código de barras común; van con su código propio (fv-banana…), por kilo o por unidad.
+  try {
+    const fv = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/frutas-verduras.json'), 'utf8')).items;
+    for (const x of data.productos) if (x.e.startsWith('fv-')) {
+      const it = fv.find(i => 'fv-' + i.id === x.e);
+      if (it) hist.p[x.e] = supsH.map(s => x.p[s] && it.p[s] ? it.p[s].lista || it.p[s].precio : 0);
+    }
+  } catch (e) { console.log('historial de frutas y verduras: falló,', e.message); }
   // Una foto por semana, de lunes a lunes: se guarda en la actualización del lunes. Si el lunes falló, la del
   // día siguiente cubre esa semana (así no queda un hueco). Las demás actualizaciones no tocan el historial.
   const dirH = path.join(ROOT, 'data/historial');

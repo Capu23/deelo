@@ -84,10 +84,11 @@ function elegir(cands, it) {
 function leerFrescosCoto() {
   try {
     return JSON.parse(fs.readFileSync(path.join(ROOT, 'data/coto-catalogo.json'), 'utf8')).productos.filter(p => p.categoria === 'Frescos')
-      .map(p => ({ nombre: p.nombre, precio: p.precioOferta || p.precio, medida: p.pesable || /x ?kg|xkg/i.test(p.nombre) ? 'kg' : 'un', url: p.url }));
+      .map(p => ({ nombre: p.nombre, precio: p.precioOferta || p.precio, lista: p.precio, medida: p.pesable || /x ?kg|xkg/i.test(p.nombre) ? 'kg' : 'un', url: p.url }));
   } catch (e) { return []; }
 }
-const aPrecio = c => ({ precio: Math.round(c.pu * 100) / 100, nombre: c.nombre, url: c.url });
+// lista: precio sin la oferta del súper, en la misma unidad (solo si está rebajado). Lo usa el historial.
+const aPrecio = c => ({ precio: Math.round(c.pu * 100) / 100, ...(c.lista > c.precio && c.lista < c.precio * 4 ? { lista: Math.round(c.pu * c.lista / c.precio * 100) / 100 } : {}), nombre: c.nombre, url: c.url });
 // Pone solo los precios de Coto en data/frutas-verduras.json (lo usa actualizar-coto.js con cada catálogo nuevo).
 function actualizarCotoFV() {
   const file = path.join(ROOT, 'data/frutas-verduras.json'), coto = leerFrescosCoto();
@@ -122,7 +123,7 @@ if (require.main === module) (async () => {
         // Día publica el precio de la pieza entera cuando vende por pieza (p. ej. sandía de unos 3 kg: unitMultiplier 3).
         // Jumbo, Disco, Vea y Carrefour informan el precio por kilo aunque el multiplicador sea 0,5 o 0,3.
         const mult = s === 'dia' && i.measurementUnit === 'kg' && Number(i.unitMultiplier) > 1 ? Number(i.unitMultiplier) : 1;
-        return { nombre: p.productName, precio: (Number(o.Price) || 0) / mult, medida: i.measurementUnit, disponible: (o.AvailableQuantity || 0) > 0, url: `${SUPERS[s]}/${p.linkText}/p` };
+        return { nombre: p.productName, precio: (Number(o.Price) || 0) / mult, lista: (Number(o.ListPrice) || 0) / mult, medida: i.measurementUnit, disponible: (o.AvailableQuantity || 0) > 0, url: `${SUPERS[s]}/${p.linkText}/p` };
       }).filter(c => c.precio > 0);
       const { elegido, otros } = elegir(cands, it);
       if (elegido) fila.p[s] = aPrecio(elegido);
@@ -138,6 +139,11 @@ if (require.main === module) (async () => {
     console.log(`${n.padEnd(18)} ${Object.entries(fila.p).map(([s, v]) => `${s} $${Math.round(v.precio)}`).join(' · ') || '— sin datos'}`);
   }
   await req.dispose();
+  // Si un súper no devolvió nada, su web falló: se conservan sus precios anteriores.
+  let prev = []; try { prev = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/frutas-verduras.json'), 'utf8')).items; } catch (e) {}
+  for (const s of Object.keys(SUPERS)) if (!items.some(i => i.p[s])) for (const i of items) {
+    const a = prev.find(x => x.id === i.id); if (a && a.p[s]) i.p[s] = a.p[s];
+  }
   fs.writeFileSync(path.join(ROOT, 'data/frutas-verduras.json'), JSON.stringify({ actualizado: new Date().toISOString().slice(0, 10), items }, null, 1));
   fs.writeFileSync(path.join(ROOT, 'data/frutas-verduras-revision.json'), JSON.stringify(revision, null, 1));
   const conDos = items.filter(i => Object.keys(i.p).length >= 2).length;
