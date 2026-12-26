@@ -42,7 +42,7 @@ jobs:
             cp "$RUNNER_TEMP/coto.json" data/coto-catalogo.json
             # Actualización liviana: pone los precios nuevos de Coto en precios.json sin esperar al lunes.
             node scraper/actualizar-coto.js | tee -a "$GITHUB_STEP_SUMMARY"
-            git add data/coto-catalogo.json data/precios.json
+            git add data/coto-catalogo.json data/precios.json data/frutas-verduras.json
             if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
             git commit -q -m "Coto: catálogo del $(node -p "require('./data/coto-catalogo.json').actualizado")"
             if git push -q; then echo "Publicado en main."; exit 0; fi

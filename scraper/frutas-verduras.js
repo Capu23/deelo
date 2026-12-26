@@ -80,14 +80,35 @@ function elegir(cands, it) {
   return { elegido: ok[0] || null, otros: ok.slice(1, 4) };
 }
 
-(async () => {
+// Coto: sección Frescos del catálogo de coto-precios.js.
+function leerFrescosCoto() {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(ROOT, 'data/coto-catalogo.json'), 'utf8')).productos.filter(p => p.categoria === 'Frescos')
+      .map(p => ({ nombre: p.nombre, precio: p.precioOferta || p.precio, medida: p.pesable || /x ?kg|xkg/i.test(p.nombre) ? 'kg' : 'un', url: p.url }));
+  } catch (e) { return []; }
+}
+const aPrecio = c => ({ precio: Math.round(c.pu * 100) / 100, nombre: c.nombre, url: c.url });
+// Pone solo los precios de Coto en data/frutas-verduras.json (lo usa actualizar-coto.js con cada catálogo nuevo).
+function actualizarCotoFV() {
+  const file = path.join(ROOT, 'data/frutas-verduras.json'), coto = leerFrescosCoto();
+  let fv; try { fv = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { return 0; }
+  if (!coto.length) return 0;
+  let n = 0;
+  for (const fila of fv.items) {
+    const it = CANASTA.find(c => c[0] === fila.id), { elegido } = it ? elegir(coto, it) : {};
+    if (elegido) { fila.p.coto = aPrecio(elegido); n++; } else delete fila.p.coto;
+  }
+  fs.writeFileSync(file, JSON.stringify(fv, null, 1));
+  return n;
+}
+module.exports = { actualizarCotoFV };
+
+if (require.main === module) (async () => {
   const { request } = require('playwright');
   const px = process.env.HTTPS_PROXY || process.env.https_proxy;
   const req = await request.newContext({ ...(px ? { proxy: { server: px } } : {}), extraHTTPHeaders: { accept: 'application/json' } });
   const get = async u => { for (let k = 0; k < 3; k++) { try { const r = await req.get(u, { timeout: 30000 }); if (r.ok()) return await r.json(); } catch (e) {} await new Promise(r => setTimeout(r, 1500 * (k + 1))); } return null; };
-  // Coto: sección Frescos del catálogo de coto-precios.js
-  let coto = [];
-  try { coto = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/coto-catalogo.json'), 'utf8')).productos.filter(p => p.categoria === 'Frescos'); } catch (e) {}
+  const coto = leerFrescosCoto();
   const items = [], revision = [];
   for (const it of CANASTA) {
     const [id, n, base] = it;
@@ -104,14 +125,13 @@ function elegir(cands, it) {
         return { nombre: p.productName, precio: (Number(o.Price) || 0) / mult, medida: i.measurementUnit, disponible: (o.AvailableQuantity || 0) > 0, url: `${SUPERS[s]}/${p.linkText}/p` };
       }).filter(c => c.precio > 0);
       const { elegido, otros } = elegir(cands, it);
-      if (elegido) fila.p[s] = { precio: Math.round(elegido.pu * 100) / 100, nombre: elegido.nombre, url: elegido.url };
+      if (elegido) fila.p[s] = aPrecio(elegido);
       revision.push({ id, s, elegido: elegido && `${elegido.nombre} · $${Math.round(elegido.pu)}`, otros: otros.map(o => `${o.nombre} · $${Math.round(o.pu)}`) });
       await new Promise(r => setTimeout(r, 150));
     }
     if (coto.length) {
-      const cands = coto.map(p => ({ nombre: p.nombre, precio: p.precioOferta || p.precio, medida: p.pesable || /x ?kg|xkg/i.test(p.nombre) ? 'kg' : 'un', url: p.url }));
-      const { elegido, otros } = elegir(cands, it);
-      if (elegido) fila.p.coto = { precio: Math.round(elegido.pu * 100) / 100, nombre: elegido.nombre, url: elegido.url };
+      const { elegido, otros } = elegir(coto, it);
+      if (elegido) fila.p.coto = aPrecio(elegido);
       revision.push({ id, s: 'coto', elegido: elegido && `${elegido.nombre} · $${Math.round(elegido.pu)}`, otros: otros.map(o => `${o.nombre} · $${Math.round(o.pu)}`) });
     }
     items.push(fila);

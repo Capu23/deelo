@@ -100,7 +100,7 @@ if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
   const hist = { fecha: data.actualizado, tipo: 'lista', supers: supsH, p: {} };
   for (const x of out) hist.p[x.e] = supsH.map(s => { const v = x.p[s]; return v ? Math.round((v[1] > 0 ? v[1] : v[0]) * 100) / 100 : 0; });
   // Una foto por semana, de lunes a lunes: se guarda en la actualización del lunes. Si el lunes falló, la del
-  // miércoles cubre esa semana (así no queda un hueco). Las demás actualizaciones no tocan el historial.
+  // día siguiente cubre esa semana (así no queda un hueco). Las demás actualizaciones no tocan el historial.
   const dirH = path.join(ROOT, 'data/historial');
   fs.mkdirSync(dirH, { recursive: true });
   const dF = new Date(data.actualizado + 'T12:00:00Z'), dow = (dF.getUTCDay() + 6) % 7; // 0 = lunes

@@ -1,23 +1,46 @@
-# Actualiza deelo (deelo.ar) completo los lunes y miércoles a las 3:07 de Argentina (las ofertas semanales de
-# Carrefour, Jumbo, Disco y Vea arrancan los miércoles).
+# Actualiza deelo (deelo.ar) completo, promos y precios, todos los días a las 6:01 de Argentina.
+# A esa hora la pide un reloj externo (workflow_dispatch), porque GitHub arranca los horarios programados con horas de
+# demora. El horario de acá abajo queda de respaldo: si ya hubo una actualización buena en las últimas 20 horas, no corre.
 # También se puede correr a mano desde la pestaña Actions -> "deelo: actualizar promos" -> Run workflow.
 name: "deelo: actualizar promos"
 
 on:
   schedule:
-    - cron: "7 6 * * 1"    # lunes 6:07 UTC = 3:07 en Argentina (de madrugada: GitHub demora los horarios programados)
-    - cron: "7 6 * * 3"    # miércoles
+    - cron: "1 9 * * *"    # todos los días 9:01 UTC = 6:01 en Argentina
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: read   # para ver si ya corrió hoy
 
 concurrency:
   group: deelo-promos
   cancel-in-progress: false
 
 jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      correr: ${{ steps.ver.outputs.correr }}
+    steps:
+      - name: Ver si ya se actualizó
+        id: ver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Solo el horario de respaldo se saltea; pedida a mano o por el reloj, corre siempre. Ante la duda, corre.
+          correr=si
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            desde=$(date -u -d '20 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/promos.yml/runs?status=success&event=workflow_dispatch&created=>$desde" --jq .total_count) || n=0
+            if [ "${n:-0}" -gt 0 ]; then correr=no; echo "Ya hubo una actualización en las últimas 20 horas: no hace falta."; fi
+          fi
+          echo "correr=$correr" >> "$GITHUB_OUTPUT"
+
   actualizar:
+    needs: revisar
+    if: needs.revisar.outputs.correr == 'si'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
@@ -40,11 +63,14 @@ jobs:
 
       - name: Traer precios de la canasta (Jumbo, Disco, Vea, Carrefour, Día y Coto)
         id: precios
-        continue-on-error: true   # si falla, la página sigue con los precios de la semana anterior
+        continue-on-error: true   # si falla, la página sigue con los precios anteriores
         run: |
           # Recorre el catálogo completo de cada súper (unos 25 min), renueva la lista de productos
           # (en 3 o más cadenas, sin marcas propias) y saca los precios de ese recorrido.
-          node scraper/catalogo.js && node scraper/canasta.js 3 || echo "catálogo falló: se mantiene la canasta anterior"
+          node scraper/catalogo.js && cat=si || cat=no
+          # Coto se lee a la misma hora y publica su catálogo en main mientras esto corre: se toma el más nuevo
+          git fetch -q origin main && git checkout -q FETCH_HEAD -- data/coto-catalogo.json || echo "no se pudo traer el catálogo nuevo de Coto: sigue el anterior"
+          [ "$cat" = si ] && node scraper/canasta.js 3 || echo "catálogo falló: se mantiene la canasta anterior"
           # Frutas y verduras: canasta fija comparada por kilo (si falla, siguen las de la vez anterior)
           node scraper/frutas-verduras.js | tail -n 1 || echo "frutas y verduras fallaron: siguen las anteriores"
           node scraper/precios.js | tee precios.log
@@ -60,10 +86,13 @@ jobs:
           # Si mientras corría se publicó otro cambio en main, se toma la última versión, se copian los
           # datos nuevos encima y se vuelve a armar la página (hasta 3 intentos).
           cp -r data "$RUNNER_TEMP/data-nueva"
+          # El catálogo de Coto lo publica su propia tarea: vale siempre el de main, no el de esta corrida
+          rm -f "$RUNNER_TEMP/data-nueva/coto-catalogo.json"
           for i in 1 2 3; do
             git fetch -q origin main
             git reset -q --hard origin/main
             cp -r "$RUNNER_TEMP/data-nueva/." data/
+            node scraper/actualizar-coto.js
             node scraper/build.js > /dev/null
             git add data src/app.html index.html descuentos promos sitemap.xml
             if git diff --cached --quiet; then echo "Sin cambios en las promos."; exit 0; fi
@@ -73,10 +102,10 @@ jobs:
           done
           exit 1
 
-      # Si los precios fallaron, la página queda con los de la semana anterior: el workflow se marca
+      # Si los precios fallaron, la página queda con los anteriores: el workflow se marca
       # en rojo para que GitHub avise por mail.
       - name: Avisar si fallaron los precios
         if: steps.precios.outcome == 'failure'
         run: |
-          echo "::error::Fallaron los precios: la página sigue con los de la semana anterior."
+          echo "::error::Fallaron los precios: la página sigue con los anteriores."
           exit 1
