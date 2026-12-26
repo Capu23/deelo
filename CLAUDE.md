@@ -63,9 +63,11 @@ en `src/app.html`).
 | Actualización completa de promos y precios | Todos los días 3:07 | `promos.yml` |
 | Promos de fin de semana (Jumbo, Disco, Vea) | Viernes 6:17 | `promos-semana.yml` |
 | Control de precios contra las webs | Todos los días 12:23 | `control.yml` |
-| Catálogo de Coto | Al subir a la rama `coto-semanal` | `coto.yml` |
+| Catálogo de Coto | Todos los días 20:46 (tarea en la nube que sube la rama `coto-semanal`) | `coto.yml` |
 | Copia de datos a `prueba` | Todos los días 23:37 y tras cada actualización | `sincronizar-prueba.yml` |
 | Sucursales | Día 3 de cada mes | `sucursales.yml` |
+
+Regla del proceso: los precios de los 6 súper se actualizan todos los días, Coto incluido.
 
 Cosas a saber:
 - GitHub suele arrancar estas tareas con horas de demora. No asumas que corrieron:
