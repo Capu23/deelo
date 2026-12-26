@@ -65,19 +65,28 @@ jobs:
         id: precios
         continue-on-error: true   # si falla, la página sigue con los precios anteriores
         run: |
+          # Cada parte que falla se anota y el resto sigue; al final el paso queda en error.
+          # pipefail: sin esto, "| tee" y "| tail" tapan el error del programa.
+          set -o pipefail
+          fallos=""
+          : > precios.log
           # Recorre el catálogo completo de cada súper (unos 25 min), renueva la lista de productos
           # (en 3 o más cadenas, sin marcas propias) y saca los precios de ese recorrido.
-          node scraper/catalogo.js && cat=si || cat=no
+          node scraper/catalogo.js && cat=si || { cat=no; fallos="$fallos catálogo"; }
           # Coto se lee a la misma hora y publica su catálogo en main mientras esto corre: se toma el más nuevo
           git fetch -q origin main && git checkout -q FETCH_HEAD -- data/coto-catalogo.json || echo "no se pudo traer el catálogo nuevo de Coto: sigue el anterior"
-          [ "$cat" = si ] && node scraper/canasta.js 3 || echo "catálogo falló: se mantiene la canasta anterior"
+          # Si algún súper no se pudo leer, no se renueva la lista: ese súper sigue con sus precios anteriores
+          if [ "$cat" = si ] && node scraper/lecturas.js; then node scraper/canasta.js 3 || fallos="$fallos canasta"
+          else echo "lectura incompleta: se mantiene la canasta anterior"; fi
           # Frutas y verduras: canasta fija comparada por kilo (si falla, siguen las de la vez anterior)
-          node scraper/frutas-verduras.js | tail -n 1 || echo "frutas y verduras fallaron: siguen las anteriores"
-          node scraper/precios.js | tee precios.log
+          node scraper/frutas-verduras.js | tail -n 1 || { fallos="$fallos frutas-y-verduras"; echo "frutas y verduras fallaron: siguen las anteriores"; }
+          node scraper/precios.js | tee precios.log || fallos="$fallos precios-o-historial"
           # Promos del súper de Jumbo, Disco y Vea (3x2, 2do al 50%…) con sus fechas
-          node scraper/cencosud-promos.js | tee -a precios.log && node scraper/actualizar-promos.js | tee -a precios.log || echo "promos de Cencosud fallaron: siguen las anteriores"
+          node scraper/cencosud-promos.js | tee -a precios.log || { fallos="$fallos promos-de-Jumbo/Disco/Vea"; echo "promos de Cencosud fallaron: siguen las anteriores"; }
+          node scraper/actualizar-promos.js | tee -a precios.log || fallos="$fallos aplicar-promos"
           # Resumen visible en la pestaña Actions
           { echo "### deelo · precios del $(date -u +%Y-%m-%d)"; echo '```'; tail -n 8 precios.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          if [ -n "$fallos" ]; then echo "::error::Falló:$fallos"; exit 1; fi
 
       - name: Guardar si hubo cambios
         run: |
@@ -107,5 +116,10 @@ jobs:
       - name: Avisar si fallaron los precios
         if: steps.precios.outcome == 'failure'
         run: |
-          echo "::error::Fallaron los precios: la página sigue con los anteriores."
+          echo "::error::Falló parte de la lectura de precios: el detalle está en el paso 'Traer precios'."
           exit 1
+
+      # Datos ya publicados: si algún súper no se pudo leer hoy (Coto incluido), la tarea queda en rojo y GitHub avisa por mail.
+      - name: Avisar si algún súper no se pudo leer o falló el historial
+        if: ${{ !cancelled() }}
+        run: node scraper/avisar-lecturas.js

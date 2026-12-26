@@ -4041,7 +4041,6 @@ body[data-vista="mas"] #foot{display:none}
   let hisVista = 'semana', hisE = null;
   const cargarHis = g => HIS[g] || (HIS[g] = fetch(`data/historial/p/${g}.json`, {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null));
   function hsBtnHTML(p){
-    if(String(p.e).startsWith('fv-')) return '';
     return `<button class="vsBtn hsBtn" data-hs="${esc(p.e)}" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>Historial ${lim().historial ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-left:auto;color:var(--ink3)"><path d="m9 6 6 6-6 6"/></svg>' : '<span class="pro">Pro</span>'}</button>`;
   }
   // Puntos por súper según la vista: semanal (cada lunes) o mensual (el último precio de cada mes).
@@ -4051,6 +4050,8 @@ body[data-vista="mas"] #foot{display:none}
     if(hisVista === 'semana') cols = fechas.map((f, i) => ({lab: fechaCorta(f), f, idx: [i]}));
     else { const m = {}; fechas.forEach((f, i) => (m[f.slice(0, 7)] ||= []).push(i)); cols = Object.entries(m).map(([k, idx]) => ({lab: MESES_C[+k.slice(5) - 1] + ' ' + k.slice(2, 4), f: k, idx})); }
     const series = Object.entries(prod).filter(([s]) => D.supers[s] && miSuper(s)).map(([s, arr]) => ({s, v: cols.map(c => { for(let k = c.idx.length - 1; k >= 0; k--) if(arr[c.idx[k]] > 0) return arr[c.idx[k]]; return 0; })})).filter(x => x.v.some(Boolean));
+    const ini = cols.findIndex((c, i) => series.some(x => x.v[i])); // arranca en la primera fecha con datos
+    if(ini > 0){ cols = cols.slice(ini); series.forEach(x => { x.v = x.v.slice(ini); }); }
     return {cols, series};
   }
   function graficoHis(cols, series){
@@ -4071,7 +4072,7 @@ body[data-vista="mas"] #foot{display:none}
       ${graficoHis(cols, series)}
       <div class="hsEje"${cols.length === 1 ? ' style="justify-content:center"' : ''}><span>${esc(cols[0].lab)}</span>${cols.length > 2 ? `<span>${esc(cols[Math.floor(cols.length / 2)].lab)}</span>` : ''}${cols.length > 1 ? `<span>${esc(cols[cols.length - 1].lab)}</span>` : ''}</div>
       <div class="hsTabla">${filas.map(f => `<div class="hsFila"><span class="w">${sbadge(f.s)}<span>${esc(D.supers[f.s].n)}</span></span><b>${fmt(f.ult)}</b><span class="${f.n < 2 || Math.abs(f.pct) < 0.5 ? 'muted' : f.pct > 0 ? 'sube' : 'baja'}">${f.n < 2 ? '—' : Math.abs(f.pct) < 0.5 ? '=' : (f.pct > 0 ? '↑ ' : '↓ ') + Math.abs(f.pct).toLocaleString('es-AR', {maximumFractionDigits: 1}) + '%'}</span></div>`).join('')}</div>
-      <p class="muted" style="font-size:12.5px">Precio de lista online de cada súper, sin ofertas ni descuentos de bancos: muestra cuánto sube el producto de verdad. La variación es desde ${esc(desde)}. ${hisVista === 'semana' ? 'Se toma todos los lunes.' : 'Cada mes muestra el último precio del mes.'}${cols.length < 2 ? ` Por ahora hay datos de ${hisVista === 'semana' ? 'una sola semana' : 'un solo mes'}: el historial se completa con el tiempo.` : ''}</p>`;
+      <p class="muted" style="font-size:12.5px">Precio de lista online de cada súper, sin ofertas ni descuentos de bancos: muestra cuánto sube el producto de verdad.${String(hisE).startsWith('fv-') ? ' En frutas y verduras es el más barato de cada súper, y la variedad puede cambiar.' : ''} La variación es desde ${esc(desde)}. ${hisVista === 'semana' ? 'Se toma todos los lunes.' : 'Cada mes muestra el último precio del mes.'}${cols.length < 2 ? ` Por ahora hay datos de ${hisVista === 'semana' ? 'una sola semana' : 'un solo mes'}: el historial se completa con el tiempo.` : ''}</p>`;
   }
   async function abrirHis(e){
     if(!lim().historial){ avisoLimite('historial'); return; }
