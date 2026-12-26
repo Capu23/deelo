@@ -70,7 +70,8 @@ jobs:
           node scraper/catalogo.js && cat=si || cat=no
           # Coto se lee a la misma hora y publica su catálogo en main mientras esto corre: se toma el más nuevo
           git fetch -q origin main && git checkout -q FETCH_HEAD -- data/coto-catalogo.json || echo "no se pudo traer el catálogo nuevo de Coto: sigue el anterior"
-          [ "$cat" = si ] && node scraper/canasta.js 3 || echo "catálogo falló: se mantiene la canasta anterior"
+          # Si algún súper no se pudo leer, no se renueva la lista: ese súper sigue con sus precios anteriores
+          [ "$cat" = si ] && node scraper/lecturas.js && node scraper/canasta.js 3 || echo "lectura incompleta: se mantiene la canasta anterior"
           # Frutas y verduras: canasta fija comparada por kilo (si falla, siguen las de la vez anterior)
           node scraper/frutas-verduras.js | tail -n 1 || echo "frutas y verduras fallaron: siguen las anteriores"
           node scraper/precios.js | tee precios.log
@@ -109,3 +110,7 @@ jobs:
         run: |
           echo "::error::Fallaron los precios: la página sigue con los anteriores."
           exit 1
+
+      # Datos ya publicados: si algún súper no se pudo leer hoy (Coto incluido), la tarea queda en rojo y GitHub avisa por mail.
+      - name: Avisar si algún súper no se pudo leer
+        run: node scraper/avisar-lecturas.js

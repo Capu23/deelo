@@ -138,6 +138,11 @@ if (require.main === module) (async () => {
     console.log(`${n.padEnd(18)} ${Object.entries(fila.p).map(([s, v]) => `${s} $${Math.round(v.precio)}`).join(' · ') || '— sin datos'}`);
   }
   await req.dispose();
+  // Si un súper no devolvió nada, su web falló: se conservan sus precios anteriores.
+  let prev = []; try { prev = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/frutas-verduras.json'), 'utf8')).items; } catch (e) {}
+  for (const s of Object.keys(SUPERS)) if (!items.some(i => i.p[s])) for (const i of items) {
+    const a = prev.find(x => x.id === i.id); if (a && a.p[s]) i.p[s] = a.p[s];
+  }
   fs.writeFileSync(path.join(ROOT, 'data/frutas-verduras.json'), JSON.stringify({ actualizado: new Date().toISOString().slice(0, 10), items }, null, 1));
   fs.writeFileSync(path.join(ROOT, 'data/frutas-verduras-revision.json'), JSON.stringify(revision, null, 1));
   const conDos = items.filter(i => Object.keys(i.p).length >= 2).length;

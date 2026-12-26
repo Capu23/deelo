@@ -14,6 +14,9 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 // Coto no es VTEX: sus precios salen de su web (ver scraper/coto-lee.js).
 const { cotoOf, cotoInfo } = require('./coto-lee')(ROOT);
 const { promosCencosud, aplicarPromo } = require('./promos-lee')(ROOT);
+// Súper que hoy no se pudieron leer: se conservan sus precios anteriores.
+const { fallidos, previos, desde } = require('./lecturas').leerFallas();
+if (fallidos.length) console.log('Se conservan los precios anteriores de:', fallidos.join(', '));
 if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
 
 (async () => {
@@ -58,6 +61,7 @@ if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
       if (r.sku && SKU_CENCOSUD[s]) SKU_CENCOSUD[s][p.ean] = r.sku;
       if (!img && r.img) img = r.img.replace(/-\d+-\d+\//, '-200-200/');
     }
+    for (const s of fallidos) if (!precios[s] && previos[s][p.ean]) precios[s] = previos[s][p.ean];
     if (cotoOf[p.ean]) precios.coto = cotoOf[p.ean];
     // Validación: si un súper tiene un precio absurdo frente a los demás (menos de un tercio o más del triple
     // de la mediana), suele ser un error de carga (otra presentación, precio por unidad, etc.): se descarta.
@@ -82,6 +86,7 @@ if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
     ...(cotoInfo ? { coto: cotoInfo } : {}),
     nota: 'Precios online de cada súper (pueden variar por sucursal). Formato de p: [precio, precio de lista si hay rebaja, disponible, slug].',
     sinPrecio: errores,
+    ...(fallidos.length ? { fallas: desde } : {}), // súper sin lectura nueva → fecha de sus precios
     // g: índice en grupos (subcategoría) · t: [tamaño, 'g' | 'ml' | 'u'] · v: índice en claves (tipo y variantes)
     claves,
     grupos: grupos.map(x => x.replace(/^c:/, '').split('/').filter(Boolean).pop() || x),
