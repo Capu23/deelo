@@ -3483,7 +3483,7 @@ body[data-vista="mas"] #foot{display:none}
     D.promos.forEach(pr => { if(pr.sup.includes(s) && aplicaEn(pr, d) && pr.canal !== 'online'){ const m = match(pr); if(m.ok && (!best || pr.pct > best.pr.pct)) best = {pr, via: m.via}; } });
     return best;
   }
-  // Coto se lee aparte (todos los días a la noche). Si sus precios tienen más de 2 días, o no hay, se avisa.
+  // Coto se lee aparte (todos los días a las 6:01, como el resto). Si sus precios tienen más de 2 días, o no hay, se avisa.
   const COTO_DIAS = 2, diaMes = f => { const [, m, d] = f.split('-'); return +d + '/' + +m; };
   function notaCoto(){
     if(!PX || !miSuper('coto')) return '';

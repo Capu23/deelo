@@ -60,10 +60,10 @@ en `src/app.html`).
 ## Tareas automáticas (hora de Argentina)
 | Tarea | Cuándo | Archivo |
 |---|---|---|
-| Actualización completa de promos y precios | Todos los días 3:07 | `promos.yml` |
+| Actualización completa de promos y precios | Todos los días 6:01 | `promos.yml` |
 | Promos de fin de semana (Jumbo, Disco, Vea) | Viernes 6:17 | `promos-semana.yml` |
 | Control de precios contra las webs | Todos los días 12:23 | `control.yml` |
-| Catálogo de Coto | Todos los días 20:46 (tarea en la nube que sube la rama `coto-semanal`) | `coto.yml` |
+| Catálogo de Coto | Todos los días 6:01 (tarea en la nube que sube la rama `coto-semanal`) | `coto.yml` |
 | Copia de datos a `prueba` | Todos los días 23:37 y tras cada actualización | `sincronizar-prueba.yml` |
 | Sucursales | Día 3 de cada mes | `sucursales.yml` |
 

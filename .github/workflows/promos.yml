@@ -1,4 +1,4 @@
-# Actualiza deelo (deelo.ar) completo, promos y precios, todos los días a las 3:07 de Argentina.
+# Actualiza deelo (deelo.ar) completo, promos y precios, todos los días a las 6:01 de Argentina.
 # A esa hora la pide un reloj externo (workflow_dispatch), porque GitHub arranca los horarios programados con horas de
 # demora. El horario de acá abajo queda de respaldo: si ya hubo una actualización buena en las últimas 20 horas, no corre.
 # También se puede correr a mano desde la pestaña Actions -> "deelo: actualizar promos" -> Run workflow.
@@ -6,7 +6,7 @@ name: "deelo: actualizar promos"
 
 on:
   schedule:
-    - cron: "7 6 * * *"    # todos los días 6:07 UTC = 3:07 en Argentina
+    - cron: "1 9 * * *"    # todos los días 9:01 UTC = 6:01 en Argentina
   workflow_dispatch:
 
 permissions:
@@ -67,7 +67,10 @@ jobs:
         run: |
           # Recorre el catálogo completo de cada súper (unos 25 min), renueva la lista de productos
           # (en 3 o más cadenas, sin marcas propias) y saca los precios de ese recorrido.
-          node scraper/catalogo.js && node scraper/canasta.js 3 || echo "catálogo falló: se mantiene la canasta anterior"
+          node scraper/catalogo.js && cat=si || cat=no
+          # Coto se lee a la misma hora y publica su catálogo en main mientras esto corre: se toma el más nuevo
+          git fetch -q origin main && git checkout -q FETCH_HEAD -- data/coto-catalogo.json || echo "no se pudo traer el catálogo nuevo de Coto: sigue el anterior"
+          [ "$cat" = si ] && node scraper/canasta.js 3 || echo "catálogo falló: se mantiene la canasta anterior"
           # Frutas y verduras: canasta fija comparada por kilo (si falla, siguen las de la vez anterior)
           node scraper/frutas-verduras.js | tail -n 1 || echo "frutas y verduras fallaron: siguen las anteriores"
           node scraper/precios.js | tee precios.log
@@ -83,10 +86,13 @@ jobs:
           # Si mientras corría se publicó otro cambio en main, se toma la última versión, se copian los
           # datos nuevos encima y se vuelve a armar la página (hasta 3 intentos).
           cp -r data "$RUNNER_TEMP/data-nueva"
+          # El catálogo de Coto lo publica su propia tarea: vale siempre el de main, no el de esta corrida
+          rm -f "$RUNNER_TEMP/data-nueva/coto-catalogo.json"
           for i in 1 2 3; do
             git fetch -q origin main
             git reset -q --hard origin/main
             cp -r "$RUNNER_TEMP/data-nueva/." data/
+            node scraper/actualizar-coto.js
             node scraper/build.js > /dev/null
             git add data src/app.html index.html descuentos promos sitemap.xml
             if git diff --cached --quiet; then echo "Sin cambios en las promos."; exit 0; fi

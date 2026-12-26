@@ -21,7 +21,7 @@ Descuentos del súper en CABA según tus bancos, tarjetas y billeteras. **https:
 | `CNAME` | Dominio de GitHub Pages (`deelo.ar`). |
 
 ## Actualización automática
-`.github/workflows/promos.yml` corre todos los días a las 3:07 (Argentina): scraper → build → commit en `main` si algo cambió. También se puede correr a mano desde **Actions → "deelo: actualizar promos" → Run workflow**.
+`.github/workflows/promos.yml` corre todos los días a las 6:01 (Argentina): scraper → build → commit en `main` si algo cambió. También se puede correr a mano desde **Actions → "deelo: actualizar promos" → Run workflow**.
 
 Si una fuente falla, se conservan sus promos anteriores (marcadas "Sin actualizar") y la página muestra un aviso.
 
