@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T13:37:11.015Z",
+ "generado": "2026-12-26T20:52:42.327Z",
  "fuentes": {
   "cencosud": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "cotoVigentes": {
    "ok": true,
-   "n": 34
+   "n": 35
   },
   "coto": {
    "ok": true,
@@ -629,6 +629,35 @@
    "super": [
     "carrefour"
    ],
+   "id": "243cd19d-7639-413d-9e82-586ac0dbc156",
+   "titulo": "10% Acumulable pagando desde tu app",
+   "subtitulo": "tope 10.000 por banco por mes. Minimo compra: 20.000",
+   "validText": "Miércoles 23 y 30 Diciembre",
+   "img": "logo-modo.jpg",
+   "pct": 10,
+   "dias": [
+    3
+   ],
+   "tope": "desconocido",
+   "min": null,
+   "vigencia": {
+    "desde": "2026-12-23",
+    "hasta": "2026-12-31"
+   },
+   "formatos": [
+    "hyper",
+    "market",
+    "express"
+   ],
+   "online": null,
+   "texto": "tope 10.000 por banco por mes. Minimo compra: 20.000 · Miércoles 23 y 30 Diciembre · PROMOCIÓN VÁLIDA EN ARGENTINA LOS DÍAS 23/12/2026 Y 30/12/2026 EN CARREFOUR HIPERMERCADOS, CARREFOUR MARKET Y CARREFOUR EXPRESS. NO VÁLIDO EN CARREFOUR MAXI NI EN CARREFOUR.COM.AR. PLAY DIGITAL S.A., CUIT 30_71682943_6, LA PAMPA 1445 13°, CABA. PARA MÁS INFORMACIÓN, CONDICIONES Y/Ó LIMITACIONES APLICABLES, CONSULTÁ EN WWW.MODO.COM.AR/PROMOS",
+   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
+  },
+  {
+   "fuente": "carrefour",
+   "super": [
+    "carrefour"
+   ],
    "id": "085d157a-c4ea-4bd1-9969-d86751c6106f",
    "titulo": "25% de descuento EN TU COMPRA en un pago con Banco Provincia Con Tarjetas de Crédito Visa y Mastercard",
    "subtitulo": "No incluye Electro, Bazar ni Textil . Tope de devolución por evento por cliente de $20.000",
@@ -654,36 +683,7 @@
     "ecommerce"
    ],
    "online": null,
-   "texto": "No incluye Electro, Bazar ni Textil . Tope de devolución por evento por cliente de $20.000 · Sábado 26 Diciembre · PROMOCIÓN VÁLIDA EL SÁBADO 19 Y SÁBADO 26 DE DICIEMBRE DE 2026 EXCLUSIVAMENTE. PARA COMPRAS REALIZADAS A TRAVÉS DE TARJETAS DE CRÉDITO VISA Y MASTERCARD DEL BANCO PROVINCIA EN TODAS LAS TIENDAS HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS DEL PAÍS Y EN CARREFOUR.COM.AR. NO VÁLIDO EN CARREFOUR MAXI. LA NÓMINA DE ADHERIDOS SE PODRÁ CONSULTAR EN WWW.BANCOPROVINCIA.COM.AR. BONIFICACIÓN DEL 25%. EN UN PAGO CON TARJETAS DE CRÉDITO VISA Y/Ó MASTERCARD, CON TOPE DE REINTEGRO POR EVENTO POR CLIENTE DE $20.000 VÁLIDA ÚNICAMENTE PARA VENTA MINORISTA. SE EXCLUYEN DE LA PROMOCIÓN ELECTRO, BAZAR, TEXTIL, CAJAS NAVIDEÑAS, OFERTÓN POR BULTO, PACK FAMILIAR, “PRECIO SÚPER BAJO” NI PRODUCTO DE LA CAMPAÑA “BAJAMOS LOS PRECIOS”. PARA MÁS INFORMACIÓN CONSULTE EN EL SITIO WEB DE SU ENTIDAD BANCARIA. ACUMULABLE CON PRODUCTOS EN OFERTA. LA PROMOCIÓN NO APLICA A COMPRAS REALIZADAS CON CUENTA DNI MEDIANTE LA LECTURA DEL CÓDIGO QR DE MERCADO PAGO U OTRAS BILLETERAS DIGITALES NI LAS ABONADAS CON TARJETA DE CRÉDITO VISA Y/O MASTERCARD Y/O VISA DÉBITO O TRANSFERENCIAS A TRAVÉS DE LA APLICACIÓN. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO CONTADO EN CONCORDANCIA CON RESOLUCIÓN 51 Y 240 /2017 MINISTERIO DE PRODUCCIÓN DE LA NACIÓN SECRETARÍA DE COMERCIO. EJEMPLOS REPRESENTATIVOS: 1 QUIEN REALICE UNA COMPRA DE $10.000. RECIBIRÁ UN REINTEGRO DE $2.500. 2 QUIEN REALICE UNA COM",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "243cd19d-7639-413d-9e82-586ac0dbc156",
-   "titulo": "10% Acumulable pagando desde tu app",
-   "subtitulo": "tope 10.000 por banco por mes. Minimo compra: 20.000",
-   "validText": "Miércoles 23 y 30 Diciembre",
-   "img": "logo-modo.jpg",
-   "pct": 10,
-   "dias": [
-    3
-   ],
-   "tope": "desconocido",
-   "min": null,
-   "vigencia": {
-    "desde": "2026-12-23",
-    "hasta": "2026-12-31"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express"
-   ],
-   "online": null,
-   "texto": "tope 10.000 por banco por mes. Minimo compra: 20.000 · Miércoles 23 y 30 Diciembre · PROMOCIÓN VÁLIDA EN ARGENTINA LOS DÍAS 23/12/2026 Y 30/12/2026 EN CARREFOUR HIPERMERCADOS, CARREFOUR MARKET Y CARREFOUR EXPRESS. NO VÁLIDO EN CARREFOUR MAXI NI EN CARREFOUR.COM.AR. PLAY DIGITAL S.A., CUIT 30_71682943_6, LA PAMPA 1445 13°, CABA. PARA MÁS INFORMACIÓN, CONDICIONES Y/Ó LIMITACIONES APLICABLES, CONSULTÁ EN WWW.MODO.COM.AR/PROMOS",
+   "texto": "No incluye Electro, Bazar ni Textil . Tope de devolución por evento por cliente de $20.000 · Sábado 26 Diciembre · PROMOCIÓN VÁLIDA PROGRAMANDO LA COMPRA PARA EL SÁBADO 26 DE DICIEMBRE DE 2026 EXCLUSIVAMENTE PARA COMPRAS REALIZADAS CON TARJETAS DE CRÉDITO VISA Y MASTERCARD DEL BANCO PROVINCIA EN TODAS LAS TIENDAS HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS DEL PAÍS, EN CARREFOUR.COM.AR Y EN LA APP CARREFOUR. NO VÁLIDO EN CARREFOUR MAXI. LA NÓMINA DE ADHERIDOS SE PODRÁ CONSULTAR EN WWW.BANCOPROVINCIA.COM.AR. BONIFICACIÓN DEL 25% EN UN PAGO CON TARJETAS DE CRÉDITO VISA Y/Ó MASTERCARD, CON TOPE DE REINTEGRO POR EVENTO POR CLIENTE DE $20.000. VÁLIDA ÚNICAMENTE PARA VENTA MINORISTA. SE EXCLUYEN DE LA PROMOCIÓN ELECTRO, BAZAR, TEXTIL, CAJAS NAVIDEÑAS, OFERTÓN POR BULTO, PACK FAMILIAR, “PRECIO SÚPER BAJO” NI PRODUCTO DE LA CAMPAÑA “BAJAMOS LOS PRECIOS”. PARA MÁS INFORMACIÓN CONSULTE EN EL SITIO WEB DE SU ENTIDAD BANCARIA. ACUMULABLE CON PRODUCTOS EN OFERTA. LA PROMOCIÓN NO APLICA A COMPRAS REALIZADAS CON CUENTA DNI MEDIANTE LA LECTURA DEL CÓDIGO QR DE MERCADO PAGO U OTRAS BILLETERAS DIGITALES NI LAS ABONADAS CON TARJETA DE CRÉDITO VISA Y/O MASTERCARD Y/O VISA DÉBITO O TRANSFERENCIAS A TRAVÉS DE LA APLICACIÓN. EL DESCUENTO SE REALIZARÁ POR REINTEGRO, NO SE VERÁ REFLEJADO EN EL CARRITO DE COMPRAS. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO CONTADO EN CONCORDANCIA CON RESOLUCIÓN 51 Y 240 /2017 MINISTERIO DE PRODUCCIÓN DE LA NACIÓN SECRETARÍA DE COMERCIO. EJEMPL",
    "url": "https://www.carrefour.com.ar/descuentos-bancarios"
   },
   {
@@ -1925,6 +1925,28 @@
    "super": [
     "coto"
    ],
+   "id": "646",
+   "icono": "logo_icbc_1.png",
+   "descripcion": "Exclusivo en sucursales. En un pago con tarjetas de crédito Visa y Mastercard",
+   "observacion": "Sin tope de reintegro. Válido para el Sábado 26/12/2026 y Domingo 27/12/2026. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Sabado y Domingo",
+   "titulo": "icbc_1 20%",
+   "pct": 20,
+   "dias": [
+    6,
+    7
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. En un pago con tarjetas de crédito Visa y Mastercard Sin tope de reintegro. Válido para el Sábado 26/12/2026 y Domingo 27/12/2026. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
    "id": "658",
    "icono": "logo_comunidad.png",
    "descripcion": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
@@ -1939,6 +1961,28 @@
    "min": null,
    "online": "solo-presencial",
    "texto": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "730",
+   "icono": "logo_mercadopago.png",
+   "descripcion": "Exclusivo en sucursales. Utilizando todos los medios de pago dentro de la app",
+   "observacion": "No válido para venta online (Coto Digital). Aplican exclusiones. Ver legal.",
+   "diasTexto": "Sabado y Domingo",
+   "titulo": "mercadopago 20%",
+   "pct": 20,
+   "dias": [
+    6,
+    7
+   ],
+   "tope": "desconocido",
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Utilizando todos los medios de pago dentro de la app No válido para venta online (Coto Digital). Aplican exclusiones. Ver legal.",
    "url": "https://www.coto.com.ar/descuentos"
   },
   {
@@ -2268,27 +2312,6 @@
    "min": null,
    "online": "solo-presencial",
    "texto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA. Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
-   "url": "https://www.coto.com.ar/descuentos"
-  },
-  {
-   "fuente": "coto-vigentes",
-   "super": [
-    "coto"
-   ],
-   "id": "731",
-   "icono": "logo_comafi2.png",
-   "descripcion": "Exclusivo en sucursales. Pagando con QR Mastercard desde la app de del banco o app MODO",
-   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
-   "diasTexto": "Miercoles",
-   "titulo": "comafi2 30%",
-   "pct": 30,
-   "dias": [
-    3
-   ],
-   "tope": null,
-   "min": null,
-   "online": "solo-presencial",
-   "texto": "Exclusivo en sucursales. Pagando con QR Mastercard desde la app de del banco o app MODO Sin tope de reintegro. Aplican exclusiones. Ver legal.",
    "url": "https://www.coto.com.ar/descuentos"
   },
   {
@@ -3021,15 +3044,18 @@
     "coto"
    ],
    "titulo": "DESCUENTOS SÁBADO Y DOMINGO",
-   "pct": 15,
+   "pct": 20,
    "dias": [],
    "fechas": [],
    "adicional": null,
-   "tope": null,
+   "tope": {
+    "m": 1000,
+    "p": "compra"
+   },
    "min": 150000,
    "vigencia": null,
    "online": null,
-   "texto": "DESCUENTOS VÁLIDOS EN LA REPÚBLICA ARGENTINA DESDE EL 19 HASTA EL 20 DE DICIEMBRE DE 2026 VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. (1) BENEFICIO VÁLIDO EXCLUSIVAMENTE EN LA REPÚBLICA ARGENTINA PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE PROCESAMIENTO DE PAGOS DE MERCADO PAGO OPERADO POR MERCADOLIBRE S.R.L. (“MERCADO PAGO”) A TRAVÉS DEL ESCANEO DEL CÓDIGO QR CON LA APP DE MERCADO PAGO (LA “APP”), UTILIZANDO TODOS LOS MEDIOS DE PAGO DENTRO DE LA APP. EL BENEFICIO CONSISTE EN UN 15% DE DESCUENTO, SIN TOPE DE REINTEGRO, EN LAS COMPRAS EN TODAS LAS SUCURSALES DE COTO C.I.C.S.A (EL “BENEFICIO”). EL BENEFICIO ESTARÁ A CARGO DE COTO C.I.C.S.A Y SE REALIZARÁ EN LÍNEA DE CAJAS SOBRE EL PRECIO DE CONTADO. INCLUYE ELECTRODOMÉSTICOS, NEUMÁTICOS Y RODADOS. MERCADO PAGO NO ES UNA ENTIDAD FINANCIERA. LOS FONDOS EN CUENTAS DE PAGO NO SON DEPÓSITOS GARANTIZADOS. MERCADOLIBRE S.R.L. CUIT 30-70308853-4, CASEROS 3039, PISO 2º, CABA”. APLICAN EXCLUSIONES. (2) VALIDO EN COMPRAS A PARTIR DE $150.000 PAGANDO CON QR DE MERCADO PAGO. CFTNA: COSTO FINANCIERO TOTAL NOMINAL ANUAL. CFTNA:0%. TASA FIJA NOMINAL Y EFECTIVA ANUAL 0%. VÁLIDO PARA COMPRAS DESDE $150.000 CON LA TARJETA DE CRÉDITO MERCADO PAGO EN UN QR DE MERCADO PAGO. OTORGAMIENTO DE LA TARJETA SUJETO A EVALUACIÓN CREDITICIA. MÁS INFORMACIÓN CONSULTÁ EN MERCADOPAGO.COM.AR/CUENTA. (3) VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDO",
+   "texto": "DESCUENTOS VÁLIDOS EN LA REPÚBLICA ARGENTINA DESDE EL 26 HASTA EL 27 DE DICIEMBRE DE 2026 VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. (1) BENEFICIO VÁLIDO EXCLUSIVAMENTE EN LA REPÚBLICA ARGENTINA PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE PROCESAMIENTO DE PAGOS DE MERCADO PAGO OPERADO POR MERCADOLIBRE S.R.L. (“MERCADO PAGO”) A TRAVÉS DEL ESCANEO DEL CÓDIGO QR CON LA APP DE MERCADO PAGO (LA “APP”), UTILIZANDO TODOS LOS MEDIOS DE PAGO DENTRO DE LA APP. EL BENEFICIO CONSISTE EN UN 20% DE DESCUENTO, SIN TOPE DE REINTEGRO, EN LAS COMPRAS EN TODAS LAS SUCURSALES DE COTO C.I.C.S.A (EL “BENEFICIO”). EL BENEFICIO ESTARÁ A CARGO DE COTO C.I.C.S.A Y SE REALIZARÁ EN LÍNEA DE CAJAS SOBRE EL PRECIO DE CONTADO. INCLUYE ELECTRODOMÉSTICOS, NEUMÁTICOS Y RODADOS. MERCADO PAGO NO ES UNA ENTIDAD FINANCIERA. LOS FONDOS EN CUENTAS DE PAGO NO SON DEPÓSITOS GARANTIZADOS. MERCADOLIBRE S.R.L. CUIT 30-70308853-4, CASEROS 3039, PISO 2º, CABA”. APLICAN EXCLUSIONES. (2) VALIDO EN COMPRAS A PARTIR DE $150.000 PAGANDO CON QR DE MERCADO PAGO. CFTNA: COSTO FINANCIERO TOTAL NOMINAL ANUAL. CFTNA:0%. TASA FIJA NOMINAL Y EFECTIVA ANUAL 0%. VÁLIDO PARA COMPRAS DESDE $150.000 CON LA TARJETA DE CRÉDITO MERCADO PAGO EN UN QR DE MERCADO PAGO. OTORGAMIENTO DE LA TARJETA SUJETO A EVALUACIÓN CREDITICIA. MÁS INFORMACIÓN CONSULTÁ EN MERCADOPAGO.COM.AR/CUENTA. (3) VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDO",
    "url": "https://www.coto.com.ar/terminos-descuentos"
   },
   {
