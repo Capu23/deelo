@@ -112,5 +112,5 @@ jobs:
           exit 1
 
       # Datos ya publicados: si algún súper no se pudo leer hoy (Coto incluido), la tarea queda en rojo y GitHub avisa por mail.
-      - name: Avisar si algún súper no se pudo leer
+      - name: Avisar si algún súper no se pudo leer o falló el historial
         run: node scraper/avisar-lecturas.js
