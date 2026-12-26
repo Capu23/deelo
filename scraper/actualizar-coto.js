@@ -6,6 +6,8 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
+const { actualizarCotoFV } = require('./frutas-verduras');
+const { sumarFV } = require('./sumar-fv');
 const { cotoOf, cotoInfo } = require('./coto-lee')(ROOT);
 if (!cotoInfo) { console.log('Sin catálogo de Coto vigente: no se cambia nada.'); process.exit(0); }
 
@@ -13,6 +15,7 @@ const file = path.join(ROOT, 'data/precios.json');
 const px = JSON.parse(fs.readFileSync(file, 'utf8'));
 let con = 0, cambiaron = 0, descartados = 0;
 for (const p of px.productos) {
+  if (String(p.e).startsWith('fv-')) continue; // frutas y verduras: van aparte, más abajo
   const antes = p.p.coto ? p.p.coto[0] : null;
   delete p.p.coto;
   const nuevo = cotoOf[p.e]; if (!nuevo) continue;
@@ -25,5 +28,8 @@ for (const p of px.productos) {
 }
 px.supers.coto = 'https://www.coto.com.ar';
 px.coto = cotoInfo;
+// Frutas y verduras de Coto: salen del mismo catálogo
+const fvCoto = actualizarCotoFV();
+sumarFV(px);
 fs.writeFileSync(file, JSON.stringify(px));
-console.log(`Coto actualizado (${cotoInfo.actualizado}): ${con} productos con precio de Coto · ${cambiaron} cambiaron de precio · ${descartados} descartados por absurdos`);
+console.log(`Coto actualizado (${cotoInfo.actualizado}): ${con} productos con precio de Coto · ${cambiaron} cambiaron de precio · ${descartados} descartados por absurdos · ${fvCoto} frutas y verduras`);
