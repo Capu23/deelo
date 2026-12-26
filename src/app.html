@@ -447,6 +447,7 @@ dialog#authDlg::backdrop,dialog#shDlg::backdrop{background:rgba(12,18,32,.55);ba
 .empty{background:var(--paper);border:1px dashed var(--rule);border-radius:var(--r);padding:20px;text-align:center;color:var(--ink2);font-size:14px}
 #pxNote{display:flex;flex-direction:column;gap:10px}#pxNote:empty{display:none}
 details.others{background:transparent}
+.escInicio{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;font-size:13.5px;line-height:1.4;color:var(--ink2);background:var(--green-soft);border:0;border-radius:var(--r);padding:12px 14px;cursor:pointer}.escInicio b{display:block;color:var(--ink);font-size:15px}.escInicio .grow{flex:1;min-width:0}.escInicio .lIco{background:var(--paper)}.escInicio .fl{font-size:22px;color:var(--green-text)}@media(min-width:900px){.escInicio{display:none}}
 .guardaBill{border:1.5px solid var(--green);background:var(--green-soft);border-radius:var(--r);padding:14px 16px;display:flex;flex-direction:column;gap:12px}.guardaBill h2{font-size:16px}.guardaBill p{font-size:14px;color:var(--ink2);line-height:1.45;margin-top:2px}.guardaBill .gbB{display:flex;gap:8px;flex-wrap:wrap}.guardaBill .btn{min-height:40px}
 .falta{border:1px solid var(--rule);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--sunk)}.falta h2{font-size:17px}.falta .fq{display:flex;align-items:center;gap:8px;font-weight:600;font-size:16px}.falta p{font-size:14px;color:var(--ink2);line-height:1.45}.falta p b{color:var(--green-text)}.falta .fn{font-size:12.5px;color:var(--ink3)}
 details.others summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;border-radius:var(--r);border:1px dashed var(--rule);font-weight:600;font-size:14px;color:var(--ink2)}
@@ -716,17 +717,17 @@ body[data-vista="mas"] #foot{display:none}
     <a class="lMas" href="#landing" id="lMasBtn">¿Qué es deelo? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
   </div>
   <div class="holaIn landing" id="landing" aria-labelledby="lTit">
-    <h2 id="lTit">Todos tus descuentos del súper en un solo lugar</h2>
-    <p class="lSub">Cada banco, tarjeta y billetera tiene promos distintas según el día y el súper. deelo las junta todas, te muestra solo las que podés usar y te dice cuánto ahorrás en pesos.</p>
+    <h2 id="lTit">Compará precios y pagá menos en el súper</h2>
+    <p class="lSub">El mismo producto cambia de precio según el súper, y cada banco y billetera tiene sus promos según el día. deelo junta todo y te dice dónde y con qué pagar.</p>
     <div class="lStats" id="lStats">
       <span><b>6</b> súper</span>
       <span><b id="lEnts">30+</b> bancos y billeteras</span>
       <span><b>+8.000</b> productos</span>
     </div>
     <ol class="lFeat">
-      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><span><b>Mi semana</b>Cada día, dónde y con qué pagar: el mejor descuento con tus tarjetas, el tope y cuánto ahorrás según lo que gastes.</span></li>
-      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><span><b>Precios</b>Buscá cualquier producto y mirá el precio en cada súper, del más barato al más caro, con tus descuentos y las ofertas por cantidad (2x1, 2da al 50%…).</span></li>
-      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1l1.6-6.8H6.2"/></svg></span><span><b>Carrito</b>Armá tu compra y te decimos en qué súper te conviene hacerla entera. Guardala como lista, compartila y tildala en el súper.</span></li>
+      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8v8M10 8v8M13 8v8M16 8v8"/></svg></span><span><b>En el súper, escaneá</b>Apuntá al código de barras y mirá si ese producto está más barato en otro súper. También podés buscarlo por nombre.</span></li>
+      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><span><b>Antes de ir, mirá tu semana</b>Qué día, en qué súper y con qué tarjeta te conviene comprar, con el tope y cuánto ahorrás en pesos.</span></li>
+      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1l1.6-6.8H6.2"/></svg></span><span><b>Para la compra grande, armá tu changuito</b>Te decimos en qué súper te conviene hacerla entera. Guardala como lista y tildala mientras comprás.</span></li>
     </ol>
     <div class="lEj" id="lEj" hidden></div>
     <p class="lSups">Coto · Jumbo · Disco · Vea · Carrefour · Día<br><small>Banco Nación, Provincia, Galicia, Santander, BBVA, Macro, MODO, Mercado Pago, Naranja X, Ualá, Cuenta DNI y muchos más.</small><a class="lTodas" href="/descuentos/">Ver todas las promos de la semana →</a></p>
@@ -753,11 +754,11 @@ body[data-vista="mas"] #foot{display:none}
         <rect x="22" y="21" width="32" height="23" rx="3.5" fill="var(--bg)" stroke="var(--brand-green)" stroke-width="3.6"/>
         <path d="M30.5 32.5l5 4.5 9-9" fill="none" stroke="var(--brand-green)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
       </svg><span>deelo</span></div>
-    <p class="holaLead" id="holaIntroTit"><b>Todos tus descuentos en un solo lugar.</b></p>
-    <ol class="pasos">
-      <li><span class="pn">1</span><span><b>Elegís tus bancos, tarjetas y billeteras</b>, y los súper donde comprás.</span></li>
-      <li><span class="pn">2</span><span><b>Cada día ves dónde y con qué pagar</b>, con cuánto ahorrás en pesos y el tope de cada promo.</span></li>
-      <li><span class="pn">3</span><span><b>Comparás precios de miles de productos</b>, armás tu carrito y comprás en el súper que más te conviene.</span></li>
+    <p class="holaLead" id="holaIntroTit"><b>Tres formas de pagar menos en el súper</b></p>
+    <ol class="lFeat">
+      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8v8M10 8v8M13 8v8M16 8v8"/></svg></span><span><b>En el súper, escaneá</b>Apuntá al código de barras y mirá si está más barato en otro lado.</span></li>
+      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><span><b>Antes de ir, mirá tu semana</b>Qué día, dónde y con qué tarjeta te conviene comprar.</span></li>
+      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1l1.6-6.8H6.2"/></svg></span><span><b>Para la compra grande, armá tu changuito</b>Te decimos en qué súper te sale menos.</span></li>
     </ol>
     <button class="hBtn hP" id="holaElegir" type="button">Elegir mis bancos y tarjetas</button>
     <button class="hSkip" id="holaAhoraNo" type="button">Ahora no, ver las promos de hoy</button>
@@ -793,6 +794,7 @@ body[data-vista="mas"] #foot{display:none}
 
   <!-- ===== MI SEMANA ===== -->
   <main id="view-hoy" class="col" style="gap:20px">
+    <button class="escInicio" id="escInicio" type="button"><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8v8M10 8v8M13 8v8M16 8v8"/></svg></span><span class="grow"><b>¿Estás en el súper?</b>Escaneá un producto y mirá si está más barato en otro.</span><span class="fl" aria-hidden="true">›</span></button>
     <section class="col" aria-label="Días de la semana" style="gap:10px">
       <div class="weekHead">
         <span class="lbl" id="weekLbl"></span>
@@ -4451,6 +4453,7 @@ body[data-vista="mas"] #foot{display:none}
     try{ await escTrack.applyConstraints({advanced: [a]}); if((cap.focusMode || []).includes('continuous')) setTimeout(() => escTrack && escTrack.applyConstraints({advanced: [{focusMode: 'continuous'}]}).catch(() => {}), 1500); }catch(e){}
   });
   document.getElementById('pxScan').addEventListener('click', abrirEscaner);
+  document.getElementById('escInicio').addEventListener('click', () => { evento('escanear-desde-inicio'); abrirEscaner(); });
   document.getElementById('escCerrar').addEventListener('click', cerrarEscaner);
   document.getElementById('escOtro').addEventListener('click', () => { cerrarCamara(); abrirEscaner(); });
   document.getElementById('escForm').addEventListener('submit', ev => { ev.preventDefault(); const c = document.getElementById('escCodigo').value.replace(/\D/g, ''); if(c.length >= 8) leido(c); });
@@ -4708,8 +4711,8 @@ body[data-vista="mas"] #foot{display:none}
     {v:'tarjetas', el:'#billeteraListo', t:'¡Listo!', d:'Cuando termines, tocá acá para ver tu semana.', grupo:'Configurá deelo', toca:true},
     {v:'hoy', el:'#days', t:'Tu semana', d:'Cada día muestra el mejor descuento con tus tarjetas. Tocá un día para ver sus promos.', grupo:'Conocé deelo'},
     {v:'hoy', el:'#hero', t:'Lo mejor del día', d:'Dónde y con qué pagar ese día, y cuánto ahorrás en pesos según lo que gastes.', grupo:'Conocé deelo'},
-    {v:'precios', el:'.pxSearch', t:'Compará precios', d:'Buscá cualquier producto: te mostramos el precio en cada súper, del más barato al más caro, con tus descuentos.', grupo:'Conocé deelo'},
-    {v:'precios', el:'#pxFBtn', junto:'#pxFiltros', t:'Filtros', d:'Tocá "Ver filtros" para abrirlos: filtrá por tipo de producto y súper, y elegí cuántos súper ver por producto.', grupo:'Conocé deelo'},
+    {v:'precios', el:'#pxScan', t:'¿Estás en el súper? Escaneá', d:'Tocá acá, apuntá al código de barras y mirá al instante si ese producto está más barato en otro súper.', grupo:'Conocé deelo'},
+    {v:'precios', el:'.pxSearch', t:'O buscalo por nombre', d:'Te mostramos el precio en cada súper, del más barato al más caro, con tus descuentos.', grupo:'Conocé deelo'},
     {v:'precios', el:'#pxList .prod', alto:true, t:'Dónde te conviene', d:'Todos los súper, del más barato al más caro: arriba, dónde te conviene y con qué tarjeta o promo. Deslizá para verlos todos.', grupo:'Conocé deelo'},
     {v:'precios', el:'.vsBtn', t:'VS similares', d:'Compará con otras marcas, misma presentación.', grupo:'Conocé deelo'},
     {v:'precios', el:'#pxList [data-cadd]', t:'Sumá al carrito', d:'Agregá los productos que vas a comprar.', grupo:'Conocé deelo'},
