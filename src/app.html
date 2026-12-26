@@ -34,8 +34,8 @@ a{color:var(--green-text)}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .logo{display:flex;align-items:center;gap:9px;text-decoration:none}
 .logo svg{width:46px;height:34px;flex:none}
-.beta{align-self:center;transform:translateY(-8px);font-family:var(--f-body);font-size:13px;font-weight:500;line-height:1;color:var(--ink3);white-space:nowrap}
-.holaLogo .beta{font-family:var(--f-body);font-size:17px;font-weight:500;letter-spacing:0;color:var(--ink3);transform:translateY(-14px)}
+.beta{align-self:center;font-family:var(--f-body);font-size:12px;font-weight:600;line-height:1;letter-spacing:0;color:var(--ink2);background:var(--rule);border-radius:999px;padding:5px 9px;white-space:nowrap}
+.holaLogo .beta{font-family:var(--f-body);font-size:14px;font-weight:600;letter-spacing:0;color:var(--ink2);padding:6px 11px}
 .logo-word{font-family:var(--f-brand);font-weight:600;font-size:34px;letter-spacing:-.02em;line-height:1;color:var(--brand-navy)}
 .tagline{display:none;color:var(--ink2);font-size:13px;line-height:1.3;border-left:1px solid var(--rule);padding-left:12px;margin-left:4px}
 .tagline b{display:block;color:var(--ink);font-size:14px}
@@ -174,7 +174,7 @@ body.conLista{overflow:hidden}
 #holaLogin h1{font-size:22.5px}
 #holaLogin .holaLogo svg{width:74px;height:54px}
 #holaLogin .holaLogo span{font-size:62px}
-#holaLogin .holaLogo .beta{font-size:15.2px;transform:translateY(-19px)}
+#holaLogin .holaLogo .beta{font-size:13.5px}
 .holaLogo.chico svg{width:44px;height:32px}
 .holaLogo.chico span{font-size:36px}
 .holaLead{font-size:19px;line-height:1.45;color:var(--ink2);max-width:28ch;text-wrap:balance;margin-top:4px}
@@ -219,6 +219,7 @@ body.conLista{overflow:hidden}
 .lFeat{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;width:100%;text-align:left}
 .lFeat li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:14px;font-size:14px;color:var(--ink2);line-height:1.45}
 .lFeat b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:2px}
+.holaIntro .lFeat{gap:8px}.holaIntro .lFeat li{padding:11px 13px}
 .lIco{width:34px;height:34px;border-radius:10px;background:var(--green-soft);color:var(--green-text);display:grid;place-items:center}
 .lIco svg{width:19px;height:19px}
 .lEj{width:100%;background:var(--green-soft);border-radius:14px;padding:14px 16px;font-size:14.5px;line-height:1.5;color:var(--ink);text-align:left}
@@ -447,6 +448,7 @@ dialog#authDlg::backdrop,dialog#shDlg::backdrop{background:rgba(12,18,32,.55);ba
 .empty{background:var(--paper);border:1px dashed var(--rule);border-radius:var(--r);padding:20px;text-align:center;color:var(--ink2);font-size:14px}
 #pxNote{display:flex;flex-direction:column;gap:10px}#pxNote:empty{display:none}
 details.others{background:transparent}
+.escInicio{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;font-size:13.5px;line-height:1.4;color:var(--ink2);background:var(--green-soft);border:0;border-radius:var(--r);padding:12px 14px;cursor:pointer}.escInicio b{display:block;color:var(--ink);font-size:15px}.escInicio .grow{flex:1;min-width:0}.escInicio .lIco{background:var(--paper)}.escInicio .fl{font-size:22px;color:var(--green-text)}@media(min-width:900px){.escInicio{display:none}}
 .guardaBill{border:1.5px solid var(--green);background:var(--green-soft);border-radius:var(--r);padding:14px 16px;display:flex;flex-direction:column;gap:12px}.guardaBill h2{font-size:16px}.guardaBill p{font-size:14px;color:var(--ink2);line-height:1.45;margin-top:2px}.guardaBill .gbB{display:flex;gap:8px;flex-wrap:wrap}.guardaBill .btn{min-height:40px}
 .falta{border:1px solid var(--rule);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px;background:var(--sunk)}.falta h2{font-size:17px}.falta .fq{display:flex;align-items:center;gap:8px;font-weight:600;font-size:16px}.falta p{font-size:14px;color:var(--ink2);line-height:1.45}.falta p b{color:var(--green-text)}.falta .fn{font-size:12.5px;color:var(--ink3)}
 details.others summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;border-radius:var(--r);border:1px dashed var(--rule);font-weight:600;font-size:14px;color:var(--ink2)}
@@ -494,9 +496,9 @@ details.others[open] summary{margin-bottom:10px}
 .pxScan{-webkit-tap-highlight-color:transparent;flex:none;display:flex;align-items:center;gap:5px;border:0;border-left:1px solid var(--rule);background:none;padding:6px 0 6px 12px;color:var(--ink2);cursor:pointer}
 .pxScan svg{width:22px;height:22px;color:var(--ink2)}
 .pxScan .pro{background:var(--navy);color:var(--on-navy);border-radius:6px;padding:1px 6px;font-size:11px;font-weight:600}
-.escCam{position:relative;width:100%;aspect-ratio:4/3;max-width:100%;background:#0d1220;border-radius:var(--r);overflow:hidden}
+.escCam{position:relative;width:100%;aspect-ratio:1;max-width:min(100%,62vh);margin:0 auto;background:#0d1220;border-radius:var(--r);overflow:hidden}
 .escCam video{width:100%;height:100%;object-fit:cover;display:block}
-.escMarco{position:absolute;left:8%;right:8%;top:24%;bottom:24%;pointer-events:none;border:3px solid #46c48a;border-radius:12px;box-shadow:0 0 0 9999px rgba(13,18,32,.35)}
+.escMarco{position:absolute;inset:9%;pointer-events:none;border:3px solid #46c48a;border-radius:12px;box-shadow:0 0 0 9999px rgba(13,18,32,.35)}
 .escCtl{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:8px}.escCtl button{font:inherit;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:rgba(13,18,32,.55);color:#fff;cursor:pointer}.escCtl button[aria-pressed="true"]{background:#fff;color:#0d1220}
 .escDiag{font:12px/1.4 ui-monospace,monospace;color:var(--ink2);background:var(--sunk);border-radius:8px;padding:8px 10px;word-break:break-word;white-space:pre-line}
 .escMsg{font-size:14.5px;color:var(--ink);text-align:center}
@@ -689,7 +691,7 @@ body[data-vista="mas"] #foot{display:none}
         <rect x="8.5" y="21" width="9" height="5" rx="1" fill="var(--brand-navy)"/>
         <rect x="22" y="21" width="32" height="23" rx="3.5" fill="var(--bg)" stroke="var(--brand-green)" stroke-width="3.6"/>
         <path d="M30.5 32.5l5 4.5 9-9" fill="none" stroke="var(--brand-green)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg><span>deelo</span><span class="beta">(Beta)</span></div>
+      </svg><span>deelo</span><span class="beta">Beta</span></div>
     <h1 id="holaTitulo">Pagá menos, siempre.</h1>
     <div class="holaCard">
       <div id="holaPaso1">
@@ -716,17 +718,17 @@ body[data-vista="mas"] #foot{display:none}
     <a class="lMas" href="#landing" id="lMasBtn">¿Qué es deelo? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
   </div>
   <div class="holaIn landing" id="landing" aria-labelledby="lTit">
-    <h2 id="lTit">Todos tus descuentos del súper en un solo lugar</h2>
-    <p class="lSub">Cada banco, tarjeta y billetera tiene promos distintas según el día y el súper. deelo las junta todas, te muestra solo las que podés usar y te dice cuánto ahorrás en pesos.</p>
+    <h2 id="lTit">Compará precios y pagá menos en el súper</h2>
+    <p class="lSub">El mismo producto cambia de precio según el súper, y cada banco y billetera tiene sus promos según el día. deelo junta todo y te dice dónde y con qué pagar.</p>
     <div class="lStats" id="lStats">
       <span><b>6</b> súper</span>
       <span><b id="lEnts">30+</b> bancos y billeteras</span>
       <span><b>+8.000</b> productos</span>
     </div>
     <ol class="lFeat">
-      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><span><b>Mi semana</b>Cada día, dónde y con qué pagar: el mejor descuento con tus tarjetas, el tope y cuánto ahorrás según lo que gastes.</span></li>
-      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><span><b>Precios</b>Buscá cualquier producto y mirá el precio en cada súper, del más barato al más caro, con tus descuentos y las ofertas por cantidad (2x1, 2da al 50%…).</span></li>
-      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1l1.6-6.8H6.2"/></svg></span><span><b>Carrito</b>Armá tu compra y te decimos en qué súper te conviene hacerla entera. Guardala como lista, compartila y tildala en el súper.</span></li>
+      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8v8M10 8v8M13 8v8M16 8v8"/></svg></span><span><b>En el súper, escaneá</b>Apuntá al código de barras y mirá si ese producto está más barato en otro súper. También podés buscarlo por nombre.</span></li>
+      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><span><b>Antes de ir, mirá tu semana</b>Qué día, en qué súper y con qué tarjeta te conviene comprar, con el tope y cuánto ahorrás en pesos.</span></li>
+      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1l1.6-6.8H6.2"/></svg></span><span><b>Armá tu changuito</b>Sumá lo que necesitás, sea poco o mucho, y mirá en qué súper te sale menos en total. Guardalo como lista y tildalo mientras comprás.</span></li>
     </ol>
     <div class="lEj" id="lEj" hidden></div>
     <p class="lSups">Coto · Jumbo · Disco · Vea · Carrefour · Día<br><small>Banco Nación, Provincia, Galicia, Santander, BBVA, Macro, MODO, Mercado Pago, Naranja X, Ualá, Cuenta DNI y muchos más.</small><a class="lTodas" href="/descuentos/">Ver todas las promos de la semana →</a></p>
@@ -753,11 +755,12 @@ body[data-vista="mas"] #foot{display:none}
         <rect x="22" y="21" width="32" height="23" rx="3.5" fill="var(--bg)" stroke="var(--brand-green)" stroke-width="3.6"/>
         <path d="M30.5 32.5l5 4.5 9-9" fill="none" stroke="var(--brand-green)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
       </svg><span>deelo</span></div>
-    <p class="holaLead" id="holaIntroTit"><b>Todos tus descuentos en un solo lugar.</b></p>
-    <ol class="pasos">
-      <li><span class="pn">1</span><span><b>Elegís tus bancos, tarjetas y billeteras</b>, y los súper donde comprás.</span></li>
-      <li><span class="pn">2</span><span><b>Cada día ves dónde y con qué pagar</b>, con cuánto ahorrás en pesos y el tope de cada promo.</span></li>
-      <li><span class="pn">3</span><span><b>Comparás precios de miles de productos</b>, armás tu carrito y comprás en el súper que más te conviene.</span></li>
+    <p class="holaLead" id="holaIntroTit"><b>Todos tus descuentos y precios del súper, en un solo lugar</b></p>
+    <ol class="lFeat">
+      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6.5 15h4"/></svg></span><span><b>Elegí con qué pagás</b>Tus bancos, tarjetas y billeteras. Una sola vez.</span></li>
+      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><span><b>Antes de ir, mirá tu semana</b>Cada día, dónde y con qué te conviene pagar.</span></li>
+      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8v8M10 8v8M13 8v8M16 8v8"/></svg></span><span><b>En el súper, escaneá</b>Mirá si ese producto está más barato en otro lado.</span></li>
+      <li><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h2.6l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1l1.6-6.8H6.2"/></svg></span><span><b>Armá tu changuito</b>Sumá lo que necesitás y mirá en qué súper te sale menos en total.</span></li>
     </ol>
     <button class="hBtn hP" id="holaElegir" type="button">Elegir mis bancos y tarjetas</button>
     <button class="hSkip" id="holaAhoraNo" type="button">Ahora no, ver las promos de hoy</button>
@@ -774,7 +777,7 @@ body[data-vista="mas"] #foot{display:none}
         <rect x="22" y="21" width="32" height="23" rx="3.5" fill="var(--bg)" stroke="var(--brand-green)" stroke-width="3.6"/>
         <path d="M30.5 32.5l5 4.5 9-9" fill="none" stroke="var(--brand-green)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
-      <span class="logo-word">deelo</span><span class="beta" title="deelo está en versión de prueba: puede haber errores en promos o precios">(Beta)</span>
+      <span class="logo-word">deelo</span><span class="beta" title="deelo está en versión de prueba: puede haber errores en promos o precios">Beta</span>
       <span class="tagline"><b>Pagá menos, siempre.</b>Encontrá cómo te conviene pagar según tus bancos y promos.</span>
     </a>
     <nav class="deskNav" aria-label="Secciones">
@@ -793,6 +796,7 @@ body[data-vista="mas"] #foot{display:none}
 
   <!-- ===== MI SEMANA ===== -->
   <main id="view-hoy" class="col" style="gap:20px">
+    <button class="escInicio" id="escInicio" type="button"><span class="lIco" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 8v8M10 8v8M13 8v8M16 8v8"/></svg></span><span class="grow"><b>¿Estás en el súper?</b>Escaneá un producto y mirá si está más barato en otro.</span><span class="fl" aria-hidden="true">›</span></button>
     <section class="col" aria-label="Días de la semana" style="gap:10px">
       <div class="weekHead">
         <span class="lbl" id="weekLbl"></span>
@@ -4364,11 +4368,29 @@ body[data-vista="mas"] #foot{display:none}
     z.hidden = !(cap.zoom && cap.zoom.max >= 1.6); l.hidden = !cap.torch;
     z.setAttribute('aria-pressed', String(!z.hidden)); l.setAttribute('aria-pressed', 'false');
   }
+  // Mientras se escanea, la pantalla queda en vertical aunque se gire el teléfono. Los navegadores solo dejan trabarla
+  // en pantalla completa; donde no se puede (iPhone), el escáner funciona igual y se acomoda si la pantalla gira.
+  let escTrabada = false;
+  async function trabarPantalla(){
+    const o = screen.orientation, d = document.documentElement;
+    if(document.fullscreenElement || !d.requestFullscreen || !o || !o.lock || !matchMedia('(pointer:coarse)').matches) return;
+    try{
+      await d.requestFullscreen({navigationUI: 'hide'}); escTrabada = true;
+      if(escVer().hidden){ soltarPantalla(); return; } // se cerró mientras se abría
+      await o.lock('portrait');
+    }catch(e){ soltarPantalla(); }
+  }
+  function soltarPantalla(){
+    if(!escTrabada) return; escTrabada = false;
+    try{ screen.orientation.unlock(); }catch(e){}
+    if(document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  }
   async function abrirEscaner(){
     if(!lim().escanear){ avisoLimite('escanear'); return; }
+    trabarPantalla();
     escVer().hidden = false; document.body.classList.add('conLista');
     document.getElementById('escManual').hidden = true;
-    escMsg('Poné el código dentro del recuadro, a unos 15 cm. Si se ve borroso, alejalo un poco.');
+    escMsg('Poné el código dentro del recuadro, a unos 15 cm. Lo lee derecho o de costado: no hace falta girar el teléfono.');
     evento('escanear-abrir');
     if(!PX) cargarPrecios().catch(() => {});
     if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia){ sinCamara('Este navegador no permite usar la cámara.'); return; }
@@ -4381,13 +4403,16 @@ body[data-vista="mas"] #foot{display:none}
     const v = document.getElementById('escVideo'); v.srcObject = escStream; await v.play().catch(() => {});
     await ajustarCamara();
     escActivo = true; escUltimo = null; escVeces = 0;
-    // Solo se busca el código en el recuadro (más rápido y con menos lecturas falsas).
+    // Solo se busca el código en el recuadro (más rápido y con menos lecturas falsas). Una de cada tres veces se mira
+    // girado un cuarto de vuelta, para leer también los códigos que están de costado.
     const cv = document.createElement('canvas'), cx = cv.getContext('2d', {willReadFrequently: true});
     const recorte = () => {
       const W = v.videoWidth, H = v.videoHeight; if(!W) return false;
-      const x = Math.round(W * .06), y = Math.round(H * .22), w = W - 2 * x, h = H - 2 * y;
-      escPaso = (escPaso + 1) % 2; const k = Math.min(1, (escPaso ? 600 : 900) / w);
-      cv.width = Math.round(w * k); cv.height = Math.round(h * k); cx.drawImage(v, x, y, w, h, 0, 0, cv.width, cv.height); return true;
+      const l = Math.round(Math.min(W, H) * .92), x = (W - l) / 2, y = (H - l) / 2;
+      escPaso = (escPaso + 1) % 6; const n = Math.round(Math.min(l, escPaso % 2 ? 600 : 900));
+      cv.width = n; cv.height = n;
+      if(escPaso % 3 === 2){ cx.translate(n, 0); cx.rotate(Math.PI / 2); }
+      cx.drawImage(v, x, y, l, l, 0, 0, n, n); return true;
     };
     try{
       if('BarcodeDetector' in window){
@@ -4404,7 +4429,7 @@ body[data-vista="mas"] #foot{display:none}
         const Z = await escLib; if(!escActivo) return;
         const hints = new Map(); hints.set(Z.DecodeHintType.POSSIBLE_FORMATS, [Z.BarcodeFormat.EAN_13, Z.BarcodeFormat.EAN_8, Z.BarcodeFormat.UPC_A]); hints.set(Z.DecodeHintType.TRY_HARDER, true);
         const lector = new Z.MultiFormatReader(); lector.setHints(hints); escD.lector = 'librería'; escD.leidos = []; escDiag();
-        escMsg('Poné el código dentro del recuadro, a unos 15 cm. Si se ve borroso, alejalo un poco.');
+        escMsg('Poné el código dentro del recuadro, a unos 15 cm. Lo lee derecho o de costado: no hace falta girar el teléfono.');
         const paso = () => {
           if(!escActivo) return;
           if(recorte()){ try{ const r = lector.decodeWithState(new Z.BinaryBitmap(new Z.HybridBinarizer(new Z.HTMLCanvasElementLuminanceSource(cv)))); if(r && candidato(r.getText())) return; }catch(e){} }
@@ -4421,7 +4446,7 @@ body[data-vista="mas"] #foot{display:none}
     const v = document.getElementById('escVideo'); if(v) v.srcObject = null;
     document.getElementById('escZoom').hidden = true; document.getElementById('escLuz').hidden = true;
   }
-  function cerrarEscaner(){ cerrarCamara(); escVer().hidden = true; if(document.getElementById('lsVer').hidden && document.getElementById('vsVer').hidden && document.getElementById('hsVer').hidden) document.body.classList.remove('conLista'); }
+  function cerrarEscaner(){ cerrarCamara(); soltarPantalla(); escVer().hidden = true; if(document.getElementById('lsVer').hidden && document.getElementById('vsVer').hidden && document.getElementById('hsVer').hidden) document.body.classList.remove('conLista'); }
   async function leido(code){
     cerrarCamara();
     if(navigator.vibrate) try{ navigator.vibrate(60); }catch(e){}
@@ -4451,6 +4476,7 @@ body[data-vista="mas"] #foot{display:none}
     try{ await escTrack.applyConstraints({advanced: [a]}); if((cap.focusMode || []).includes('continuous')) setTimeout(() => escTrack && escTrack.applyConstraints({advanced: [{focusMode: 'continuous'}]}).catch(() => {}), 1500); }catch(e){}
   });
   document.getElementById('pxScan').addEventListener('click', abrirEscaner);
+  document.getElementById('escInicio').addEventListener('click', () => { evento('escanear-desde-inicio'); abrirEscaner(); });
   document.getElementById('escCerrar').addEventListener('click', cerrarEscaner);
   document.getElementById('escOtro').addEventListener('click', () => { cerrarCamara(); abrirEscaner(); });
   document.getElementById('escForm').addEventListener('submit', ev => { ev.preventDefault(); const c = document.getElementById('escCodigo').value.replace(/\D/g, ''); if(c.length >= 8) leido(c); });
@@ -4636,7 +4662,7 @@ body[data-vista="mas"] #foot{display:none}
     document.getElementById('masSubPlan').textContent = planTxt ? planTxt + ' · ver qué incluye cada plan' : 'Qué incluye cada plan';
     const n = Object.keys(P.ents || {}).length + (P.jubilado ? 1 : 0);
     document.getElementById('masSubBill').textContent = n ? `${n} ${n === 1 ? 'banco o billetera' : 'bancos y billeteras'}${P.supers && P.supers.length ? ` · ${P.supers.length} súper` : ''}` : 'Elegí tus bancos, tarjetas y súper';
-    document.getElementById('masPie').textContent = `deelo (Beta) · promos actualizadas el ${D.actualizado.split('-').reverse().join('/')} · no está afiliado a ningún súper ni banco`;
+    document.getElementById('masPie').textContent = `deelo Beta · promos actualizadas el ${D.actualizado.split('-').reverse().join('/')} · no está afiliado a ningún súper ni banco`;
   }
   const ICO_PERSONA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>';
   document.getElementById('view-mas').addEventListener('click', ev => { if(ev.target.closest('[data-cuenta]')){ const b = document.getElementById('acctBtn'); if(b && !b.hidden) b.click(); else { abrirHola(); } } });
@@ -4708,8 +4734,8 @@ body[data-vista="mas"] #foot{display:none}
     {v:'tarjetas', el:'#billeteraListo', t:'¡Listo!', d:'Cuando termines, tocá acá para ver tu semana.', grupo:'Configurá deelo', toca:true},
     {v:'hoy', el:'#days', t:'Tu semana', d:'Cada día muestra el mejor descuento con tus tarjetas. Tocá un día para ver sus promos.', grupo:'Conocé deelo'},
     {v:'hoy', el:'#hero', t:'Lo mejor del día', d:'Dónde y con qué pagar ese día, y cuánto ahorrás en pesos según lo que gastes.', grupo:'Conocé deelo'},
-    {v:'precios', el:'.pxSearch', t:'Compará precios', d:'Buscá cualquier producto: te mostramos el precio en cada súper, del más barato al más caro, con tus descuentos.', grupo:'Conocé deelo'},
-    {v:'precios', el:'#pxFBtn', junto:'#pxFiltros', t:'Filtros', d:'Tocá "Ver filtros" para abrirlos: filtrá por tipo de producto y súper, y elegí cuántos súper ver por producto.', grupo:'Conocé deelo'},
+    {v:'precios', el:'#pxScan', t:'¿Estás en el súper? Escaneá', d:'Tocá acá, apuntá al código de barras y mirá al instante si ese producto está más barato en otro súper.', grupo:'Conocé deelo'},
+    {v:'precios', el:'.pxSearch', t:'O buscalo por nombre', d:'Te mostramos el precio en cada súper, del más barato al más caro, con tus descuentos.', grupo:'Conocé deelo'},
     {v:'precios', el:'#pxList .prod', alto:true, t:'Dónde te conviene', d:'Todos los súper, del más barato al más caro: arriba, dónde te conviene y con qué tarjeta o promo. Deslizá para verlos todos.', grupo:'Conocé deelo'},
     {v:'precios', el:'.vsBtn', t:'VS similares', d:'Compará con otras marcas, misma presentación.', grupo:'Conocé deelo'},
     {v:'precios', el:'#pxList [data-cadd]', t:'Sumá al carrito', d:'Agregá los productos que vas a comprar.', grupo:'Conocé deelo'},
