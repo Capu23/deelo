@@ -725,11 +725,46 @@ body[data-vista="mas"] #foot{display:none}
 .pruebaPl button[aria-pressed="true"]{background:#5c4200;color:#fff4d6;border-color:#5c4200}
 .foot a{display:inline-block;padding:4px 0}.foot{font-size:12px;color:var(--ink3);display:flex;flex-direction:column;gap:6px;padding-top:6px;border-top:1px solid var(--rule)}
 @media (prefers-reduced-motion:no-preference){.day,.cp,.btn,.tog,.ent{transition:background .15s,border-color .15s,box-shadow .15s,transform .15s}.day:active,.btn:active{transform:scale(.97)}}
+/* ---------- animación de entrada (una vez por visita) ---------- */
+.intro{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.intro svg{width:min(46vw,210px);overflow:visible}
+.intro b{font-family:var(--f-brand);font-weight:600;font-size:64px;letter-spacing:-.02em;line-height:1.1;color:var(--brand-navy)}
+.intro .iT,.intro .iP{stroke-dasharray:1 2}
+.intro .iF{transform-origin:27.5px 30.5px;animation:iPop .35s cubic-bezier(.3,1.5,.6,1) both paused}
+.intro .iM{animation:iMed .35s .2s cubic-bezier(.3,1.4,.6,1) both paused}
+.intro .iA{animation:iAtr .4s .25s cubic-bezier(.3,1.4,.6,1) both paused}
+.intro .iT{animation:iTra .32s .5s ease-in-out both paused}
+.intro .iP{animation:iTra .28s .86s ease-in-out both paused}
+.intro b{animation:iNom .3s 1.05s ease-out both paused}
+.intro.va svg g,.intro.va svg path,.intro.va b{animation-play-state:running}
+.intro.va{animation:iFin .25s 1.6s ease-in forwards}
+@keyframes iPop{from{transform:scale(0)}}
+@keyframes iMed{from{transform:translate(-6.5px,8px)}}
+@keyframes iAtr{from{transform:translate(-13.5px,15px)}}
+@keyframes iTra{from{stroke-dashoffset:1;opacity:0}1%{opacity:1}to{stroke-dashoffset:0;opacity:1}}
+@keyframes iNom{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes iFin{to{opacity:0;visibility:hidden}}
 </style>
 </head>
 <body>
 
-
+<div class="intro" id="intro" aria-hidden="true" hidden><svg viewBox="3 0 60 47"><g class="iF"><g class="iA"><rect x="22" y="3" width="38" height="25" rx="5.5" transform="rotate(-7 41 15.5)" fill="var(--brand-navy)"/></g><g class="iM"><rect x="13" y="9" width="42" height="27" rx="6" transform="rotate(-3.5 34 22.5)" fill="#9be3c1"/></g><rect x="4" y="15" width="47" height="31" rx="6.5" fill="#22b573"/></g><g transform="translate(22.58 31.05) rotate(40)" fill="none" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><path class="iP" pathLength="1" d="M-4.60 3.86A6 6 0 1 1 6 0" stroke="#c4f0da"/><path class="iT" pathLength="1" d="M-4.60 3.86A6 6 0 0 0 0 6H6V-17.5" stroke="#fff"/></g></svg><b>deelo</b></div>
+<script>
+/* Entrada animada: una vez por visita, se saltea tocando y nunca deja la página tapada. */
+(() => {
+  const el = document.getElementById('intro');
+  let vista = true;
+  try { vista = sessionStorage.getItem('deelo-intro') === '1'; sessionStorage.setItem('deelo-intro', '1'); } catch (e) {}
+  if (vista || matchMedia('(prefers-reduced-motion:reduce)').matches) { el.remove(); return; }
+  el.hidden = false;
+  const fuera = () => el.remove();
+  let ya = false;
+  const arrancar = () => { if (ya) return; ya = true; el.classList.add('va'); setTimeout(fuera, 1900); };
+  el.addEventListener('click', fuera);
+  document.addEventListener('DOMContentLoaded', () => requestAnimationFrame(() => requestAnimationFrame(arrancar)));
+  setTimeout(arrancar, 1200);
+})();
+</script>
 
 <section class="hola" id="hola" hidden aria-labelledby="holaTitulo">
   <div class="holaIn" id="holaLogin">
