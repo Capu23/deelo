@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://apis.google.com https://www.googletagmanager.com https://gc.zgo.at https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://*.googleapis.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://deelo.goatcounter.com; frame-src https://deelo-6e0e9.firebaseapp.com https://accounts.google.com https://apis.google.com; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://apis.google.com https://www.googletagmanager.com https://gc.zgo.at https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://*.googleapis.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://deelo.goatcounter.com; frame-src https://deelo-6e0e9.firebaseapp.com https://accounts.google.com https://apis.google.com; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Descuentos del súper en CABA según tus bancos, tarjetas y billeteras. Mirá qué día y con qué medio de pago te conviene comprar en Coto, Jumbo, Disco, Vea, Carrefour y Día.">
 <meta name="theme-color" content="#ffffff">
@@ -21,7 +21,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿deelo es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Podés usar deelo gratis, con o sin cuenta."}}, {"@type": "Question", "name": "¿Necesito crear una cuenta?", "acceptedAnswer": {"@type": "Answer", "text": "No. Sin cuenta, lo que elegís queda guardado en tu navegador. Con cuenta (Google o mail), tus tarjetas, súper y listas se guardan y los ves en todos tus dispositivos."}}, {"@type": "Question", "name": "¿De dónde salen las promos y los precios?", "acceptedAnswer": {"@type": "Answer", "text": "Las promos salen de las páginas oficiales de cada súper, banco y billetera. Los precios son los de la web de cada súper. Cada promo muestra su fuente."}}, {"@type": "Question", "name": "¿Cada cuánto se actualiza?", "acceptedAnswer": {"@type": "Answer", "text": "Los precios y las promos se actualizan los lunes y miércoles, las ofertas de fin de semana los viernes, y todos los días controlamos que los precios sigan iguales."}}, {"@type": "Question", "name": "¿El precio es el mismo en la sucursal?", "acceptedAnswer": {"@type": "Answer", "text": "Usamos el precio online de cada súper. En la sucursal puede variar un poco, y algunas promos excluyen productos puntuales. Antes de pagar, confirmá en la app de tu banco o billetera."}}, {"@type": "Question", "name": "¿Necesito darles datos de mis tarjetas?", "acceptedAnswer": {"@type": "Answer", "text": "No. Solo marcás qué bancos y billeteras usás (por ejemplo, \"Galicia Visa\"). Nunca te pedimos números de tarjeta ni claves."}}, {"@type": "Question", "name": "¿deelo es de algún súper o banco?", "acceptedAnswer": {"@type": "Answer", "text": "No. deelo es independiente y no está afiliado a ningún súper, banco ni billetera."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿deelo es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Podés usar deelo gratis, con o sin cuenta."}}, {"@type": "Question", "name": "¿Necesito crear una cuenta?", "acceptedAnswer": {"@type": "Answer", "text": "No. Sin cuenta, lo que elegís queda guardado en tu navegador. Con cuenta (Google o mail), tus tarjetas, súper y listas se guardan y los ves en todos tus dispositivos."}}, {"@type": "Question", "name": "¿De dónde salen las promos y los precios?", "acceptedAnswer": {"@type": "Answer", "text": "Las promos salen de las páginas oficiales de cada súper, banco y billetera. Los precios son los de la web de cada súper. Cada promo muestra su fuente."}}, {"@type": "Question", "name": "¿Cada cuánto se actualiza?", "acceptedAnswer": {"@type": "Answer", "text": "Los precios y las promos se actualizan todos los días, y además controlamos a diario que los precios coincidan con la web de cada súper."}}, {"@type": "Question", "name": "¿El precio es el mismo en la sucursal?", "acceptedAnswer": {"@type": "Answer", "text": "Usamos el precio online de cada súper. En la sucursal puede variar un poco, y algunas promos excluyen productos puntuales. Antes de pagar, confirmá en la app de tu banco o billetera."}}, {"@type": "Question", "name": "¿Necesito darles datos de mis tarjetas?", "acceptedAnswer": {"@type": "Answer", "text": "No. Solo marcás qué bancos y billeteras usás (por ejemplo, \"Galicia Visa\"). Nunca te pedimos números de tarjeta ni claves."}}, {"@type": "Question", "name": "¿deelo es de algún súper o banco?", "acceptedAnswer": {"@type": "Answer", "text": "No. deelo es independiente y no está afiliado a ningún súper, banco ni billetera."}}]}</script>
 <script>/* Estadísticas solo en deelo.ar (no en el ambiente de prueba) */if(/(^|\.)deelo\.ar$/.test(location.hostname)){var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.setAttribute("data-goatcounter","https://deelo.goatcounter.com/count");document.head.appendChild(g);}</script>
 <title>deelo · Pagá menos, siempre.</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -424,6 +424,7 @@ dialog#authDlg::backdrop,dialog#shDlg::backdrop{background:rgba(12,18,32,.55);ba
 .spend label{font-weight:500}
 .money{display:flex;align-items:center;background:var(--paper);border:1px solid var(--rule);border-radius:999px;padding:4px 6px 4px 14px;gap:4px}
 .money span{font-weight:700;color:var(--ink)}
+.money:focus-within{outline:2.5px solid var(--navy);outline-offset:2px}
 .money input{border:0;background:none;width:110px;font-weight:700;font-size:16px;padding:6px 4px;outline:none}
 .quick{display:flex;gap:6px;flex-wrap:wrap}
 .quick button{border:1px solid var(--rule);background:transparent;border-radius:999px;padding:5px 10px;font-size:12.5px;font-weight:600;color:var(--ink2);cursor:pointer}
@@ -3042,12 +3043,18 @@ body[data-vista="mas"] #foot{display:none}
 <script>
 (function(){
   const D = JSON.parse(document.getElementById('promo-data').textContent);
+  // Saneo de formas: lo que la app trata como número o fecha tiene que serlo.
+  { const FECHA = /^\d{4}-\d{2}-\d{2}$/;
+    D.promos.forEach(pr => { pr.pct = Number(pr.pct) || 0; if(pr.min) pr.min = Number(pr.min) || 0;
+      if(pr.fechas) pr.fechas = [].concat(pr.fechas).filter(f => FECHA.test(f));
+      if(pr.vig && !(FECHA.test(pr.vig.desde) && FECHA.test(pr.vig.hasta))) pr.vig = { desde: '1970-01-01', hasta: '1970-01-01' }; }); }
   const VIG = D.vigencia || {desde:'2026-11-01', hasta:'2026-11-30'};
   const DIAS = ['','lunes','martes','miércoles','jueves','viernes','sábado','domingo'];
   const DC = ['','Lun','Mar','Mié','Jue','Vie','Sáb','Dom'];
   const KEY = 'super-descuentos-perfil-v1';
   const fmt = n => '$' + Math.round(n).toLocaleString('es-AR');
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const urlOk = u => /^https?:\/\//i.test(String(u)) ? esc(u) : '#';
   const store = { get(k, d){ try{ const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); }catch(e){ return d; } }, set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} } };
 
   // ---------- perfil ----------
@@ -3189,7 +3196,7 @@ body[data-vista="mas"] #foot{display:none}
   function legible(hex){
     if(LEG[hex]) return LEG[hex];
     const lum = c => { const v = c.map(x => x / 255).map(x => x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; };
-    let c = [1, 3, 5].map(i => parseInt(String(hex).slice(i, i + 2), 16)); if(c.some(isNaN)) return (LEG[hex] = hex);
+    let c = [1, 3, 5].map(i => parseInt(String(hex).slice(i, i + 2), 16)); if(!/^#[0-9a-f]{6}$/i.test(String(hex))) return (LEG[hex] = '#5b6478');
     for(let i = 0; i < 30 && 1.05 / (lum(c) + .05) < 4.5; i++) c = c.map(x => Math.round(x * .94));
     return (LEG[hex] = '#' + c.map(x => x.toString(16).padStart(2, '0')).join(''));
   }
@@ -3223,7 +3230,7 @@ body[data-vista="mas"] #foot{display:none}
   let uid = 0;
   function coupon(x, dim){
     const {pr, s, m, a} = x, tp = topeShort(pr), id = 'cp' + (uid++), opt = optimo(pr);
-    const fu = (pr.fu||[]).map(f => D.fuentes[f] ? `<a href="${D.fuentes[f].u}" target="_blank" rel="noopener">${esc(D.fuentes[f].n)}</a>` : '').filter(Boolean).join(' · ');
+    const fu = (pr.fu||[]).map(f => D.fuentes[f] ? `<a href="${urlOk(D.fuentes[f].u)}" target="_blank" rel="noopener">${esc(D.fuentes[f].n)}</a>` : '').filter(Boolean).join(' · ');
     const pctUse = pr.tope && typeof pr.tope === 'object' ? Math.min(100, (gasto*pr.pct/100) / pr.tope.m * 100) : 0;
     return `<li class="cp${dim ? ' dim' : ''}">
       <div class="stub">${pr.hasta ? '<span class="upto">hasta</span>' : ''}<span class="pct">${pr.pct}<small>%</small></span><span class="tp${tp.free ? ' free' : ''}">${tp.stub || tp.t}</span></div>
@@ -3390,7 +3397,7 @@ body[data-vista="mas"] #foot{display:none}
         const isJub = k === 'anses', on = isJub ? P.jubilado : !!P.ents[k], cards = (P.ents[k] && P.ents[k].cards) || [];
         return `<div class="ent${on ? ' on' : ''}">
           <label class="main">${eb(k,'lg')}<span class="nm">${isJub ? 'Soy jubilado/a o mayor de 60' : esc(e.n)}${e.hint ? `<small>${esc(e.hint)}</small>` : ''}</span><input type="checkbox" class="switch" id="ent-${k}" ${isJub ? 'data-jub="1"' : `data-ent="${k}"`}${on ? ' checked' : ''}></label>
-          ${t === 'banco' && on ? `<div class="cards">${Object.entries(D.tarjetas).map(([c,l]) => `<label class="tog"><input type="checkbox" id="tj-${k}-${c}" data-ent="${k}" data-tj="${c}"${cards.includes(c) ? ' checked' : ''}>${l}</label>`).join('')}</div>` : ''}
+          ${t === 'banco' && on ? `<div class="cards">${Object.entries(D.tarjetas).map(([c,l]) => `<label class="tog"><input type="checkbox" id="tj-${k}-${c}" data-ent="${k}" data-tj="${esc(c)}"${cards.includes(c) ? ' checked' : ''}>${esc(l)}</label>`).join('')}</div>` : ''}
         </div>`; }).join('')}
         ${t === 'programa' ? `<div class="ent${P.online ? ' on' : ''}"><label class="main"><span class="nm">También compro online<small>Muestra las promos que valen solo en la web o app del súper</small></span><input type="checkbox" class="switch" id="ent-online" data-online="1"${P.online ? ' checked' : ''}></label></div>` : ''}
       </div></section>`;
@@ -3444,7 +3451,7 @@ body[data-vista="mas"] #foot{display:none}
       return `<details class="grp"${open || soloMias ? ' open' : ''}><summary>${sbadge(s,'lg')}<span class="nm">${esc(D.supers[s].n)}<small>${rows.length} ${rows.length === 1 ? 'promo' : 'promos'}${hasProfile() && !soloMias ? ' · ' + rows.filter(x => x.m.ok).length + ' para vos' : ''}</small></span><span class="best">hasta ${best}%</span><svg class="chev" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>` +
         rows.map(({pr, m}, i) => {
           const id = `pr-${s}-${i}`, tp = topeShort(pr);
-          const fu = (pr.fu||[]).map(f => D.fuentes[f] ? `<a href="${D.fuentes[f].u}" target="_blank" rel="noopener">${esc(D.fuentes[f].n)}</a>` : '').filter(Boolean).join(' · ');
+          const fu = (pr.fu||[]).map(f => D.fuentes[f] ? `<a href="${urlOk(D.fuentes[f].u)}" target="_blank" rel="noopener">${esc(D.fuentes[f].n)}</a>` : '').filter(Boolean).join(' · ');
           return `<div class="prow${hasProfile() && !m.ok ? ' no' : ''}"><button aria-expanded="false" aria-controls="${id}">
             <span class="pp">${pr.hasta ? '<small>hasta</small>' : ''}${pr.pct}%</span>
             <span><span class="l1">${eb(pr.ent)}<span>${esc(entName(pr))}</span></span>
@@ -3452,7 +3459,7 @@ body[data-vista="mas"] #foot{display:none}
             <span class="st">${hasProfile() && m.ok ? '<span class="mark ok" title="La podés usar">✓</span>' : ''}<span class="dot ${pr.conf}" title="${pr.conf === 'oficial' ? 'Oficial' : pr.conf === 'baja' ? 'Verificar' : 'Confirmar en app'}"></span></span>
           </button>
           <div class="det" id="${id}" hidden>
-            <span>${esc(pr.medio)}${pr.min ? ' · mínimo ' + fmt(pr.min) : ''}${m.via ? viaTxt(m) : ''}</span>
+            <span>${esc(pr.medio)}${pr.min ? ' · mínimo ' + fmt(pr.min) : ''}${m.via ? esc(viaTxt(m)) : ''}</span>
             ${hasProfile() && !m.ok && m.why ? `<span><b>No la podés usar:</b> ${esc(m.why.charAt(0).toLowerCase() + m.why.slice(1))}.</span>` : ''}
             ${pr.nota ? `<span>${esc(pr.nota)}</span>` : ''}
             <span class="chips">${estadoChip(pr)}</span>
@@ -3477,10 +3484,11 @@ body[data-vista="mas"] #foot{display:none}
   // precios.json viene achicado (ver scraper/precios-compacto.js): se arman las fotos y los links completos.
   function expandirPrecios(px){
     const img = px.img || {};
+    px.productos = px.productos.filter(p => /^[\w-]{1,24}$/.test(String(p.e)));
     for(const p of px.productos){
       if(p.i && /^[a-z]:\d+$/.test(p.i) && img[p.i[0]]) p.i = img[p.i[0]] + p.i.slice(2) + '/p.jpg';
       let ref = null;
-      for(const v of Object.values(p.p)){ if(typeof v[3] === 'string'){ if(ref === null) ref = v[3]; } else if(v[3] === 1 && ref !== null) v[3] = ref; }
+      for(const v of Object.values(p.p)){ v[0] = Number(v[0]) || 0; if(v[4] && typeof v[4] === 'object' && 'n' in v[4]) v[4].n = Number(v[4].n) || 1; if(typeof v[3] === 'string'){ if(ref === null) ref = v[3]; } else if(v[3] === 1 && ref !== null) v[3] = ref; }
     }
   }
   function cargarPrecios(){
@@ -3664,7 +3672,7 @@ body[data-vista="mas"] #foot{display:none}
     const n = cart().reduce((a,x) => a + x.q, 0);
     document.querySelectorAll('[data-cbadge]').forEach(b => { b.hidden = !n; b.textContent = n > 99 ? '99+' : n; });
   }
-  const qtyCtrl = e => { const q = cantidad(e); return q ? `<span class="qty"><button data-cq="${e}" data-d="-1" aria-label="Quitar uno">−</button><span>${q}</span><button data-cq="${e}" data-d="1" aria-label="Agregar uno">+</button></span>` : `<button class="cadd" data-cadd="${e}">+ Carrito</button>`; };
+  const qtyCtrl = e => { const q = cantidad(e); return q ? `<span class="qty"><button data-cq="${esc(e)}" data-d="-1" aria-label="Quitar uno">−</button><span>${q}</span><button data-cq="${esc(e)}" data-d="1" aria-label="Agregar uno">+</button></span>` : `<button class="cadd" data-cadd="${esc(e)}">+ Carrito</button>`; };
   let cxDay = null;
   // Mejor promo para un TOTAL de compra en ese súper: la que más ahorra respetando tope y mínimo.
   function mejorPromoTotal(s, d, total){
@@ -3835,7 +3843,7 @@ body[data-vista="mas"] #foot{display:none}
     if(L.length) h += `<h3 class="lsTit">Mis listas <small>${L.length} ${L.length === 1 ? 'lista' : 'listas'}</small></h3><div class="lsGrid">${L.map(l => {
         const cc = lsConf && lsConf.id === l.id ? lsConf.tipo : '';
         return `<div class="ls${l.id === P.listaActual ? ' on' : ''}"><span class="t"><b>${esc(l.n)}</b><small>${l.items.length} ${l.items.length === 1 ? 'producto' : 'productos'} · ${l.items.reduce((a,x) => a + x.q, 0)} u. · ${fechaCorta(l.f)}</small></span>
-          <span class="a"><button class="btn ghost sm" data-ls="ver" data-id="${l.id}">Ver</button>${l.id === P.listaActual ? '' : `<button class="btn ${cc === 'cargar' ? 'green' : 'ghost'} sm" data-ls="cargar" data-id="${l.id}">${cc === 'cargar' ? '¿Reemplazar carrito?' : 'Cargar'}</button>`}<button class="lsX${cc === 'borrar' ? ' conf' : ''}" data-ls="borrar" data-id="${l.id}" aria-label="Borrar la lista ${esc(l.n)}">${cc === 'borrar' ? '¿Borrar?' : '✕'}</button></span></div>`;
+          <span class="a"><button class="btn ghost sm" data-ls="ver" data-id="${esc(l.id)}">Ver</button>${l.id === P.listaActual ? '' : `<button class="btn ${cc === 'cargar' ? 'green' : 'ghost'} sm" data-ls="cargar" data-id="${esc(l.id)}">${cc === 'cargar' ? '¿Reemplazar carrito?' : 'Cargar'}</button>`}<button class="lsX${cc === 'borrar' ? ' conf' : ''}" data-ls="borrar" data-id="${esc(l.id)}" aria-label="Borrar la lista ${esc(l.n)}">${cc === 'borrar' ? '¿Borrar?' : '✕'}</button></span></div>`;
       }).join('')}</div>`;
     el.innerHTML = h; el.hidden = !h;
     if(lsForm){ const i = document.getElementById('lsNombre'); if(i){ i.focus(); } }
@@ -4186,7 +4194,7 @@ body[data-vista="mas"] #foot{display:none}
       ${acc}
       <section class="rsSec"><h3>Por súper</h3>${Object.entries(porSup).sort((a, b) => b[1].m - a[1].m).map(([s, x]) => `<div class="rsFila"><span class="w">${D.supers[s] ? sbadge(s) + esc(D.supers[s].n) : 'Otro'}</span><span>${x.n}</span><b>${fmt(x.m)}</b><span class="g">${x.a ? '−' + fmt(x.a) : ''}</span></div>`).join('')}</section>
       ${Object.keys(porEnt).length ? `<section class="rsSec"><h3>Ahorro por banco o billetera</h3>${Object.entries(porEnt).sort((a, b) => b[1].a - a[1].a).map(([e, x]) => `<div class="rsFila"><span class="w">${eb(e)}${esc(D.entidades[e] ? D.entidades[e].n : e)}</span><span>${x.n}</span><b class="g">${fmt(x.a)}</b><span></span></div>`).join('')}</section>` : ''}
-      <section class="rsSec"><h3>Compras</h3>${us.map(u => { const pr = u.id && promoPorId(u.id), s = supDeUso(u); return `<div class="rsCompra"><span class="w"><b>${fechaCorta(u.f)} · ${D.supers[s] ? esc(D.supers[s].n) : ''}</b><small>${pr ? `${pr.pct}% con ${esc(entName(pr))}` : 'Sin promo'}</small></span><span class="rsM"><b>${fmt(u.m)}</b>${u.a ? `<small class="g">−${fmt(u.a)}</small>` : ''}</span><button class="lsX" type="button" data-rs-borrar="${esc(u.id || '')}|${u.f}|${u.m}|${s}" aria-label="Borrar compra">✕</button></div>`; }).join('')}</section>
+      <section class="rsSec"><h3>Compras</h3>${us.map(u => { const pr = u.id && promoPorId(u.id), s = supDeUso(u); return `<div class="rsCompra"><span class="w"><b>${fechaCorta(u.f)} · ${D.supers[s] ? esc(D.supers[s].n) : ''}</b><small>${pr ? `${pr.pct}% con ${esc(entName(pr))}` : 'Sin promo'}</small></span><span class="rsM"><b>${fmt(u.m)}</b>${u.a ? `<small class="g">−${fmt(u.a)}</small>` : ''}</span><button class="lsX" type="button" data-rs-borrar="${esc(u.id || '')}|${esc(u.f)}|${esc(u.m)}|${esc(s)}" aria-label="Borrar compra">✕</button></div>`; }).join('')}</section>
       <p class="muted" style="font-size:12px">El ahorro es el reintegro o descuento de cada promo según lo que anotaste. Se guardan los últimos 3 meses.</p>`;
   }
   // Anotar cualquier compra (con o sin promo) desde el resumen.
@@ -4595,7 +4603,7 @@ body[data-vista="mas"] #foot{display:none}
     const pr = promoPorId(id); if(!pr) return;
     const us = usosDe(pr, sel);
     abrirSh(`<h2 id="shTit">Compras anotadas</h2><p>${pr.pct}% con ${esc(entName(pr))} · ${PERIODO_TXT[pr.tope.p]}</p>
-      <ul class="shItems">${us.map(u => `<li style="display:flex;justify-content:space-between;gap:8px"><span>${fechaCorta(u.f)} · ${fmt(u.m)} → <b>${fmt(u.a)}</b></span><button class="linkBtn" type="button" data-borrar-uso="${esc(id)}|${u.f}|${u.m}">Borrar</button></li>`).join('')}</ul>
+      <ul class="shItems">${us.map(u => `<li style="display:flex;justify-content:space-between;gap:8px"><span>${fechaCorta(u.f)} · ${fmt(u.m)} → <b>${fmt(u.a)}</b></span><button class="linkBtn" type="button" data-borrar-uso="${esc(id)}|${esc(u.f)}|${esc(u.m)}">Borrar</button></li>`).join('')}</ul>
       <div class="shBtns"><button class="btn ghost" type="button" data-shcerrar>Listo</button></div>`);
   }
   document.addEventListener('click', ev => {
@@ -4977,6 +4985,6 @@ body[data-vista="mas"] #foot{display:none}
 </script>
 
 <script type="module" src="/src/cuenta.js?v=a66218a5"></script>
-<script src="/src/cookies.js?v=da4fb832" defer></script>
+<script src="/src/cookies.js?v=531db842" defer></script>
 </body>
 </html>

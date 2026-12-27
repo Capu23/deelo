@@ -59,7 +59,7 @@ function normalizar(sup, p) {
   const o = sel && sel.commertialOffer; if (!o) return null;
   const precio = Number(o.Price), lista = Number(o.ListPrice);
   return {
-    sup, ean: it.ean || '', nombre: (p.productName || '').trim(), marca: p.brand || '',
+    sup, ean: /^\d{8,14}$/.test(String(it.ean)) ? String(it.ean) : '', nombre: (p.productName || '').trim(), marca: p.brand || '',
     precio: precio > 0 ? precio : null,
     // Algunos súper informan un "precio de lista" sin sentido (100 veces más alto): solo lo usamos si es una rebaja razonable.
     lista: lista > precio && lista < precio * 3 ? lista : null,

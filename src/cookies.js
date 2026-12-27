@@ -30,6 +30,6 @@
 @media(max-width:899px){body:not(.conHola) .bottomNav~#avisoCookies{bottom:calc(84px + env(safe-area-inset-bottom,0px))}}`;
   const a = document.createElement('section');
   a.id = 'avisoCookies'; a.setAttribute('aria-label', 'Aviso de cookies');
-  a.innerHTML = '<p>Usamos cookies solo para saber cómo se usa deelo y mejorarlo. Nada de publicidad. <a href="/acerca.html#privacidad">Más información</a></p><div><button type="button" data-cookies="no">No, gracias</button><button type="button" data-cookies="si">Está bien</button></div>';
+  a.innerHTML = '<p>Usamos cookies solo para saber cómo se usa deelo y mejorarlo. Nada de publicidad. <a href="/acerca.html#privacidad">Cómo usamos las cookies</a></p><div><button type="button" data-cookies="no">No, gracias</button><button type="button" data-cookies="si">Está bien</button></div>';
   document.head.appendChild(st); document.body.appendChild(a);
 })();
