@@ -128,7 +128,7 @@ function pagina({ ruta, titulo, desc, h1, lead, miga, cuerpo, ref }) {
 <style>${CSS}</style>
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <script>/* Estadísticas solo en deelo.ar (no en el ambiente de prueba) */if(/(^|\\.)deelo\\.ar$/.test(location.hostname)){var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.setAttribute("data-goatcounter","https://deelo.goatcounter.com/count");document.head.appendChild(g);}</script>
-<script>if(/(^|\\.)deelo\\.ar$/.test(location.hostname)&&!(function(){try{return localStorage.getItem('deelo-cookies')==='no'}catch(e){}})()){var t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtag/js?id=${GA_ID}';document.head.appendChild(t);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','${GA_ID}',{allow_google_signals:false,allow_ad_personalization_signals:false});}</script>
+<script>/* Google Analytics: solo en deelo.ar y solo si se aceptaron las cookies */function prenderGA(){try{if(window.gtag||localStorage.getItem('deelo-cookies')!=='si')return}catch(e){return}if(!/(^|\\.)deelo\\.ar$/.test(location.hostname))return;var t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtag/js?id=${GA_ID}';document.head.appendChild(t);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','${GA_ID}',{allow_google_signals:false,allow_ad_personalization_signals:false});}prenderGA();addEventListener('deelo:cookies',prenderGA);</script>
 </head>
 <body>
 <div class="wrap">
@@ -137,7 +137,7 @@ function pagina({ ruta, titulo, desc, h1, lead, miga, cuerpo, ref }) {
   <h1>${esc(h1)}</h1>
   <p class="lead">${lead}</p>
 ${cuerpo}
-  <div class="box"><p><b>¿Cuál te conviene a vos?</b> En deelo elegís tus bancos, tarjetas y billeteras, y cada día te mostramos solo las promos que podés usar, con cuánto ahorrás en pesos. También comparás precios de más de 8.000 productos en 6 súper.</p><a class="cta" href="/?ref=${ref}">Abrir deelo gratis</a></div>
+  <div class="box"><p><b>¿Cuál te conviene a vos?</b> En deelo elegís tus bancos, tarjetas y billeteras, y cada día te mostramos solo las promos que podés usar, con cuánto ahorrás en pesos. También comparás precios de más de 8.000 productos en 6 súper.</p><a class="cta" href="/?ref=${ref}">Abrir deelo</a></div>
 ${enlaces()}
   <p class="legal">Promos de la semana ${rango} (${mesTxt}), tomadas de las páginas oficiales de cada súper, banco y billetera. Actualizado el ${actualizado}. Las condiciones pueden cambiar: confirmá en la app de tu banco o billetera antes de pagar. deelo no está afiliado a ningún súper, banco ni billetera. <a href="/acerca.html">Cómo funciona y privacidad</a>.</p>
 </div>

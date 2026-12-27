@@ -105,7 +105,7 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
     const crear = modo === 'crear';
     body.innerHTML = `<div class="auth">
       <h2 id="authTitle">${crear ? 'Creá tu cuenta' : 'Ingresá a deelo'}</h2>
-      <p>Guardá tus bancos y tarjetas para verlos en el celular y en la compu. Es gratis y opcional.</p>
+      <p>Guardá tus bancos y tarjetas para verlos en el celular y en la compu. Es opcional.</p>
       <button class="gbtn" id="aG">${G}Continuar con Google</button>
       <div class="or">o con tu mail</div>
       <form id="aForm" class="auth" style="gap:10px" novalidate>

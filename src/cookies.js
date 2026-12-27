@@ -1,6 +1,7 @@
 // Aviso de cookies de las estadísticas (Google Analytics), en la app, las páginas para Google y el aviso legal.
 // Se avisa una vez y se puede rechazar. Lo elegido queda en este navegador ('deelo-cookies': 'si' o 'no') y se
-// cambia desde el aviso legal. Quien rechaza no tiene Google Analytics; GoatCounter, sin cookies, sigue contando visitas.
+// cambia desde el aviso legal. Google Analytics se carga recién cuando la
+// persona acepta (evento 'deelo:cookies'); GoatCounter, sin cookies, cuenta las visitas igual.
 (() => {
   const KEY = 'deelo-cookies', GA = 'G-K91SZSCVKH';
   const leer = () => { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
@@ -11,12 +12,13 @@
       for (const d of ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')]) document.cookie = n + '=; Max-Age=0; path=/' + d;
     });
     pintarEstado();
+    window.dispatchEvent(new Event('deelo:cookies'));
   };
   function pintarEstado() {
     const e = document.getElementById('cookiesEstado'); if (!e) return;
     const v = leer();
-    e.textContent = v === 'no' ? 'Hoy están rechazadas en este navegador.' : 'Hoy están permitidas en este navegador.';
-    document.querySelectorAll('[data-cookies]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cookies === (v === 'no' ? 'no' : 'si'))));
+    e.textContent = v === 'no' ? 'Hoy están rechazadas en este navegador.' : v === 'si' ? 'Hoy están permitidas en este navegador.' : 'Todavía no elegiste: no se usan hasta que las permitas.';
+    document.querySelectorAll('[data-cookies]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cookies === v)));
   }
   document.addEventListener('click', ev => {
     const b = ev.target.closest && ev.target.closest('[data-cookies]'); if (!b) return;
