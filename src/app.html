@@ -531,7 +531,6 @@ details.others[open] summary{margin-bottom:10px}
 .px.na{opacity:1}
 .prod .ph .aho{color:var(--green-text);font-weight:600;font-size:13px}
 .px .w .why:empty{display:none}
-.pxMas{width:100%;border:0;border-top:1px solid var(--rule);background:none;padding:5px 14px;font:inherit;font-size:13.5px;line-height:20px;font-weight:600;color:var(--green-text);cursor:pointer}
 .rkTop{background:var(--green-soft);border:1.5px solid var(--green);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
 .rkT{display:flex;align-items:center;gap:10px;width:100%;font-size:20px}.rkP{margin-left:auto;font-size:28px;font-weight:800;letter-spacing:-.02em;color:var(--green-text)}
 .rkA{font-size:15px;color:var(--ink)}
@@ -876,7 +875,7 @@ body[data-vista="mas"] #foot{display:none}
     <div class="pxFiltros" id="pxFiltros" hidden>
       <div class="pxFG"><span class="pxFL">Tipo de producto</span><div class="fscroll" id="pxCats" role="group" aria-label="Tipo de producto"></div></div>
       <div class="pxFG"><span class="pxFL">Supermercados</span><div class="fscroll" id="pxSups" role="group" aria-label="Supermercados"></div></div>
-      <div class="pxFG"><span class="pxFL">Súper por producto · los más baratos</span><div class="fscroll" id="pxCuantos" role="group" aria-label="Cuántos súper mostrar por producto"></div></div>
+      <div class="pxFG"><span class="pxFL">Cuántos súper ver por producto</span><div class="fscroll" id="pxCuantos" role="group" aria-label="Cuántos súper mostrar por producto"></div></div>
     </div>
     <div id="pxNote"></div>
     <div class="col" style="gap:10px" id="pxList"></div>
@@ -3529,7 +3528,7 @@ body[data-vista="mas"] #foot{display:none}
     const head = pxEsc ? `<div class="escBanner"><span>📷 Producto escaneado</span><button class="linkBtn" type="button" data-esc-limpiar>Ver todos</button><button class="linkBtn" type="button" data-esc-otra>Escanear otro</button></div>` : !q.length && !pxCat ? `<h3 style="font-size:15px">Donde más conviene comparar</h3>` : `<p class="muted" style="font-size:13px">${total} ${total === 1 ? 'producto' : 'productos'}${total > 40 ? ' · mostramos los primeros 40, afiná la búsqueda' : ''}</p>`;
     document.getElementById('pxList').innerHTML = head + (list.length ? list.map(p => {
       // Al escanear se ven todos: quien está en el súper busca el suyo.
-      const fs = filas(p), ver = pxEsc || pxAbiertos.has(p.e) || !pxCuantos ? fs.length : pxCuantos, ok = fs, best = ok[0], worst = ok[ok.length-1];
+      const fs = filas(p), ver = pxEsc || !pxCuantos ? fs.length : pxCuantos, ok = fs, best = ok[0], worst = ok[ok.length-1];
       // Ahorro en el súper más conveniente: su precio original (el tachado) menos lo que pagás ahí.
       const orig = best ? (best.lista || best.precio) : 0; // precio original, sin oferta del súper ni promo
       const ahorro = best ? orig - best.fin : 0;
@@ -3537,13 +3536,13 @@ body[data-vista="mas"] #foot{display:none}
           <span class="w">${sbadge(x.s)}<span>${esc(D.supers[x.s].n)}${x === best ? '<span class="tag">Más barato</span>' : ''}<span class="why${x.pr || x.lista ? '' : ' off'}"${x.via ? ` title="Con ${esc(x.via.map(b => D.entidades[b].n).join(', '))}"` : ''}>${!x.disp ? '' : (x.pr ? `−${x.pr.pct}% con ${esc(entName(x.pr))}` : x.lista ? `Oferta −${Math.floor((1 - x.precio / x.lista) * 100 + 0.05)}%` : '') }</span>${x.disp && x.m ? `<span class="why multi">${esc(x.m.t)}: ${fmt(x.m.u)} c/u${/^llevando/i.test(x.m.t) ? '' : ' llevando ' + x.m.n}${x.m.h ? ` · hasta el ${Number(x.m.h.slice(8))}/${Number(x.m.h.slice(5,7))}` : ''}</span>` : ''}</span></span>
           <span class="pr"><b>${fmt(x.fin)}</b>${x.pr || x.lista ? `<s>${fmt(x.lista || x.precio)}</s>` : ''}</span></a>`;
       return `<article class="prod"><div class="ph">${p.i ? `<img src="${esc(p.i.replace(/(\/ids\/\d+)\//, '$1-120-120/'))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span class="ni"><b>${esc(p.n)}</b>${ahorro >= 1 ? `<small class="aho" title="En ${esc(D.supers[best.s].n)}: ${fmt(orig)} → ${fmt(best.fin)}">Ahorrás ${fmt(ahorro)}</small>` : ''}</span><span class="phR">${qtyCtrl(p.e)}</span></div>
-        ${fs.slice(0, ver).map(row).join('')}${ver < fs.length ? `<button class="pxMas" type="button" data-pxmas="${esc(p.e)}">Ver los ${fs.length} súper</button>` : ''}<div class="pxPie">${(() => { const n = similares(p).length; return n ? `<button class="vsBtn" data-vs="${esc(p.e)}" type="button"><b>VS</b> similares ${lim().vs === 0 ? '<span class="pro">Plus</span>' : `<span>${n}</span>`}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>` : ''; })()}${hsBtnHTML(p)}</div></article>`;
+        ${fs.slice(0, ver).map(row).join('')}<div class="pxPie">${(() => { const n = similares(p).length; return n ? `<button class="vsBtn" data-vs="${esc(p.e)}" type="button"><b>VS</b> similares ${lim().vs === 0 ? '<span class="pro">Plus</span>' : `<span>${n}</span>`}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>` : ''; })()}${hsBtnHTML(p)}</div></article>`;
     }).join('') : (!q.length && !pxCat && Object.keys(PX.supers).filter(miSuper).length < 2 ? `<div class="empty">Para comparar, marcá al menos 2 súper en <button class="linkBtn" data-go="tarjetas">Mi billetera</button>, o buscá un producto.</div>` : `<div class="empty">No encontramos ese producto. Probá con otra palabra, por ejemplo la marca.</div>`));
   }
   // Filtros de Precios: se muestran u ocultan con un botón; se recuerda la elección en este dispositivo.
   let pxFAbiertos = store.get('deelo-px-filtros', false);
   // Cuántos súper mostrar por producto (0 = todos). Se recuerda en este dispositivo. (Clave nueva: antes "Todos" era lo habitual y ahora son 3.)
-  let pxCuantos = store.get('deelo-px-ver', 3); const pxAbiertos = new Set() /* productos con todos los súper a la vista */;
+  let pxCuantos = store.get('deelo-px-ver', 3);
   let pxEsc = null; // producto escaneado (EAN): Precios muestra solo ese
   function pintarFiltrosBtn(){
     const n = (pxCat ? 1 : 0) + ((P.supers && P.supers.length) ? 1 : 0) + (pxCuantos !== 3 ? 1 : 0);
@@ -3617,7 +3616,6 @@ body[data-vista="mas"] #foot{display:none}
   document.getElementById('view-precios').addEventListener('click', ev => {
     const c = ev.target.closest('[data-pc]'); if(c){ pxCat = c.dataset.pc; renderPrecios(); return; }
     const xs = ev.target.closest('[data-pxs]'); if(xs){ const k = xs.dataset.pxs; if(!k) P.supers = []; else { const cur = (P.supers && P.supers.length) ? P.supers : []; P.supers = cur.includes(k) ? cur.filter(x => x !== k) : [...cur, k]; } save(); renderSupPrefs(); renderAll(); return; }
-    const ms = ev.target.closest('[data-pxmas]'); if(ms){ pxAbiertos.add(ms.dataset.pxmas); renderPrecios(); return; }
     const cu = ev.target.closest('[data-pcu]'); if(cu){ pxCuantos = Number(cu.dataset.pcu); store.set('deelo-px-ver', pxCuantos); renderPrecios(); return; }
     const d = ev.target.closest('[data-pd]'); if(d){ const [y,m,dd] = d.dataset.pd.split('-').map(Number); pxDay = new Date(y, m-1, dd); renderPrecios(); }
   });
@@ -4760,7 +4758,7 @@ body[data-vista="mas"] #foot{display:none}
     {v:'hoy', el:'#hero', t:'Lo mejor del día', d:'Dónde y con qué pagar ese día, y cuánto ahorrás en pesos según lo que gastes.', grupo:'Conocé deelo'},
     {v:'precios', el:'#pxScan', t:'¿Estás en el súper? Escaneá', d:'Tocá acá, apuntá al código de barras y mirá al instante si ese producto está más barato en otro súper.', grupo:'Conocé deelo'},
     {v:'precios', el:'.pxSearch', t:'O buscalo por nombre', d:'Te mostramos el precio en cada súper, del más barato al más caro, con tus descuentos.', grupo:'Conocé deelo'},
-    {v:'precios', el:'#pxList .prod', alto:true, t:'Dónde te conviene', d:'Arriba, el más barato, con tu tarjeta o la oferta del súper. Tocá "Ver los súper" para comparar todos.', grupo:'Conocé deelo'},
+    {v:'precios', el:'#pxList .prod', alto:true, t:'Dónde te conviene', d:'Arriba, el más barato, con tu tarjeta o la oferta del súper. En "Filtros" elegís cuántos súper ver.', grupo:'Conocé deelo'},
     {v:'precios', el:'.vsBtn', t:'VS similares', d:'Compará con otras marcas, misma presentación.', grupo:'Conocé deelo'},
     {v:'precios', el:'#pxList [data-cadd]', t:'Sumá al carrito', d:'Agregá los productos que vas a comprar.', grupo:'Conocé deelo'},
     {v:'carrito', el:'#view-carrito .secHead', t:'Tu carrito', d:'Te decimos en qué súper conviene hacer toda la compra. Guardala como lista para reusarla y tildarla en el súper.', grupo:'Conocé deelo'},
