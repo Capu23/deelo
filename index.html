@@ -737,7 +737,7 @@ body[data-vista="mas"] #foot{display:none}
 .intro .iP{animation:iTra .2s .55s ease-in-out both paused}
 .intro b{animation:iNom .2s .68s ease-out both paused}
 .intro.va svg g,.intro.va svg path,.intro.va b{animation-play-state:running}
-.intro.va{animation:iFin .2s 1s ease-in forwards}
+.intro.va{animation:iFin .2s 1.2s ease-in forwards}
 @keyframes iPop{from{transform:scale(0)}}
 @keyframes iMed{from{transform:translate(-6.5px,8px)}}
 @keyframes iAtr{from{transform:translate(-13.5px,15px)}}
@@ -759,7 +759,7 @@ body[data-vista="mas"] #foot{display:none}
   el.hidden = false;
   const fuera = () => el.remove();
   let ya = false;
-  const arrancar = () => { if (ya) return; ya = true; el.classList.add('va'); setTimeout(fuera, 1230); };
+  const arrancar = () => { if (ya) return; ya = true; el.classList.add('va'); setTimeout(fuera, 1430); };
   el.addEventListener('click', fuera);
   document.addEventListener('DOMContentLoaded', () => requestAnimationFrame(() => requestAnimationFrame(arrancar)));
   setTimeout(arrancar, 1200);
