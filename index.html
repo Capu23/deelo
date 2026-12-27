@@ -122,7 +122,7 @@ body.conLista{overflow:hidden}
 .vsBtn:hover{background:var(--sunk)}
 .pxPie{display:flex;border-top:1px solid var(--rule)}
 .pxPie:empty{display:none}
-.pxPie .vsBtn{border-top:0;flex:1;min-width:0}
+.pxPie .vsBtn{border-top:0;flex:1;min-width:0;padding-top:6.5px;padding-bottom:6.5px}
 .pxPie .vsBtn + .vsBtn{border-left:1px solid var(--rule)}
 .hsBtn{gap:7px}.hsBtn svg{color:var(--green-text)}
 .hsBtn span{margin-left:auto}
@@ -501,7 +501,7 @@ details.others[open] summary{margin-bottom:10px}
 .tile.none b{color:var(--ink3)}
 
 /* ---------- precios ---------- */
-.pxTop{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.pxTop{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}.pxTop .pxSearch{grid-column:1/-1}
 .pxTop .pxSearch,.pxTop #pxDays{align-self:stretch;min-width:0}
 .pxFBtn{flex:none;display:flex;align-items:center;gap:7px;border:1px solid var(--rule);background:var(--paper);border-radius:999px;padding:7px 14px;font-weight:600;font-size:13.5px;color:var(--ink);cursor:pointer;white-space:nowrap}
 .pxFBtn .ch{width:14px;height:14px;transition:transform .15s}
@@ -531,7 +531,7 @@ details.others[open] summary{margin-bottom:10px}
 .escBanner{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:var(--green-soft);border-radius:var(--r-sm);padding:10px 12px;font-size:14px;font-weight:600}
 .escBanner span{margin-right:auto}
 .prod{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
-.prod .ph{display:flex;gap:12px;align-items:center;padding:12px 14px}
+.prod .ph{display:flex;gap:12px;align-items:center;padding:9px 14px}
 .prod .ph img{width:56px;height:56px;object-fit:contain;border-radius:10px;background:#fff;flex:none}
 .prod .ph .ni{min-width:0}
 .prod .ph b{display:block;font-size:14.5px;line-height:1.3}
@@ -539,7 +539,7 @@ details.others[open] summary{margin-bottom:10px}
 .prod .save{margin-left:auto;text-align:right;flex:none;font-size:12px;color:var(--ink2)}
 .prod .save b{color:var(--green-text);font-size:14px}
 .prod .save small{font-size:11px;color:var(--ink3)}
-.px{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 14px;border-top:1px solid var(--rule);text-decoration:none;color:inherit}
+.px{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:6px 14px;line-height:1.4;border-top:1px solid var(--rule);text-decoration:none;color:inherit}
 .px:hover{background:var(--sunk)}
 .px .w{display:flex;align-items:center;gap:8px;min-width:0;font-weight:600;font-size:14px}
 .px .w>span{min-width:0}
@@ -554,6 +554,21 @@ details.others[open] summary{margin-bottom:10px}
 .px.best .pr b{color:var(--green-text)}
 .px .tag{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;background:var(--green-soft);color:var(--green-text);border-radius:999px;padding:2px 7px;margin-left:4px}
 .px.na{opacity:1}
+.prod .ph .aho{color:var(--green-text);font-weight:600;font-size:13px}
+.px .w .why:empty{display:none}
+.pxMas{width:100%;border:0;border-top:1px solid var(--rule);background:none;padding:5px 14px;font:inherit;font-size:13.5px;line-height:20px;font-weight:600;color:var(--green-text);cursor:pointer}
+.rkTop{background:var(--green-soft);border:1.5px solid var(--green);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.rkT{display:flex;align-items:center;gap:10px;width:100%;font-size:20px}.rkP{margin-left:auto;font-size:28px;font-weight:800;letter-spacing:-.02em;color:var(--green-text)}
+.rkA{font-size:15px;color:var(--ink)}
+.rkC{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:13px;font-weight:500}.rkC:empty{display:none}.rkC .g{color:var(--green-text)}.rkC .w{color:var(--warn)}
+.rkCh{width:18px;height:18px;color:var(--ink3);flex:none;transition:transform .15s}details[open]>summary .rkCh{transform:rotate(180deg)}
+.rkDet{width:100%}.rkDet summary{display:inline-flex;align-items:center;gap:4px;font-size:13.5px;font-weight:600;color:var(--ink2);cursor:pointer;list-style:none}
+.rkRest{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.rkRest details+details{border-top:1px solid var(--rule)}.rkRest summary{display:flex;align-items:center;gap:10px;padding:12px 14px;cursor:pointer;list-style:none}
+.rkRest summary::-webkit-details-marker,.rkDet summary::-webkit-details-marker{display:none}
+.rkRest .n{flex:1;min-width:0;font-weight:600;font-size:15px}.rkRest summary>b{font-size:16px}
+.rkRest .in{padding:0 14px 14px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.rkTop .d,.rkRest .d{display:flex;flex-direction:column;gap:3px;font-size:13px;line-height:1.45;color:var(--ink2)}.rkDet .d{margin-top:8px}.rkTop .d .g,.rkRest .d .g{color:var(--green-text)}.rkTop .d .w,.rkRest .d .w{color:var(--warn)}
 .pxMore{border:0;background:none;color:var(--green-text);font-weight:600;font-size:13px;padding:10px 14px;cursor:pointer;width:100%;text-align:left;border-top:1px solid var(--rule)}
 
 /* ---------- carrito ---------- */
@@ -576,10 +591,10 @@ details.others[open] summary{margin-bottom:10px}
 .rk .d{grid-column:1/-1;font-size:13px;color:var(--ink2);display:flex;flex-direction:column;gap:2px}
 .rk .d .g{color:var(--green-text);font-weight:600}
 .rk .d .w{color:var(--warn)}
-.rk .mapa{grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;gap:6px;margin-top:6px;padding:7px 12px;border:1px solid var(--rule);border-radius:999px;font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;background:var(--paper)}
-.rk .mapa:hover{background:var(--sunk)}
-.rk .mapa svg{width:16px;height:16px;color:var(--green-text)}
-.rk button.mapa,button.cpSuc{font:inherit;cursor:pointer}
+:is(.rk,.rkTop,.rkRest) .mapa{grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;gap:6px;margin-top:6px;padding:7px 12px;border:1px solid var(--rule);border-radius:999px;font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;background:var(--paper)}
+:is(.rk,.rkTop,.rkRest) .mapa:hover{background:var(--sunk)}
+:is(.rk,.rkTop,.rkRest) .mapa svg{width:16px;height:16px;color:var(--green-text)}
+.rk button.mapa,.rkTop button.mapa,.rkRest button.mapa,button.cpSuc{font:inherit;cursor:pointer}
 .cpSuc{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid var(--rule);border-radius:999px;font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;background:var(--paper)}
 .cpSuc svg{flex:none;width:15px;height:15px;color:var(--green-text)}
 .tope{display:flex;flex-direction:column;gap:6px;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r-sm);padding:10px 12px}
@@ -899,7 +914,7 @@ body[data-vista="mas"] #foot{display:none}
   <main id="view-carrito" class="col" style="gap:16px" hidden>
     <div class="secHead">
       <div class="col" style="gap:4px"><h2>Tu carrito</h2><p class="muted" style="font-size:13.5px" id="cxSub"></p></div>
-      <button class="btn ghost" id="cxVaciar" hidden>Vaciar</button>
+      <button class="linkBtn" id="cxVaciar" hidden>Vaciar</button>
     </div>
     <section class="col" style="gap:10px" id="cxListas" aria-label="Mis listas" hidden></section>
     <div class="fscroll" id="cxDays" role="group" aria-label="Día de compra"></div>
@@ -3541,27 +3556,28 @@ body[data-vista="mas"] #foot{display:none}
     const total = list.length; list = list.slice(0, 40);
     const head = pxEsc ? `<div class="escBanner"><span>📷 Producto escaneado</span><button class="linkBtn" type="button" data-esc-limpiar>Ver todos</button><button class="linkBtn" type="button" data-esc-otra>Escanear otro</button></div>` : !q.length && !pxCat ? `<h3 style="font-size:15px">Donde más conviene comparar</h3>` : `<p class="muted" style="font-size:13px">${total} ${total === 1 ? 'producto' : 'productos'}${total > 40 ? ' · mostramos los primeros 40, afiná la búsqueda' : ''}</p>`;
     document.getElementById('pxList').innerHTML = head + (list.length ? list.map(p => {
-      const fs = filas(p), ok = fs, best = ok[0], worst = ok[ok.length-1];
+      // Al escanear se ven todos: quien está en el súper busca el suyo.
+      const fs = filas(p), ver = pxEsc || pxAbiertos.has(p.e) || !pxCuantos ? fs.length : pxCuantos, ok = fs, best = ok[0], worst = ok[ok.length-1];
       // Ahorro en el súper más conveniente: su precio original (el tachado) menos lo que pagás ahí.
       const orig = best ? (best.lista || best.precio) : 0; // precio original, sin oferta del súper ni promo
       const ahorro = best ? orig - best.fin : 0;
       const row = (x, i) => `<a class="px${x === best ? ' best' : ''}${x.disp ? '' : ' na'}" href="${esc(/^https?:/.test(x.slug) ? x.slug : PX.supers[x.s] + '/' + x.slug + '/p')}" target="_blank" rel="noopener">
-          <span class="w">${sbadge(x.s)}<span>${esc(D.supers[x.s].n)}${x === best ? '<span class="tag">Más barato</span>' : ''}<span class="why${x.pr || x.lista ? '' : ' off'}"${x.via ? ` title="Con ${esc(x.via.map(b => D.entidades[b].n).join(', '))}"` : ''}>${!x.disp ? '' : (x.pr ? `−${x.pr.pct}% con ${esc(entName(x.pr))}` : x.lista ? `Oferta del súper −${Math.floor((1 - x.precio / x.lista) * 100 + 0.05)}%${x.pierde ? ` · mejor que tu −${x.pierde.pct}%` : ''}` : '') || (x.m ? '' : hasProfile() ? 'Sin descuento' : '')}</span>${x.disp && x.m ? `<span class="why multi">${esc(x.m.t)}: ${fmt(x.m.u)} c/u${/^llevando/i.test(x.m.t) ? '' : ' llevando ' + x.m.n}${x.m.h ? ` · hasta el ${Number(x.m.h.slice(8))}/${Number(x.m.h.slice(5,7))}` : ''}</span>` : ''}</span></span>
+          <span class="w">${sbadge(x.s)}<span>${esc(D.supers[x.s].n)}${x === best ? '<span class="tag">Más barato</span>' : ''}<span class="why${x.pr || x.lista ? '' : ' off'}"${x.via ? ` title="Con ${esc(x.via.map(b => D.entidades[b].n).join(', '))}"` : ''}>${!x.disp ? '' : (x.pr ? `−${x.pr.pct}% con ${esc(entName(x.pr))}` : x.lista ? `Oferta −${Math.floor((1 - x.precio / x.lista) * 100 + 0.05)}%` : '') }</span>${x.disp && x.m ? `<span class="why multi">${esc(x.m.t)}: ${fmt(x.m.u)} c/u${/^llevando/i.test(x.m.t) ? '' : ' llevando ' + x.m.n}${x.m.h ? ` · hasta el ${Number(x.m.h.slice(8))}/${Number(x.m.h.slice(5,7))}` : ''}</span>` : ''}</span></span>
           <span class="pr"><b>${fmt(x.fin)}</b>${x.pr || x.lista ? `<s>${fmt(x.lista || x.precio)}</s>` : ''}</span></a>`;
-      return `<article class="prod"><div class="ph">${p.i ? `<img src="${esc(p.i.replace(/(\/ids\/\d+)\//, '$1-120-120/'))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span class="ni"><b>${esc(p.n)}</b><small>${esc(p.c)}</small></span><span class="phR">${ahorro >= 1 ? `<span class="save" title="En ${esc(D.supers[best.s].n)}: ${fmt(orig)} → ${fmt(best.fin)}">Ahorrás<br><b>${fmt(ahorro)}</b></span>` : ''}${qtyCtrl(p.e)}</span></div>
-        ${fs.slice(0, pxCuantos || fs.length).map(row).join('')}<div class="pxPie">${(() => { const n = similares(p).length; return n ? `<button class="vsBtn" data-vs="${esc(p.e)}" type="button"><b>VS</b> similares ${lim().vs === 0 ? '<span class="pro">Plus</span>' : `<span>${n}</span>`}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>` : ''; })()}${hsBtnHTML(p)}</div></article>`;
+      return `<article class="prod"><div class="ph">${p.i ? `<img src="${esc(p.i.replace(/(\/ids\/\d+)\//, '$1-120-120/'))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span class="ni"><b>${esc(p.n)}</b>${ahorro >= 1 ? `<small class="aho" title="En ${esc(D.supers[best.s].n)}: ${fmt(orig)} → ${fmt(best.fin)}">Ahorrás ${fmt(ahorro)}</small>` : ''}</span><span class="phR">${qtyCtrl(p.e)}</span></div>
+        ${fs.slice(0, ver).map(row).join('')}${ver < fs.length ? `<button class="pxMas" type="button" data-pxmas="${esc(p.e)}">Ver los ${fs.length} súper</button>` : ''}<div class="pxPie">${(() => { const n = similares(p).length; return n ? `<button class="vsBtn" data-vs="${esc(p.e)}" type="button"><b>VS</b> similares ${lim().vs === 0 ? '<span class="pro">Plus</span>' : `<span>${n}</span>`}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>` : ''; })()}${hsBtnHTML(p)}</div></article>`;
     }).join('') : (!q.length && !pxCat && Object.keys(PX.supers).filter(miSuper).length < 2 ? `<div class="empty">Para comparar, marcá al menos 2 súper en <button class="linkBtn" data-go="tarjetas">Mi billetera</button>, o buscá un producto.</div>` : `<div class="empty">No encontramos ese producto. Probá con otra palabra, por ejemplo la marca.</div>`));
   }
   // Filtros de Precios: se muestran u ocultan con un botón; se recuerda la elección en este dispositivo.
   let pxFAbiertos = store.get('deelo-px-filtros', false);
   // Cuántos súper mostrar por producto (0 = todos). Se recuerda en este dispositivo.
-  let pxCuantos = store.get('deelo-px-cuantos', 0);
+  let pxCuantos = store.get('deelo-px-cuantos', 3); const pxAbiertos = new Set() /* productos con todos los súper a la vista */;
   let pxEsc = null; // producto escaneado (EAN): Precios muestra solo ese
   function pintarFiltrosBtn(){
-    const n = (pxCat ? 1 : 0) + ((P.supers && P.supers.length) ? 1 : 0) + (pxCuantos ? 1 : 0);
+    const n = (pxCat ? 1 : 0) + ((P.supers && P.supers.length) ? 1 : 0) + (pxCuantos !== 3 ? 1 : 0);
     const b = document.getElementById('pxFBtn');
     b.setAttribute('aria-expanded', pxFAbiertos);
-    b.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="t">${pxFAbiertos ? 'Ocultar filtros' : 'Ver filtros'}</span>${n ? `<span class="n" aria-label="${n} activos">${n}</span>` : ''}<svg class="ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`;
+    b.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="t">${pxFAbiertos ? 'Ocultar' : 'Filtros'}</span>${n ? `<span class="n" aria-label="${n} activos">${n}</span>` : ''}<svg class="ch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`;
     b.setAttribute('aria-label', (pxFAbiertos ? 'Ocultar filtros' : 'Ver filtros') + (n ? `, ${n} activos` : ''));
     document.getElementById('pxFiltros').hidden = !pxFAbiertos;
   }
@@ -3629,6 +3645,7 @@ body[data-vista="mas"] #foot{display:none}
   document.getElementById('view-precios').addEventListener('click', ev => {
     const c = ev.target.closest('[data-pc]'); if(c){ pxCat = c.dataset.pc; renderPrecios(); return; }
     const xs = ev.target.closest('[data-pxs]'); if(xs){ const k = xs.dataset.pxs; if(!k) P.supers = []; else { const cur = (P.supers && P.supers.length) ? P.supers : []; P.supers = cur.includes(k) ? cur.filter(x => x !== k) : [...cur, k]; } save(); renderSupPrefs(); renderAll(); return; }
+    const ms = ev.target.closest('[data-pxmas]'); if(ms){ pxAbiertos.add(ms.dataset.pxmas); renderPrecios(); return; }
     const cu = ev.target.closest('[data-pcu]'); if(cu){ pxCuantos = Number(cu.dataset.pcu); store.set('deelo-px-cuantos', pxCuantos); renderPrecios(); return; }
     const d = ev.target.closest('[data-pd]'); if(d){ const [y,m,dd] = d.dataset.pd.split('-').map(Number); pxDay = new Date(y, m-1, dd); renderPrecios(); }
   });
@@ -3728,7 +3745,7 @@ body[data-vista="mas"] #foot{display:none}
     document.getElementById('cxDays').innerHTML = items.length ? days.map(d => `<button class="fchip plain" data-cd="${iso(d)}" aria-pressed="${iso(d)===iso(cxDay)}">${iso(d)===iso(TODAY) ? 'Hoy' : DC[isoDow(d)] + ' ' + d.getDate()}</button>`).join('') : '';
     const semEl = document.getElementById('cxSemana');
     semEl.hidden = !items.length;
-    if(items.length) semEl.innerHTML = `<button class="siCard" type="button" data-semana-ideal><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></span><span class="masTx"><b>Armá tu semana ideal${lim().semana ? '' : ' <span class="proTag">Pro</span>'}</b><small>Repartí la compra entre los mejores días y súper de la semana con tus tarjetas.</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>`;
+    if(items.length) semEl.innerHTML = `<button class="siCard" type="button" data-semana-ideal><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></span><span class="masTx"><b>Armá tu semana ideal${lim().semana ? '' : ' <span class="proTag">Pro</span>'}</b><small>Repartí la compra entre los mejores días.</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>`;
     const rank = document.getElementById('cxRank'), lista = document.getElementById('cxItems');
     if(!items.length){
       rank.innerHTML = `<div class="empty">Buscá productos en <b>Precios</b> y tocá <b>+ Carrito</b>. Acá te decimos en qué súper te conviene hacer toda la compra. Después podés guardarlo como lista para reusarlo.<br><br><button class="btn green" data-go="precios">Ir a Precios</button></div>`;
@@ -3743,23 +3760,30 @@ body[data-vista="mas"] #foot{display:none}
       items.forEach(x => { const r = x.p.p[s]; if(r && r[2]){ const [pr0, li0, m0] = conPromo(r, cxDay), st = costo(r, x.q); sub += st; filasS.push({st, base: (li0 || pr0) * x.q, oferta: li0 > 0 || (m0 && x.q >= m0.n)}); if(m0 && x.q >= m0.n) promosQ.push(x.p.n); tiene++; } else faltan.push(x.p.n); });
       // Descuento del banco y oferta del súper no se suman: en cada producto en oferta se queda lo que más conviene.
       const pr0 = mejorPromoTotal(s, cxDay, filasS.reduce((a,f) => a + f.base, 0));
-      if(!pr0) return {s, sub, tiene, faltan, promosQ, pr: null, fin: sub};
+      const base = filasS.reduce((a,f) => a + f.base, 0);
+      if(!pr0) return {s, base, sub, tiene, faltan, promosQ, pr: null, fin: sub};
       const pierde = pr0.pr;
       let B = 0, resto = 0;
       filasS.forEach(f => { if(!f.oferta || f.base * (1 - pr0.pr.pct/100) < f.st) B += f.base; else resto += f.st; });
       const pr = B > 0 ? mejorPromoTotal(s, cxDay, B) : null;
-      return {s, sub, tiene, faltan, promosQ, pr, pierde: resto > 0 ? pierde : null, fin: resto + B - (pr ? pr.v : 0)};
+      return {s, base, sub, tiene, faltan, promosQ, pr, pierde: resto > 0 ? pierde : null, fin: resto + B - (pr ? pr.v : 0)};
     }).filter(r => r.tiene).sort((a,b) => (b.tiene - a.tiene) || (a.fin - b.fin));
     const best = res[0];
     medirCarrito(best, items.length);
     const fmtPr = r => r.pr ? `${r.pierde ? `<span>En los productos en oferta se usa la oferta del súper (no se suma con el banco).</span>` : ''}<span class="g">−${fmt(r.pr.v)} con ${esc(entName(r.pr.pr))}${r.pr.via ? ' (' + esc(r.pr.via.map(b => D.entidades[b].n).join(', ')) + ')' : ''} · ${r.pr.pr.pct}%${r.pr.cap ? ', llegás al tope' : ''}</span>` : (r.pierde ? `<span>Las ofertas del súper te convienen más que tu −${r.pierde.pct}% con ${esc(entName(r.pierde))} (no se suman)</span>` : hasProfile() && hasProfile() ? '<span>Sin descuento con tus tarjetas ese día</span>' : '');
-    rank.innerHTML = notaCoto() + res.map((r,i) => `<div class="rk${i === 0 ? ' best' : ''}">
-        <span class="t">${sbadge(r.s,'lg')}<span>${esc(D.supers[r.s].n)}${i === 0 ? ' <span class="tag" style="font-size:10.5px;font-weight:700;text-transform:uppercase;background:var(--green-soft);color:var(--green-text);border-radius:999px;padding:2px 7px">Más conveniente</span>' : ''}</span></span>
-        <span class="tot"><b>${fmt(r.fin)}</b>${r.pr ? `<s>${fmt(r.sub)}</s>` : ''}</span>
-        <span class="d">${fmtPr(r)}${r.pr && r.pr.pr.tope && r.pr.pr.tope.p && ['mes','semana'].includes(r.pr.pr.tope.p) ? `<span class="muted">El tope de ${fmt(r.pr.pr.tope.m)} es por ${r.pr.pr.tope.p}: se comparte con otras compras.</span>` : ''}${r.pr && r.pr.pr.min ? `<span class="muted">Compra mínima ${fmt(r.pr.pr.min)}.</span>` : ''}${r.promosQ.length ? `<span class="g">Incluye promo por cantidad en ${esc(r.promosQ.slice(0,2).join(', '))}${r.promosQ.length > 2 ? ' y ' + (r.promosQ.length - 2) + ' más' : ''}</span>` : ''}
-          ${r.faltan.length ? `<span class="w">Tiene ${r.tiene} de ${items.length} · falta: ${esc(r.faltan.slice(0,3).join(', '))}${r.faltan.length > 3 ? ' y ' + (r.faltan.length - 3) + ' más' : ''}</span>` : `<span>${items.length === 1 ? 'Tiene el producto' : `Tiene los ${items.length} productos`}</span>`}</span>
-        ${sucHTML(r.s, 'mapa')}
-      </div>`).join('');
+    // A la vista: súper, total y lo que cambia la decisión (qué falta, compra mínima). El resto, al tocar.
+    const corto = r => r.pr ? `<span class="g">−${r.pr.pr.pct}% con ${esc(entName(r.pr.pr))}</span>` : r.pierde || r.sub < r.base - 1 ? '<span class="g">Con ofertas del súper</span>' : '';
+    const ojo = r => (r.faltan.length ? `<span class="w">Falta${r.faltan.length > 1 ? 'n ' + r.faltan.length + ' productos' : ' 1 producto'}</span>` : '') + (r.pr && r.pr.pr.min ? `<span class="w">Compra mínima ${fmt(r.pr.pr.min)}</span>` : '');
+    const detalle = r => `<span class="d">${fmtPr(r)}${r.pr && r.pr.pr.tope && r.pr.pr.tope.p && ['mes','semana'].includes(r.pr.pr.tope.p) ? `<span class="muted">El tope de ${fmt(r.pr.pr.tope.m)} es por ${r.pr.pr.tope.p}: se comparte con otras compras.</span>` : ''}${r.promosQ.length ? `<span>Incluye promo por cantidad en ${esc(r.promosQ.slice(0,2).join(', '))}${r.promosQ.length > 2 ? ' y ' + (r.promosQ.length - 2) + ' más' : ''}</span>` : ''}${r.faltan.length ? `<span class="w">Falta: ${esc(r.faltan.slice(0,3).join(', '))}${r.faltan.length > 3 ? ' y ' + (r.faltan.length - 3) + ' más' : ''}</span>` : ''}</span>`;
+    const iguales = res.filter(r => r.tiene === best.tiene), dif = iguales.length > 1 ? iguales[iguales.length - 1].fin - best.fin : 0;
+    const CH = '<svg class="rkCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+    rank.innerHTML = notaCoto() + `<div class="rkTop"><span class="lbl">Te conviene</span>
+        <div class="rkT">${sbadge(best.s,'lg')}<b>${esc(D.supers[best.s].n)}</b><span class="rkP">${fmt(best.fin)}</span></div>
+        ${dif >= 1 ? `<p class="rkA">Pagás <b>${fmt(dif)} menos</b> que en ${esc(D.supers[iguales[iguales.length - 1].s].n)}</p>` : ''}
+        <span class="rkC">${corto(best)}${ojo(best)}</span>
+        ${sucHTML(best.s, 'mapa')}
+        <details class="rkDet"><summary>Ver detalle${CH}</summary>${detalle(best)}</details>
+      </div>` + (res.length > 1 ? `<div class="rkRest">${res.slice(1).map(r => `<details><summary>${sbadge(r.s)}<span class="n">${esc(D.supers[r.s].n)}<span class="rkC">${corto(r)}${ojo(r)}</span></span><b>${fmt(r.fin)}</b>${CH}</summary><div class="in">${detalle(r)}${sucHTML(r.s, 'mapa')}</div></details>`).join('')}</div>` : '');
     // Comprando cada cosa donde está más barata (sin topes)
     let split = 0, donde = new Set(), cubiertos = 0;
     items.forEach(x => {
@@ -3767,8 +3791,8 @@ body[data-vista="mas"] #foot{display:none}
       sups.forEach(s => { const r = x.p.p[s]; if(!r || !r[2]) return; const d = hasProfile() ? mejorDescuento(s, cxDay) : null; const [pr0, li0] = conPromo(r, cxDay), st = costo(r, x.q) / x.q, u = d ? Math.min(st, (li0 || pr0) * (1 - d.pr.pct/100)) : st; if(!mejor || u < mejor.u) mejor = {u, s}; });
       if(mejor){ split += mejor.u * x.q; donde.add(mejor.s); cubiertos++; }
     });
-    if(best && donde.size > 1 && split < best.fin - 1) rank.innerHTML += `<div class="split">Si repartís la compra y llevás cada producto donde está más barato, pagarías <b>${fmt(split)}</b> (en ${[...donde].map(s => esc(D.supers[s].n)).join(', ')}). Es una estimación sin topes: sirve si igual pasás por varios súper.</div>`;
-    rank.innerHTML += `<p class="muted" style="font-size:12px">Precios online del ${PX.actualizado.split('-').reverse().join('/')}${PX.coto && PX.supers.coto && PX.coto.actualizado !== PX.actualizado ? ` (Coto: ${PX.coto.actualizado.split('-').reverse().join('/')})` : ''}; en la sucursal pueden variar. Algunas promos excluyen productos puntuales (carnes, electro, ciertas bodegas).</p>`;
+    if(best && donde.size > 1 && split < best.fin - 1) rank.innerHTML += `<div class="split">Comprando cada cosa donde está más barata: <b>${fmt(split)}</b>, en ${[...donde].map(s => esc(D.supers[s].n)).join(', ')}. Estimado, sin contar topes.</div>`;
+    rank.innerHTML += `<p class="muted" style="font-size:12px">Precios online: en la sucursal pueden variar. Algunas promos excluyen productos.</p>`;
     // Lista de productos
     lista.innerHTML = items.map(x => {
       const desde = Math.min(...Object.entries(x.p.p).filter(([s, r]) => miSuper(s) && r[2]).map(([,r]) => r[0]));
@@ -3796,7 +3820,7 @@ body[data-vista="mas"] #foot{display:none}
     let h = '';
     if(hay){
       if(lsForm) h += `<form class="lsForm" id="lsForm"><label class="sr" for="lsNombre">Nombre de la lista</label><input id="lsNombre" maxlength="40" autocomplete="off" enterkeyhint="done" placeholder="Nombre (ej.: Compra del mes)"><button class="btn green sm" type="submit">Guardar</button><button class="btn ghost sm" type="button" data-ls="cancelar">Cancelar</button></form>`;
-      else h += `<div class="lsBar">${act ? `<span class="muted">Usando la lista <b>${esc(act.n)}</b></span><button class="btn ghost sm" data-ls="actualizar">Guardar cambios</button><button class="btn ghost sm" data-ls="nueva">Guardar como nueva</button>` : `<button class="btn ghost sm" data-ls="nueva">+ Guardar como lista</button>`}<button class="btn ghost sm" data-ls="compartir">Compartir</button>${lsMsg ? `<span class="lsOk" role="status">${esc(lsMsg)}</span>` : ''}</div>`;
+      else h += `<div class="lsBar">${act ? `<span class="muted">Usando la lista <b>${esc(act.n)}</b></span><button class="btn ghost sm" data-ls="actualizar">Guardar cambios</button><button class="btn ghost sm" data-ls="nueva">Guardar como nueva</button>` : `<button class="btn ghost sm" data-ls="nueva">Guardar lista</button>`}<button class="btn ghost sm" data-ls="compartir">Compartir</button>${lsMsg ? `<span class="lsOk" role="status">${esc(lsMsg)}</span>` : ''}</div>`;
     }
     if(L.length) h += `<h3 class="lsTit">Mis listas <small>${L.length} ${L.length === 1 ? 'lista' : 'listas'}</small></h3><div class="lsGrid">${L.map(l => {
         const cc = lsConf && lsConf.id === l.id ? lsConf.tipo : '';
@@ -4764,7 +4788,7 @@ body[data-vista="mas"] #foot{display:none}
     {v:'hoy', el:'#hero', t:'Lo mejor del día', d:'Dónde y con qué pagar ese día, y cuánto ahorrás en pesos según lo que gastes.', grupo:'Conocé deelo'},
     {v:'precios', el:'#pxScan', t:'¿Estás en el súper? Escaneá', d:'Tocá acá, apuntá al código de barras y mirá al instante si ese producto está más barato en otro súper.', grupo:'Conocé deelo'},
     {v:'precios', el:'.pxSearch', t:'O buscalo por nombre', d:'Te mostramos el precio en cada súper, del más barato al más caro, con tus descuentos.', grupo:'Conocé deelo'},
-    {v:'precios', el:'#pxList .prod', alto:true, t:'Dónde te conviene', d:'Todos los súper, del más barato al más caro: arriba, dónde te conviene y con qué tarjeta o promo. Deslizá para verlos todos.', grupo:'Conocé deelo'},
+    {v:'precios', el:'#pxList .prod', alto:true, t:'Dónde te conviene', d:'Arriba, el más barato, con tu tarjeta o la oferta del súper. Tocá "Ver los súper" para comparar todos.', grupo:'Conocé deelo'},
     {v:'precios', el:'.vsBtn', t:'VS similares', d:'Compará con otras marcas, misma presentación.', grupo:'Conocé deelo'},
     {v:'precios', el:'#pxList [data-cadd]', t:'Sumá al carrito', d:'Agregá los productos que vas a comprar.', grupo:'Conocé deelo'},
     {v:'carrito', el:'#view-carrito .secHead', t:'Tu carrito', d:'Te decimos en qué súper conviene hacer toda la compra. Guardala como lista para reusarla y tildarla en el súper.', grupo:'Conocé deelo'},
