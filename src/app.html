@@ -784,7 +784,7 @@ body[data-vista="mas"] #foot{display:none}
     <p class="lSups">Coto · Jumbo · Disco · Vea · Carrefour · Día<br><small>Banco Nación, Provincia, Galicia, Santander, BBVA, Macro, MODO, Mercado Pago, Naranja X, Ualá, Cuenta DNI y muchos más.</small><a class="lTodas" href="/descuentos/">Ver todas las promos de la semana →</a></p>
     <section class="lFaq" id="faq" aria-labelledby="faqTit">
       <h2 id="faqTit">Preguntas frecuentes</h2>
-      <details><summary>¿deelo es gratis?</summary><p>Sí. Podés usar deelo gratis, con o sin cuenta.</p></details>
+      <details><summary>¿Cuánto cuesta deelo?</summary><p>Hoy podés usar todo sin pagar, con o sin cuenta. Más adelante va a haber planes pagos, y te vamos a avisar antes.</p></details>
       <details><summary>¿Necesito crear una cuenta?</summary><p>No. Sin cuenta, lo que elegís queda guardado en tu navegador. Con cuenta (Google o mail), tus tarjetas, súper y listas se guardan y los ves en todos tus dispositivos.</p></details>
       <details><summary>¿De dónde salen las promos y los precios?</summary><p>Las promos salen de las páginas oficiales de cada súper, banco y billetera. Los precios son los de la web de cada súper. Cada promo muestra su fuente.</p></details>
       <details><summary>¿Cada cuánto se actualiza?</summary><p>Todos los días: precios y promos de los 6 súper. Además, cada día comparamos una muestra con las webs de los súper.</p></details>
@@ -793,7 +793,7 @@ body[data-vista="mas"] #foot{display:none}
       <details><summary>¿deelo es de algún súper o banco?</summary><p>No. deelo es independiente y no está afiliado a ningún súper, banco ni billetera.</p></details>
     </section>
     <div class="lFin">
-      <button class="hBtn hP" type="button" id="lEmpezar">Empezar gratis</button>
+      <button class="hBtn hP" type="button" id="lEmpezar">Empezar</button>
       <button class="hSkip" type="button" data-hola-sin-cuenta>Ver las promos de hoy sin cuenta →</button>
     </div>
   </div>
@@ -3035,14 +3035,18 @@ body[data-vista="mas"] #foot{display:none}
   // listas y carritos. No se mandan mails, nombres ni datos de tarjetas. Sin GA_ID no se carga nada.
   // El ID sale de Firebase → Configuración del proyecto → Integraciones → Google Analytics (G-XXXXXXXXXX).
   // Solo en deelo.ar: en el ambiente de prueba no se mide nada.
-  var GA_ID = /(^|\.)deelo\.ar$/.test(location.hostname) && !sinCookies() ? 'G-K91SZSCVKH' : ''; // sinCookies: rechazó el aviso (src/cookies.js)
-  function sinCookies(){ try{ return localStorage.getItem('deelo-cookies') === 'no'; }catch(e){ return false; } }
+  // Y solo si la persona aceptó el aviso de cookies (src/cookies.js): antes de elegir, o si rechazó, no se carga ni se mide.
+  var GA_ID = '';
+  function aceptoCookies(){ try{ return localStorage.getItem('deelo-cookies') === 'si'; }catch(e){ return false; } }
   function ga(){ if(!GA_ID) return; window.dataLayer = window.dataLayer || []; window.dataLayer.push(arguments); }
-  if(GA_ID){
+  function prenderGA(){
+    if(GA_ID || !aceptoCookies() || !/(^|\.)deelo\.ar$/.test(location.hostname)) return;
+    GA_ID = 'G-K91SZSCVKH'; if(prenderGA.listo) return; prenderGA.listo = true;
     const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID; document.head.appendChild(s);
     ga('js', new Date());
     ga('config', GA_ID, {send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false});
   }
+  prenderGA();
   // Evento solo para GA4 (nombres con guion bajo, hasta 40 caracteres).
   function medir(n, params){ try{ ga('event', String(n).replace(/-/g, '_').slice(0, 40), params || {}); }catch(e){} }
   // Configuración del perfil: propiedades del usuario (para cruzar todo lo demás) y, una vez por semana o cuando
@@ -3071,6 +3075,7 @@ body[data-vista="mas"] #foot{display:none}
   }
   window.addEventListener('deelo:sesion', ev => { window.deeloLogin = ev.detail.metodo || (ev.detail.sesion ? 'cuenta' : 'sin_cuenta'); medirPerfilLuego(); });
   setTimeout(medirPerfil, 4000);
+  window.addEventListener('deelo:cookies', () => { if(!aceptoCookies()){ GA_ID = ''; return; } prenderGA(); medir('page_view', {page_title: 'deelo · ' + (location.hash.slice(1) || 'hoy'), page_location: location.href}); medirPerfilLuego(); });
   const hasProfile = () => Object.keys(P.ents).length > 0 || P.jubilado;
 
   function match(pr){
@@ -3280,7 +3285,7 @@ body[data-vista="mas"] #foot{display:none}
     const ver = Object.keys(P.ents).length > 0 && window.deeloSesion === false && !!(window.deeloAuth && window.deeloAuth.abrir) && !(no && Date.now() - no < 14 * 864e5);
     if(ver === !el.hidden) return;
     el.hidden = !ver;
-    el.innerHTML = ver ? `<section class="guardaBill" aria-labelledby="gbT"><div><h2 id="gbT">Guardá tu billetera</h2><p>Creá tu cuenta gratis y no la perdés si cambiás de celular.</p></div><div class="gbB"><button class="btn green" type="button" data-guarda="si">Crear cuenta</button><button class="btn ghost" type="button" data-guarda="no">Ahora no</button></div></section>` : '';
+    el.innerHTML = ver ? `<section class="guardaBill" aria-labelledby="gbT"><div><h2 id="gbT">Guardá tu billetera</h2><p>Creá tu cuenta y no la perdés si cambiás de celular.</p></div><div class="gbB"><button class="btn green" type="button" data-guarda="si">Crear cuenta</button><button class="btn ghost" type="button" data-guarda="no">Ahora no</button></div></section>` : '';
     if(ver) evento('guarda-billetera-ver');
   }
   document.getElementById('guardaBill').addEventListener('click', ev => {
@@ -3883,7 +3888,7 @@ body[data-vista="mas"] #foot{display:none}
   }
   function compartirDeelo(){
     compartir('deelo', 'Compartir deelo', 'Mirá deelo: compara precios de los súper de CABA y te dice qué banco o billetera te conviene usar cada día. Pagá menos, siempre.', DEELO_URL + '?ref=compartir',
-      '<p>Pasale deelo a quien hace las compras: es gratis y le muestra en qué súper y con qué tarjeta le conviene comprar.</p>');
+      '<p>Pasale deelo a quien hace las compras: le muestra en qué súper y con qué tarjeta le conviene comprar.</p>');
   }
   // Lista compartida: va en el link (#lista=nombre|ean.cantidad,ean.cantidad), no se guarda en ningún servidor.
   const MAX_COMP = 100;
