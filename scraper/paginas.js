@@ -74,7 +74,7 @@ function porDia(filtro, titulo) {
   }).join('\n');
 }
 
-const LOGO = '<svg viewBox="0 0 66 48" aria-hidden="true"><rect x="18" y="3" width="40" height="22" rx="3.5" transform="rotate(-7 38 14)" fill="#1b2440"/><rect x="4" y="14" width="32" height="22" rx="3.5" fill="#fff" stroke="#46c48a" stroke-width="3.6"/><rect x="8.5" y="21" width="9" height="5" rx="1" fill="#1b2440"/><rect x="22" y="21" width="32" height="23" rx="3.5" fill="#fff" stroke="#46c48a" stroke-width="3.6"/><path d="M30.5 32.5l5 4.5 9-9" fill="none" stroke="#46c48a" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const LOGO = '<svg viewBox="0 0 66 48" aria-hidden="true"><rect x="22" y="3" width="38" height="25" rx="5.5" transform="rotate(-7 41 15.5)" fill="#1b2440"/><rect x="13" y="9" width="42" height="27" rx="6" transform="rotate(-3.5 34 22.5)" fill="#9be3c1"/><rect x="4" y="15" width="47" height="31" rx="6.5" fill="#22b573"/><g transform="translate(22.58 31.05) rotate(40)" fill="none" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-4.60 3.86A6 6 0 1 1 6 0" stroke="#c4f0da"/><path d="M-4.60 3.86A6 6 0 0 0 0 6H6Q6 6 6 6V-17.5" stroke="#fff"/></g></svg>';
 const CSS = `:root{--bg:#fff;--paper:#f6f8fb;--ink:#141a2e;--ink2:#4d566b;--ink3:#7c8499;--rule:#e7e9ee;--green:#0f8f5b;--green-soft:#e6f5ee;--navy:#1b2440}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'Poppins',system-ui,sans-serif;font-size:15px;line-height:1.55}
@@ -122,7 +122,7 @@ function pagina({ ruta, titulo, desc, h1, lead, miga, cuerpo, ref }) {
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="deelo"><meta property="og:locale" content="es_AR">
 <meta property="og:url" content="${url}"><meta property="og:title" content="${esc(titulo)}"><meta property="og:description" content="${esc(desc)}">
-<meta property="og:image" content="${SITIO}/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="${SITIO}/og.png?v=2"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Poppins:wght@400;500;600;700&display=swap">
 <style>${CSS}</style>
