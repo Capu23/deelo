@@ -102,6 +102,7 @@ function producto(r, categoria) {
     const extra = extras.filter(x => x.discountText).map(x => ({ texto: clean(x.discountText), precio: plata(x.discountPrice) }));
     if (extra.length) mas.extra = extra; // p. ej. "+10%" adicional
     if (desc.comments) mas.condiciones = clean(desc.comments);
+    if (/comunidad/i.test(String(desc.discountImage || ''))) mas.socios = true; // sello de Comunidad Coto: solo socios
   }
   o.url = `${WEB}/productos/${d.url || ''}`;
   mas.pesable = !!d.product_weighable;

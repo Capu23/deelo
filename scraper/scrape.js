@@ -26,7 +26,11 @@ function parseTope(txt) {
   return 'desconocido';
 }
 function parseMin(txt) {
-  const m = clean(txt).toUpperCase().match(/M[ÍI]NIMO DE COMPRA[^$]{0,30}\$\s?([\d.]+)/) || clean(txt).toUpperCase().match(/COMPRAS? (?:A PARTIR|DESDE) DE? ?\$\s?([\d.]+)/);
+  const t = clean(txt).toUpperCase().replace(/SIN M[ÍI]NIMO( DE COMPRA)?/g, ' ');
+  const m = t.match(/M[ÍI]NIMO DE COMPRA[^$]{0,30}\$\s?([\d.]+)/) || t.match(/COMPRAS? (?:A PARTIR|DESDE) DE? ?\$\s?([\d.]+)/)
+    // "para compras iguales o superiores a $100.000", "un pago por un monto mayor o igual a $35.000", "pago mínimo de $ 35000"
+    || t.match(/(?:COMPRAS?|PAGOS?|MONTOS?)[^.$]{0,30}(?:IGUAL(?:ES)? O (?:SUPERIOR(?:ES)?|MAYOR(?:ES)?)|(?:MAYOR(?:ES)?|SUPERIOR(?:ES)?) O IGUAL(?:ES)?) A ?\$\s?([\d.]+)/)
+    || t.match(/(?:PAGO|COMPRA|MONTO) M[ÍI]NIM[OA] DE \$\s?([\d.]+)/) || t.match(/M[ÍI]NIMO (?:DE )?COMPRA:?\s*\$?\s?(\d[\d.]{4,})/);
   return m ? num(m[1]) : null;
 }
 function parseDiasTexto(txt) {
@@ -47,6 +51,9 @@ function parseFechas(txt, anio) {
   }
   return [...res].sort();
 }
+// Día del calendario de Argentina (UTC−3) de un instante. Los súper informan el fin de una promo como la medianoche
+// siguiente (01/01 03:00 UTC = 31/12 24:00 de acá): con un segundo menos cae en el último día válido.
+const diaAR = ms => new Date(ms - 3 * 3600e3).toISOString().slice(0, 10);
 function rangoVigencia(txt) {
   const all = [...clean(txt).matchAll(/(\d{2})\/(\d{2})\/(\d{4})/g)].map(m => `${m[3]}-${m[2]}-${m[1]}`);
   return all.length >= 2 ? { desde: all[0], hasta: all[1] } : null;
@@ -85,8 +92,8 @@ async function cencosud() {
       fuente: 'cencosud', super: supers, titulo: bancos.join(', ') + ' ' + x.discount + '%',
       bancos, pct: Number(x.discount), dias: (x.days || []).map(d => (Number(d) === 0 ? 7 : Number(d))),
       medios: Object.keys(x.paymentMethod || {}), tope: parseTope(info + ' ' + legal), min: parseMin(info + ' ' + legal),
-      vigencia: { desde: new Date(x.dateStart * 1000).toISOString().slice(0, 10), hasta: new Date(x.dateEnd * 1000).toISOString().slice(0, 10) },
-      online: /online|sitio web|\.com\.ar/i.test(info) && !/presencial/i.test(info) ? 'solo-online' : null,
+      vigencia: { desde: diaAR(x.dateStart * 1000), hasta: diaAR(x.dateEnd * 1000 - 1000) },
+      online: (/online|sitio web|\.com\.ar/i.test(info) && !/presencial/i.test(info)) || (/PROMOCI[ÓO]N V[ÁA]LIDA ONLINE/i.test(legal) && !/LOCALES HABILITADOS|PRESENCIAL/i.test(info + ' ' + legal)) ? 'solo-online' : null,
       texto: (info + ' ' + legal).slice(0, 1500),
       url: 'https://www.jumbo.com.ar/descuentos-del-dia',
     });
@@ -119,7 +126,7 @@ async function carrefour() {
       fuente: 'carrefour', super: ['carrefour'], id: x.id, titulo: clean(x.title), subtitulo: clean(x.sub_title), validText: clean(x.validText), img: x.img_card || '', pct: Number(x.discount_percentage),
       dias: Object.entries(EN).filter(([k]) => x[k] === 'true').map(([, v]) => v),
       tope: parseTope(x.sub_title + ' ' + x.title + ' ' + (x.legal || '').slice(0, 1500)), min: parseMin(x.sub_title + ' ' + (x.legal || '')),
-      vigencia: { desde: (x.active_from || '').slice(0, 10), hasta: (x.active_to || '').slice(0, 10) },
+      vigencia: { desde: (x.active_from || '').slice(0, 10), hasta: x.active_to ? diaAR(Date.parse(x.active_to.slice(0, 19) + 'Z') - 1000) : '' },
       formatos, online: formatos.length === 1 && formatos[0] === 'ecommerce' ? 'solo-online' : null,
       texto: clean(x.sub_title + ' · ' + x.validText + ' · ' + (x.legal || '')).slice(0, 1500),
       url: 'https://www.carrefour.com.ar/descuentos-bancarios',

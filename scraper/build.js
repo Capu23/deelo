@@ -21,7 +21,7 @@ const norm = s => clean(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''
 const hoy = raw.generado.slice(0, 10);
 
 // Bancos que entran por MODO / Visa sin contacto (los súper no siempre publican la lista completa).
-const MODO = ['nacion', 'galicia', 'santander', 'bbva', 'macro', 'icbc', 'ciudad', 'patagonia', 'supervielle', 'comafi', 'credicoop', 'hipotecario', 'provincia', 'columbia'];
+const MODO = ['nacion', 'galicia', 'santander', 'bbva', 'macro', 'icbc', 'ciudad', 'supervielle', 'comafi', 'credicoop', 'hipotecario', 'columbia'];
 const VISA_NFC = ['galicia', 'macro', 'santander', 'supervielle', 'comafi', 'patagonia', 'naranjax', 'provincia'];
 
 // Reconocimiento de la entidad a partir del texto de cada fuente. El primer patrón que coincide gana.
@@ -110,7 +110,7 @@ for (const x of raw.promos) {
     const ent = generico ? (/jubilad|mayores de 60/i.test(x.texto.slice(0, 300)) ? 'anses' : entidad(x.texto.slice(0, 300))) : entidad(x.bancos.join(' '));
     const p = { ent, sup: x.super, dias: x.dias.length >= 6 ? [1, 2, 3, 4, 5, 6, 7] : x.dias, pct: x.pct, tope: tope(x.tope), min: x.min || undefined, medio: medioDefault(ent, ''), tj: [], canal };
     if (ent === 'hipotecario') p.medio = 'Débito desde App Hipotecario o MODO';
-    if (ent === 'cencopay') p.medio = /cuenta/i.test(x.bancos.join(' ')) ? 'Cenco Pay Cuenta' : 'Tarjeta de crédito Cenco Pay';
+    if (ent === 'cencopay') p.medio = /cuenta/i.test(x.bancos.join(' ')) ? 'Cenco Pay Cuenta' : /CR[ÉE]DITO CENCOPAY BLACK/i.test(x.texto) && !/INTERNACIONAL Y BLACK/i.test(x.texto) ? 'Tarjeta de crédito Cenco Pay Black' : 'Tarjeta de crédito Cenco Pay';
     if (ent === 'anses') p.medio = 'Jubilados y mayores de 60, presentando la tarjeta del súper (cualquier medio)';
     if (ent === 'naranjax') p.medio = 'Crédito Naranja X o Visa débito Naranja X';
     if (ent === 'modo') p.medio = 'Pagando con MODO, débito o crédito en un pago';
@@ -156,7 +156,7 @@ for (const x of raw.promos) {
 
 const NX = { 20: { m: 3000, p: 'semana' }, 25: { m: 9500, p: 'semana' }, 30: { m: 12000, p: 'semana' } };
 for (const p of out) {
-  if (p.ent === 'naranjax' && NX[p.pct]) p.tope = { ...NX[p.pct] };
+  if (p.ent === 'naranjax' && NX[p.pct] && p.plan) p.tope = { ...NX[p.pct] }; // solo las que van por plan (martes)
   p.medio = p.medio.charAt(0).toUpperCase() + p.medio.slice(1);
 }
 // Unifica promos repetidas o por plan/segmento (ej. Naranja X 20/25/30%): una por entidad+súper+días+canal+req.

@@ -31,12 +31,15 @@ const ORD = n => n === 2 ? '2da' : n === 3 ? '3ra' : n + 'ta';
 function promoCantidad(p, o, precio, sup) {
   if (!precio) return null;
   const cands = [];
-  const add = (n, pagas, t) => { if (n >= 2 && n <= 6 && pagas > 0 && pagas < n) cands.push({ t, n, u: Math.round(precio * pagas / n * 100) / 100 }); };
+  // Carrefour no acumula la promo por cantidad con la rebaja del producto: su carrito la calcula sobre el precio
+  // de lista (verificado el 27/12 en 33 productos). Día sí las acumula.
+  const lista = Number(o.ListPrice), base = sup === 'carrefour' && lista > precio && lista < precio * 3 ? lista : precio;
+  const add = (n, pagas, t, b = precio) => { if (n >= 2 && n <= 6 && pagas > 0 && pagas < n) cands.push({ t, n, u: Math.round(b * pagas / n * 100) / 100 }); };
   for (const te of [...(o.Teasers || []), ...(o.PromotionTeasers || [])]) {
     const nom = te['<Name>k__BackingField'] || te.Name || '';
     if (/tarjeta|banco|visa|master|cuenta|mi crf\b.*%/i.test(nom) && !/reg-\d/i.test(nom)) continue;
     const m = nom.match(/reg-(\d+)-(\d+)/i);
-    if (m) { const n = +m[1], pct = +m[2]; add(n, n - pct / 100, pct === 100 ? `${n}x${n - 1}` : `${ORD(n)} al ${pct}%`); }
+    if (m) { const n = +m[1], pct = +m[2]; add(n, n - pct / 100, pct === 100 ? `${n}x${n - 1}` : `${ORD(n)} al ${pct}%`, base); }
   }
   // Día informa sus promos en los teasers con el texto del cartel, y su carrito las aplica (probado el 27/11):
   // "2do al 50%", "3x2", "Llevando 2 a $900 c/u", "2x$2400".

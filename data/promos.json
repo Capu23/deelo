@@ -354,12 +354,10 @@
     "macro",
     "icbc",
     "ciudad",
-    "patagonia",
     "supervielle",
     "comafi",
     "credicoop",
     "hipotecario",
-    "provincia",
     "columbia"
    ],
    "conf": "oficial",
@@ -538,12 +536,10 @@
     "macro",
     "icbc",
     "ciudad",
-    "patagonia",
     "supervielle",
     "comafi",
     "credicoop",
     "hipotecario",
-    "provincia",
     "columbia"
    ],
    "conf": "oficial",
@@ -611,12 +607,10 @@
     "macro",
     "icbc",
     "ciudad",
-    "patagonia",
     "supervielle",
     "comafi",
     "credicoop",
     "hipotecario",
-    "provincia",
     "columbia"
    ],
    "conf": "oficial",
@@ -643,7 +637,7 @@
    ],
    "pct": 25,
    "tope": null,
-   "medio": "Tarjeta de crédito Cenco Pay",
+   "medio": "Tarjeta de crédito Cenco Pay Black",
    "tj": [],
    "conf": "oficial",
    "fu": [
@@ -669,8 +663,8 @@
    ],
    "pct": 20,
    "tope": {
-    "m": 3000,
-    "p": "semana"
+    "m": 15000,
+    "p": null
    },
    "medio": "Crédito Naranja X o Visa débito Naranja X",
    "tj": [],
@@ -767,12 +761,10 @@
     "macro",
     "icbc",
     "ciudad",
-    "patagonia",
     "supervielle",
     "comafi",
     "credicoop",
     "hipotecario",
-    "provincia",
     "columbia"
    ],
    "conf": "oficial",
@@ -1116,12 +1108,10 @@
     "macro",
     "icbc",
     "ciudad",
-    "patagonia",
     "supervielle",
     "comafi",
     "credicoop",
     "hipotecario",
-    "provincia",
     "columbia"
    ],
    "conf": "oficial",
@@ -1141,10 +1131,7 @@
     1
    ],
    "pct": 20,
-   "tope": {
-    "m": 3000,
-    "p": "semana"
-   },
+   "tope": "app",
    "medio": "Crédito Naranja X o Visa débito Naranja X",
    "tj": [],
    "canal": "online",
