@@ -4333,7 +4333,7 @@ body[data-vista="mas"] #foot{display:none}
         ${plan.visitas.length > 1 && plan.ahorroIda >= 1 ? `<p class="siNota">Ir ${plan.visitas.length} veces te ahorra ${fmt(plan.ahorroIda)} más que hacer todo en ${plan.visitas.length === 2 ? 'una sola ida' : plan.visitas.length - 1 + ' idas'}.</p>` : ''}
         ${plan.pedidas > plan.visitas.length ? `<p class="siNota">Con ${plan.pedidas} idas ahorrarías menos de ${fmt(SI_MIN_AHORRO)}, así que te armamos ${plan.visitas.length === 1 ? 'una sola' : plan.visitas.length}.</p>` : ''}
         ${plan.visitas.map((v, i) => `<article class="siIda">
-          <header><span class="siN">${i + 1}</span><span class="w"><b>${nomDia(v.d)} · ${sbadge(v.s)} ${esc(D.supers[v.s].n)}</b><small>${v.pr ? `${v.pr.pct}% con ${esc(entName(v.pr))} · ahorrás ${fmt(v.desc)}` : 'Sin descuento del banco ese día'}</small></span><span class="siTot"><b>${fmt(v.fin)}</b>${v.desc ? `<s>${fmt(v.sub)}</s>` : ''}</span></header>
+          <header><span class="siN">${i + 1}</span><span class="w"><b>${nomDia(v.d)} · ${sbadge(v.s)} ${esc(D.supers[v.s].n)}</b><small>${v.pr ? `${v.pr.pct}% con ${esc(entName(v.pr))}: −${fmt(v.desc)}` : 'Sin descuento del banco ese día'}</small></span><span class="siTot"><b>${fmt(v.fin)}</b>${v.desc ? `<s>${fmt(v.sub)}</s>` : ''}</span></header>
           <ul>${v.items.map(x => `<li><span>${x.q} × ${esc(x.p.n)}</span></li>`).join('')}</ul>
           ${sucHTML(v.s, 'cpSuc')}
         </article>`).join('')}
