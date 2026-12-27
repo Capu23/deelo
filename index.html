@@ -3570,8 +3570,8 @@ body[data-vista="mas"] #foot{display:none}
   }
   // Filtros de Precios: se muestran u ocultan con un botón; se recuerda la elección en este dispositivo.
   let pxFAbiertos = store.get('deelo-px-filtros', false);
-  // Cuántos súper mostrar por producto (0 = todos). Se recuerda en este dispositivo.
-  let pxCuantos = store.get('deelo-px-cuantos', 3); const pxAbiertos = new Set() /* productos con todos los súper a la vista */;
+  // Cuántos súper mostrar por producto (0 = todos). Se recuerda en este dispositivo. (Clave nueva: antes "Todos" era lo habitual y ahora son 3.)
+  let pxCuantos = store.get('deelo-px-ver', 3); const pxAbiertos = new Set() /* productos con todos los súper a la vista */;
   let pxEsc = null; // producto escaneado (EAN): Precios muestra solo ese
   function pintarFiltrosBtn(){
     const n = (pxCat ? 1 : 0) + ((P.supers && P.supers.length) ? 1 : 0) + (pxCuantos !== 3 ? 1 : 0);
@@ -3646,7 +3646,7 @@ body[data-vista="mas"] #foot{display:none}
     const c = ev.target.closest('[data-pc]'); if(c){ pxCat = c.dataset.pc; renderPrecios(); return; }
     const xs = ev.target.closest('[data-pxs]'); if(xs){ const k = xs.dataset.pxs; if(!k) P.supers = []; else { const cur = (P.supers && P.supers.length) ? P.supers : []; P.supers = cur.includes(k) ? cur.filter(x => x !== k) : [...cur, k]; } save(); renderSupPrefs(); renderAll(); return; }
     const ms = ev.target.closest('[data-pxmas]'); if(ms){ pxAbiertos.add(ms.dataset.pxmas); renderPrecios(); return; }
-    const cu = ev.target.closest('[data-pcu]'); if(cu){ pxCuantos = Number(cu.dataset.pcu); store.set('deelo-px-cuantos', pxCuantos); renderPrecios(); return; }
+    const cu = ev.target.closest('[data-pcu]'); if(cu){ pxCuantos = Number(cu.dataset.pcu); store.set('deelo-px-ver', pxCuantos); renderPrecios(); return; }
     const d = ev.target.closest('[data-pd]'); if(d){ const [y,m,dd] = d.dataset.pd.split('-').map(Number); pxDay = new Date(y, m-1, dd); renderPrecios(); }
   });
 
