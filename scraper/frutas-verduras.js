@@ -32,7 +32,7 @@ const CANASTA = [
   ['frutilla', 'Frutilla', 'kg', /^frutilla/, null, true],
   ['melon', 'Melón', 'kg', /^melon/],
   ['sandia', 'Sandía', 'kg', /^sandia/],
-  ['anana', 'Ananá', 'un', /^anana/],
+  ['anana', 'Ananá', 'un', /^anana/, /rodaja|almibar|lata|trozo|conserva|desh|jugo/],
   ['palta', 'Palta', 'un', /^palta/, /\d ?u(d|n)?\.?$|vivi|bowl|bandeja/],
   // Verduras
   ['tomate-redondo', 'Tomate redondo', 'kg', /^tomate( (redondo|red))?( grande)?( \.)?( (x|por) ?kg|xkg|$| \d)/, /perit|raf|cherry|cherri|pera\b|racimo|glaceado|rocky/],
@@ -118,11 +118,11 @@ if (require.main === module) (async () => {
     for (const s of Object.keys(SUPERS)) {
       const d = [...(await get(`${SUPERS[s]}/api/catalog_system/pub/products/search?ft=${encodeURIComponent(termino)}&_from=0&_to=49`) || []),
         ...(await get(`${SUPERS[s]}/api/catalog_system/pub/products/search?ft=${encodeURIComponent(termino)}&_from=50&_to=99`) || [])];
-      const cands = d.filter(p => /frut|verdu|hortaliz/i.test((p.categories || []).join(' '))).map(p => {
+      const cands = d.filter(p => /frut|verdu|hortaliz/i.test((p.categories || []).join(' ')) && !/conserva|enlatad|almac/i.test((p.categories || []).join(' '))).map(p => {
         const i = (p.items || [])[0] || {}, o = ((i.sellers || [])[0] || {}).commertialOffer || {};
-        // Día publica el precio de la pieza entera cuando vende por pieza (p. ej. sandía de unos 3 kg: unitMultiplier 3).
-        // Jumbo, Disco, Vea y Carrefour informan el precio por kilo aunque el multiplicador sea 0,5 o 0,3.
-        const mult = s === 'dia' && i.measurementUnit === 'kg' && Number(i.unitMultiplier) > 1 ? Number(i.unitMultiplier) : 1;
+        // Los 5 informan el precio por kilo aunque vendan por pieza (multiplicador 3, 0,5…). En Día se verificó en su
+        // carrito el 27/12: melón de 3 kg a $4.690 el kilo cobra $14.070.
+        const mult = 1;
         return { nombre: p.productName, precio: (Number(o.Price) || 0) / mult, lista: (Number(o.ListPrice) || 0) / mult, medida: i.measurementUnit, disponible: (o.AvailableQuantity || 0) > 0, url: `${SUPERS[s]}/${p.linkText}/p` };
       }).filter(c => c.precio > 0);
       const { elegido, otros } = elegir(cands, it);
