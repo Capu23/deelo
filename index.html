@@ -636,6 +636,11 @@ details.others[open] summary{margin-bottom:10px}
 .fscroll::-webkit-scrollbar{display:none}
 .fchip{flex:none;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rule);background:var(--paper);border-radius:999px;padding:6px 12px 6px 8px;font-size:13px;font-weight:600;color:var(--ink2);cursor:pointer;white-space:nowrap}
 .fchip.plain{padding:6px 12px}
+.cxCuando{display:flex;flex-direction:column;gap:8px}.cxCuando p{font-size:14.5px;color:var(--ink)}.cxCuando small{font-size:12px;color:var(--ink3)}
+.cxDia{flex:none;display:flex;flex-direction:column;align-items:center;gap:1px;min-width:74px;border:1px solid var(--rule);background:var(--paper);border-radius:14px;padding:6px 10px;font:inherit;font-size:12.5px;line-height:1.4;color:var(--ink2);cursor:pointer;white-space:nowrap}
+.cxDia b{font-size:14px;color:var(--ink)}
+.cxDia.min{background:var(--green-soft);border-color:var(--green)}.cxDia.min b{color:var(--green-text)}
+.cxDia[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--on-navy)}.cxDia[aria-pressed="true"] b{color:var(--on-navy)}
 .fchip .sb{width:20px;height:20px;border-radius:6px;font-size:9px}
 .fchip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--on-navy)}
 .mineTog{display:inline-flex;background:var(--paper);border:1px solid var(--rule);border-radius:999px;padding:3px}
@@ -917,7 +922,11 @@ body[data-vista="mas"] #foot{display:none}
       <button class="linkBtn" id="cxVaciar" hidden>Vaciar</button>
     </div>
     <section class="col" style="gap:10px" id="cxListas" aria-label="Mis listas" hidden></section>
-    <div class="fscroll" id="cxDays" role="group" aria-label="Día de compra"></div>
+    <section class="cxCuando" id="cxCuando" hidden>
+      <p id="cxDiaTx" aria-live="polite"></p>
+      <div class="fscroll" id="cxDays" role="group" aria-label="Día de compra"></div>
+      <small>Con las ofertas publicadas hasta hoy.</small>
+    </section>
     <section class="col" style="gap:10px" id="cxRank" aria-label="Dónde te conviene"></section>
     <section id="cxSemana" hidden></section>
     <section class="col" style="gap:10px"><h3 style="font-size:15px" id="cxItemsTitle">Productos</h3><div class="prod" id="cxItems"></div></section>
@@ -3515,14 +3524,14 @@ body[data-vista="mas"] #foot{display:none}
     document.querySelector('#pxScan .pro').hidden = !!lim().escanear;
     const sub = document.getElementById('pxSub');
     if(!PX){ cargarPrecios(); return; }
-    if(!pxDay) pxDay = new Date(sel);
+    if(!pxDay) pxDay = new Date(sel < TODAY ? TODAY : sel);
     sub.textContent = ''; sub.hidden = true;
     const cats = [...new Set(PX.productos.map(p => p.c))];
     document.getElementById('pxCats').innerHTML = `<button class="fchip plain" data-pc="" aria-pressed="${!pxCat}">Todo</button>` + cats.map(c => `<button class="fchip plain" data-pc="${esc(c)}" aria-pressed="${pxCat===c}">${esc(c)}</button>`).join('');
     const elegidos = P.supers && P.supers.length;
     document.getElementById('pxSups').innerHTML = `<button class="fchip plain" data-pxs="" aria-pressed="${!elegidos}">Todos los súper</button>` +
       Object.keys(PX.supers).sort((a,b) => (elegidos ? (P.supers.includes(b) - P.supers.includes(a)) : 0)).map(k => `<button class="fchip" data-pxs="${k}" aria-pressed="${!!elegidos && P.supers.includes(k)}">${sbadge(k)}${esc(D.supers[k].n)}</button>`).join('');
-    const days = [...Array(7)].map((_,i) => addDays(mondayOf(TODAY), i)).filter(d => d >= TODAY || iso(d) === iso(TODAY));
+    const days = [...Array(7)].map((_, i) => addDays(TODAY, i));
     document.getElementById('pxDays').innerHTML = days.map(d => `<button class="fchip plain" data-pd="${iso(d)}" aria-pressed="${iso(d)===iso(pxDay)}">${iso(d)===iso(TODAY) ? 'Hoy' : DC[isoDow(d)] + ' ' + d.getDate()}</button>`).join('');
     document.getElementById('pxCuantos').innerHTML = [0, 1, 2, 3, 4, 5].map(n => `<button class="fchip plain" data-pcu="${n}" aria-pressed="${pxCuantos === n}">${n ? n : 'Todos'}</button>`).join('');
     pintarFiltrosBtn();
@@ -3651,7 +3660,7 @@ body[data-vista="mas"] #foot{display:none}
 
   // ---------- carrito ----------
   // Costo de q unidades: si hay promo por cantidad (2x1, 2da al 80%…) se aplica a cada grupo completo.
-  const costo = (r, q) => { const [precio, , m] = conPromo(r, cxDay); if(!m || q < m.n) return precio * q; const g = Math.floor(q / m.n) * m.n; return g * m.u + (q - g) * precio; };
+  const costo = (r, q, d = cxDay) => { const [precio, , m] = conPromo(r, d); if(!m || q < m.n) return precio * q; const g = Math.floor(q / m.n) * m.n; return g * m.u + (q - g) * precio; };
   // P.carrito: [{e: EAN, q: cantidad, n: nombre}] — se guarda con el perfil (y en la cuenta, si hay sesión)
   const cart = () => (P.carrito = Array.isArray(P.carrito) ? P.carrito : []);
   const cantidad = e => (cart().find(x => x.e === e) || {}).q || 0;
@@ -3731,6 +3740,15 @@ body[data-vista="mas"] #foot{display:none}
     if(f === cxFirma) return; cxFirma = f;
     medir('carrito_resultado', {mejor_super: best.s, productos: n, total: Math.round(best.fin), con_descuento: best.pr ? 'si' : 'no', billetera: best.pr ? (best.pr.pr.ent || '') : '', modo: hasProfile() ? 'mias' : 'lista'});
   }
+  // Días del carrito: el total de cada uno y, arriba, cuál es el más barato.
+  // 1/1 y 25/12: feriados en que los súper suelen cerrar. Se ven, pero no se recomiendan.
+  const FERIADO_CERRADO = ['01-01', '12-25'], cierra = d => FERIADO_CERRADO.includes(iso(d).slice(5));
+  function pintarDias(dias){
+    const fin = x => x.res[0] ? Math.round(x.res[0].fin) : Infinity, van = dias.filter(x => !cierra(x.d)), min = Math.min(...van.map(fin)), ahorra = fin(dias[0]) - min, ganan = van.filter(x => fin(x) === min);
+    const g = ganan[0], hay = isFinite(min), parejo = ganan.length === van.length;
+    document.getElementById('cxDiaTx').innerHTML = !hay ? '' : parejo ? 'Estos 7 días sale <b>lo mismo</b>' : g === dias[0] ? 'Más barato: <b>hoy</b>' : `Más barato: <b>${DIAS[isoDow(g.d)]} ${g.d.getDate()}</b>${ahorra >= 1 ? ` · ahorrás <b>${fmt(ahorra)}</b>` : ''}`;
+    document.getElementById('cxDays').innerHTML = dias.map(x => `<button class="cxDia${hay && !parejo && ganan.includes(x) ? ' min' : ''}" type="button" data-cd="${iso(x.d)}" aria-pressed="${iso(x.d) === iso(cxDay)}"><span>${x === dias[0] ? 'Hoy' : DC[isoDow(x.d)] + ' ' + x.d.getDate()}</span>${cierra(x.d) ? '<b>Feriado</b>' : hay ? `<b>${fmt(fin(x))}</b>` : ''}</button>`).join('');
+  }
   function renderCarrito(){
     renderListas();
     pintarBadge();
@@ -3740,8 +3758,7 @@ body[data-vista="mas"] #foot{display:none}
     const unidades = items.reduce((a,x) => a + x.q, 0);
     document.getElementById('cxSub').textContent = items.length ? `${items.length} ${items.length === 1 ? 'producto' : 'productos'} · ${unidades} ${unidades === 1 ? 'unidad' : 'unidades'}` : 'Todavía no agregaste productos.';
     document.getElementById('cxVaciar').hidden = !items.length;
-    const days = [...Array(7)].map((_,i) => addDays(mondayOf(TODAY), i)).filter(d => d >= TODAY || iso(d) === iso(TODAY));
-    document.getElementById('cxDays').innerHTML = items.length ? days.map(d => `<button class="fchip plain" data-cd="${iso(d)}" aria-pressed="${iso(d)===iso(cxDay)}">${iso(d)===iso(TODAY) ? 'Hoy' : DC[isoDow(d)] + ' ' + d.getDate()}</button>`).join('') : '';
+    document.getElementById('cxCuando').hidden = !items.length;
     const semEl = document.getElementById('cxSemana');
     semEl.hidden = !items.length;
     if(items.length) semEl.innerHTML = `<button class="siCard" type="button" data-semana-ideal><span class="masIco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></span><span class="masTx"><b>Armá tu semana ideal${lim().semana ? '' : ' <span class="proTag">Pro</span>'}</b><small>Repartí la compra entre los mejores días.</small></span><svg class="masCh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>`;
@@ -3753,21 +3770,24 @@ body[data-vista="mas"] #foot{display:none}
     lista.hidden = false; document.getElementById('cxItemsTitle').hidden = false;
     // Totales por súper
     const sups = Object.keys(PX.supers).filter(miSuper);
-    const res = sups.map(s => {
+    const totales = dia => sups.map(s => {
       let sub = 0, tiene = 0; const faltan = [], promosQ = [];
       const filasS = [];
-      items.forEach(x => { const r = x.p.p[s]; if(r && r[2]){ const [pr0, li0, m0] = conPromo(r, cxDay), st = costo(r, x.q); sub += st; filasS.push({st, base: (li0 || pr0) * x.q, oferta: li0 > 0 || (m0 && x.q >= m0.n)}); if(m0 && x.q >= m0.n) promosQ.push(x.p.n); tiene++; } else faltan.push(x.p.n); });
+      items.forEach(x => { const r = x.p.p[s]; if(r && r[2]){ const [pr0, li0, m0] = conPromo(r, dia), st = costo(r, x.q, dia); sub += st; filasS.push({st, base: (li0 || pr0) * x.q, oferta: li0 > 0 || (m0 && x.q >= m0.n)}); if(m0 && x.q >= m0.n) promosQ.push(x.p.n); tiene++; } else faltan.push(x.p.n); });
       // Descuento del banco y oferta del súper no se suman: en cada producto en oferta se queda lo que más conviene.
-      const pr0 = mejorPromoTotal(s, cxDay, filasS.reduce((a,f) => a + f.base, 0));
+      const pr0 = mejorPromoTotal(s, dia, filasS.reduce((a,f) => a + f.base, 0));
       const base = filasS.reduce((a,f) => a + f.base, 0);
       if(!pr0) return {s, base, sub, tiene, faltan, promosQ, pr: null, fin: sub};
       const pierde = pr0.pr;
       let B = 0, resto = 0;
       filasS.forEach(f => { if(!f.oferta || f.base * (1 - pr0.pr.pct/100) < f.st) B += f.base; else resto += f.st; });
-      const pr = B > 0 ? mejorPromoTotal(s, cxDay, B) : null;
+      const pr = B > 0 ? mejorPromoTotal(s, dia, B) : null;
       return {s, base, sub, tiene, faltan, promosQ, pr, pierde: resto > 0 ? pierde : null, fin: resto + B - (pr ? pr.v : 0)};
     }).filter(r => r.tiene).sort((a,b) => (b.tiene - a.tiene) || (a.fin - b.fin));
-    const best = res[0];
+    // Los próximos 7 días, cada uno con el total del súper que más conviene, para elegir cuándo ir.
+    const dias = [...Array(7)].map((_, i) => addDays(TODAY, i)).map(d => ({d, res: totales(d)}));
+    const res = (dias.find(x => iso(x.d) === iso(cxDay)) || dias[0]).res, best = res[0];
+    pintarDias(dias);
     medirCarrito(best, items.length);
     const fmtPr = r => r.pr ? `${r.pierde ? `<span>En los productos en oferta se usa la oferta del súper (no se suma con el banco).</span>` : ''}<span class="g">−${fmt(r.pr.v)} con ${esc(entName(r.pr.pr))}${r.pr.via ? ' (' + esc(r.pr.via.map(b => D.entidades[b].n).join(', ')) + ')' : ''} · ${r.pr.pr.pct}%${r.pr.cap ? ', llegás al tope' : ''}</span>` : (r.pierde ? `<span>Las ofertas del súper te convienen más que tu −${r.pierde.pct}% con ${esc(entName(r.pierde))} (no se suman)</span>` : hasProfile() && hasProfile() ? '<span>Sin descuento con tus tarjetas ese día</span>' : '');
     // A la vista: súper, total y lo que cambia la decisión (qué falta, compra mínima). El resto, al tocar.
