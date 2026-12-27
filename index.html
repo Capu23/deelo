@@ -4653,7 +4653,7 @@ body[data-vista="mas"] #foot{display:none}
     if(iso(TODAY) > VIG.hasta) b.push(`<div class="banner warn"><span class="grow">Las promos cargadas son de <b>${esc(D.periodo)}</b> y ya vencieron. Se actualizan al empezar el mes.</span></div>`);
     if(!hasProfile()) b.push(`<div class="banner"><span class="grow"><b>Elegí con qué pagás</b> y te mostramos solo tus descuentos, con lo que ahorrás en pesos.</span><button class="btn green" data-go="tarjetas">Elegir</button></div>`);
     document.getElementById('banners').innerHTML = b.join('');
-    document.getElementById('foot').innerHTML = `<span>Actualizado el ${D.actualizado.split('-').reverse().join('/')} desde los sitios oficiales de cada súper (se actualiza solo, todos los días). Algunas promos salen de notas de prensa. <a href="/descuentos/">Descuentos de la semana por súper y por banco</a>.</span>
+    document.getElementById('foot').innerHTML = `<span>Los datos salen de los sitios oficiales de cada súper y se actualizan todos los días. Algunas promos salen de notas de prensa. <a href="/descuentos/">Descuentos de la semana por súper y por banco</a>.</span>
       <span><b>✓ Oficial</b>: figura en el sitio del súper. <b>Confirmar en app</b>: solo notas de prensa. <b>Verificar</b>: una sola fuente o dato viejo. El ahorro es una estimación para una compra; los topes mensuales o semanales se comparten entre compras.</span>
       <span>deelo no está afiliado a ningún supermercado, banco ni billetera. Las marcas pertenecen a sus dueños. <a href="/acerca.html">Cómo funciona, términos y privacidad</a>.</span>`;
   }
@@ -4715,7 +4715,7 @@ body[data-vista="mas"] #foot{display:none}
     document.getElementById('masSubPlan').textContent = planTxt ? planTxt + ' · ver qué incluye cada plan' : 'Qué incluye cada plan';
     const n = Object.keys(P.ents || {}).length + (P.jubilado ? 1 : 0);
     document.getElementById('masSubBill').textContent = n ? `${n} ${n === 1 ? 'banco o billetera' : 'bancos y billeteras'}${P.supers && P.supers.length ? ` · ${P.supers.length} súper` : ''}` : 'Elegí tus bancos, tarjetas y súper';
-    document.getElementById('masPie').textContent = `deelo Beta · promos actualizadas el ${D.actualizado.split('-').reverse().join('/')} · no está afiliado a ningún súper ni banco`;
+    document.getElementById('masPie').textContent = 'deelo Beta · no está afiliado a ningún súper ni banco';
   }
   const ICO_PERSONA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>';
   document.getElementById('view-mas').addEventListener('click', ev => { if(ev.target.closest('[data-cuenta]')){ const b = document.getElementById('acctBtn'); if(b && !b.hidden) b.click(); else { abrirHola(); } } });
