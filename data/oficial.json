@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T20:52:42.327Z",
+ "generado": "2026-12-27T09:02:08.842Z",
  "fuentes": {
   "cencosud": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "carrefour": {
    "ok": true,
-   "n": 30
+   "n": 29
   },
   "dia": {
    "ok": true,
@@ -651,39 +651,6 @@
    ],
    "online": null,
    "texto": "tope 10.000 por banco por mes. Minimo compra: 20.000 · Miércoles 23 y 30 Diciembre · PROMOCIÓN VÁLIDA EN ARGENTINA LOS DÍAS 23/12/2026 Y 30/12/2026 EN CARREFOUR HIPERMERCADOS, CARREFOUR MARKET Y CARREFOUR EXPRESS. NO VÁLIDO EN CARREFOUR MAXI NI EN CARREFOUR.COM.AR. PLAY DIGITAL S.A., CUIT 30_71682943_6, LA PAMPA 1445 13°, CABA. PARA MÁS INFORMACIÓN, CONDICIONES Y/Ó LIMITACIONES APLICABLES, CONSULTÁ EN WWW.MODO.COM.AR/PROMOS",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "085d157a-c4ea-4bd1-9969-d86751c6106f",
-   "titulo": "25% de descuento EN TU COMPRA en un pago con Banco Provincia Con Tarjetas de Crédito Visa y Mastercard",
-   "subtitulo": "No incluye Electro, Bazar ni Textil . Tope de devolución por evento por cliente de $20.000",
-   "validText": "Sábado 26 Diciembre",
-   "img": "isologo.jpg",
-   "pct": 25,
-   "dias": [
-    6
-   ],
-   "tope": {
-    "m": 20000,
-    "p": "compra"
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-12-19",
-    "hasta": "2026-12-27"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express",
-    "ecommerce"
-   ],
-   "online": null,
-   "texto": "No incluye Electro, Bazar ni Textil . Tope de devolución por evento por cliente de $20.000 · Sábado 26 Diciembre · PROMOCIÓN VÁLIDA PROGRAMANDO LA COMPRA PARA EL SÁBADO 26 DE DICIEMBRE DE 2026 EXCLUSIVAMENTE PARA COMPRAS REALIZADAS CON TARJETAS DE CRÉDITO VISA Y MASTERCARD DEL BANCO PROVINCIA EN TODAS LAS TIENDAS HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS DEL PAÍS, EN CARREFOUR.COM.AR Y EN LA APP CARREFOUR. NO VÁLIDO EN CARREFOUR MAXI. LA NÓMINA DE ADHERIDOS SE PODRÁ CONSULTAR EN WWW.BANCOPROVINCIA.COM.AR. BONIFICACIÓN DEL 25% EN UN PAGO CON TARJETAS DE CRÉDITO VISA Y/Ó MASTERCARD, CON TOPE DE REINTEGRO POR EVENTO POR CLIENTE DE $20.000. VÁLIDA ÚNICAMENTE PARA VENTA MINORISTA. SE EXCLUYEN DE LA PROMOCIÓN ELECTRO, BAZAR, TEXTIL, CAJAS NAVIDEÑAS, OFERTÓN POR BULTO, PACK FAMILIAR, “PRECIO SÚPER BAJO” NI PRODUCTO DE LA CAMPAÑA “BAJAMOS LOS PRECIOS”. PARA MÁS INFORMACIÓN CONSULTE EN EL SITIO WEB DE SU ENTIDAD BANCARIA. ACUMULABLE CON PRODUCTOS EN OFERTA. LA PROMOCIÓN NO APLICA A COMPRAS REALIZADAS CON CUENTA DNI MEDIANTE LA LECTURA DEL CÓDIGO QR DE MERCADO PAGO U OTRAS BILLETERAS DIGITALES NI LAS ABONADAS CON TARJETA DE CRÉDITO VISA Y/O MASTERCARD Y/O VISA DÉBITO O TRANSFERENCIAS A TRAVÉS DE LA APLICACIÓN. EL DESCUENTO SE REALIZARÁ POR REINTEGRO, NO SE VERÁ REFLEJADO EN EL CARRITO DE COMPRAS. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO CONTADO EN CONCORDANCIA CON RESOLUCIÓN 51 Y 240 /2017 MINISTERIO DE PRODUCCIÓN DE LA NACIÓN SECRETARÍA DE COMERCIO. EJEMPL",
    "url": "https://www.carrefour.com.ar/descuentos-bancarios"
   },
   {
