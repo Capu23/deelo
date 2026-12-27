@@ -1268,12 +1268,6 @@
    "marca": "Rocklets"
   },
   {
-   "ean": "7896004004983",
-   "nombre": "Copos de cereal Zucaritas de chocolate 240 g.",
-   "categoria": "Almacén",
-   "marca": "Kelloggs"
-  },
-  {
    "ean": "7790045001607",
    "nombre": "Copos de maíz azucarados Skarchitos 240 g.",
    "categoria": "Almacén",
@@ -12026,12 +12020,6 @@
    "marca": "Dove"
   },
   {
-   "ean": "7791293032467",
-   "nombre": "Antitranspirante en aerosol Rexona cotton dry 150 cc.",
-   "categoria": "Perfumería",
-   "marca": "Rexona"
-  },
-  {
    "ean": "7791293022581",
    "nombre": "Antitranspirante en aerosol Rexona Men Xtra Cool 150 ml",
    "categoria": "Perfumería",
@@ -19388,6 +19376,12 @@
    "marca": "Kelloggs"
   },
   {
+   "ean": "7896004004983",
+   "nombre": "Copos de cereal Zucaritas de chocolate 240 g.",
+   "categoria": "Almacén",
+   "marca": "Kelloggs"
+  },
+  {
    "ean": "7791019000220",
    "nombre": "Copos de maíz 3 Arroyos azucarados bolsa 500 g.",
    "categoria": "Almacén",
@@ -23250,12 +23244,6 @@
    "nombre": "Mermelada de durazno Bonne Maman 370 g.",
    "categoria": "Almacén",
    "marca": "Bonne Maman"
-  },
-  {
-   "ean": "7798132921012",
-   "nombre": "Mermelada de durazno Canale 454 g.",
-   "categoria": "Almacén",
-   "marca": "Canale"
   },
   {
    "ean": "7792260639542",
@@ -30002,12 +29990,6 @@
    "marca": "Huggies"
   },
   {
-   "ean": "7794626014994",
-   "nombre": "Pañal Huggies Protect Plus XG 32 uni",
-   "categoria": "Bebés",
-   "marca": "Huggies"
-  },
-  {
    "ean": "7794626013423",
    "nombre": "Pañal Huggies Supreme Care talle G 60 uni",
    "categoria": "Bebés",
@@ -33950,13 +33932,13 @@
    "marca": "Famiglia Bianchi"
   },
   {
-   "ean": "7798113557186",
+   "ean": "7798113557353",
    "nombre": "Vino blanco Chardonnay Finca la Anita 750 ml",
    "categoria": "Bebidas",
    "marca": "Finca La Anita"
   },
   {
-   "ean": "7798113557353",
+   "ean": "7798113557186",
    "nombre": "Vino blanco Chardonnay Finca la Anita 750 ml",
    "categoria": "Bebidas",
    "marca": "Finca La Anita"
@@ -40910,6 +40892,18 @@
    "marca": "La Italiana"
   },
   {
+   "ean": "7790522002516",
+   "nombre": "Ravioles Mendia jamón y queso 500 g.",
+   "categoria": "Lácteos y frescos",
+   "marca": "Mendia"
+  },
+  {
+   "ean": "7790522002509",
+   "nombre": "Ravioles Mendia pollo y verdura 500 g.",
+   "categoria": "Lácteos y frescos",
+   "marca": "Mendia"
+  },
+  {
    "ean": "7791664000286",
    "nombre": "Ravioles ricota La Italiana 500 g.",
    "categoria": "Lácteos y frescos",
@@ -46076,12 +46070,6 @@
    "marca": "Herbal Essences"
   },
   {
-   "ean": "190679000194",
-   "nombre": "Acondicionador Herbal Essences Moisture 400 ml",
-   "categoria": "Perfumería",
-   "marca": "Herbal Essences"
-  },
-  {
    "ean": "7500435261142",
    "nombre": "Acondicionador Molecular Pantene 150 ml",
    "categoria": "Perfumería",
@@ -46708,6 +46696,12 @@
   {
    "ean": "7891150068735",
    "nombre": "Antitranspirante en aerosol Rexona clinical sport st 3x 150 cc.",
+   "categoria": "Perfumería",
+   "marca": "Rexona"
+  },
+  {
+   "ean": "7791293032467",
+   "nombre": "Antitranspirante en aerosol Rexona cotton dry 150 cc.",
    "categoria": "Perfumería",
    "marca": "Rexona"
   },
@@ -48372,12 +48366,6 @@
    "nombre": "Desodorante para pies Curitas Foot Defense efecto antibacterial 48 horas 150 ml.",
    "categoria": "Perfumería",
    "marca": "Curitas"
-  },
-  {
-   "ean": "78924352",
-   "nombre": "Desodorante Rexona Cotton Dry Roll-On 50 ml",
-   "categoria": "Perfumería",
-   "marca": "Rexona"
   },
   {
    "ean": "7791293044491",

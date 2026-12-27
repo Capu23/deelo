@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-27",
  "periodo": "Diciembre 2026",
  "vigencia": {
   "desde": "2020-06-01",
-  "hasta": "2027-01-09"
+  "hasta": "2027-01-10"
  },
  "estado": {
   "cencosud": "ok",
@@ -367,7 +367,7 @@
     "of-cenco"
    ],
    "origen": "cencosud",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-06-01",
     "hasta": "2027-01-01"
@@ -398,7 +398,7 @@
     "of-dia"
    ],
    "origen": "cencosud",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2025-02-01",
     "hasta": "2027-01-01"
@@ -429,7 +429,7 @@
     "of-cenco"
    ],
    "origen": "cencosud",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2020-06-01",
     "hasta": "2027-01-01"
@@ -456,7 +456,7 @@
     "of-cenco"
    ],
    "origen": "cencosud",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2025-04-08",
     "hasta": "2027-01-01"
@@ -482,7 +482,7 @@
     "of-cenco"
    ],
    "origen": "cencosud",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2021-07-01",
     "hasta": "2027-01-01"
@@ -508,7 +508,7 @@
     "of-cenco"
    ],
    "origen": "cencosud",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2021-08-01",
     "hasta": "2027-01-01"
@@ -551,7 +551,7 @@
     "of-cenco"
    ],
    "origen": "cencosud",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-07-01",
     "hasta": "2027-01-01"
@@ -580,7 +580,7 @@
     "of-cenco"
    ],
    "origen": "cencosud",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-05-08",
     "hasta": "2027-01-01"
@@ -624,7 +624,7 @@
     "of-cenco"
    ],
    "origen": "cencosud",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-06-09",
     "hasta": "2027-01-01"
@@ -650,7 +650,7 @@
     "of-cenco"
    ],
    "origen": "cencosud",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-12-01",
     "hasta": "2027-01-01"
@@ -680,7 +680,7 @@
     "of-cenco"
    ],
    "origen": "cencosud",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-12-10",
     "hasta": "2027-01-01"
@@ -710,7 +710,7 @@
     "of-cenco"
    ],
    "origen": "cencosud",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-12-23",
     "hasta": "2026-12-31"
@@ -739,7 +739,7 @@
     "of-carrefour"
    ],
    "origen": "carrefour",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-12-01",
     "hasta": "2027-01-01"
@@ -780,38 +780,10 @@
     "of-carrefour"
    ],
    "origen": "carrefour",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-12-23",
     "hasta": "2026-12-31"
-   }
-  },
-  {
-   "id": "provincia-carrefour-6",
-   "ent": "provincia",
-   "sup": [
-    "carrefour"
-   ],
-   "dias": [
-    6
-   ],
-   "pct": 25,
-   "tope": {
-    "m": 20000,
-    "p": "compra"
-   },
-   "medio": "En un pago con Banco Provincia Con Tarjetas de Crédito Visa y Mastercard",
-   "tj": [],
-   "nota": "No incluye Electro, Bazar ni Textil . Tope de devolución por evento por cliente de $20.000",
-   "conf": "oficial",
-   "fu": [
-    "of-carrefour"
-   ],
-   "origen": "carrefour",
-   "visto": "2026-12-26",
-   "vig": {
-    "desde": "2026-12-19",
-    "hasta": "2026-12-27"
    }
   },
   {
@@ -833,7 +805,7 @@
     "of-carrefour"
    ],
    "origen": "carrefour",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-09-01",
     "hasta": "2027-01-01"
@@ -864,7 +836,7 @@
     "of-carrefour"
    ],
    "origen": "carrefour",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-09-01",
     "hasta": "2027-01-01"
@@ -890,7 +862,7 @@
     "of-carrefour"
    ],
    "origen": "carrefour",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-09-01",
     "hasta": "2027-01-01"
@@ -915,7 +887,7 @@
     "of-carrefour"
    ],
    "origen": "carrefour",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-09-01",
     "hasta": "2027-01-01"
@@ -944,7 +916,7 @@
     "of-carrefour"
    ],
    "origen": "carrefour",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-09-01",
     "hasta": "2027-01-01"
@@ -970,7 +942,7 @@
     "of-carrefour"
    ],
    "origen": "carrefour",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-09-01",
     "hasta": "2027-01-01"
@@ -996,7 +968,7 @@
     "of-carrefour"
    ],
    "origen": "carrefour",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2025-09-01",
     "hasta": "2027-01-01"
@@ -1022,7 +994,7 @@
     "of-carrefour"
    ],
    "origen": "carrefour",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-09-01",
     "hasta": "2027-01-01"
@@ -1051,7 +1023,7 @@
     "of-carrefour"
    ],
    "origen": "carrefour",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-12-01",
     "hasta": "2027-01-01"
@@ -1082,7 +1054,7 @@
     "of-carrefour"
    ],
    "origen": "carrefour",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-12-01",
     "hasta": "2027-01-01"
@@ -1113,7 +1085,7 @@
     "of-carrefour"
    ],
    "origen": "carrefour",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-12-01",
     "hasta": "2027-01-01"
@@ -1157,7 +1129,7 @@
     "of-dia"
    ],
    "origen": "dia",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "naranjax-dia-1-online",
@@ -1181,7 +1153,7 @@
     "of-dia"
    ],
    "origen": "dia",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "provincia-dia-6",
@@ -1206,7 +1178,7 @@
     "of-dia"
    ],
    "origen": "dia",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "mercadopago-dia-3",
@@ -1226,7 +1198,7 @@
     "of-dia"
    ],
    "origen": "dia",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-12-14",
     "hasta": "2026-12-27"
@@ -1251,7 +1223,7 @@
     "of-dia"
    ],
    "origen": "dia",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "vig": {
     "desde": "2026-10-01",
     "hasta": "2026-12-31"
@@ -1278,7 +1250,7 @@
     "of-dia"
    ],
    "origen": "dia",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "provincia-dia-1-presencialx",
@@ -1299,7 +1271,7 @@
     "of-dia"
    ],
    "origen": "dia",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "provincia-dia-1-presencial-jubilado",
@@ -1324,7 +1296,7 @@
     "of-dia"
    ],
    "origen": "dia",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "columbia-coto-4-presencial",
@@ -1346,7 +1318,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "icbc-coto-67-presencial",
@@ -1369,7 +1341,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "comunidadcoto-coto-3-presencial",
@@ -1391,7 +1363,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "mercadopago-coto-67-presencial",
@@ -1414,7 +1386,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "modo-coto-2-presencial",
@@ -1450,7 +1422,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "ciudad-coto-1-presencial",
@@ -1475,7 +1447,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "mercadopago-coto-5-presencial",
@@ -1497,7 +1469,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "visanfc-coto-4-presencial",
@@ -1532,7 +1504,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "credicoop-coto-2-presencial",
@@ -1554,7 +1526,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "icbc-coto-4-presencial",
@@ -1576,7 +1548,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "columbia-coto-2-presencial",
@@ -1598,7 +1570,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "anses-coto-4-presencial-jubilado",
@@ -1621,7 +1593,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "comafi-coto-2-presencial",
@@ -1643,7 +1615,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "anses-coto-1234-presencial-jubilado",
@@ -1669,7 +1641,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "naranjax-coto-2-presencial",
@@ -1694,7 +1666,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "hasta": true
   },
   {
@@ -1717,7 +1689,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "icbc-coto-1-online-plan-sueldo",
@@ -1743,7 +1715,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "comunidadcoto-coto-3-online",
@@ -1765,7 +1737,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "personalpay-coto-2-online",
@@ -1787,7 +1759,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "icbc-coto-1-online",
@@ -1812,7 +1784,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "patagonia-coto-4-online",
@@ -1837,7 +1809,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "ciudad-coto-1-online",
@@ -1862,7 +1834,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "supervielle-coto-2-online-supervielle-identite",
@@ -1885,7 +1857,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "supervielle-coto-2-online",
@@ -1907,7 +1879,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "credicoop-coto-2-online",
@@ -1929,7 +1901,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "comafi-coto-2-online",
@@ -1954,7 +1926,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26"
+   "visto": "2026-12-27"
   },
   {
    "id": "naranjax-coto-2-online",
@@ -1979,7 +1951,7 @@
     "of-coto-dia"
    ],
    "origen": "coto-vigentes",
-   "visto": "2026-12-26",
+   "visto": "2026-12-27",
    "hasta": true
   }
  ]
