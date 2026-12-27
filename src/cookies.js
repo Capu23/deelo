@@ -27,9 +27,10 @@
   const st = document.createElement('style');
   st.textContent = `#avisoCookies{position:fixed;z-index:60;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:520px;margin:0 auto;box-sizing:border-box;background:#1b2440;color:#fff;border-radius:16px;padding:14px 16px;font:14px/1.45 Poppins,system-ui,sans-serif;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 30px rgba(20,26,46,.25)}
 #avisoCookies p{margin:0}#avisoCookies a{color:#8fe3bb}#avisoCookies div{display:flex;gap:8px}#avisoCookies button{flex:1;font:600 14px Poppins,system-ui,sans-serif;min-height:40px;border-radius:999px;border:1px solid #fff;background:none;color:#fff;cursor:pointer}#avisoCookies button:focus-visible{outline:3px solid #8fe3bb;outline-offset:2px}
+body.conHola #avisoCookies,body.conTour #avisoCookies{display:none}
 @media(max-width:899px){body:not(.conHola) .bottomNav~#avisoCookies{bottom:calc(84px + env(safe-area-inset-bottom,0px))}}`;
   const a = document.createElement('section');
   a.id = 'avisoCookies'; a.setAttribute('aria-label', 'Aviso de cookies');
-  a.innerHTML = '<p>Usamos cookies solo para saber cómo se usa deelo y mejorarlo. Nada de publicidad. <a href="/acerca.html#privacidad">Más información</a></p><div><button type="button" data-cookies="no">No, gracias</button><button type="button" data-cookies="si">Está bien</button></div>';
+  a.innerHTML = '<p>Usamos cookies solo para saber cómo se usa deelo y mejorarlo. Nada de publicidad. <a href="/acerca.html#privacidad">Cómo usamos las cookies</a></p><div><button type="button" data-cookies="no">No, gracias</button><button type="button" data-cookies="si">Está bien</button></div>';
   document.head.appendChild(st); document.body.appendChild(a);
 })();

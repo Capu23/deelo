@@ -16,6 +16,12 @@ if (conPrecio < P.length * 0.95) fallas.push(`solo ${conPrecio} con precio váli
 const ofertas = P.filter(p => p.precioOferta > 0).length;
 const precios = P.map(p => p.precio).filter(x => x > 0).sort((a, b) => a - b), med = precios[precios.length >> 1] || 0;
 if (med < 500 || med > 100000) fallas.push(`precio mediano raro: $${med}`);
+if (!/^\d{4}-\d{2}-\d{2}$/.test(String(d.actualizado))) fallas.push('la fecha no tiene el formato AAAA-MM-DD');
+const linkMalo = P.filter(p => p.url != null && !/^https:\/\/www\.coto\.com\.ar\//.test(String(p.url))).length;
+if (linkMalo) fallas.push(`${linkMalo} productos con link fuera de coto.com.ar`);
+const raros = P.filter(p => ['ean', 'nombre', 'texto', 'marca', 'categoria', 'url', 'condiciones'].some(k => p[k] != null && (typeof p[k] === 'object' || String(p[k]).length > 400))
+  || (p.unidades != null && !Number.isInteger(p.unidades))).length;
+if (raros) fallas.push(`${raros} productos con campos de forma rara`);
 console.log(`Catálogo de Coto del ${d.actualizado} · sucursal ${d.sucursal} · ${P.length} productos · ${conEan} con EAN · ${ofertas} con oferta · precio mediano $${med}`);
 if (fallas.length) { console.error('NO se publica:\n - ' + fallas.join('\n - ')); process.exit(1); }
 console.log('OK');

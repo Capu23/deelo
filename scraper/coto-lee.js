@@ -13,7 +13,10 @@ for (const [archivo, campo] of [['coto-catalogo.json', 'productos'], ['coto-ofer
   if ((Date.now() - new Date(c.actualizado)) / 864e5 >= 15) { console.log(archivo, 'tiene más de 15 días: no se usa.'); continue; }
   for (const o of c[campo] || []) {
     if (!o.ean || !(o.precio > 0)) continue;
-    const oferta = o.precioOferta > 0 && o.precioOferta < o.precio && o.texto && !/pago/i.test(o.texto);
+    // Las ofertas que Coto muestra solo como "40%" (sin "Dto") llevan el sello de Comunidad Coto: son para socios,
+    // no para cualquiera. No se toman como precio de oferta.
+    const socios = o.socios || /^\d+\s*%$/.test(String(o.texto || '').trim());
+    const oferta = o.precioOferta > 0 && o.precioOferta < o.precio && o.texto && !/pago/i.test(o.texto) && !socios;
     let promo = null, m;
     const n = oferta ? (o.unidades || ((m = o.texto.match(/llevando\s*(\d+)/i)) ? +m[1] : 0)) : 0;
     if (n > 1) {
