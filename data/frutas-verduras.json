@@ -33,6 +33,7 @@
     },
     "coto": {
      "precio": 1999,
+     "lista": 2999,
      "nombre": "Banana Cavendish X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000446-00000446-200"
     }
@@ -70,6 +71,7 @@
     },
     "coto": {
      "precio": 2974.15,
+     "lista": 3499,
      "nombre": "Manzana Red . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000529-00000529-200"
     }
@@ -92,6 +94,7 @@
     },
     "coto": {
      "precio": 3824.15,
+     "lista": 4499,
      "nombre": "Manzana.G.Smith . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000527-00000527-200"
     }
@@ -124,6 +127,7 @@
     },
     "coto": {
      "precio": 1529.15,
+     "lista": 1799,
      "nombre": "Naranja Ombl. . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000420-00000420-200"
     }
@@ -156,6 +160,7 @@
     },
     "coto": {
      "precio": 1499,
+     "lista": 1999,
      "nombre": "Mandarina Murcot Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000516-00000516-200"
     }
@@ -193,6 +198,7 @@
     },
     "coto": {
      "precio": 2124.15,
+     "lista": 2499,
      "nombre": "Limón x Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00061007-00061007-200"
     }
@@ -230,6 +236,7 @@
     },
     "coto": {
      "precio": 2549.15,
+     "lista": 2999,
      "nombre": "Pera D'Anjou X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00059439-00059439-200"
     }
@@ -267,6 +274,7 @@
     },
     "coto": {
      "precio": 1529.15,
+     "lista": 1799,
      "nombre": "Pomelo Rojo . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000549-00000549-200"
     }
@@ -336,6 +344,7 @@
     },
     "coto": {
      "precio": 6799.15,
+     "lista": 7999,
      "nombre": "Uva Blanca X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000550-00000550-200"
     }
@@ -373,6 +382,7 @@
     },
     "coto": {
      "precio": 6799.15,
+     "lista": 7999,
      "nombre": "Durazno Amarillo Grande X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000702-00000702-200"
     }
@@ -437,6 +447,7 @@
     },
     "coto": {
      "precio": 6999,
+     "lista": 7999,
      "nombre": "Frutillas Selección X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000497-00000497-200"
     }
@@ -474,6 +485,7 @@
     },
     "coto": {
      "precio": 2999,
+     "lista": 3999,
      "nombre": "Melon Blanco . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000536-00000536-200"
     }
@@ -506,6 +518,7 @@
     },
     "coto": {
      "precio": 849.15,
+     "lista": 999,
      "nombre": "Sandia Nacional Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000456-00000456-200"
     }
@@ -597,6 +610,7 @@
     },
     "coto": {
      "precio": 4799,
+     "lista": 5299,
      "nombre": "Tomate Red X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000684-00000684-200"
     }
@@ -671,6 +685,7 @@
     },
     "coto": {
      "precio": 1444.15,
+     "lista": 1699,
      "nombre": "Papa Blanca . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000695-00000695-200"
     }
@@ -708,6 +723,7 @@
     },
     "coto": {
      "precio": 2974.15,
+     "lista": 3499,
      "nombre": "Batata X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00072041-00072041-200"
     }
@@ -740,6 +756,7 @@
     },
     "coto": {
      "precio": 1399,
+     "lista": 3999,
      "nombre": "Cebolla A Granel X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000602-00000602-200"
     }
@@ -777,6 +794,7 @@
     },
     "coto": {
      "precio": 3999,
+     "lista": 4999,
      "nombre": "Cebolla Roja Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00036144-00036144-200"
     }
@@ -814,6 +832,7 @@
     },
     "coto": {
      "precio": 1499,
+     "lista": 2399,
      "nombre": "Zanahoria Seleccion Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000686-00000686-200"
     }
@@ -851,6 +870,7 @@
     },
     "coto": {
      "precio": 2804.15,
+     "lista": 3299,
      "nombre": "Lechuga Capuchina X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000648-00000648-200"
     }
@@ -962,6 +982,7 @@
     },
     "coto": {
      "precio": 2804.15,
+     "lista": 3299,
      "nombre": "Berenjena Veteada x Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000795-00000795-200"
     }
@@ -1068,6 +1089,7 @@
     },
     "coto": {
      "precio": 1399,
+     "lista": 4299,
      "nombre": "Pepino . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000665-00000665-200"
     }
@@ -1159,6 +1181,7 @@
     },
     "coto": {
      "precio": 2974.15,
+     "lista": 3499,
      "nombre": "Coliflor X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000619-00000619-200"
     }
@@ -1196,6 +1219,7 @@
     },
     "coto": {
      "precio": 1614.15,
+     "lista": 1899,
      "nombre": "Repollo Blanco X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000678-00000678-200"
     }
@@ -1233,6 +1257,7 @@
     },
     "coto": {
      "precio": 1444.15,
+     "lista": 1699,
      "nombre": "Remolacha X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000677-00000677-200"
     }

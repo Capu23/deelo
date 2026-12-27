@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-27",
  "fuente": "https://www.coto.com.ar",
  "sucursal": "200",
  "nota": "Todos los productos de Coto menos Hogar, Textil, Aire Libre y la marca propia Coto. Se arma con scraper/coto-precios.js.",
@@ -928,7 +928,7 @@
   {
    "ean": "7790336060924",
    "nombre": "Aceite Oliva Virgen Extra Blend Lopez 250ml",
-   "precio": 15500,
+   "precio": 18000,
    "url": "https://www.coto.com.ar/productos/_/R-00573340-00573340-200",
    "marca": "LOPEZ",
    "categoria": "Almacén",
@@ -1018,7 +1018,7 @@
   {
    "ean": "7790336060900",
    "nombre": "Aceite Oliva Virgen Extra Frantoio Lopez 250ml",
-   "precio": 15500,
+   "precio": 18000,
    "url": "https://www.coto.com.ar/productos/_/R-00573341-00573341-200",
    "marca": "LOPEZ",
    "categoria": "Almacén",
@@ -16353,16 +16353,6 @@
    "plu": "545084"
   },
   {
-   "ean": "7896004004983",
-   "nombre": "Cereal Sabor Chocolate Kelloggs 240g",
-   "precio": 3200,
-   "url": "https://www.coto.com.ar/productos/_/R-00562028-00562028-200",
-   "marca": "ZUCARITAS",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "562028"
-  },
-  {
    "ean": "7790380019633",
    "nombre": "Cereal Sabor Chocolate TODDY 200g",
    "precio": 4326.99,
@@ -21265,9 +21255,12 @@
    "ean": "8445292567145",
    "nombre": "Combo Nesquik® Menos azúcar Cacao En Polvo + Taza X 300gr",
    "precio": 22428,
+   "precioOferta": 14578.2,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00624688-00624688-200",
    "marca": "NESQUIK",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "624688"
   },
@@ -38770,16 +38763,6 @@
    "plu": "521371"
   },
   {
-   "ean": "7798132921012",
-   "nombre": "Mermelada Durazno Canale 454 Grm",
-   "precio": 3497,
-   "url": "https://www.coto.com.ar/productos/_/R-00008032-00008032-200",
-   "marca": "CANALE",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "8032"
-  },
-  {
    "ean": "7798083731715",
    "nombre": "Mermelada Durazno Cuartocreciente 400 Grm",
    "precio": 3872,
@@ -42041,9 +42024,12 @@
    "ean": "8445290559975",
    "nombre": "NESQUIK® Original Cacao en Polvo Menos azúcar x 300gr",
    "precio": 9250,
+   "precioOferta": 6012.5,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00563260-00563260-200",
    "marca": "NESQUIK",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "563260"
   },
@@ -42051,9 +42037,12 @@
    "ean": "8445291121843",
    "nombre": "NESQUIK® Original Cacao en Polvo x 150gr",
    "precio": 2899,
+   "precioOferta": 1884.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00574324-00574324-200",
    "marca": "NESQUIK",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "574324"
   },
@@ -42061,9 +42050,12 @@
    "ean": "8445291121881",
    "nombre": "NESQUIK® Original Cacao en Polvo x 360gr",
    "precio": 6209,
+   "precioOferta": 4035.85,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00574312-00574312-200",
    "marca": "NESQUIK",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "574312"
   },
@@ -42071,9 +42063,12 @@
    "ean": "8445291121904",
    "nombre": "Nesquik® Original Cacao En Polvo X 800gr",
    "precio": 14087,
+   "precioOferta": 9156.55,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00574309-00574309-200",
    "marca": "NESQUIK",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "574309"
   },
@@ -44522,9 +44517,13 @@
    "ean": "7791568004953",
    "nombre": "Pan Dulce Panettone Firenze Con Frutas Y Pasas De Uva Pou 500 Grm",
    "precio": 9249.99,
+   "precioOferta": 4625,
+   "texto": "Llevando 2 2x1",
+   "unidades": 2,
    "url": "https://www.coto.com.ar/productos/_/R-00120943-00120943-200",
    "marca": "FIRENZE",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "120943"
   },
@@ -45439,9 +45438,13 @@
    "ean": "7891962027418",
    "nombre": "Panettone Con Gotas Sabor Chocolate Visconti Cja 400 Grm",
    "precio": 8999.99,
+   "precioOferta": 4500,
+   "texto": "Llevando 2 2x1",
+   "unidades": 2,
    "url": "https://www.coto.com.ar/productos/_/R-00522437-00522437-200",
    "marca": "VISCONTI",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "522437"
   },
@@ -45449,9 +45452,13 @@
    "ean": "816855021189",
    "nombre": "Panettone La Cumbre con Frutas, Pasas de Uvas, Almendras y Nueces 700g",
    "precio": 23299.99,
+   "precioOferta": 11650,
+   "texto": "Llevando 2 2x1",
+   "unidades": 2,
    "url": "https://www.coto.com.ar/productos/_/R-00636721-00636721-200",
    "marca": "LA CUMBRE",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "636721"
   },
@@ -45459,9 +45466,13 @@
    "ean": "7891962080864",
    "nombre": "Panettone Tradicional Con Frutas Visconti Cja 400 Grm",
    "precio": 8999.99,
+   "precioOferta": 4500,
+   "texto": "Llevando 2 2x1",
+   "unidades": 2,
    "url": "https://www.coto.com.ar/productos/_/R-00501698-00501698-200",
    "marca": "VISCONTI",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "501698"
   },
@@ -48182,9 +48193,13 @@
    "ean": "7791473000019",
    "nombre": "Pionono Bon-Mase 200 Grm",
    "precio": 3604.99,
+   "precioOferta": 1802.5,
+   "texto": "Llevando 2 2x1",
+   "unidades": 2,
    "url": "https://www.coto.com.ar/productos/_/R-00001069-00001069-200",
    "marca": "BON-MASE",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "1069"
   },
@@ -50338,7 +50353,7 @@
   {
    "ean": "7793360000485",
    "nombre": "Pure De Tomate LA CAMPAGNOLA Tetrabrik 520 Gr",
-   "precio": 699,
+   "precio": 1480,
    "url": "https://www.coto.com.ar/productos/_/R-00003234-00003234-200",
    "marca": "LA CAMPAGNOLA",
    "categoria": "Almacén",
@@ -54480,20 +54495,6 @@
    "plu": "15978"
   },
   {
-   "ean": "2000000167794",
-   "nombre": "Sándwich Triple Pan Negro Integral Jamón Y Tomate 1u",
-   "precio": 2099,
-   "precioOferta": 1049.08,
-   "texto": "Llevando 12 50%Dto",
-   "unidades": 12,
-   "url": "https://www.coto.com.ar/productos/_/R-00016779-00016779-200",
-   "marca": ".",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "16779"
-  },
-  {
    "ean": "2000000167770",
    "nombre": "Sándwich Triple Pan Negro Integral Jamón Y Tomate 1u",
    "precio": 2099,
@@ -54506,6 +54507,20 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "16777"
+  },
+  {
+   "ean": "2000000167794",
+   "nombre": "Sándwich Triple Pan Negro Integral Jamón Y Tomate 1u",
+   "precio": 2099,
+   "precioOferta": 1049.08,
+   "texto": "Llevando 12 50%Dto",
+   "unidades": 12,
+   "url": "https://www.coto.com.ar/productos/_/R-00016779-00016779-200",
+   "marca": ".",
+   "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "16779"
   },
   {
    "ean": "2000000159829",
@@ -62519,19 +62534,6 @@
    "plu": "603687"
   },
   {
-   "ean": "763571871010",
-   "nombre": "Yerba Mate Don Basilio Con Palo Paquete 500 Gr",
-   "precio": 2575,
-   "precioOferta": 1931.25,
-   "texto": "25%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00603696-00603696-200",
-   "marca": "DON BASILIO",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "603696"
-  },
-  {
    "ean": "790757863439",
    "nombre": "Yerba Mate Don Basilio Con Palo Paquete 500 Gr",
    "precio": 2575,
@@ -62543,6 +62545,19 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "603694"
+  },
+  {
+   "ean": "763571871010",
+   "nombre": "Yerba Mate Don Basilio Con Palo Paquete 500 Gr",
+   "precio": 2575,
+   "precioOferta": 1931.25,
+   "texto": "25%Dto",
+   "url": "https://www.coto.com.ar/productos/_/R-00603696-00603696-200",
+   "marca": "DON BASILIO",
+   "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "603696"
   },
   {
    "ean": "763571871027",
@@ -62688,16 +62703,6 @@
    "plu": "465082"
   },
   {
-   "ean": "7790217000032",
-   "nombre": "Yerba Mate La Cumbrecita Hierbas Naturales Paquete 500 Gr",
-   "precio": 2391,
-   "url": "https://www.coto.com.ar/productos/_/R-00010783-00010783-200",
-   "marca": "LA CUMBRECITA",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "10783"
-  },
-  {
    "ean": "7790217000544",
    "nombre": "Yerba Mate La Cumbrecita Hierbas Naturales Paquete 500 Gr",
    "precio": 2771,
@@ -62706,6 +62711,16 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "34428"
+  },
+  {
+   "ean": "7790217000032",
+   "nombre": "Yerba Mate La Cumbrecita Hierbas Naturales Paquete 500 Gr",
+   "precio": 2391,
+   "url": "https://www.coto.com.ar/productos/_/R-00010783-00010783-200",
+   "marca": "LA CUMBRECITA",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "10783"
   },
   {
    "ean": "7790217000087",
@@ -114362,19 +114377,6 @@
    "plu": "633972"
   },
   {
-   "ean": "7796962011446",
-   "nombre": "Heladera Con Freezer No Frost Philco 377 L 94phnt375xdi Plata",
-   "precio": 1179999,
-   "precioOferta": 1002999.15,
-   "texto": "1 Pago 15%",
-   "url": "https://www.coto.com.ar/productos/_/R-00638535-00638535-200",
-   "marca": "PHILCO",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "638535"
-  },
-  {
    "ean": "8806088806389",
    "nombre": "Heladera Con Freezer No Frost Samsung 318 L Rt32k5930sl Plata",
    "precio": 1499999,
@@ -115626,19 +115628,6 @@
    "plu": "481218"
   },
   {
-   "ean": "7796885790039",
-   "nombre": "Lavarropas Automático Bgh Carga Frontal 6 Kg Bwfi06w24ac Blanco",
-   "precio": 699999,
-   "precioOferta": 594999.15,
-   "texto": "1 Pago 15%",
-   "url": "https://www.coto.com.ar/productos/_/R-00583172-00583172-200",
-   "marca": "BGH",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "583172"
-  },
-  {
    "ean": "7798016682466",
    "nombre": "Lavarropas Automático Codini Carga Frontal 6 Kg Aiaff6010b Blanco",
    "precio": 639999,
@@ -115899,19 +115888,6 @@
    "plu": "566167"
   },
   {
-   "ean": "7798081287535",
-   "nombre": "Lavarropas Automático Samsung Carga Superior 8.5 Kg Wa85c5441bvubg Negro",
-   "precio": 1169999,
-   "precioOferta": 994499.15,
-   "texto": "1 Pago 15%",
-   "url": "https://www.coto.com.ar/productos/_/R-00581386-00581386-200",
-   "marca": "SAMSUNG",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "581386"
-  },
-  {
    "ean": "7796941329852",
    "nombre": "Lavarropas Automático Tcl Carga Frontal 11 Kg P111fl Gris",
    "precio": 909999,
@@ -116081,19 +116057,6 @@
    "plu": "624044"
   },
   {
-   "ean": "7795473038324",
-   "nombre": "Lavarropas Semiautomático Drean Carga Superior 8 Kg Ltdr87sb0 Blanco",
-   "precio": 379999,
-   "precioOferta": 322999.15,
-   "texto": "1 Pago 15%",
-   "url": "https://www.coto.com.ar/productos/_/R-00635178-00635178-200",
-   "marca": "DREAN",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "635178"
-  },
-  {
    "ean": "7795473036849",
    "nombre": "Lavasecarropas Drean Carga Frontal 8 Kg Lscdr0805sg0 Gris",
    "precio": 1199999,
@@ -116157,19 +116120,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "639726"
-  },
-  {
-   "ean": "8806099239596",
-   "nombre": "Lavasecarropas Samsung Carga Frontal 11 Kg Wd11t504dbeubg Blanco",
-   "precio": 1999999,
-   "precioOferta": 1699999.15,
-   "texto": "1 Pago 15%",
-   "url": "https://www.coto.com.ar/productos/_/R-00637054-00637054-200",
-   "marca": "SAMSUNG",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "637054"
   },
   {
    "ean": "8107370146641",
@@ -120180,19 +120130,6 @@
    "plu": "635528"
   },
   {
-   "ean": "761318001478",
-   "nombre": "Plancha De Cabello Revlon ST2182RGLA2A Cerámica Oro Rosa",
-   "precio": 62999,
-   "precioOferta": 44099.3,
-   "texto": "30%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00635531-00635531-200",
-   "marca": "REVLON",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "635531"
-  },
-  {
    "ean": "4895091302395",
    "nombre": "Plancha De Cabello WESTINGHOUSE Whhs3232 Cerámica",
    "precio": 42499,
@@ -121648,8 +121585,8 @@
   {
    "ean": "7796885403106",
    "nombre": "Smart Tv Led BGH 50\" 4K B5026ug6g Google Tv",
-   "precio": 759999,
-   "precioOferta": 607999.2,
+   "precio": 639999,
+   "precioOferta": 511999.2,
    "texto": "1 Pago 20%",
    "url": "https://www.coto.com.ar/productos/_/R-00624975-00624975-200",
    "marca": "BGH",
@@ -121765,8 +121702,8 @@
   {
    "ean": "7796962011736",
    "nombre": "Smart Tv Led NOBLEX 50\" 4K Db50x3510 Roku Tv",
-   "precio": 729999,
-   "precioOferta": 583999.2,
+   "precio": 639999,
+   "precioOferta": 511999.2,
    "texto": "1 Pago 20%",
    "url": "https://www.coto.com.ar/productos/_/R-00627768-00627768-200",
    "marca": "NOBLEX",
@@ -121882,8 +121819,8 @@
   {
    "ean": "8718863042359",
    "nombre": "Smart Tv Led PHILIPS 50\" 4K 50pud7309/77 Titan Os",
-   "precio": 789999,
-   "precioOferta": 631999.2,
+   "precio": 699999,
+   "precioOferta": 559999.2,
    "texto": "1 Pago 20%",
    "url": "https://www.coto.com.ar/productos/_/R-00604622-00604622-200",
    "marca": "PHILIPS",
@@ -122116,8 +122053,8 @@
   {
    "ean": "7796962038696",
    "nombre": "Smart Tv Led THS 50\" 4K Ths50uhd26gs Android Tv",
-   "precio": 729999,
-   "precioOferta": 583999.2,
+   "precio": 659999,
+   "precioOferta": 527999.2,
    "texto": "1 Pago 20%",
    "url": "https://www.coto.com.ar/productos/_/R-00624084-00624084-200",
    "marca": "THS",
@@ -131100,7 +131037,7 @@
   {
    "ean": "7798013103377",
    "nombre": "Jamon Cocido Feteado Cagnoli 200g",
-   "precio": 8815,
+   "precio": 8915,
    "url": "https://www.coto.com.ar/productos/_/R-00563919-00563919-200",
    "marca": "CAGNOLI",
    "categoria": "Frescos",
@@ -131920,8 +131857,6 @@
    "ean": "7798013103155",
    "nombre": "Leberwurst CAGNOLI Paq 150 Grm",
    "precio": 3305,
-   "precioOferta": 2935,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00187703-00187703-200",
    "marca": "CAGNOLI",
    "categoria": "Frescos",
@@ -154358,6 +154293,16 @@
    "plu": "259595"
   },
   {
+   "ean": "7798024459234",
+   "nombre": "Esponja De Acero Inoxidable 10g Mister Trapo 1u",
+   "precio": 875.99,
+   "url": "https://www.coto.com.ar/productos/_/R-00596153-00596153-200",
+   "marca": "MISTER TRAPO",
+   "categoria": "Limpieza",
+   "pesable": false,
+   "plu": "596153"
+  },
+  {
    "ean": "7798024459265",
    "nombre": "Esponja De Acero Inoxidable 50g Mister Trapo 1u",
    "precio": 3199.99,
@@ -170129,7 +170074,7 @@
   {
    "ean": "7500435110020",
    "nombre": "Cartucho GILLETTE Mach3 Sensitive Blister 8 Unidades",
-   "precio": 33585.99,
+   "precio": 36910,
    "url": "https://www.coto.com.ar/productos/_/R-00224439-00224439-200",
    "marca": "GILLETTE",
    "categoria": "Perfumería",
@@ -170139,7 +170084,7 @@
   {
    "ean": "7702018037865",
    "nombre": "Cartucho Mach3 Sensitiv Gillette Cja 2 Uni",
-   "precio": 12500,
+   "precio": 13495,
    "url": "https://www.coto.com.ar/productos/_/R-00223581-00223581-200",
    "marca": "GILLETTE",
    "categoria": "Perfumería",
@@ -182350,7 +182295,7 @@
   {
    "ean": "7702018037803",
    "nombre": "Maq.Af. Mach3 Sensitiv Gillette Bli 1 Uni",
-   "precio": 16920,
+   "precio": 17161,
    "url": "https://www.coto.com.ar/productos/_/R-00223580-00223580-200",
    "marca": "GILLETTE",
    "categoria": "Perfumería",
@@ -182662,7 +182607,7 @@
   {
    "ean": "7500435203982",
    "nombre": "Maquina De Afeitar Intima VENUS 4u",
-   "precio": 16250,
+   "precio": 16845,
    "url": "https://www.coto.com.ar/productos/_/R-00559282-00559282-200",
    "marca": "VENUS",
    "categoria": "Perfumería",
@@ -184165,16 +184110,6 @@
    "categoria": "Perfumería",
    "pesable": false,
    "plu": "632610"
-  },
-  {
-   "ean": "7794626014994",
-   "nombre": "Pañal HUGGIES Protect Plus Xg X32",
-   "precio": 20645,
-   "url": "https://www.coto.com.ar/productos/_/R-00539869-00539869-200",
-   "marca": "HUGGIES",
-   "categoria": "Perfumería",
-   "pesable": false,
-   "plu": "539869"
   },
   {
    "ean": "7794626015540",
@@ -189064,7 +188999,7 @@
   {
    "ean": "7500435211635",
    "nombre": "Repuesto Máquina Afeitar GILLETTE Mach3 Carbono 4 Uds",
-   "precio": 23135,
+   "precio": 23580,
    "url": "https://www.coto.com.ar/productos/_/R-00564255-00564255-200",
    "marca": "GILLETTE",
    "categoria": "Perfumería",
@@ -189094,7 +189029,7 @@
   {
    "ean": "7500435225366",
    "nombre": "Repuesto Para Máquina De Afeitar GILLETTE Mach3 Carbono Con 3 Hojas, 2 Uds",
-   "precio": 12295.99,
+   "precio": 13495,
    "url": "https://www.coto.com.ar/productos/_/R-00564254-00564254-200",
    "marca": "GILLETTE",
    "categoria": "Perfumería",
@@ -189164,7 +189099,7 @@
   {
    "ean": "7702018037896",
    "nombre": "Repuestos De Afeitar GILLETTE Mach3 Sensitive 4 Un",
-   "precio": 23135,
+   "precio": 23465,
    "url": "https://www.coto.com.ar/productos/_/R-00223582-00223582-200",
    "marca": "GILLETTE",
    "categoria": "Perfumería",
