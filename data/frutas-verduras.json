@@ -71,8 +71,8 @@
      "url": "https://diaonline.supermercadosdia.com.ar/manzana-roja-x-kg-90039/p"
     },
     "coto": {
-     "precio": 2974.15,
-     "lista": 3499,
+     "precio": 3499,
+     "lista": 5499,
      "nombre": "Manzana Red . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000529-00000529-200"
     }
@@ -94,8 +94,8 @@
      "url": "https://diaonline.supermercadosdia.com.ar/manzana-verde-x-kg-90112/p"
     },
     "coto": {
-     "precio": 3824.15,
-     "lista": 4499,
+     "precio": 4499,
+     "lista": 4999,
      "nombre": "Manzana.G.Smith . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000527-00000527-200"
     }
@@ -127,8 +127,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/naranja-ombligo-x-kg-90118/p"
     },
     "coto": {
-     "precio": 1529.15,
-     "lista": 1799,
+     "precio": 1799,
      "nombre": "Naranja Ombl. . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000420-00000420-200"
     }
@@ -198,8 +197,8 @@
      "url": "https://diaonline.supermercadosdia.com.ar/limon-x-kg-90114/p"
     },
     "coto": {
-     "precio": 2124.15,
-     "lista": 2499,
+     "precio": 2499,
+     "lista": 2999,
      "nombre": "Limón x Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00061007-00061007-200"
     }
@@ -236,8 +235,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/pera-x-kg-90113/p"
     },
     "coto": {
-     "precio": 2549.15,
-     "lista": 2999,
+     "precio": 2999,
      "nombre": "Pera D'Anjou X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00059439-00059439-200"
     }
@@ -274,8 +272,8 @@
      "url": "https://diaonline.supermercadosdia.com.ar/pomelo-x-kg-90115/p"
     },
     "coto": {
-     "precio": 1529.15,
-     "lista": 1799,
+     "precio": 1799,
+     "lista": 1999,
      "nombre": "Pomelo Rojo . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000549-00000549-200"
     }
@@ -344,8 +342,8 @@
      "url": "https://diaonline.supermercadosdia.com.ar/uvas-x-kg-90142/p"
     },
     "coto": {
-     "precio": 6799.15,
-     "lista": 7999,
+     "precio": 7999,
+     "lista": 9999,
      "nombre": "Uva Blanca X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000550-00000550-200"
     }
@@ -382,8 +380,8 @@
      "url": "https://diaonline.supermercadosdia.com.ar/durazno-x-kg-90135/p"
     },
     "coto": {
-     "precio": 6799.15,
-     "lista": 7999,
+     "precio": 7999,
+     "lista": 8999,
      "nombre": "Durazno Amarillo Grande X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000702-00000702-200"
     }
@@ -519,8 +517,8 @@
      "url": "https://diaonline.supermercadosdia.com.ar/sandia-x-kg-90192/p"
     },
     "coto": {
-     "precio": 849.15,
-     "lista": 999,
+     "precio": 999,
+     "lista": 1299,
      "nombre": "Sandia Nacional Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000456-00000456-200"
     }
@@ -688,10 +686,10 @@
      "url": "https://diaonline.supermercadosdia.com.ar/papa-negra-x-kg-90094/p"
     },
     "coto": {
-     "precio": 1444.15,
-     "lista": 1699,
-     "nombre": "Papa Blanca . Xkg",
-     "url": "https://www.coto.com.ar/productos/_/R-00000695-00000695-200"
+     "precio": 1599,
+     "lista": 2299,
+     "nombre": "Papa Negra Selección X Kg",
+     "url": "https://www.coto.com.ar/productos/_/R-00060947-00060947-200"
     }
    }
   },
@@ -727,8 +725,8 @@
      "url": "https://diaonline.supermercadosdia.com.ar/batata-x-kg-90062/p"
     },
     "coto": {
-     "precio": 2974.15,
-     "lista": 3499,
+     "precio": 3499,
+     "lista": 3999,
      "nombre": "Batata X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00072041-00072041-200"
     }
@@ -878,8 +876,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/lechuga-x-kg-90079/p"
     },
     "coto": {
-     "precio": 2804.15,
-     "lista": 3299,
+     "precio": 3299,
      "nombre": "Lechuga Capuchina X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000648-00000648-200"
     }
@@ -990,8 +987,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/berenjena-x-kg-90179/p"
     },
     "coto": {
-     "precio": 2804.15,
-     "lista": 3299,
+     "precio": 3299,
      "nombre": "Berenjena Veteada x Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000795-00000795-200"
     }
@@ -1184,8 +1180,8 @@
      "url": "https://www.carrefour.com.ar/coliflor-x-kg/p"
     },
     "coto": {
-     "precio": 2974.15,
-     "lista": 3499,
+     "precio": 3499,
+     "lista": 3999,
      "nombre": "Coliflor X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000619-00000619-200"
     }
@@ -1222,8 +1218,8 @@
      "url": "https://diaonline.supermercadosdia.com.ar/repollo-x-kg-90144/p"
     },
     "coto": {
-     "precio": 1614.15,
-     "lista": 1899,
+     "precio": 1899,
+     "lista": 2499,
      "nombre": "Repollo Blanco X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000678-00000678-200"
     }
@@ -1260,8 +1256,8 @@
      "url": "https://diaonline.supermercadosdia.com.ar/remolacha-x-kg-90125/p"
     },
     "coto": {
-     "precio": 1444.15,
-     "lista": 1699,
+     "precio": 1699,
+     "lista": 4499,
      "nombre": "Remolacha X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000677-00000677-200"
     }
