@@ -107,6 +107,7 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
       <h2 id="authTitle">${crear ? 'Creá tu cuenta' : 'Ingresá a deelo'}</h2>
       <p>Guardá tus bancos y tarjetas para verlos en el celular y en la compu. Es opcional.</p>
       <button class="gbtn" id="aG">${G}Continuar con Google</button>
+      ${window.deeloEnApp ? `<p style="font-size:12.5px">Desde acá, Google te pide el correo y la contraseña. ${window.deeloEnApp.android ? '<button type="button" class="linkBtn" id="aChrome">Abrir deelo en Chrome</button>, donde ya está tu cuenta.' : 'Para no escribirlos, tocá los tres puntitos de arriba y elegí abrir en el navegador.'}</p>` : ''}
       <div class="or">o con tu mail</div>
       <form id="aForm" class="auth" style="gap:10px" novalidate>
         <label class="field">Mail<input id="aMail" type="email" autocomplete="email" required></label>
@@ -122,6 +123,7 @@ const msg = e => ERRORES[e && e.code] || 'Algo salió mal. Probá de nuevo en un
       <p style="font-size:12px">Al continuar aceptás los <a href="/acerca.html#terminos">términos de uso</a> y la <a href="/acerca.html#privacidad">política de privacidad</a>.</p>
     </div>`;
     $('aMode').onclick = () => { modo = crear ? 'ingresar' : 'crear'; render(); };
+    if ($('aChrome')) $('aChrome').onclick = () => window.deeloEnApp.abrir();
     $('aG').onclick = async () => {
       const prov = new A.GoogleAuthProvider();
       try { await A.signInWithPopup(A.a, prov); dlg.close(); }
