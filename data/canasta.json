@@ -608,12 +608,6 @@
    "marca": "Don Satur"
   },
   {
-   "ean": "7795735000342",
-   "nombre": "Bizcochos Don Satur negritos 200 g.",
-   "categoria": "Almacén",
-   "marca": "Don Satur"
-  },
-  {
    "ean": "7795735000328",
    "nombre": "Bizcochos Don Satur salados 200 g.",
    "categoria": "Almacén",
@@ -3260,12 +3254,6 @@
    "marca": "Arcor"
   },
   {
-   "ean": "7795735601006",
-   "nombre": "Pan dulce Don Satur con chips 400 g.",
-   "categoria": "Almacén",
-   "marca": "Don Satur"
-  },
-  {
    "ean": "7795735601013",
    "nombre": "Pan dulce Don Satur con frutas 400 g.",
    "categoria": "Almacén",
@@ -5644,12 +5632,6 @@
   {
    "ean": "7798119220015",
    "nombre": "Bebida energizante Speed 250 ml",
-   "categoria": "Bebidas",
-   "marca": "Speed"
-  },
-  {
-   "ean": "7798119220367",
-   "nombre": "Bebida energizante Speed Zero en lata 250 ml",
    "categoria": "Bebidas",
    "marca": "Speed"
   },
@@ -12020,6 +12002,12 @@
    "marca": "Dove"
   },
   {
+   "ean": "7791293032467",
+   "nombre": "Antitranspirante en aerosol Rexona cotton dry 150 cc.",
+   "categoria": "Perfumería",
+   "marca": "Rexona"
+  },
+  {
    "ean": "7791293022581",
    "nombre": "Antitranspirante en aerosol Rexona Men Xtra Cool 150 ml",
    "categoria": "Perfumería",
@@ -15848,12 +15836,6 @@
    "marca": "Bariloche"
   },
   {
-   "ean": "7790380037767",
-   "nombre": "Almendras con chocolate Georgalos 80 g.",
-   "categoria": "Almacén",
-   "marca": "Georgalos"
-  },
-  {
    "ean": "7794377085106",
    "nombre": "Almendras con chocolate Los Carolinos 150 g.",
    "categoria": "Almacén",
@@ -16856,6 +16838,12 @@
    "marca": "Hojalmar"
   },
   {
+   "ean": "7795735000342",
+   "nombre": "Bizcochos Don Satur negritos 200 g.",
+   "categoria": "Almacén",
+   "marca": "Don Satur"
+  },
+  {
    "ean": "7795735601259",
    "nombre": "Bizcochos salados 100% vegetal Don Satur 200 grs",
    "categoria": "Almacén",
@@ -17278,12 +17266,6 @@
   {
    "ean": "7792360097884",
    "nombre": "Budin de limón Bonafide 180 grs",
-   "categoria": "Almacén",
-   "marca": "Bonafide"
-  },
-  {
-   "ean": "7792360097846",
-   "nombre": "Budin de vainilla Bonafide 180 grs",
    "categoria": "Almacén",
    "marca": "Bonafide"
   },
@@ -24746,6 +24728,12 @@
    "marca": "Firenze"
   },
   {
+   "ean": "7795735601006",
+   "nombre": "Pan dulce Don Satur con chips 400 g.",
+   "categoria": "Almacén",
+   "marca": "Don Satur"
+  },
+  {
    "ean": "7795735600993",
    "nombre": "Pan dulce Don Satur sin frutas 400 g.",
    "categoria": "Almacén",
@@ -26084,12 +26072,6 @@
    "marca": "Indo Deli"
   },
   {
-   "ean": "7791019170305",
-   "nombre": "Redonditos chocolatados 3 Arroyos en bolsa 210 grs",
-   "categoria": "Almacén",
-   "marca": "3 Arroyos"
-  },
-  {
    "ean": "7790580134334",
    "nombre": "Relleno untable Águila 3 en 1 pote 290 g",
    "categoria": "Almacén",
@@ -26538,12 +26520,6 @@
    "nombre": "Salsa blanca Dos Anclas en sobre 40 g.",
    "categoria": "Almacén",
    "marca": "Dos Anclas"
-  },
-  {
-   "ean": "7793360130014",
-   "nombre": "Salsa bolognesa Arcor dp 340 g.",
-   "categoria": "Almacén",
-   "marca": "Arcor"
   },
   {
    "ean": "7896007833214",
@@ -28794,12 +28770,6 @@
    "nombre": "Turrón blando de Maní Georgalos 90 g.",
    "categoria": "Almacén",
    "marca": "Georgalos"
-  },
-  {
-   "ean": "7792360091622",
-   "nombre": "Turrón blando de yema con fruta Bonafide 150 g.",
-   "categoria": "Almacén",
-   "marca": "Bonafide"
   },
   {
    "ean": "8410223800882",
@@ -31294,6 +31264,12 @@
   {
    "ean": "7798119220183",
    "nombre": "Bebida energizante Speed 473 ml",
+   "categoria": "Bebidas",
+   "marca": "Speed"
+  },
+  {
+   "ean": "7798119220367",
+   "nombre": "Bebida energizante Speed Zero en lata 250 ml",
    "categoria": "Bebidas",
    "marca": "Speed"
   },
@@ -33932,13 +33908,13 @@
    "marca": "Famiglia Bianchi"
   },
   {
-   "ean": "7798113557353",
+   "ean": "7798113557186",
    "nombre": "Vino blanco Chardonnay Finca la Anita 750 ml",
    "categoria": "Bebidas",
    "marca": "Finca La Anita"
   },
   {
-   "ean": "7798113557186",
+   "ean": "7798113557353",
    "nombre": "Vino blanco Chardonnay Finca la Anita 750 ml",
    "categoria": "Bebidas",
    "marca": "Finca La Anita"
@@ -36828,12 +36804,6 @@
    "nombre": "Vino tinto malbec Sombrero en botella 750 cc.",
    "categoria": "Bebidas",
    "marca": "Sombrero"
-  },
-  {
-   "ean": "7791250001697",
-   "nombre": "Vino tinto Malbec Syrah Navarro Correas 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Navarro Correas"
   },
   {
    "ean": "7792319971722",
@@ -46070,6 +46040,12 @@
    "marca": "Herbal Essences"
   },
   {
+   "ean": "190679000194",
+   "nombre": "Acondicionador Herbal Essences Moisture 400 ml",
+   "categoria": "Perfumería",
+   "marca": "Herbal Essences"
+  },
+  {
    "ean": "7500435261142",
    "nombre": "Acondicionador Molecular Pantene 150 ml",
    "categoria": "Perfumería",
@@ -46696,12 +46672,6 @@
   {
    "ean": "7891150068735",
    "nombre": "Antitranspirante en aerosol Rexona clinical sport st 3x 150 cc.",
-   "categoria": "Perfumería",
-   "marca": "Rexona"
-  },
-  {
-   "ean": "7791293032467",
-   "nombre": "Antitranspirante en aerosol Rexona cotton dry 150 cc.",
    "categoria": "Perfumería",
    "marca": "Rexona"
   },
@@ -48366,6 +48336,12 @@
    "nombre": "Desodorante para pies Curitas Foot Defense efecto antibacterial 48 horas 150 ml.",
    "categoria": "Perfumería",
    "marca": "Curitas"
+  },
+  {
+   "ean": "78924352",
+   "nombre": "Desodorante Rexona Cotton Dry Roll-On 50 ml",
+   "categoria": "Perfumería",
+   "marca": "Rexona"
   },
   {
    "ean": "7791293044491",
