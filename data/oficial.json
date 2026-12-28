@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T09:02:08.842Z",
+ "generado": "2026-12-28T09:12:18.342Z",
  "fuentes": {
   "cencosud": {
    "ok": true,
@@ -11,11 +11,11 @@
   },
   "dia": {
    "ok": true,
-   "n": 15
+   "n": 14
   },
   "cotoVigentes": {
    "ok": true,
-   "n": 35
+   "n": 33
   },
   "coto": {
    "ok": true,
@@ -46,10 +46,10 @@
     "m": 25000,
     "p": "mes"
    },
-   "min": null,
+   "min": 100000,
    "vigencia": {
     "desde": "2026-06-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "Hacé tus compras los días Viernes y Sábados, del 01/06/2026 al 31/12/2026 y podes programar o el envío o retirar tu pedido el día que quieras. Válido para pagos efectuados mediante la billetera MODO con tarjetas de débito adheridas o con tarjetas de crédito adheridas en 1 (una) cuota. El beneficio es acumulable con otras promociones vigentes que apliquen pagando con MODO. El tope de reintegro es único y compartido con canal de venta, por lo que las compras efectuadas por cualquier modalidad acumularán para el mismo límite máximo de beneficio mensual. Promoción válida en la República Argentina los días viernes y sábados, del 01/06/2026 al 31/12/2026 inclusive, para compras realizadas en comercios adheridos participantes, tanto en modalidad presencial como online. Válido para pagos efectuados mediante la billetera MODO con tarjetas de débito adheridas o con tarjetas de crédito adheridas en 1 (una) cuota. El beneficio es acumulable con otras promociones vigentes que apliquen pagando con MODO. Se otorgará un reintegro conforme las condiciones de cada entidad financiera adherida, con un tope máximo de reintegro de $25.000 por banco, por usuario y por mes calendario, para compras iguales o superiores a $100.000. La promoción aplica exclusivamente a usuarios titulares de una cuenta bancaria en la entidad emisora de la tarjeta utilizada para efectuar el pago. Los usuarios que operen a través de la aplicación MODO deberán tener asociada la cuenta bancaria correspondiente. El tope de r",
@@ -82,7 +82,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-02-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "Válido todos los días desde el 1 de Febrero de 2026 al 31 de Diciembre de 2026. Válido exclusivamente en productos seleccionados de electro. Excluye calefacción, Ventilación y pequeños electros. Beneficio válido para titulares y adicionales de tarjeta de crédito Naranja X de todo el país que compren en PLAN 12 Cuotas Cero interés: Costo Financiero Total (CFT) 0% Tasa Efectiva Anual (TEA) 0% Tasa Nominal Anual (TNA) 0%. Válido todos los días desde el 1 de Febrero de 2026 al 31 de Diciembre de 2026. Válido exclusivamente en productos seleccionados de electro, en todas las sucursales Disco Cruz del Eje (SM 842) y Todos los Vea del país. Aplica para venta online. Beneficio no válido para compras realizadas con Naranja Visa, Naranja MasterCard, Naranja Amex, ni para transacciones realizadas en agrupadores y billeteras virtuales-En caso de fuerza mayor y/o caso fortuito que genere alguna imposibilidad para llevar a cabo el beneficio o para continuar con el mismo, Naranja X podrá suspender definitivamente o transitoriamente el beneficio, como así también introducir las modificaciones pertinentes. La tarjeta de crédito es comercializada por Tarjeta Naranja S. A.U. CUIT 30685376349, La Tablada 451, Córdoba. En electros seleccionados. Excluye calefacción, Ventilación y pequeños electros.",
@@ -113,7 +113,7 @@
    "min": null,
    "vigencia": {
     "desde": "2025-02-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "Promoción válida los días martes del mes de Octubre a Diciembre de 2026 o hasta agotar un stock total de 80.000 reintegros, lo que ocurra primero. El beneficio consiste en un reintegro (cashback) del 25%, con tope de $9.500 por semana, para compras realizadas con Tarjeta de Crédito Naranja X y Tarjeta de Débito Visa Naranja X, en los comercios adheridos a la “Promo Supermercado NX”, para usuarios Plan Turbo. Promoción válida los días martes del mes de Octubre a Dicimebre de 2026 o hasta agotar un stock total de 80.000 reintegros, lo que ocurra primero. El beneficio consiste en un reintegro (cashback) del 25%, con tope de $9.500 por semana, para compras realizadas con Tarjeta de Crédito Naranja X y Tarjeta de Débito Visa Naranja X, en los comercios adheridos a la “Promo Supermercado NX”, para usuarios Plan Turbo. El monto del reintegro se acreditará exclusivamente en la cuenta Naranja X dentro de los 10 días posteriores a la fecha de la compra. Promoción válida únicamente en comercios adheridos. No aplica a compras realizadas con Naranja Visa, Naranja MasterCard, Naranja Amex, ni a transacciones efectuadas mediante agrupadores o billeteras virtuales distintas de Naranja X. Naranja X se reserva el derecho de suspender o modificar la promoción por causas de fuerza mayor, notificándolo a través de la app Naranja X. La Cuenta Naranja X es administrada por Naranja Digital Compañía Financiera S.A.U., CUIT 30-71663964-5, Tte. Gral. Juan D. Perón 430, Piso 19, CABA. La Tarjeta de Créd",
@@ -143,7 +143,7 @@
    "min": null,
    "vigencia": {
     "desde": "2020-06-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "Todos los miércoles, 15% de descuento para Jubilados y mayores de 60 años presentando tu Jumbo+. Válido para compras presenciales, en Jumbo.com.ar y telefónicas (0810-999-58626), en las sucursales de Buenos Aires, Rosario y Comodoro. Exclusivo para consumidor final. No acumulable con otras ofertas o promociones vigentes. JUBILADOS: 15% DE DESCUENTO PARA JUBILADOS Y PENSIONADOS Promoción válida todos los días miércoles para consumidor final. Válida para compras realizadas en locales habilitados de Buenos Aires, Rosario y Comodoro y también comprando online a través de la WEB WWW.JUMBO.COM.AR. Para acceder al beneficio, los clientes deberán presentar DNI, LC, LE, CI, documentación de ANSES o PAMI. Menores de 60 años deberán presentar recibo de haberes. El descuento se verá reflejado según el canal de compra: Compras presenciales: el descuento se aplicará en la línea de cajas. Compras WEB: el descuento se aplicará durante el proceso de compra. No incluye: Electro, Bodegas La Rural, Rutini Wines, Leoncio Arizu, Chandon, Terrazas de los Andes, Valmont, Latitud 33, Catena Zapata, Mercier, Baron B, Escorihuela Gascón, Brik, yerbas, fideos, yogures, aceites y leches. CENCOPAY: Descuento exclusivo para Jubilados. Deberán acreditar su condición presentando DNI, LC, LE, CI, documentación de ANSES o PAMI y, para menores de 60 años, recibo de haberes. Promoción válida para compras realizadas con Cencopay, con un 20% de descuento, únicamente los días miércoles, para compras presenciales en",
@@ -171,7 +171,7 @@
    "min": null,
    "vigencia": {
     "desde": "2025-04-08",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": "solo-online",
    "texto": "PROMOCIONES VÁLIDAS LOS MIÉRCOLES DEL 01/12/2026 AL 31/12/2026 EN LA REPÚBLICA ARGENTINA EXCLUSIVO CON PAGOS CON QR Y TARJETA FISICA DE TARJETA DE CRÉDITO CENCOPAY INTERNACIONAL. PROMOCIÓN VÁLIDA ONLINE OBTENIENDO 20% Y 3CSI EN TODA LA COMPRA. PARA MÁS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES, CONSULTE EN CENCOPAY.AR PROMOCIONES VÁLIDAS LOS MIÉRCOLES DEL 01/12/2026 AL 31/12/2026 EN LA REPÚBLICA ARGENTINA EXCLUSIVO CON PAGOS CON QR Y TARJETA FISICA DE TARJETA DE CRÉDITO CENCOPAY INTERNACIONAL. NO ACUMULABLES CON OTRAS PROMOCIONES Y/O DESCUENTOS. ESTAS PROMOCIONES NO APLICAN PARA CLIENTES EN MORA O INHABILITADOS. (1) PROMOCIÓN VÁLIDA ONLINE OBTENIENDO 20% DE DESCUENTO SIN TOPE DE DESCUENTO EN TODA LA COMPRA SIN MÍNIMO DE COMPRA. EN WWW.JUMBO.COM.AR Y EN WWW.DISCO.COM.AR NO INCLUYE ELECTRODOMÉSTICOS, RODADOS, LIBRERÍA, CARNES, LECHES, MAYORISTAS DE FIAMBRERÍA, PRODUCTOS DE MARCAS PROPIAS (C&CO, HOME CARE, FAMILY CARE, PET FUN, JUMBO Y VEA), PRODUCTOS DE BODEGAS (LA RURAL, TRUMPETER, RUTINI, CHANDON, 33 SUR, TERRAZAS DE LOS ANDES, LATITUD 33, MERCIER Y BARON B.). EN WWW.VEA.COM.AR NO INCLUYE ELECTRODOMÉSTICOS, RODADOS, LIBRERÍA, CARNES, LECHES, MAYORISTAS DE FIAMBRERÍA, PRODUCTOS DE MARCAS PROPIAS (C&CO, HOME CARE, FAMILY CARE, PET FUN, JUMBO Y VEA), PRODUCTOS SEÑALIZADOS CON PRECIAZOS NI BODEGAS (LA RURAL, TRUMPETER, RUTINI, CHANDON, 33 SUR, TERRAZAS DE LOS ANDES, LATITUD 33, MERCIER Y BARON B).. EL DESCUENTO SE EFECTIVIZARÁ EN EL CHECK OUT. EXCLUSIVO VENTA NO PRESENC",
@@ -201,7 +201,7 @@
    "min": null,
    "vigencia": {
     "desde": "2021-01-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "Todos los miércoles, 10% de descuento para Jubilados y mayores de 60 años presentando tu Jumbo+. Válido para compras presenciales, en Jumbo.com.ar y telefónicas (0810-999-58626), en las sucursales de Córdoba, Mendoza, Tucumán, Salta y Neuquén. Exclusivo para consumidor final. No acumulable con otras ofertas o promociones vigentes. JUBILADOS: 10% PARA JUBILADOS Y PENSIONADOS LOS DÍAS MIÉRCOLES, VÁLIDO PARA CONSUMIDOR FINAL. VÁLIDO PARA LOS LOCALES DE CÓRDOBA, MENDOZA, TUCUMAN, SALTA Y NEUQUEN, DEBERÁN PRESENTAR DNI, LC, LE, CI, DOCUMENTACIÓN DE ANSES O PAMI MENORES DE 60 AÑOS UN RECIBO DE HABERES DE DESCUENTO EXCLUSIVO PARA JUBILADOS. EL DESCUENTO SE EFECTIVIZARÁ EN LA LÍNEA DE CAJAS. NO INCLUYE ELECTRO, BODEGAS LA RURAL, RUTINI WINES, LEONCIO ARIZU, CHANDON, TERRAZAS DE LOS ANDES, VALMONT, LATITUD 33, CATENA ZAPATA, MERCIER Y BARON B, ESCORIHUELA GASCON Y BRIK, KITS ESENCIALES, Yerbas, Fideos, yogures, aceites y leches. TARJETA CENCOPAY: DESCUENTO EXCLUSIVO PARA JUBILADOS, DEBERÁN PRESENTAR DNI, LC, LE, CI, DOCUMENTACIÓN DE ANSES O PAMI MENORES DE 65 AÑOS UN RECIBO DE HABERES. PROMOCIÓN VÁLIDA PARA COMPRAS REALIZADAS CON CENCOPAY 15% SÓLO LOS DÍAS MIÉRCOLES EN LOS LOCALES JUMBO HABILITADOS DE CÓRDOBA, MENDOZA, TUCUMAN, SALTA Y NEUQUEN. VALIDO COMPRAS PRESENCIALES Y VENTA TELEFONICA. NO INCLUYE ELECTRO, BODEGAS CHANDON, TERRAZAS DE LOS ANDES, LA RURAL, LEONCIO ARIZU, RUTINI WINES, VALMONT, LATITUD 33, CATENA ZAPATA, MERCIER, BARON B, ESCORIHUELA GASCON, BRIK. DESCUENTO NO ACUM",
@@ -228,7 +228,7 @@
    "min": null,
    "vigencia": {
     "desde": "2021-07-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "Comprando los días martes. Exclusivo para compras presenciales, en Vea.com.ar y telefónicas llamando al 0810-999-9832. 10% de descuento para Jubilados y mayores de 60 años presentando tu Vea Ahorro. Beneficio adicional: 15% de descuento con Cencopay Internacional 20% Cencopay Black. No acumulable con otras ofertas o promociones vigentes. Promoción válida todos los martes en las sucursales adheridas de Vea del país y para compras realizadas en Vea.com.ar. Beneficio exclusivo para Jubilados y Pensionados que acrediten su condición presentando DNI o documentación habilitante y sean Socios Vea Ahorro. Válido únicamente para consumos de tipo familiar y consumidor final. No acumulable con otras promociones y/o descuentos. No incluye leches saborizadas ni maternizadas, productos del sector Electro, ni las siguientes bodegas y marcas: La Rural, Trumpeter, Rutini, Chandon, 33 Sur, Terrazas de los Andes, Latitud 33, Mercier, Baron B, Clos de los Siete, Monteviejo, Cuvelier, DiamAndes, Michel Rolland y vinos en BRIK. Beneficio adicional Cencopay: 20% de descuento abonando con Tarjeta de Crédito Cencopay Black y 15% de descuento abonando con Tarjeta de Crédito Cencopay Internacional. Beneficio válido los días martes de diciembre de 2026, para compras presenciales y no presenciales en locales Vea adheridos del país. Exclusivo para Jubilados y Pensionados que presenten Vea Ahorro y documentación habilitante. Aplican exclusiones, condiciones y limitaciones vigentes. Beneficio no acumulable ",
@@ -255,7 +255,7 @@
    "min": null,
    "vigencia": {
     "desde": "2021-08-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "Comprando los días Miércoles. Exclusivo para compras presenciales y compras telefónicas llamando al 0810-777-8888 |15% Descuento para Jubilados y mayores de 60 años.Con todos los medios de pago. Presentando tu Jumbo+. Válido para sucursales de BUENOS AIRES. Solo para consumidor final. No acumulable con otras ofertas o promociones vigentes. 5% de reintegro PAGANDO EXCLUSIVAMENTE CON MODO BNA+ hasta el 30/09/2026. JUBILADOS: 15% de descuento exclusivo para Jubilados y mayores de 60 años, válido todos los miércoles para compras presenciales en los locales Disco habilitados de la provincia de Buenos Aires y para compras realizadas en Disco.com.ar. Deberán acreditar su condición presentando DNI, LC, LE, CI, documentación de ANSES o PAMI y, para menores de 60 años, recibo de haberes. Válido únicamente para consumidor final. El descuento se efectivizará en la línea de cajas para compras presenciales. No incluye productos del sector Electro ni las siguientes bodegas y marcas: La Rural, Rutini Wines, Leoncio Arizu, Chandon, Terrazas de los Andes, Valmont, Latitud 33, Catena Zapata, Mercier, Baron B, Escorihuela Gascón y vinos en BRIK. CENCOPAY: Descuento exclusivo para Jubilados. Deberán acreditar su condición presentando DNI, LC, LE, CI, documentación de ANSES o PAMI y, para menores de 60 años, recibo de haberes. Promoción válida para compras realizadas con Cencopay, con un 20% de descuento, únicamente los días miércoles, para compras presenciales en los locales Disco habilitados de ",
@@ -281,10 +281,10 @@
     "m": 25000,
     "p": "mes"
    },
-   "min": null,
+   "min": 100000,
    "vigencia": {
     "desde": "2026-07-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "Válido para pagos efectuados mediante la billetera MODO con tarjetas de débito adheridas o con tarjetas de crédito adheridas en 1 (una) cuota. El beneficio es acumulable con otras promociones vigentes que apliquen pagando con MODO. Se otorgará un reintegro conforme las condiciones de cada entidad financiera adherida, con un tope máximo de reintegro de $25.000 por banco, por usuario y por mes calendario, para compras iguales o superiores a $100.000. El tope de reintegro es único y compartido con canal de venta, por lo que las compras efectuadas por cualquier modalidad acumularán para el mismo límite máximo de beneficio mensual. Las promociones con MODO no se encuentran disponibles para compras realizadas en la localidad de Pilar, debido a la aplicación de la Tasa de Protección Ambiental Municipal del Partido de Pilar. Promoción válida en la República Argentina los días viernes, del 01/07/2026 al 31/12/2026 inclusive, para compras realizadas en comercios adheridos participantes, tanto en modalidad presencial como online. Válido para pagos efectuados mediante la billetera MODO con tarjetas de débito adheridas o con tarjetas de crédito adheridas en 1 (una) cuota. El beneficio es acumulable con otras promociones vigentes que apliquen pagando con MODO. Se otorgará un reintegro conforme las condiciones de cada entidad financiera adherida, con un tope máximo de reintegro de $25.000 por banco, por usuario y por mes calendario, para compras iguales o superiores a $100.000. La promoción",
@@ -311,7 +311,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-01-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "PROMOCIÓN VÁLIDA EN LOS LOCALES HABILITADOS Y SITIOS WEB OBTENIENDO UN 25% DE DESCUENTO EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS, BEBIDAS SIN ALCOHOL, PERFUMERÍA Y LIMPIEZA. PROMOCIÓN LOS DÍAS JUEVES. PARA MÁS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES, CONSULTE EN CENCOPAY.AR PROMOCIONES VÁLIDAS LOS JUEVES DEL 01/12/2026 AL 31/12/2026 EN LA REPÚBLICA ARGENTINA EXCLUSIVO CON PAGOS CON QR Y TARJETA FISICA DE TARJETA DE CRÉDITO CENCOPAY INTERNACIONAL Y BLACK. NO ACUMULABLES CON OTRAS PROMOCIONES Y/O DESCUENTOS. ESTAS PROMOCIONES NO APLICAN PARA CLIENTES EN MORA O INHABILITADOS. (1) PROMOCIÓN VÁLIDA EN LOS LOCALES HABILITADOS Y ONLINE OBTENIENDO 25% DE DESCUENTO SIN TOPE DE DESCUENTO EN JUMBO Y DISCO APLICA EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS, BEBIDAS SIN ALCOHOL, PERFUMERIA Y LIMPIEZA.EL DESCUENTO SE EFECTIVIZARÁ EN EL CHECK OUT. EN VEA APLICA EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS, CHOCOLATES, GOLOSINAS, CONSERVA DE FRUTAS Y VERDURAS Y CERVEZAS SIN MÍNIMO DE COMPRA. EN VEA EXCLUYE CONSERVAS DE TOMATE. EL DESCUENTO SE EFECTIVIZARÁ EN EL CHECK OUT. EXCLUSIVO VENTA PRESENCIAL Y NO PRESENCIAL (2) PROMOCIÓN VÁLIDA LOS JUEVES DEL 01/12/2026 AL 31/12/2026 EN LOS LOCALES HABILITADOS Y SITIO WEB DE JUMBO, DISCO Y VEA OBTENIENDO 3 CUOTAS SIN INTERÉS EN TODA LA COMPRA SIN MÍNIMO DE COMPRA. (2) PLAN 3: TASA NOMINAL ANUAL: 0,0%, TASA EFECTIVA ANUAL: 0,0%, COSTO FINANCIERO TOTAL NOMINAL ANUAL: 0,0%. SISTEMA FRANCÉS DE AMORTIZACIÓN ME",
@@ -343,7 +343,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-04-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "Promoción válida los días martes del mes de Noviembre y Diciembre de 2026 o hasta agotar un stock total de 80.000 reintegros, lo que ocurra primero. El beneficio consiste en un reintegro (cashback) del 30%, con tope de $12.000 por semana, para compras realizadas con Tarjeta de Crédito Naranja X, Tarjeta de Débito Visa Naranja X Promoción válida los días martes del mes Noviembre y Diciembre de 2026 o hasta agotar un stock total de 80.000 reintegros, lo que ocurra primero. El beneficio consiste en un reintegro (cashback) del 30%, con tope de $12.000 por semana, para compras realizadas con Tarjeta de Crédito Naranja X y Tarjeta de Débito Visa Naranja X, en los comercios adheridos a la “Promo Supermercado NX”, para usuarios Plan Épico. El monto del reintegro se acreditará exclusivamente en la cuenta Naranja X dentro de los 10 días posteriores a la fecha de la compra. Promoción válida únicamente en comercios adheridos. No aplica a compras realizadas con Naranja Visa, Naranja MasterCard, Naranja Amex, ni a transacciones efectuadas mediante agrupadores o billeteras virtuales distintas de Naranja X. Naranja X se reserva el derecho de suspender o modificar la promoción por causas de fuerza mayor, notificándolo a través de la app Naranja X. La Cuenta Naranja X es administrada por Naranja Digital Compañía Financiera S.A.U., CUIT 30-71663964-5, Tte. Gral. Juan D. Perón 430, Piso 19, CABA. La Tarjeta de Crédito Naranja X es emitida por Tarjeta Naranja S.A.U., CUIT 30-68537634-9, La Tablad",
@@ -375,7 +375,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-04-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "Promoción válida los días martes del mes de Octubre a Diciembre de 2026 o hasta agotar un stock total de 80.000 reintegros, lo que ocurra primero. El beneficio consiste en un reintegro (cashback) del 20%, con tope de $3.000 por semana, para compras realizadas con Tarjeta de Crédito Naranja X, Tarjeta de Débito Visa Naranja X Promoción válida los días martes de mes de Octubre a Diciembre 2026, o hasta agotar un stock total de 80.000 reintegros, lo que ocurra primero. El beneficio consiste en un reintegro (cashback) para las compras realizadas con Tarjeta de Crédito NaranjaX y Tarjeta de Débito Visa NaranjaX en todos los comercios adheridos a la Promo supermercado NX, aplicando el siguiente descuento y tope según el plan del usuario: (1) PLAN INICIAL: 20% de Descuento con tope de $3.000 por semana. (2) PLAN TURBO: 25% de Descuento con tope de $9.500 por semana. (3) PLAN ÉPICO: 30% de Descuento con tope de $12.000 por semana. El monto reintegrado se acreditará únicamente en tu cuenta Naranja X dentro de los 10 días posteriores a la fecha de la compra. Esta promoción es válida solo en los comercios adheridos y no aplica para compras realizadas con Naranja Visa, Naranja MasterCard, Naranja Amex, ni para transacciones efectuadas en agrupadores y billeteras virtuales que no sean Naranja X. Naranja X se reserva el derecho de suspender o modificar la promoción por causas de fuerza mayor, notificándolo a través de la aplicación Naranja X. La Cuenta Naranja X es administrada por Naranja",
@@ -406,7 +406,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-05-08",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "PROMOCIONES VÁLIDAS PARA COMPRAS REALIZADAS LOS LUNES DEL 01/12/2026 AL 31/12/2026 EN LA REPÚBLICA ARGENTINA EXCLUSIVO CON PAGOS CON QR Y CUENTA DIGITAL. NO ACUMULABLES CON OTRAS PROMOCIONES Y/O DESCUENTOS. (1) PROMOCIÓN VÁLIDA EN LOS LOCALES HABILITADOS DE JUMBO, DISCO Y VEA OBTENIENDO 25% DE DESCUENTO, CON UN TOPE DIARIO DE $15.000 EN TODA LA COMPRA SIN MÍNIMO DE COMPRA. PARA MÁS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES, CONSULTE EN CENCOPAY.AR PROMOCIONES VÁLIDAS PARA COMPRAS REALIZADAS LOS LUNES DEL 01/12/2026 AL 31/12/2026 EN LA REPÚBLICA ARGENTINA EXCLUSIVO CON PAGOS CON QR Y CUENTA DIGITAL. NO ACUMULABLES CON OTRAS PROMOCIONES Y/O DESCUENTOS. (1) PROMOCIÓN VÁLIDA EN LOS LOCALES HABILITADOS DE JUMBO, DISCO Y VEA OBTENIENDO 25% DE DESCUENTO, CON UN TOPE DIARIO DE $15.000 EN TODA LA COMPRA SIN MÍNIMO DE COMPRA. ESTA PROMOCIÓN NO APLICA PARA COMPRAS REALIZADAS EN LOS LOCALES \"VEA EXPRESS Y DISCO EXPRESS\". NO ACUMULABLE CON OTRAS PROMOCIONES Y/O DESCUENTOS. EXCLUSIVO VENTA PRESENCIAL. (2) CONSULTE TÉRMINOS Y CONDICIONES, COMISIONES Y CARGOS VIGENTES ASOCIADOS A SU CUENTA EN CENCOPAY.AR/. EL USO INDEBIDO DE LA PROMOCIÓN PODRÁ SER SANCIONADO CON SUSPENSIÓN, INHABILITACIÓN O CESE DE LA CUENTA DIGITAL, AMPARADO EN EL APARTADO QUINTO DE LOS TÉRMINOS Y CONDICIONES. SE CONSIDERARÁ USO INDEBIDO DE LA PROMOCIÓN AQUEL USO EN EL QUE SE DETECTEN DOS O MAS CORTES TICKET DE COMPRA CON EL FIN DE SUMAR DESCUENTOS, YA HABIENDO OBTENIDO ESTE EN LA PRIMERA TRANSACCIÓN REALIZADA. SE",
@@ -435,10 +435,10 @@
     "m": 25000,
     "p": "mes"
    },
-   "min": null,
+   "min": 100000,
    "vigencia": {
     "desde": "2026-06-09",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "Hacé tus compras los días martes y jueves, del 01/06/2026 al 31/12/2026 y podes programar o el envío o retirar tu pedido el día que quieras. Válido para pagos efectuados mediante la billetera MODO con tarjetas de débito adheridas o con tarjetas de crédito adheridas en 1 (una) cuota. El beneficio es acumulable con otras promociones vigentes que apliquen pagando con MODO. El tope de reintegro es único y compartido con canal de venta, por lo que las compras efectuadas por cualquier modalidad acumularán para el mismo límite máximo de beneficio mensual. Promoción válida en la República Argentina los días martes y jueves, del 01/07/2026 al 31/12/2026 inclusive, para compras realizadas en comercios adheridos participantes, tanto en modalidad presencial como online. Válido para pagos efectuados mediante la billetera MODO con tarjetas de débito adheridas o con tarjetas de crédito adheridas en 1 (una) cuota. El beneficio es acumulable con otras promociones vigentes que apliquen pagando con MODO. Se otorgará un reintegro conforme las condiciones de cada entidad financiera adherida, con un tope máximo de reintegro de $25.000 por banco, por usuario y por mes calendario, para compras iguales o superiores a $100.000. La promoción aplica exclusivamente a usuarios titulares de una cuenta bancaria en la entidad emisora de la tarjeta utilizada para efectuar el pago. Los usuarios que operen a través de la aplicación MODO deberán tener asociada la cuenta bancaria correspondiente. Para más informa",
@@ -471,7 +471,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-08-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "VÁLIDAS PARA COMPRAS REALIZADAS VIERNES, SÁBADOS Y DOMINGOS DEL 01/12/2026 AL 31/12/2026 EN LA REPÚBLICA ARGENTINA EXCLUSIVO CON PAGOS CON QR Y CUENTA DIGITAL. NO ACUMULABLES CON OTRAS PROMOCIONES Y/O DESCUENTOS. (1) PROMOCIÓN VÁLIDA EN LOS LOCALES HABILITADOS D OBTENIENDO 40% DE DESCUENTO, CON UN TOPE DIARIO DE $15.000 EN GALLETITAS, CERVEZAS, CHOCOLATE, GOLOSINAS, CONSERVAS DE VERDURAS, LEGUMBRES Y FRUTAS SELECCIONADAS SIN MÍNIMO DE COMPRA. PARA MÁS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES, CONSULTE EN CENCOPAY.AR PROMOCIONES VÁLIDAS PARA COMPRAS REALIZADAS VIERNES, SÁBADOS Y DOMINGOS DEL 01/12/2026 AL 31/12/2026 EN LA REPÚBLICA ARGENTINA EXCLUSIVO CON PAGOS CON QR Y CUENTA DIGITAL. NO ACUMULABLES CON OTRAS PROMOCIONES Y/O DESCUENTOS. (1) PROMOCIÓN VÁLIDA EN LOS LOCALES HABILITADOS D OBTENIENDO 40% DE DESCUENTO, CON UN TOPE DIARIO DE $15.000 EN GALLETITAS, CERVEZAS, CHOCOLATE, GOLOSINAS, CONSERVAS DE VERDURAS, LEGUMBRES Y FRUTAS SELECCIONADAS SIN MÍNIMO DE COMPRA. ESTA PROMOCIÓN NO APLICA PARA COMPRAS REALIZADAS EN LOS LOCALES \"VEA EXPRESS Y DISCO EXPRESS\". EXCLUSIVO VENTA PRESENCIAL. (2) CONSULTE TÉRMINOS Y CONDICIONES, COMISIONES Y CARGOS VIGENTES ASOCIADOS A SU CUENTA EN CENCOPAY.AR/. EL USO INDEBIDO DE LA PROMOCIÓN PODRÁ SER SANCIONADO CON SUSPENSIÓN, INHABILITACIÓN O CESE DE LA CUENTA DIGITAL, AMPARADO EN EL APARTADO QUINTO DE LOS TÉRMINOS Y CONDICIONES. SE CONSIDERARÁ USO INDEBIDO DE LA PROMOCIÓN AQUEL USO EN EL QUE SE DETECTEN DOS O MAS CORTES TICKET DE CO",
@@ -497,7 +497,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-07-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "PROMOCIONES VÁLIDAS PARA COMPRAS REALIZADAS LOS DÍAS JUEVES DEL 01/10/2026 AL 31/12/2026 EN LA REPÚBLICA ARGENTINA CON TARJETA DE CRÉDITO CENCOPAY. 25% y 3 CUOTAS SIN INTERES EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS Y MÁS PARA MÁS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES, CONSULTE EN CENCOPAY.AR PROMOCIONES VÁLIDAS LOS JUEVES DEL 01/12/2026 AL 31/12/2026 EN LA REPÚBLICA ARGENTINA EXCLUSIVO CON PAGOS CON QR Y TARJETA FISICA DE TARJETA DE CRÉDITO CENCOPAY INTERNACIONAL Y BLACK. NO ACUMULABLES CON OTRAS PROMOCIONES Y/O DESCUENTOS. ESTAS PROMOCIONES NO APLICAN PARA CLIENTES EN MORA O INHABILITADOS. (1) PROMOCIÓN VÁLIDA EN LOS LOCALES HABILITADOS Y ONLINE OBTENIENDO 25% DE DESCUENTO SIN TOPE DE DESCUENTO EN JUMBO Y DISCO APLICA EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS, BEBIDAS SIN ALCOHOL, PERFUMERIA Y LIMPIEZA.EL DESCUENTO SE EFECTIVIZARÁ EN EL CHECK OUT. EN VEA APLICA EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS, CHOCOLATES, GOLOSINAS, CONSERVA DE FRUTAS Y VERDURAS Y CERVEZAS SIN MÍNIMO DE COMPRA. EN VEA EXCLUYE CONSERVAS DE TOMATE. EL DESCUENTO SE EFECTIVIZARÁ EN EL CHECK OUT. EXCLUSIVO VENTA PRESENCIAL Y NO PRESENCIAL (2) PROMOCIÓN VÁLIDA LOS JUEVES DEL 01/12/2026 AL 31/12/2026 EN LOS LOCALES HABILITADOS Y SITIO WEB DE JUMBO, DISCO Y VEA OBTENIENDO 3 CUOTAS SIN INTERÉS EN TODA LA COMPRA SIN MÍNIMO DE COMPRA. (2) PLAN 3: TASA NOMINAL ANUAL: 0,0%, TASA EFECTIVA ANUAL: 0,0%, COSTO FINANCIERO TOTAL NOMINAL ANUAL: 0,0%. SISTEMA FRANC",
@@ -525,7 +525,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-12-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": null,
    "texto": "PROMOCIONES VÁLIDAS LOS MIÉRCOLES DEL 01/12/2026 AL 31/12/2026 EN LA REPÚBLICA ARGENTINA EXCLUSIVO CON PAGOS CON QR Y TARJETA FISICA DE TARJETA DE CRÉDITO CENCOPAY BLACK. 25% y 3 CSI EN TODA LA COMPRA PARA MÁS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES, CONSULTE EN CENCOPAY.AR PROMOCIONES VÁLIDAS LOS MIÉRCOLES DEL 01/12/2026 AL 31/12/2026 EN LA REPÚBLICA ARGENTINA EXCLUSIVO CON PAGOS CON QR Y TARJETA FISICA DE TARJETA DE CRÉDITO CENCOPAY BLACK. NO ACUMULABLES CON OTRAS PROMOCIONES Y/O DESCUENTOS. ESTAS PROMOCIONES NO APLICAN PARA CLIENTES EN MORA O INHABILITADOS. (1) PROMOCIÓN VÁLIDA ONLINE OBTENIENDO 25% DE DESCUENTO SIN TOPE DE DESCUENTO EN TODA LA COMPRA SIN MÍNIMO DE COMPRA. EN WWW.JUMBO.COM.AR Y EN WWW.DISCO.COM.AR NO INCLUYE ELECTRODOMÉSTICOS, RODADOS, LIBRERÍA, CARNES, LECHES, MAYORISTAS DE FIAMBRERÍA, PRODUCTOS DE MARCAS PROPIAS (C&CO, HOME CARE, FAMILY CARE, PET FUN, JUMBO Y VEA), PRODUCTOS DE BODEGAS (LA RURAL, TRUMPETER, RUTINI, CHANDON, 33 SUR, TERRAZAS DE LOS ANDES, LATITUD 33, MERCIER Y BARON B.). EN WWW.VEA.COM.AR NO INCLUYE ELECTRODOMÉSTICOS, RODADOS, LIBRERÍA, CARNES, LECHES, MAYORISTAS DE FIAMBRERÍA, PRODUCTOS DE MARCAS PROPIAS (C&CO, HOME CARE, FAMILY CARE, PET FUN, JUMBO Y VEA), PRODUCTOS SEÑALIZADOS CON PRECIAZOS NI BODEGAS (LA RURAL, TRUMPETER, RUTINI, CHANDON, 33 SUR, TERRAZAS DE LOS ANDES, LATITUD 33, MERCIER Y BARON B).. EL DESCUENTO SE EFECTIVIZARÁ EN EL CHECK OUT. EXCLUSIVO VENTA NO PRESENCIAL (2) PROMOCIÓN VÁLIDA LOS MIÉRCOLES DEL 01/12/20",
@@ -556,7 +556,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-12-10",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "online": "solo-online",
    "texto": "Tope de reintegro $15.000. Beneficio 20% de descuento. El descuento se verá reflejado en el resumen de cuenta dentro de los 60 días de realizada la compra. Válida exclusivamente en el canal online comprando a través de los sitios: www.jumbo.com.ar, www.vea.com.ar, y www.disco.com.ar los días jueves. Exclusivo Online Beneficio válido para titulares y adicionales de tarjeta de crédito Naranja X de todo el país que compren en PLAN Z : Costo Financiero Total (CFT) 0% Tasa Efectiva Anual (TEA) 0% Tasa Nominal Anual (TNA) 0%. Válido 10, 17, 24 y 31 de diciembre del 2026. Aplica para venta online. Tope de reintegro $15.000. Beneficio 20% de descuento. El descuento se verá reflejado en el resumen de cuenta dentro de los 60 días de realizada la compra. Válida exclusivamente en el canal online comprando a través de los sitios: www.jumbo.com.ar, www.vea.com.ar, y www.disco.com.ar los días jueves. Beneficio no válido para compras realizadas con Naranja Visa, Naranja MasterCard, Naranja Amex, ni para transacciones realizadas en agrupadores y billeteras virtuales-En caso de fuerza mayor y/o caso fortuito que genere alguna imposibilidad para llevar a cabo el beneficio o para continuar con el mismo, Naranja X podrá suspender definitivamente o transitoriamente el beneficio, como así también introducir las modificaciones pertinentes. La tarjeta de crédito es comercializada por Tarjeta Naranja S. A.U. CUIT 30685376349, La Tablada 451, Córdoba.",
@@ -588,7 +588,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-12-23",
-    "hasta": "2026-12-31"
+    "hasta": "2026-12-30"
    },
    "online": null,
    "texto": "PUBLICIDAD CARTERA CONSUMO. PROMOCIÓN VÁLIDA EN LA REPÚBLICA ARGENTINA COMPRANDO DE FORMA PRESENCIAL Y ONLINE LOS MIÉRCOLES 23/12/2026 Y MIÉRCOLES 30/12/2026 PARA CONSUMOS EFECTUADOS CON TARJETA DE DÉBITO Y CRÉDITO VISA EMITIDA POR BANCO HIPOTECARIO. SE OTORGARÁ UN DESCUENTO VÍA REINTEGRO DEL 30% CON TOPE POR CLIENTE Y VIGENCIA DE $25.000, PUBLICIDAD CARTERA CONSUMO. PROMOCIÓN VÁLIDA EN LA REPÚBLICA ARGENTINA COMPRANDO DE FORMA PRESENCIAL Y ONLINE LOS MIÉRCOLES 23/12/2026 Y MIÉRCOLES 30/12/2026 PARA CONSUMOS EFECTUADOS CON TARJETA DE DÉBITO Y CRÉDITO VISA EMITIDA POR BANCO HIPOTECARIO SA QUE NO REGISTRE MORA MEDIANTE LA MODALIDAD DE PAGO CON “QR” A TRAVÉS DE “MODO” DESDE APP BH O APP MODO. SE OTORGARÁ UN DESCUENTO VÍA REINTEGRO DEL 30% CON TOPE POR CLIENTE Y VIGENCIA DE $25.000, (CONSIDERANDO LA SUMA DE LOS CONSUMOS REALIZADOS POR EL CLIENTE CON TARJETA DE DÉBITO Y CRÉDITO DURANTE LA VIGENCIA). EL TOPE DE REINTEGRO ES ÚNICO PARA AMBOS DÍAS DE LA PROMOCIÓN. NO APLICA A LAS OPERACIONES DE EXTRACCIÓN DE DINERO EN EFECTIVO REALIZADAS A TRAVÉS DE EXTRA, CASH. NO APLICA PARA LOS CONSUMOS EFECTUADOS A TRAVÉS DE LA PLATAFORMA MERCADO PAGO, APPLE PAY O GOOGLE PAY. NO APLICA A LOS PAGOS REALIZADOS POR LA PLATAFORMA DE PAGOS MÓVILES (POS MÓVIL, BOTÓN DE PAGO Y BILLETERA ELECTRÓNICA). NO APLICA PAGOS CON TRANSFERENCIA. REINTEGRO: DENTRO DE LOS 30 DÍAS DE REALIZADO EL PAGO SE ACREDITARÁ EN LA CAJA DE AHORRO DE BANCO HIPOTECARIO SA ASOCIADA A MODO. CONSULTE EL AHORRO APLICABLE Y VIGENTE EN",
@@ -615,7 +615,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-12-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "ecommerce"
@@ -639,10 +639,10 @@
     3
    ],
    "tope": "desconocido",
-   "min": null,
+   "min": 20000,
    "vigencia": {
     "desde": "2026-12-23",
-    "hasta": "2026-12-31"
+    "hasta": "2026-12-30"
    },
    "formatos": [
     "hyper",
@@ -674,7 +674,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-12-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "ecommerce"
@@ -701,7 +701,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -736,7 +736,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -767,7 +767,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "maxi"
@@ -795,7 +795,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -825,7 +825,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -856,7 +856,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -890,7 +890,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -920,7 +920,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -951,7 +951,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-12-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "maxi"
@@ -984,7 +984,7 @@
    "min": 150000,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -1017,7 +1017,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -1050,7 +1050,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -1083,7 +1083,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -1116,7 +1116,7 @@
    "min": 20000,
    "vigencia": {
     "desde": "2025-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -1145,7 +1145,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "maxi"
@@ -1175,7 +1175,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -1205,7 +1205,7 @@
    "min": 20000,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -1237,7 +1237,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-12-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "ecommerce"
@@ -1270,7 +1270,7 @@
    "min": null,
    "vigencia": {
     "desde": "2025-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "hyper",
@@ -1301,7 +1301,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-09-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "maxi"
@@ -1332,7 +1332,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-12-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "ecommerce"
@@ -1362,7 +1362,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-12-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "ecommerce"
@@ -1392,7 +1392,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-12-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "ecommerce"
@@ -1422,7 +1422,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-12-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "ecommerce"
@@ -1452,7 +1452,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-12-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "ecommerce"
@@ -1484,7 +1484,7 @@
    "min": null,
    "vigencia": {
     "desde": "2026-12-01",
-    "hasta": "2027-01-01"
+    "hasta": "2026-12-31"
    },
    "formatos": [
     "ecommerce"
@@ -1511,7 +1511,7 @@
     "m": 20000,
     "p": "mes"
    },
-   "min": null,
+   "min": 35000,
    "vigencia": null,
    "online": null,
    "texto": "PROMOCIÓN ORGANIZADA POR PLAY DIGITAL S.A., CUIT 30-71682943-6, CON DOMICILIO EN AV. DEL LIBERTADOR 7208, TORRE PRINCIPAL, PISO 3, OFICINA 3.1 CABA (“PDSA”). SERÁN IGUALMENTE DE APLICACIÓN A ESTA PROMOCIÓN LOS TÉRMINOS Y CONDICIONES DE LA APP MODO DISPONIBLES EN HTTPS://WWW.MODO.COM.AR/TERMINOS-Y-CONDICIONES-APP-MODO. VIGENCIA DESDE LAS 00:00 HORAS DEL DÍA 01 DE MAYO DE 2026 HASTA LAS 23:59 HORAS DEL DÍA 31 DE MAYO DE 2026,AMBAS FECHAS INCLUSIVE O HASTA ALCANZAR LA SUMA DE $3.086.208.000 (PESOS TRES MIL OCHENTA Y SEIS MILLONES DOSCIENTOS OCHO MIL) EN CONCEPTO DE REINTEGROS OTORGADOS A LOS USUARIOS (LO QUE OCURRA PRIMERO). ELEGIBILIDAD APLICABLE A TODAS LAS PERSONAS HUMANAS QUE CUMPLAN CON LA TOTALIDAD DE LOS SIGUIENTES REQUISITOS: 3.1 REALICEN UN PAGO POR UN MONTO MAYOR O IGUAL A $35.000 (TREINTA Y CINCO MIL PESOS) LOS DÍAS VIERNES Y SÁBADOS EN LOS COMERCIOS ADHERIDOS (VER LISTADO EN WWW.MODO.COM.AR/PROMOS) (LOS “COMERCIOS ADHERIDOS”) A TRAVÉS DE LA APP MODO DE PLAY DIGITAL S.A., O SUS INTEGRACIONES EN APLICACIONES BANCARIAS (CONJUNTAMENTE, “MODO”). EL PAGO DEBERÁ SER REALIZADO EXCLUSIVAMENTE ESCANEANDO UN CÓDIGO QR QUE PERMITA PAGAR CON TARJETAS A TRAVÉS DE MODO O MEDIANTE EL BOTÓN DE PAGO DE MODO QUE PERMITA PAGAR CON TARJETAS A TRAVÉS DE MODO EN LOS COMERCIOS ADHERIDOS. 3.2 QUE DICHO PAGO SEA REALIZADO CON TARJETAS DE CRÉDITO, DÉBITO O PREPAGAS EMITIDAS EN LA REPÚBLICA ARGENTINA POR ALGUNA DE LAS ENTIDADES ADHERIDAS A ESTA PROMOCIÓN (VER LISTADO DE ENTIDADES EN EL PUNTO 7)",
@@ -1563,29 +1563,6 @@
    "super": [
     "dia"
    ],
-   "titulo": "MP 15%",
-   "bancos": [
-    "Mercado Pago"
-   ],
-   "pct": 15,
-   "dias": [
-    3
-   ],
-   "tope": "desconocido",
-   "min": null,
-   "vigencia": {
-    "desde": "2026-12-14",
-    "hasta": "2026-12-27"
-   },
-   "online": null,
-   "texto": "MIÉRCOLES 16 Y 23 DE DICIEMBRE: QR: CAMPAÑA NÚMERO 14210693. BENEFICIO VÁLIDO EN MERCADO PAGO DE ARGENTINA (I) DEL 14/12/2026 00:01 AL 27/12/2026 23:59, INCLUYENDO AMBAS FECHAS; O (II) MIENTRAS DURE EL STOCK DE CUPONES; O (III) HASTA ALCANZAR LA CANTIDAD DE $ 500000000 EN DESCUENTOS CONCEDIDOS A LOS USUARIOS, LO QUE SUCEDA PRIMERO, PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE GESTIÓN DE PAGOS DE MERCADO PAGO, OPERADO POR MERCADOPAGO.COM REPRESENTACIONES LTDA. (“MERCADO PAGO”) EN LAS APPS DE MERCADO PAGO. EL BENEFICIO CONSISTE EN 15% EN PRODUCTOS O SERVICIOS SELECCIONADOS, EL LÍMITE DE DESCUENTO DEL BENEFICIO ES DE $ 1999999 POR USUARIO DE MERCADO PAGO, CON UN PAGO MÍNIMO DE $ 35000. ESTA CAMPAÑA NO SE APLICA A PRODUCTOS 1P (VENDIDOS POR MERCADO LIBRE). DESCUENTO NO CUMULATIVO CON OTRAS PROMOCIONES Y/O BENEFICIOS VIGENTES EN LOS COMERCIOS. MERCADO PAGO NO ES UNA INSTITUCIÓN FINANCIERA. LOS FONDOS EN CUENTAS DE PAGO NO SON INGRESOS GARANTIZADOS. MERCADOLIBRE S.R.L. ARIAS 3751 PISO 7MO, 1430 CIUDAD AUTÓNOMA DE BUENOS AIRES, ARGENTINA. ONLINE: CAMPAÑA NÚMERO 14881206. BENEFICIO VÁLIDO EN MERCADO PAGO DE ARGENTINA (I) DEL 14/12/2026 00:01 AL 27/12/2026 23:59, INCLUYENDO AMBAS FECHAS; O (II) MIENTRAS DURE EL STOCK DE CUPONES; O (III) HASTA ALCANZAR LA CANTIDAD DE $ 20000000 EN DESCUENTOS CONCEDIDOS A LOS USUARIOS, LO QUE SUCEDA PRIMERO, PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE GESTIÓN DE PAGOS DE MERCADO PAGO, OPERADO POR MERCADOPAGO.COM REPRESENTACIONES LTDA. (“MERCADO PAG",
-   "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
-  },
-  {
-   "fuente": "dia",
-   "super": [
-    "dia"
-   ],
    "titulo": "Personal Pay",
    "bancos": [
     "Personal Pay",
@@ -1627,7 +1604,7 @@
     "m": 20000,
     "p": "mes"
    },
-   "min": null,
+   "min": 35000,
    "vigencia": {
     "desde": "2026-11-01",
     "hasta": "2026-12-31"
@@ -1892,28 +1869,6 @@
    "super": [
     "coto"
    ],
-   "id": "646",
-   "icono": "logo_icbc_1.png",
-   "descripcion": "Exclusivo en sucursales. En un pago con tarjetas de crédito Visa y Mastercard",
-   "observacion": "Sin tope de reintegro. Válido para el Sábado 26/12/2026 y Domingo 27/12/2026. Aplican exclusiones. Ver legales.",
-   "diasTexto": "Sabado y Domingo",
-   "titulo": "icbc_1 20%",
-   "pct": 20,
-   "dias": [
-    6,
-    7
-   ],
-   "tope": null,
-   "min": null,
-   "online": "solo-presencial",
-   "texto": "Exclusivo en sucursales. En un pago con tarjetas de crédito Visa y Mastercard Sin tope de reintegro. Válido para el Sábado 26/12/2026 y Domingo 27/12/2026. Aplican exclusiones. Ver legales.",
-   "url": "https://www.coto.com.ar/descuentos"
-  },
-  {
-   "fuente": "coto-vigentes",
-   "super": [
-    "coto"
-   ],
    "id": "658",
    "icono": "logo_comunidad.png",
    "descripcion": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
@@ -1928,28 +1883,6 @@
    "min": null,
    "online": "solo-presencial",
    "texto": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
-   "url": "https://www.coto.com.ar/descuentos"
-  },
-  {
-   "fuente": "coto-vigentes",
-   "super": [
-    "coto"
-   ],
-   "id": "730",
-   "icono": "logo_mercadopago.png",
-   "descripcion": "Exclusivo en sucursales. Utilizando todos los medios de pago dentro de la app",
-   "observacion": "No válido para venta online (Coto Digital). Aplican exclusiones. Ver legal.",
-   "diasTexto": "Sabado y Domingo",
-   "titulo": "mercadopago 20%",
-   "pct": 20,
-   "dias": [
-    6,
-    7
-   ],
-   "tope": "desconocido",
-   "min": null,
-   "online": "solo-presencial",
-   "texto": "Exclusivo en sucursales. Utilizando todos los medios de pago dentro de la app No válido para venta online (Coto Digital). Aplican exclusiones. Ver legal.",
    "url": "https://www.coto.com.ar/descuentos"
   },
   {
