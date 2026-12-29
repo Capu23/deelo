@@ -452,12 +452,6 @@
    "marca": "Lucchetti"
   },
   {
-   "ean": "7791120031557",
-   "nombre": "Arroz largo fino Molinos Ala 1 kg.",
-   "categoria": "Almacén",
-   "marca": "Molinos Ala"
-  },
-  {
    "ean": "7791120031564",
    "nombre": "Arroz Molinos Ala largo fino 00000 bolsa 500 g.",
    "categoria": "Almacén",
@@ -3254,6 +3248,12 @@
    "marca": "Arcor"
   },
   {
+   "ean": "7795735601006",
+   "nombre": "Pan dulce Don Satur con chips 400 g.",
+   "categoria": "Almacén",
+   "marca": "Don Satur"
+  },
+  {
    "ean": "7795735601013",
    "nombre": "Pan dulce Don Satur con frutas 400 g.",
    "categoria": "Almacén",
@@ -5589,7 +5589,7 @@
   },
   {
    "ean": "7798422620045",
-   "nombre": "Bebida energizante Monster Mango Loco 473 ml",
+   "nombre": "Bebida Energizante Monster Mango Loco 473 ml",
    "categoria": "Bebidas",
    "marca": "Monster"
   },
@@ -8048,12 +8048,6 @@
    "marca": "Freddo"
   },
   {
-   "ean": "7790580112400",
-   "nombre": "Helado dulce de leche Cofler pote 250 g",
-   "categoria": "Congelados",
-   "marca": "Cofler"
-  },
-  {
    "ean": "7790380090090",
    "nombre": "Helado Mantecol pote 250 grs",
    "categoria": "Congelados",
@@ -8316,12 +8310,6 @@
    "nombre": "Bondiola feteada Lario 120 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Lario"
-  },
-  {
-   "ean": "7891000474372",
-   "nombre": "Café listo para tomar Nescafé Capuccino 270 ml",
-   "categoria": "Lácteos y frescos",
-   "marca": "Nescafé"
   },
   {
    "ean": "7891000473689",
@@ -8922,6 +8910,12 @@
    "nombre": "Mortadela Paladini mini 300 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Paladini"
+  },
+  {
+   "ean": "7891000474372",
+   "nombre": "Nescafé Cappuccino Clásico Listo para Tomar 270 ml",
+   "categoria": "Lácteos y frescos",
+   "marca": "Nescafé"
   },
   {
    "ean": "7790070612106",
@@ -13874,6 +13868,12 @@
    "marca": "Capilatis"
   },
   {
+   "ean": "7792640000320",
+   "nombre": "Shampoo Capilatis Ortiga caída de cabello 410 cc.",
+   "categoria": "Perfumería",
+   "marca": "Capilatis"
+  },
+  {
    "ean": "7790033342101",
    "nombre": "Shampoo Collagen Lifter 200 ml",
    "categoria": "Perfumería",
@@ -15836,6 +15836,12 @@
    "marca": "Bariloche"
   },
   {
+   "ean": "7790380037767",
+   "nombre": "Almendras con chocolate Georgalos 80 g.",
+   "categoria": "Almacén",
+   "marca": "Georgalos"
+  },
+  {
    "ean": "7794377085106",
    "nombre": "Almendras con chocolate Los Carolinos 150 g.",
    "categoria": "Almacén",
@@ -16082,8 +16088,8 @@
    "marca": "Máximo"
   },
   {
-   "ean": "7791120021565",
-   "nombre": "Arroz Molinos Ala doble bolsa 500 g.",
+   "ean": "7791120031557",
+   "nombre": "Arroz largo fino Molinos Ala 1 kg.",
    "categoria": "Almacén",
    "marca": "Molinos Ala"
   },
@@ -16096,12 +16102,6 @@
   {
    "ean": "7791120103148",
    "nombre": "Arroz Molinos ala monovarietal selecto 1 kg.",
-   "categoria": "Almacén",
-   "marca": "Molinos Ala"
-  },
-  {
-   "ean": "7791120037559",
-   "nombre": "Arroz Molinos Ala parboil bolsa 1 kg.",
    "categoria": "Almacén",
    "marca": "Molinos Ala"
   },
@@ -16230,12 +16230,6 @@
    "nombre": "Atún trozado al natural Gomes Da Costa 170 grs",
    "categoria": "Almacén",
    "marca": "Gomes Da Costa"
-  },
-  {
-   "ean": "7792360098379",
-   "nombre": "Avellanas bañadas con chocolate Vizzio 80 grs",
-   "categoria": "Almacén",
-   "marca": "Vizzio"
   },
   {
    "ean": "7790580156152",
@@ -16530,12 +16524,6 @@
    "nombre": "Barra de cereal Vita Cereal frutas almendras flow caja x 6 uni",
    "categoria": "Almacén",
    "marca": "Vita Cereal"
-  },
-  {
-   "ean": "7798343751071",
-   "nombre": "Barra de chocolate con maní y arándanos Íntegra 41 grs",
-   "categoria": "Almacén",
-   "marca": "Integra"
   },
   {
    "ean": "7798343751057",
@@ -18034,12 +18022,6 @@
   {
    "ean": "7790580152109",
    "nombre": "Caramelos de chocolate Butter Toffes 80 grs",
-   "categoria": "Almacén",
-   "marca": "Butter Toffees"
-  },
-  {
-   "ean": "7790580118846",
-   "nombre": "Caramelos de leche Aguila butter toffees 822 g.",
    "categoria": "Almacén",
    "marca": "Butter Toffees"
   },
@@ -22670,12 +22652,6 @@
    "marca": "Bonafide"
   },
   {
-   "ean": "7792430095420",
-   "nombre": "Maní con chocolate Bariloche caja 120 g.",
-   "categoria": "Almacén",
-   "marca": "Bariloche"
-  },
-  {
    "ean": "7790580139223",
    "nombre": "Maní con chocolate blanco Arcor 80 grs",
    "categoria": "Almacén",
@@ -22710,12 +22686,6 @@
    "nombre": "Maní con piel Maní King 350 g.",
    "categoria": "Almacén",
    "marca": "King"
-  },
-  {
-   "ean": "7790380011880",
-   "nombre": "Maní crocante con chocolate Georgalos 100 g.",
-   "categoria": "Almacén",
-   "marca": "Georgalos"
   },
   {
    "ean": "7790580145095",
@@ -24183,7 +24153,7 @@
   },
   {
    "ean": "7790150536285",
-   "nombre": "Nuez moscada Alicante entera sobre 50 g.",
+   "nombre": "Nuez moscada Alicante entera sobre 20 g.",
    "categoria": "Almacén",
    "marca": "Alicante"
   },
@@ -24306,6 +24276,12 @@
    "nombre": "Oblea Nugatón chocolate blanco 27 g.",
    "categoria": "Almacén",
    "marca": "Nugatón"
+  },
+  {
+   "ean": "8000500050897",
+   "nombre": "Oblea rellena de avellanas Kinder Bueno 3 uni",
+   "categoria": "Almacén",
+   "marca": "Kinder"
   },
   {
    "ean": "7798094220444",
@@ -24486,6 +24462,12 @@
    "nombre": "Palitos salados Krachitos sabor panceta 110 grs",
    "categoria": "Almacén",
    "marca": "Krachitos"
+  },
+  {
+   "ean": "7791826000024",
+   "nombre": "Palitos salados Pedrin en bolsa 180 grs",
+   "categoria": "Almacén",
+   "marca": "Pedrin"
   },
   {
    "ean": "7790310985540",
@@ -24728,12 +24710,6 @@
    "marca": "Firenze"
   },
   {
-   "ean": "7795735601006",
-   "nombre": "Pan dulce Don Satur con chips 400 g.",
-   "categoria": "Almacén",
-   "marca": "Don Satur"
-  },
-  {
    "ean": "7795735600993",
    "nombre": "Pan dulce Don Satur sin frutas 400 g.",
    "categoria": "Almacén",
@@ -24906,12 +24882,6 @@
    "nombre": "Pan tradicional Schär 200 g. sin TACC",
    "categoria": "Almacén",
    "marca": "Schär"
-  },
-  {
-   "ean": "7791568000405",
-   "nombre": "Panettone Musel con capa almendrada caja 700 g.",
-   "categoria": "Almacén",
-   "marca": "Musel"
   },
   {
    "ean": "7790310988459",
@@ -25092,12 +25062,6 @@
    "nombre": "Pasas de uva bañada en chocolate Cofler 100 g.",
    "categoria": "Almacén",
    "marca": "Cofler"
-  },
-  {
-   "ean": "7792430902827",
-   "nombre": "Pasas de uva Bariloche bitter premium 80 g.",
-   "categoria": "Almacén",
-   "marca": "Bariloche"
   },
   {
    "ean": "7792430095741",
@@ -25582,12 +25546,6 @@
   {
    "ean": "7790380270119",
    "nombre": "Postre de maní Mantecol con café 111 grs",
-   "categoria": "Almacén",
-   "marca": "Mantecol"
-  },
-  {
-   "ean": "7790380026365",
-   "nombre": "Postre de maní Mantecol lingote 500 g.",
    "categoria": "Almacén",
    "marca": "Mantecol"
   },
@@ -27074,6 +27032,12 @@
    "marca": "Pennisi"
   },
   {
+   "ean": "7891167831377",
+   "nombre": "Sardinas en aceite vegetal Gomes da Costa 125 grs",
+   "categoria": "Almacén",
+   "marca": "Gomes Da Costa"
+  },
+  {
    "ean": "633148100099",
    "nombre": "Sazonador Tajín clásico en polvo 45 grs",
    "categoria": "Almacén",
@@ -27300,6 +27264,12 @@
    "nombre": "Sopa Maggi de Carne con Caracolitos 76 grs",
    "categoria": "Almacén",
    "marca": "Maggi"
+  },
+  {
+   "ean": "7794080001219",
+   "nombre": "Sorrentinos La morocha jamón y queso 500 g.",
+   "categoria": "Almacén",
+   "marca": "La Morocha"
   },
   {
    "ean": "8445292315425",
@@ -30002,12 +29972,6 @@
    "marca": "Babysec"
   },
   {
-   "ean": "7790250042051",
-   "nombre": "Pañales Babysec ultrasoft M 48 uni",
-   "categoria": "Bebés",
-   "marca": "Babysec"
-  },
-  {
    "ean": "7790250040859",
    "nombre": "Pañales Babysec ultrasoft M 68 uni",
    "categoria": "Bebés",
@@ -31422,6 +31386,12 @@
    "nombre": "Cerveza artesanal Ipa Antares XPA 473 ml",
    "categoria": "Bebidas",
    "marca": "Antares"
+  },
+  {
+   "ean": "7793147574024",
+   "nombre": "Cerveza belgian white Blue Moon porrón 355 ml",
+   "categoria": "Bebidas",
+   "marca": "Blue Moon"
   },
   {
    "ean": "7798332150762",
@@ -35516,6 +35486,12 @@
    "marca": "Humberto Canale"
   },
   {
+   "ean": "7794450090935",
+   "nombre": "Vino tinto Cabernet Sauvignon Estiba I 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Estiba I"
+  },
+  {
    "ean": "7798141877379",
    "nombre": "Vino tinto Cabernet Sauvignon Eugenio Bustos 750 ml",
    "categoria": "Bebidas",
@@ -37856,12 +37832,6 @@
    "marca": "Granja Del Sol"
   },
   {
-   "ean": "7798259439674",
-   "nombre": "Bocadito de falafel Vegabundancia en caja 300 g.",
-   "categoria": "Congelados",
-   "marca": "Vegabundancia"
-  },
-  {
    "ean": "7798304840868",
    "nombre": "Bocadito helado Chomp chocolate pote 180 g",
    "categoria": "Congelados",
@@ -38240,6 +38210,12 @@
    "marca": "Oreo"
   },
   {
+   "ean": "7790580112400",
+   "nombre": "Helado dulce de leche Cofler pote 250 g",
+   "categoria": "Congelados",
+   "marca": "Cofler"
+  },
+  {
    "ean": "7790580142124",
    "nombre": "Helado duo Bonobon y Rocklets en pote 500 g",
    "categoria": "Congelados",
@@ -38356,12 +38332,6 @@
   {
    "ean": "7790380090038",
    "nombre": "Helado Sabor Mantecol Bombón x 1 Un 180 Grs Georgalos",
-   "categoria": "Congelados",
-   "marca": "GEORGALOS"
-  },
-  {
-   "ean": "7790380090083",
-   "nombre": "Helado Toddy Pote 250 Gr Georgalos",
    "categoria": "Congelados",
    "marca": "GEORGALOS"
   },
@@ -39350,18 +39320,6 @@
    "marca": "Nescafé"
   },
   {
-   "ean": "7891000474303",
-   "nombre": "Café listo para tomar Nescafé Latte 270 ml",
-   "categoria": "Lácteos y frescos",
-   "marca": "Nescafé"
-  },
-  {
-   "ean": "7891000474266",
-   "nombre": "Café listo para tomar Starbucks Classic 280 ml",
-   "categoria": "Lácteos y frescos",
-   "marca": "Starbucks"
-  },
-  {
    "ean": "7790787030125",
    "nombre": "Crema de leche doble Ilolay 350 cc.",
    "categoria": "Lácteos y frescos",
@@ -40130,6 +40088,12 @@
    "marca": "Felices Las Vacas"
   },
   {
+   "ean": "7891000474303",
+   "nombre": "Nescafé Bebida Latte Listo para Tomar 270 ml",
+   "categoria": "Lácteos y frescos",
+   "marca": "Nescafé"
+  },
+  {
    "ean": "8445291539075",
    "nombre": "Nescao Chocolatada lista para tomar 185 ml",
    "categoria": "Lácteos y frescos",
@@ -40616,12 +40580,6 @@
    "marca": "Arrivata"
   },
   {
-   "ean": "614143298486",
-   "nombre": "Queso mozzarella Silvia cilindro 250 g.",
-   "categoria": "Lácteos y frescos",
-   "marca": "Silvia"
-  },
-  {
    "ean": "614143298509",
    "nombre": "Queso mozzarella Silvia cilindro 500 g.",
    "categoria": "Lácteos y frescos",
@@ -41072,6 +41030,12 @@
    "marca": "Calchaqui"
   },
   {
+   "ean": "7891000474266",
+   "nombre": "Starbucks Frappucino Clásico Listo para Tomar 280 ml",
+   "categoria": "Lácteos y frescos",
+   "marca": "Starbucks"
+  },
+  {
    "ean": "7798041520283",
    "nombre": "Stracciatella Di Bufala Arrivata 200 grs",
    "categoria": "Lácteos y frescos",
@@ -41148,12 +41112,6 @@
    "nombre": "Tapa para empanada Noly criolla rotiser­a 12 u.",
    "categoria": "Lácteos y frescos",
    "marca": "Noly"
-  },
-  {
-   "ean": "7790070622075",
-   "nombre": "Tapa para empanada sin tacc La salteña mas crocante 12 uni",
-   "categoria": "Lácteos y frescos",
-   "marca": "La Salteña"
   },
   {
    "ean": "7795711000144",
@@ -43538,12 +43496,6 @@
    "marca": "Multimax"
   },
   {
-   "ean": "7891035070006",
-   "nombre": "Limpia metales líquido Silvo en botella 200 cc.",
-   "categoria": "Limpieza",
-   "marca": "Silvo"
-  },
-  {
    "ean": "7790520993045",
    "nombre": "Limpia pisos Blem plastificados y flotantes botella almendra madera 800 ml",
    "categoria": "Limpieza",
@@ -43653,7 +43605,7 @@
   },
   {
    "ean": "7791290793347",
-   "nombre": "Limpiador de pisos Cif Bioactive Oxygel Botella 2 lts",
+   "nombre": "Limpiador de pisos Cif Bioactive Oxygel Botella 2 lt",
    "categoria": "Limpieza",
    "marca": "Cif"
   },
@@ -46706,12 +46658,6 @@
    "marca": "Old Spice"
   },
   {
-   "ean": "7500435247603",
-   "nombre": "Antitranspirante en barra Old Spice aroma cedro 50 grs",
-   "categoria": "Perfumería",
-   "marca": "Old Spice"
-  },
-  {
    "ean": "7500435141833",
    "nombre": "Antitranspirante en barra Old Spice mar profundo 50 g.",
    "categoria": "Perfumería",
@@ -47637,7 +47583,7 @@
   },
   {
    "ean": "4006000040349",
-   "nombre": "Crema corporal Nivea hidratación express humectación profunda piel normal a seca 125 ml.",
+   "nombre": "Crema corporal Nivea Hidratación Express 72h Humectación profunda Piel normal a seca 125 ml",
    "categoria": "Perfumería",
    "marca": "Nivea"
   },
@@ -47868,6 +47814,12 @@
    "nombre": "Crema facial de noche Nivea Q10 Power Anti-arrugas + Reafirmante Todo tipo de piel 50 ml",
    "categoria": "Perfumería",
    "marca": "Nivea"
+  },
+  {
+   "ean": "7793742008740",
+   "nombre": "Crema facial hidratante Dermaglós todo tipo de piel 50 grs",
+   "categoria": "Perfumería",
+   "marca": "Dermaglós"
   },
   {
    "ean": "4005900806154",
@@ -48378,12 +48330,6 @@
    "nombre": "Eau de toilettee Kevin spirit 60 cc.",
    "categoria": "Perfumería",
    "marca": "Kevin"
-  },
-  {
-   "ean": "7798311610553",
-   "nombre": "Eau de toillette Airborn Blue 100 ml",
-   "categoria": "Perfumería",
-   "marca": "Airborn"
   },
   {
    "ean": "7798311610584",
@@ -52024,12 +51970,6 @@
   {
    "ean": "7792640007732",
    "nombre": "Shampoo Capilatis ortiga cabellos secos 420 cc.",
-   "categoria": "Perfumería",
-   "marca": "Capilatis"
-  },
-  {
-   "ean": "7792640000320",
-   "nombre": "Shampoo Capilatis Ortiga caída de cabello 410 cc.",
    "categoria": "Perfumería",
    "marca": "Capilatis"
   },
