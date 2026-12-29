@@ -13,7 +13,8 @@ for (const p of px.productos) {
   for (const s of ['jumbo', 'disco', 'vea']) {
     const v = p.p[s]; if (!v) continue;
     v.length = Math.min(v.length, 4); // se reemplaza la promo anterior
-    const pc = promosCencosud[s] && promosCencosud[s][p.e];
+    // v[2] = disponible. Agotado: la web saca la oferta y muestra el precio completo.
+    const pc = v[2] && promosCencosud[s] && promosCencosud[s][p.e];
     if (pc) { v[4] = aplicarPromo(pc, v[0]); cuenta[s] = (cuenta[s] || 0) + 1; }
   }
 }
