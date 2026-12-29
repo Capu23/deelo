@@ -56,7 +56,8 @@ if (!cotoInfo) console.log('Sin datos de Coto vigentes: Coto queda afuera.');
       if (!r.precio) continue;
       const slug = r.url.slice(SUPERS[s].length + 1, -2);
       // 5º elemento: promo por cantidad {t: texto, n: unidades, u: precio c/u} (como en Coto).
-      const pc = promosCencosud[s] && promosCencosud[s][p.ean];
+      // Agotado: la web saca la oferta y muestra el precio completo, así que acá tampoco se aplica.
+      const pc = r.disponible && promosCencosud[s] && promosCencosud[s][p.ean];
       precios[s] = [r.precio, r.lista || 0, r.disponible ? 1 : 0, slug, ...(r.promo ? [r.promo] : pc ? [aplicarPromo(pc, r.precio)] : [])];
       if (r.sku && SKU_CENCOSUD[s]) SKU_CENCOSUD[s][p.ean] = r.sku;
       if (!img && r.img) img = r.img.replace(/-\d+-\d+\//, '-200-200/');
