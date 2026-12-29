@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "fuente": "https://www.coto.com.ar",
  "sucursal": "200",
  "nota": "Todos los productos de Coto menos Hogar, Textil, Aire Libre y la marca propia Coto. Se arma con scraper/coto-precios.js.",
@@ -251,9 +251,12 @@
    "ean": "7792180001665",
    "nombre": "Aceite Girasol CAÑUELAS Botella 1.5 L",
    "precio": 6990,
+   "precioOferta": 5592,
+   "texto": "20%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00099437-00099437-200",
    "marca": "CAÑUELAS",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "99437"
   },
@@ -261,9 +264,12 @@
    "ean": "7792180001641",
    "nombre": "Aceite Girasol CAÑUELAS Botella 900 Ml",
    "precio": 4410,
+   "precioOferta": 3528,
+   "texto": "20%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00050520-00050520-200",
    "marca": "CAÑUELAS",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "50520"
   },
@@ -271,12 +277,9 @@
    "ean": "7790060023684",
    "nombre": "Aceite Girasol COCINERO Bot 1.5 Ltr",
    "precio": 6925,
-   "precioOferta": 5540,
-   "texto": "20%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00011760-00011760-200",
    "marca": "COCINERO",
    "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "11760"
   },
@@ -344,9 +347,12 @@
    "ean": "7792180137944",
    "nombre": "Aceite Girasol PUREZA Botella 1.5 L",
    "precio": 7500,
+   "precioOferta": 5625,
+   "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00497066-00497066-200",
    "marca": "PUREZA",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "497066"
   },
@@ -354,9 +360,12 @@
    "ean": "7792180137937",
    "nombre": "Aceite Girasol PUREZA Botella 900 Ml",
    "precio": 4750,
+   "precioOferta": 3562.5,
+   "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00497065-00497065-200",
    "marca": "PUREZA",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "497065"
   },
@@ -616,7 +625,7 @@
   {
    "ean": "7798080520541",
    "nombre": "Aceite Oliva Extra Virgen Con Ají Picante LA TOSCANA 250ml",
-   "precio": 13799,
+   "precio": 14600,
    "url": "https://www.coto.com.ar/productos/_/R-00480493-00480493-200",
    "marca": "LA TOSCANA",
    "categoria": "Almacén",
@@ -676,7 +685,7 @@
   {
    "ean": "7798080520084",
    "nombre": "Aceite Oliva Extra Virgen LA TOSCANA Botella 250 Ml",
-   "precio": 10599,
+   "precio": 11900,
    "url": "https://www.coto.com.ar/productos/_/R-00223353-00223353-200",
    "marca": "LA TOSCANA",
    "categoria": "Almacén",
@@ -686,7 +695,7 @@
   {
    "ean": "7798080520534",
    "nombre": "Aceite Oliva Extra Virgen LA TOSCANA Con Albahaca Botella 250 Ml",
-   "precio": 13799,
+   "precio": 14600,
    "url": "https://www.coto.com.ar/productos/_/R-00236162-00236162-200",
    "marca": "LA TOSCANA",
    "categoria": "Almacén",
@@ -696,7 +705,7 @@
   {
    "ean": "7798080521265",
    "nombre": "Aceite Oliva Extra Virgen LA TOSCANA Con Limón Botella 250 Ml",
-   "precio": 13799,
+   "precio": 14600,
    "url": "https://www.coto.com.ar/productos/_/R-00267254-00267254-200",
    "marca": "LA TOSCANA",
    "categoria": "Almacén",
@@ -868,7 +877,7 @@
   {
    "ean": "7798080521531",
    "nombre": "Aceite Oliva La Toscana Con Pesto Botella 250 Ml",
-   "precio": 13799,
+   "precio": 14600,
    "url": "https://www.coto.com.ar/productos/_/R-00468302-00468302-200",
    "marca": "LA TOSCANA",
    "categoria": "Almacén",
@@ -1078,7 +1087,7 @@
   {
    "ean": "7798080520657",
    "nombre": "Aceite Oliva Virgen Extra LA TOSCANA Con Ajo Botella 250 Ml",
-   "precio": 13799,
+   "precio": 14600,
    "url": "https://www.coto.com.ar/productos/_/R-00236161-00236161-200",
    "marca": "LA TOSCANA",
    "categoria": "Almacén",
@@ -2520,7 +2529,7 @@
   {
    "ean": "7798096882381",
    "nombre": "Aderezo Alioli Sueño Verde 200ml",
-   "precio": 8549,
+   "precio": 8999,
    "url": "https://www.coto.com.ar/productos/_/R-00549931-00549931-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Almacén",
@@ -2531,8 +2540,6 @@
    "ean": "7798015650633",
    "nombre": "Aderezo Babaganush Santa Maria 250 Grm",
    "precio": 6999,
-   "precioOferta": 6299,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00558885-00558885-200",
    "marca": "SANTA MARIA",
    "categoria": "Almacén",
@@ -2592,7 +2599,7 @@
   {
    "ean": "7798096881124",
    "nombre": "Aderezo Caesar SUEÑO VERDE X 200 Ml",
-   "precio": 8549,
+   "precio": 8999,
    "url": "https://www.coto.com.ar/productos/_/R-00294505-00294505-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Almacén",
@@ -2612,7 +2619,7 @@
   {
    "ean": "7798344081061",
    "nombre": "Aderezo Cesar Rie La Huerta 235g",
-   "precio": 9499,
+   "precio": 9999,
    "url": "https://www.coto.com.ar/productos/_/R-00594863-00594863-200",
    "marca": "RIE LA HUERTA",
    "categoria": "Almacén",
@@ -2662,7 +2669,7 @@
   {
    "ean": "7798344081078",
    "nombre": "Aderezo Coleslaw Rie La Huerta 235g",
-   "precio": 9499,
+   "precio": 9999,
    "url": "https://www.coto.com.ar/productos/_/R-00594862-00594862-200",
    "marca": "RIE LA HUERTA",
    "categoria": "Almacén",
@@ -2793,8 +2800,6 @@
    "ean": "7798015650589",
    "nombre": "Aderezo Mayonesa De Zanahoria Santa Maria 180g",
    "precio": 7399,
-   "precioOferta": 6649,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00574281-00574281-200",
    "marca": "SANTA MARIA",
    "categoria": "Almacén",
@@ -2824,7 +2829,7 @@
   {
    "ean": "7798096881148",
    "nombre": "Aderezo Mostaza Y Miel SUEÑO VERDE X 200 Ml",
-   "precio": 8849,
+   "precio": 9299,
    "url": "https://www.coto.com.ar/productos/_/R-00294826-00294826-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Almacén",
@@ -3109,6 +3114,8 @@
    "ean": "7798224214091",
    "nombre": "Ají molido LA PARMESANA 50g",
    "precio": 1599,
+   "precioOferta": 1039,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627318-00627318-200",
    "marca": "LA PARMESANA",
    "categoria": "Almacén",
@@ -3234,6 +3241,8 @@
    "ean": "7798224214107",
    "nombre": "Ajo en Polvo LA PARMESANA 50 g",
    "precio": 1399,
+   "precioOferta": 909,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627317-00627317-200",
    "marca": "COMPLETAR",
    "categoria": "Almacén",
@@ -3264,6 +3273,8 @@
    "ean": "7798224214114",
    "nombre": "Ajo Granulado LA PARMESANA 50g",
    "precio": 1699,
+   "precioOferta": 1099,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627316-00627316-200",
    "marca": "COMPLETAR",
    "categoria": "Almacén",
@@ -3300,6 +3311,8 @@
    "ean": "7798224214121",
    "nombre": "Albahaca Deshidratada LA PARMESANA 30g",
    "precio": 1999,
+   "precioOferta": 1299,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627315-00627315-200",
    "marca": "LA PARMESANA",
    "categoria": "Almacén",
@@ -4091,9 +4104,8 @@
    "ean": "7790040117143",
    "nombre": "Alfajor De Chocolate TOFI 45g 6u",
    "precio": 6978,
-   "precioOferta": 4652.23,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
+   "precioOferta": 3489,
+   "texto": "50%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00471470-00471470-200",
    "marca": "TOFI",
    "categoria": "Almacén",
@@ -5034,9 +5046,8 @@
    "ean": "7790040116610",
    "nombre": "Alfajor TOFI Chocolate Paquete 46 Gr 1 Unidad",
    "precio": 1186,
-   "precioOferta": 790.71,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
+   "precioOferta": 593,
+   "texto": "50%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00471474-00471474-200",
    "marca": "TOFI",
    "categoria": "Almacén",
@@ -5104,9 +5115,8 @@
    "ean": "7790040953703",
    "nombre": "Alfajor Triple Blanco TOFI 73g",
    "precio": 2485,
-   "precioOferta": 1656.75,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
+   "precioOferta": 1242.5,
+   "texto": "50%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00199930-00199930-200",
    "marca": "TOFI",
    "categoria": "Almacén",
@@ -5505,6 +5515,20 @@
    "plu": "614525"
   },
   {
+   "ean": "7798036730734",
+   "nombre": "Almendras Bañadas En Chocolate Gerstner 80g",
+   "precio": 8969.99,
+   "precioOferta": 5980.29,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00289079-00289079-200",
+   "marca": "GERSTNER",
+   "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "289079"
+  },
+  {
    "ean": "7798036732776",
    "nombre": "Almendras Bañadas En Chocolate Poema 80g",
    "precio": 6899.99,
@@ -5545,20 +5569,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "573496"
-  },
-  {
-   "ean": "7792360098386",
-   "nombre": "Almendras con Chocolate Bonafide Vizzio 60% Cacao 80g",
-   "precio": 7670,
-   "precioOferta": 5113.59,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00638759-00638759-200",
-   "marca": "VIZZIO",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "638759"
   },
   {
    "ean": "7798205058218",
@@ -5621,6 +5631,20 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "614524"
+  },
+  {
+   "ean": "7790380037767",
+   "nombre": "Almendras Georgalos Con Chocolate Paq 90 Grm",
+   "precio": 4757.99,
+   "precioOferta": 3172.15,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00175704-00175704-200",
+   "marca": "GEORGALOS",
+   "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "175704"
   },
   {
    "ean": "41570054420",
@@ -6037,16 +6061,6 @@
    "plu": "571982"
   },
   {
-   "ean": "7791120021565",
-   "nombre": "Arroz Doble Molinos Ala Paq 500 Grm",
-   "precio": 2020,
-   "url": "https://www.coto.com.ar/productos/_/R-00029053-00029053-200",
-   "marca": "MOLINOS ALA",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "29053"
-  },
-  {
    "ean": "7798078450096",
    "nombre": "Arroz Doble Vanguardia 1 Kg",
    "precio": 3647,
@@ -6452,8 +6466,8 @@
    "ean": "7790790120257",
    "nombre": "Arveja Seca/Rem INCA Lat 350 Gr",
    "precio": 935,
-   "precioOferta": 701.25,
-   "texto": "25%Dto",
+   "precioOferta": 599.99,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00128955-00128955-200",
    "marca": "INCA",
    "categoria": "Almacén",
@@ -6607,19 +6621,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "532713"
-  },
-  {
-   "ean": "7792350067019",
-   "nombre": "Arvejas Secas Inalpa Lat 300 Grm",
-   "precio": 749,
-   "precioOferta": 561.75,
-   "texto": "25%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00531528-00531528-200",
-   "marca": "INALPA",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "531528"
   },
   {
    "ean": "7792350067163",
@@ -6948,20 +6949,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "593539"
-  },
-  {
-   "ean": "7792360098379",
-   "nombre": "Avellanas con Cobertura de Chocolate con Leche Vizzio Bonafide Avellanas 80g",
-   "precio": 8310,
-   "precioOferta": 5540.28,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00638752-00638752-200",
-   "marca": "VIZZIO",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "638752"
   },
   {
    "ean": "7792180143921",
@@ -7952,16 +7939,6 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "641332"
-  },
-  {
-   "ean": "7798343751071",
-   "nombre": "Barra De Avena Mani Y Arandano Íntegra 41g",
-   "precio": 1995,
-   "url": "https://www.coto.com.ar/productos/_/R-00572545-00572545-200",
-   "marca": "INTEGRA",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "572545"
   },
   {
    "ean": "77965370",
@@ -13816,7 +13793,7 @@
   {
    "ean": "7794000008274",
    "nombre": "Caldo Deshidratado Cero Sodio Verduras Knorr 96g",
-   "precio": 4005,
+   "precio": 4205,
    "url": "https://www.coto.com.ar/productos/_/R-00580644-00580644-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -13826,7 +13803,7 @@
   {
    "ean": "7794000008519",
    "nombre": "Caldo Deshidratado De Verdura Balance Knorr 114g",
-   "precio": 3508,
+   "precio": 3718,
    "url": "https://www.coto.com.ar/productos/_/R-00580655-00580655-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -13836,7 +13813,7 @@
   {
    "ean": "7794000008557",
    "nombre": "Caldo Deshidratado De Verduras Knorr 114g",
-   "precio": 3200,
+   "precio": 3392,
    "url": "https://www.coto.com.ar/productos/_/R-00580648-00580648-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -13846,7 +13823,7 @@
   {
    "ean": "7794000008595",
    "nombre": "Caldo Deshidratado De Verduras Knorr 57g",
-   "precio": 1873,
+   "precio": 1999,
    "url": "https://www.coto.com.ar/productos/_/R-00580646-00580646-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -13856,7 +13833,7 @@
   {
    "ean": "7794000008533",
    "nombre": "Caldo Deshidratado Sabor Carne Knorr 114g",
-   "precio": 3200,
+   "precio": 3392,
    "url": "https://www.coto.com.ar/productos/_/R-00580653-00580653-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -13866,7 +13843,7 @@
   {
    "ean": "7794000008526",
    "nombre": "Caldo Deshidratado Sabor Gallina Balance Knorr 114g",
-   "precio": 3508,
+   "precio": 3718,
    "url": "https://www.coto.com.ar/productos/_/R-00580654-00580654-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -13876,7 +13853,7 @@
   {
    "ean": "7794000008540",
    "nombre": "Caldo Deshidratado Sabor Gallina Knorr 114g",
-   "precio": 3200,
+   "precio": 3392,
    "url": "https://www.coto.com.ar/productos/_/R-00580652-00580652-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -13886,7 +13863,7 @@
   {
    "ean": "7794000008601",
    "nombre": "Caldo Deshidratado Sabor Gallina Knorr 57g",
-   "precio": 1873,
+   "precio": 1999,
    "url": "https://www.coto.com.ar/productos/_/R-00580647-00580647-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -14601,20 +14578,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "576924"
-  },
-  {
-   "ean": "7790580118846",
-   "nombre": "Caramelos Aguila BUTTER TOFFEES Bsa 822 Gr",
-   "precio": 18696,
-   "precioOferta": 12464.62,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00295082-00295082-200",
-   "marca": "BUTTER TOFFEES",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "295082"
   },
   {
    "ean": "7792860009882",
@@ -16112,6 +16075,20 @@
    "plu": "594389"
   },
   {
+   "ean": "7792360098317",
+   "nombre": "Cereal C/Chocolate Vizzio Paq 80 Grm",
+   "precio": 5549.99,
+   "precioOferta": 3700.18,
+   "texto": "Llevando 3 3x2",
+   "unidades": 3,
+   "url": "https://www.coto.com.ar/productos/_/R-00616917-00616917-200",
+   "marca": "VIZZIO",
+   "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "616917"
+  },
+  {
    "ean": "7702103799883",
    "nombre": "Cereal Choco Krispis 185g",
    "precio": 5010,
@@ -17226,6 +17203,8 @@
    "ean": "7798224214138",
    "nombre": "Chimichurri Deshidratado LA PARMESANA 50g",
    "precio": 1849,
+   "precioOferta": 1199,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627314-00627314-200",
    "marca": "LA PARMESANA",
    "categoria": "Almacén",
@@ -17932,9 +17911,9 @@
    "ean": "7891330012244",
    "nombre": "Chocolate Amargo Intenso 1891 90g",
    "precio": 4199.99,
-   "precioOferta": 2800.13,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
+   "precioOferta": 2100,
+   "texto": "Llevando 2 2x1",
+   "unidades": 2,
    "url": "https://www.coto.com.ar/productos/_/R-00484707-00484707-200",
    "marca": "1891",
    "categoria": "Almacén",
@@ -18165,9 +18144,9 @@
    "ean": "7891330016426",
    "nombre": "Chocolate Blanco Tropical Banana Caramelo 1891 90g",
    "precio": 4199.99,
-   "precioOferta": 2800.13,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
+   "precioOferta": 2100,
+   "texto": "Llevando 2 2x1",
+   "unidades": 2,
    "url": "https://www.coto.com.ar/productos/_/R-00514047-00514047-200",
    "marca": "1891",
    "categoria": "Almacén",
@@ -18739,9 +18718,9 @@
    "ean": "7891330018178",
    "nombre": "Chocolate Con Avellanas 1891 90g",
    "precio": 4199.99,
-   "precioOferta": 2800.13,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
+   "precioOferta": 2100,
+   "texto": "Llevando 2 2x1",
+   "unidades": 2,
    "url": "https://www.coto.com.ar/productos/_/R-00487804-00487804-200",
    "marca": "1891",
    "categoria": "Almacén",
@@ -21000,6 +20979,8 @@
    "ean": "7798224214268",
    "nombre": "Coco Rallado LA PARMESANA 50g",
    "precio": 1599,
+   "precioOferta": 1039,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627326-00627326-200",
    "marca": "LA PARMESANA",
    "categoria": "Almacén",
@@ -21430,7 +21411,7 @@
    "ean": "7798224214152",
    "nombre": "Condimento para Arroz LA PARMESANA 50g",
    "precio": 1199,
-   "precioOferta": 749,
+   "precioOferta": 489,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627323-00627323-200",
    "marca": "LA PARMESANA",
@@ -21926,7 +21907,7 @@
   {
    "ean": "7794000004917",
    "nombre": "Condimento Sabor Al Horno KNORR Cebolla Y Ajo 21 G",
-   "precio": 3601,
+   "precio": 3900,
    "url": "https://www.coto.com.ar/productos/_/R-00531500-00531500-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -22033,18 +22014,18 @@
    "plu": "258624"
   },
   {
-   "ean": "7790580145040",
-   "nombre": "Confites Arcor Rocklets Confites con chocolate 130g",
-   "precio": 6500,
-   "precioOferta": 4333.55,
+   "ean": "8000500050897",
+   "nombre": "Confitería Kinder Bueno 129g",
+   "precio": 9876.89,
+   "precioOferta": 6584.92,
    "texto": "Llevando 3 3x2",
    "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00632778-00632778-200",
-   "marca": "ROCKLETS",
+   "url": "https://www.coto.com.ar/productos/_/R-00627271-00627271-200",
+   "marca": "KINDER",
    "categoria": "Almacén",
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
-   "plu": "632778"
+   "plu": "627271"
   },
   {
    "ean": "7790580145088",
@@ -22171,20 +22152,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "520495"
-  },
-  {
-   "ean": "7792430095420",
-   "nombre": "Confites Mani C/Chocolate BARILOCHE Est 120 Grm",
-   "precio": 4500,
-   "precioOferta": 3000.15,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00004439-00004439-200",
-   "marca": "BARILOCHE",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "4439"
   },
   {
    "ean": "7798036732004",
@@ -22456,6 +22423,16 @@
    "plu": "536073"
   },
   {
+   "ean": "7791826000086",
+   "nombre": "Copos De Maiz PEDRIN Con Queso Bol 80 Grm",
+   "precio": 1597,
+   "url": "https://www.coto.com.ar/productos/_/R-00067219-00067219-200",
+   "marca": "PEDRIN",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "67219"
+  },
+  {
    "ean": "7798169802858",
    "nombre": "Copos Maiz Azucarados Lasfor 240g",
    "precio": 2995,
@@ -22600,20 +22577,6 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "16211"
-  },
-  {
-   "ean": "7790380011880",
-   "nombre": "Crocante C/Chocolate Georgalos Fwp 100 Grm",
-   "precio": 5143.99,
-   "precioOferta": 3429.5,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00142652-00142652-200",
-   "marca": "GEORGALOS",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "142652"
   },
   {
    "ean": "7792430370657",
@@ -22854,6 +22817,8 @@
    "ean": "7798224214169",
    "nombre": "Cúrcuma LA PARMESANA 50g",
    "precio": 1649,
+   "precioOferta": 1099,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627312-00627312-200",
    "marca": "COMPLETAR",
    "categoria": "Almacén",
@@ -22910,7 +22875,7 @@
    "ean": "7798224214176",
    "nombre": "Curry LA PARMESANA 50g",
    "precio": 1599,
-   "precioOferta": 1099,
+   "precioOferta": 719,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627322-00627322-200",
    "marca": "COMPLETAR",
@@ -24156,16 +24121,6 @@
    "plu": "576868"
   },
   {
-   "ean": "7790550005770",
-   "nombre": "Edulcorante Liv Sucra X100 Sobres Cabrales 100g",
-   "precio": 3890,
-   "url": "https://www.coto.com.ar/productos/_/R-00576863-00576863-200",
-   "marca": "CABRALES",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "576863"
-  },
-  {
    "ean": "7798224213537",
    "nombre": "Edulcorante Sabor Avellana Svelta 110ml",
    "precio": 5742,
@@ -24568,19 +24523,6 @@
    "plu": "633349"
   },
   {
-   "ean": "7790580144654",
-   "nombre": "Ensalada De Atún En Aceite La Campagnola 285g",
-   "precio": 6583,
-   "precioOferta": 4937.25,
-   "texto": "25%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00592058-00592058-200",
-   "marca": "LA CAMPAGNOLA",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "592058"
-  },
-  {
    "ean": "7790580144647",
    "nombre": "Ensalada De Atún En Aceite La Campagnola 285g",
    "precio": 6583,
@@ -24592,6 +24534,19 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "592057"
+  },
+  {
+   "ean": "7790580144654",
+   "nombre": "Ensalada De Atún En Aceite La Campagnola 285g",
+   "precio": 6583,
+   "precioOferta": 4937.25,
+   "texto": "25%Dto",
+   "url": "https://www.coto.com.ar/productos/_/R-00592058-00592058-200",
+   "marca": "LA CAMPAGNOLA",
+   "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "592058"
   },
   {
    "ean": "7796373002132",
@@ -24735,6 +24690,8 @@
    "ean": "7798224214145",
    "nombre": "Especias Comino Molido LA PARMESANA 40g",
    "precio": 1799,
+   "precioOferta": 1169,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627313-00627313-200",
    "marca": "LA PARMESANA",
    "categoria": "Almacén",
@@ -36504,9 +36461,12 @@
    "ean": "7798036733360",
    "nombre": "Maní Con Chocolate Eduli 70g",
    "precio": 2199,
+   "precioOferta": 1539.3,
+   "texto": "30%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00614778-00614778-200",
    "marca": "EDULI",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "614778"
   },
@@ -36757,6 +36717,16 @@
    "plu": "592881"
   },
   {
+   "ean": "7791826000758",
+   "nombre": "Mani Pelado Salado Pedrin Paq 150 Grm",
+   "precio": 1597,
+   "url": "https://www.coto.com.ar/productos/_/R-00510632-00510632-200",
+   "marca": "PEDRIN",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "510632"
+  },
+  {
    "ean": "7790524324524",
    "nombre": "Maní Sabor Barbacoa Croppers 85g",
    "precio": 1360,
@@ -36891,6 +36861,16 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "595784"
+  },
+  {
+   "ean": "7791826000130",
+   "nombre": "Mani Tostado PEDRIN Bol 140 Grm",
+   "precio": 1597,
+   "url": "https://www.coto.com.ar/productos/_/R-00067221-00067221-200",
+   "marca": "PEDRIN",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "67221"
   },
   {
    "ean": "7794520869041",
@@ -37579,7 +37559,7 @@
   {
    "ean": "7794000006065",
    "nombre": "Mayonesa Clásica Hellmanns 237gr",
-   "precio": 1796,
+   "precio": 1927,
    "url": "https://www.coto.com.ar/productos/_/R-00530668-00530668-200",
    "marca": "HELLMANNS",
    "categoria": "Almacén",
@@ -37589,7 +37569,7 @@
   {
    "ean": "7794000006089",
    "nombre": "Mayonesa Clásica Hellmanns 320gr",
-   "precio": 3754,
+   "precio": 4066,
    "url": "https://www.coto.com.ar/productos/_/R-00543226-00543226-200",
    "marca": "HELLMANNS",
    "categoria": "Almacén",
@@ -37599,7 +37579,7 @@
   {
    "ean": "7794000006072",
    "nombre": "Mayonesa Clásica HELLMANNS 475gr",
-   "precio": 3089,
+   "precio": 3377,
    "url": "https://www.coto.com.ar/productos/_/R-00530669-00530669-200",
    "marca": "HELLMANNS",
    "categoria": "Almacén",
@@ -37609,10 +37589,13 @@
   {
    "ean": "7794000006058",
    "nombre": "Mayonesa Clásica HELLMANNS 950g",
-   "precio": 6073,
+   "precio": 6577,
+   "precioOferta": 4249.4,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00530667-00530667-200",
    "marca": "HELLMANNS",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "530667"
   },
@@ -37708,7 +37691,7 @@
   {
    "ean": "7794000005150",
    "nombre": "Mayonesa Hellmann'S Tipo Casera 232 Gr",
-   "precio": 2939,
+   "precio": 3086,
    "url": "https://www.coto.com.ar/productos/_/R-00477425-00477425-200",
    "marca": "HELLMANNS",
    "categoria": "Almacén",
@@ -37718,7 +37701,7 @@
   {
    "ean": "7794000005143",
    "nombre": "Mayonesa HELLMANNS Tipo Casera 445g",
-   "precio": 4813,
+   "precio": 5054,
    "url": "https://www.coto.com.ar/productos/_/R-00477427-00477427-200",
    "marca": "HELLMANNS",
    "categoria": "Almacén",
@@ -37778,7 +37761,7 @@
   {
    "ean": "7794000007093",
    "nombre": "Mayonesa Liviana Hellmanns 250 Grm",
-   "precio": 1796,
+   "precio": 1927,
    "url": "https://www.coto.com.ar/productos/_/R-00554573-00554573-200",
    "marca": "HELLMANNS",
    "categoria": "Almacén",
@@ -37788,7 +37771,7 @@
   {
    "ean": "7794000007116",
    "nombre": "Mayonesa Liviana Hellmanns 320 Grm",
-   "precio": 3790,
+   "precio": 4066,
    "url": "https://www.coto.com.ar/productos/_/R-00554672-00554672-200",
    "marca": "HELLMANNS",
    "categoria": "Almacén",
@@ -37798,7 +37781,7 @@
   {
    "ean": "7794000007109",
    "nombre": "Mayonesa Liviana Hellmanns 475g",
-   "precio": 3089,
+   "precio": 3377,
    "url": "https://www.coto.com.ar/productos/_/R-00554574-00554574-200",
    "marca": "HELLMANNS",
    "categoria": "Almacén",
@@ -37808,7 +37791,7 @@
   {
    "ean": "7794000007086",
    "nombre": "Mayonesa Liviana Hellmanns 950g",
-   "precio": 6073,
+   "precio": 6577,
    "url": "https://www.coto.com.ar/productos/_/R-00554531-00554531-200",
    "marca": "HELLMANNS",
    "categoria": "Almacén",
@@ -37990,7 +37973,7 @@
   {
    "ean": "7794000003408",
    "nombre": "Mayonesa Receta Casera Hellmanns 320 Grm",
-   "precio": 5441,
+   "precio": 5713,
    "url": "https://www.coto.com.ar/productos/_/R-00549882-00549882-200",
    "marca": "HELLMANNS",
    "categoria": "Almacén",
@@ -40202,16 +40185,6 @@
    "plu": "613472"
   },
   {
-   "ean": "7791324156933",
-   "nombre": "Mini Marmoladas Sabor Vainilla Y Chocolate Parnor 170 Grm",
-   "precio": 1649.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00299406-00299406-200",
-   "marca": "PAR-NOR",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "299406"
-  },
-  {
    "ean": "7792180144447",
    "nombre": "Mini Muffins Red Velvet Con Frutos Rojos 9 De Oro 195g",
    "precio": 4500,
@@ -41200,7 +41173,7 @@
   {
    "ean": "7794000006478",
    "nombre": "Mostaza Original SAVORA 250 Gr",
-   "precio": 1857,
+   "precio": 1998,
    "url": "https://www.coto.com.ar/productos/_/R-00543230-00543230-200",
    "marca": "SAVORA",
    "categoria": "Almacén",
@@ -41210,7 +41183,7 @@
   {
    "ean": "7794000006485",
    "nombre": "Mostaza Original SAVORA 500 Gr",
-   "precio": 3270,
+   "precio": 3538,
    "url": "https://www.coto.com.ar/productos/_/R-00543229-00543229-200",
    "marca": "SAVORA",
    "categoria": "Almacén",
@@ -42651,6 +42624,16 @@
    "plu": "569789"
   },
   {
+   "ean": "7790349851441",
+   "nombre": "Oblea Limon Z 50g",
+   "precio": 470,
+   "url": "https://www.coto.com.ar/productos/_/R-00579538-00579538-200",
+   "marca": "Z",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "579538"
+  },
+  {
    "ean": "7790580150273",
    "nombre": "Oblea Max Avellanas Cofler 60g",
    "precio": 2660,
@@ -43194,6 +43177,16 @@
    "plu": "553688"
   },
   {
+   "ean": "7791826000024",
+   "nombre": "Palitos Salados PEDRIN Bol 180 Grm",
+   "precio": 1597,
+   "url": "https://www.coto.com.ar/productos/_/R-00067217-00067217-200",
+   "marca": "PEDRIN",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "67217"
+  },
+  {
    "ean": "7790310985380",
    "nombre": "Palitos Salados Pehuamar 165g",
    "precio": 3800,
@@ -43284,12 +43277,13 @@
   {
    "ean": "7791696010505",
    "nombre": "Palmeritas Deubel Manteca 130g",
-   "precio": 4699,
-   "precioOferta": 2999,
-   "texto": "Oferta",
+   "precio": 2999,
+   "precioOferta": 1595.17,
+   "texto": "45%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00633391-00633391-200",
    "marca": "DEUBEL",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "633391"
   },
@@ -43993,20 +43987,6 @@
    "plu": "568466"
   },
   {
-   "ean": "7792360098423",
-   "nombre": "Pan Dulce Bonafide Chocolatoso Bañado 450g",
-   "precio": 15000,
-   "precioOferta": 7500,
-   "texto": "Llevando 2 2x1",
-   "unidades": 2,
-   "url": "https://www.coto.com.ar/productos/_/R-00638767-00638767-200",
-   "marca": "BONAFIDE",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "638767"
-  },
-  {
    "ean": "7792360092667",
    "nombre": "Pan Dulce Con Chip Chocolate Bonafide 400 Grm",
    "precio": 8129.99,
@@ -44231,6 +44211,20 @@
    "plu": "613471"
   },
   {
+   "ean": "7795735601006",
+   "nombre": "Pan Dulce DON SATUR Con Chocolate 500g",
+   "precio": 6414.99,
+   "precioOferta": 3207.5,
+   "texto": "Llevando 2 2x1",
+   "unidades": 2,
+   "url": "https://www.coto.com.ar/productos/_/R-00176003-00176003-200",
+   "marca": "DON SATUR",
+   "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "176003"
+  },
+  {
    "ean": "7791696012622",
    "nombre": "Pan Dulce Especial Chips Chocolate 400g",
    "precio": 6999,
@@ -44313,20 +44307,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "31898"
-  },
-  {
-   "ean": "7791568000405",
-   "nombre": "Pan Dulce MUSEL 700 Grm",
-   "precio": 19834.99,
-   "precioOferta": 9917.5,
-   "texto": "Llevando 2 2x1",
-   "unidades": 2,
-   "url": "https://www.coto.com.ar/productos/_/R-00010734-00010734-200",
-   "marca": "MUSEL",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "10734"
   },
   {
    "ean": "7791568005899",
@@ -45144,6 +45124,16 @@
    "plu": "596243"
   },
   {
+   "ean": "7793890251432",
+   "nombre": "Pan Salvado Con Semillas LACTAL Bsa 350 Grm",
+   "precio": 494.99,
+   "url": "https://www.coto.com.ar/productos/_/R-00478293-00478293-200",
+   "marca": "LACTAL",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "478293"
+  },
+  {
    "ean": "7793890261462",
    "nombre": "Pan Salvado Fargo 390g",
    "precio": 6021.99,
@@ -45571,6 +45561,16 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "567589"
+  },
+  {
+   "ean": "7791826000772",
+   "nombre": "Papas Fritas Clásicas Pedrin Paq 150 Grm",
+   "precio": 3284,
+   "url": "https://www.coto.com.ar/productos/_/R-00515003-00515003-200",
+   "marca": "PEDRIN",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "515003"
   },
   {
    "ean": "7790310985366",
@@ -46018,6 +46018,16 @@
    "plu": "622100"
   },
   {
+   "ean": "7791826000192",
+   "nombre": "Papas Fritas PEDRIN Bol 70 Grm",
+   "precio": 1793,
+   "url": "https://www.coto.com.ar/productos/_/R-00067222-00067222-200",
+   "marca": "PEDRIN",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "67222"
+  },
+  {
    "ean": "7790310988442",
    "nombre": "Papas Fritas Pehuamar 420g",
    "precio": 10800,
@@ -46324,20 +46334,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "3775"
-  },
-  {
-   "ean": "7792430902827",
-   "nombre": "Pasas D/Uva C/Chocolate Bariloche Est 80 Grm",
-   "precio": 7850,
-   "precioOferta": 5233.6,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00522363-00522363-200",
-   "marca": "BARILOCHE",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "522363"
   },
   {
    "ean": "7790380037002",
@@ -47466,6 +47462,8 @@
    "ean": "7798224214190",
    "nombre": "Perejil LA PARMESANA 30g",
    "precio": 1299,
+   "precioOferta": 849,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627311-00627311-200",
    "marca": "LA PARMESANA",
    "categoria": "Almacén",
@@ -47475,7 +47473,7 @@
   {
    "ean": "7798096882114",
    "nombre": "Pesto De Rúcula Fres Sueño Verde Fra 160 Grm",
-   "precio": 15199,
+   "precio": 15999,
    "url": "https://www.coto.com.ar/productos/_/R-00513680-00513680-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Almacén",
@@ -47592,6 +47590,8 @@
    "ean": "7798224214213",
    "nombre": "Pimentón Ahumado LA PARMESANA 50g",
    "precio": 1499,
+   "precioOferta": 979,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627310-00627310-200",
    "marca": "LA PARMESANA",
    "categoria": "Almacén",
@@ -47648,6 +47648,8 @@
    "ean": "7798224214220",
    "nombre": "Pimentón Extra LA PARMESANA 50g",
    "precio": 1499,
+   "precioOferta": 979,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627328-00627328-200",
    "marca": "COMPLETAR",
    "categoria": "Almacén",
@@ -47876,7 +47878,7 @@
    "ean": "7798224214237",
    "nombre": "Pimienta blanca molida LA PARMESANA 50g",
    "precio": 3499,
-   "precioOferta": 2299,
+   "precioOferta": 1499,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627327-00627327-200",
    "marca": "LA PARMESANA",
@@ -47901,6 +47903,8 @@
    "ean": "7798224214244",
    "nombre": "Pimienta Negra en Grano LA PARMESANA 50g",
    "precio": 3199,
+   "precioOferta": 2079,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627319-00627319-200",
    "marca": "COMPLETAR",
    "categoria": "Almacén",
@@ -48142,6 +48146,8 @@
    "ean": "7798224214084",
    "nombre": "Pizzadobo LA PARMESANA 50g",
    "precio": 1599,
+   "precioOferta": 1039,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627325-00627325-200",
    "marca": "LA PARMESANA",
    "categoria": "Almacén",
@@ -48715,24 +48721,12 @@
    "plu": "519996"
   },
   {
-   "ean": "7790380026365",
-   "nombre": "Postre De Mani Mantecol Cja 500 Grm",
-   "precio": 16949,
-   "precioOferta": 11016.85,
-   "texto": "35%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00572919-00572919-200",
-   "marca": "MANTECOL",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "572919"
-  },
-  {
    "ean": "7790380026044",
    "nombre": "Postre De Maní Nucrem GEORGALOS 150 Gr",
    "precio": 3365,
-   "precioOferta": 2187.25,
-   "texto": "35%Dto",
+   "precioOferta": 1682.5,
+   "texto": "Llevando 2 2x1",
+   "unidades": 2,
    "url": "https://www.coto.com.ar/productos/_/R-00200424-00200424-200",
    "marca": "GEORGALOS",
    "categoria": "Almacén",
@@ -49047,20 +49041,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "636860"
-  },
-  {
-   "ean": "7792430609221",
-   "nombre": "Praline Trufas BARILOCHE Est 120 Grm",
-   "precio": 12800,
-   "precioOferta": 8533.76,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00231288-00231288-200",
-   "marca": "BARILOCHE",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "231288"
   },
   {
    "ean": "7799037070065",
@@ -49690,6 +49670,8 @@
    "ean": "7798224214251",
    "nombre": "Provenzal LA PARMESANA 50g",
    "precio": 1899,
+   "precioOferta": 1299,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627324-00627324-200",
    "marca": "COMPLETAR",
    "categoria": "Almacén",
@@ -50005,7 +49987,7 @@
   {
    "ean": "7794000006362",
    "nombre": "Puré De Papas KNORR 125gr",
-   "precio": 3298,
+   "precio": 3535,
    "url": "https://www.coto.com.ar/productos/_/R-00543231-00543231-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -50071,7 +50053,7 @@
   {
    "ean": "7794000006379",
    "nombre": "Pure De Papas Receta Completa KNORR 125 Gr",
-   "precio": 3686,
+   "precio": 3951,
    "url": "https://www.coto.com.ar/productos/_/R-00543227-00543227-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -50290,7 +50272,7 @@
   {
    "ean": "7794000006355",
    "nombre": "Pure Papa Y Zapallo Knorr Paq 125 Grm",
-   "precio": 3793,
+   "precio": 4066,
    "url": "https://www.coto.com.ar/productos/_/R-00618440-00618440-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -52770,7 +52752,7 @@
   {
    "ean": "7794000007741",
    "nombre": "Salsa Golf Hellmanns 250g",
-   "precio": 3000,
+   "precio": 3218,
    "url": "https://www.coto.com.ar/productos/_/R-00577953-00577953-200",
    "marca": "HELLMANNS",
    "categoria": "Almacén",
@@ -53179,6 +53161,8 @@
    "ean": "7798224214206",
    "nombre": "Salsa Pesto en Polvo con Albahaca y Parmesano LA PARMESANA 30g",
    "precio": 1699,
+   "precioOferta": 1099,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00627320-00627320-200",
    "marca": "LA PARMESANA",
    "categoria": "Almacén",
@@ -54238,20 +54222,6 @@
    "plu": "15977"
   },
   {
-   "ean": "2000000167763",
-   "nombre": "Sándwich Triple Pan Negro Integral Jamón Y Queso 1u",
-   "precio": 2099,
-   "precioOferta": 1049.08,
-   "texto": "Llevando 12 50%Dto",
-   "unidades": 12,
-   "url": "https://www.coto.com.ar/productos/_/R-00016776-00016776-200",
-   "marca": ".",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "16776"
-  },
-  {
    "ean": "2000000167756",
    "nombre": "Sándwich Triple Pan Negro Integral Jamón Y Queso 1u",
    "precio": 2099,
@@ -54264,6 +54234,20 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "16775"
+  },
+  {
+   "ean": "2000000167763",
+   "nombre": "Sándwich Triple Pan Negro Integral Jamón Y Queso 1u",
+   "precio": 2099,
+   "precioOferta": 1049.08,
+   "texto": "Llevando 12 50%Dto",
+   "unidades": 12,
+   "url": "https://www.coto.com.ar/productos/_/R-00016776-00016776-200",
+   "marca": ".",
+   "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "16776"
   },
   {
    "ean": "2000000167749",
@@ -54280,20 +54264,6 @@
    "plu": "16774"
   },
   {
-   "ean": "2000000159812",
-   "nombre": "Sándwich Triple Pan Negro Integral Jamón Y Roquefort 1u",
-   "precio": 2199,
-   "precioOferta": 1099.06,
-   "texto": "Llevando 12 50%Dto",
-   "unidades": 12,
-   "url": "https://www.coto.com.ar/productos/_/R-00015981-00015981-200",
-   "marca": ".",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "15981"
-  },
-  {
    "ean": "2000000159782",
    "nombre": "Sándwich Triple Pan Negro Integral Jamón Y Roquefort 1u",
    "precio": 2199,
@@ -54306,6 +54276,20 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15978"
+  },
+  {
+   "ean": "2000000159812",
+   "nombre": "Sándwich Triple Pan Negro Integral Jamón Y Roquefort 1u",
+   "precio": 2199,
+   "precioOferta": 1099.06,
+   "texto": "Llevando 12 50%Dto",
+   "unidades": 12,
+   "url": "https://www.coto.com.ar/productos/_/R-00015981-00015981-200",
+   "marca": ".",
+   "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "15981"
   },
   {
    "ean": "2000000167770",
@@ -54441,6 +54425,19 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "7304"
+  },
+  {
+   "ean": "7891167831377",
+   "nombre": "Sardinas En Aceite GOMES DA COSTA 110g",
+   "precio": 2800,
+   "precioOferta": 2100,
+   "texto": "25%Dto",
+   "url": "https://www.coto.com.ar/productos/_/R-00181008-00181008-200",
+   "marca": "GOMES DA COSTA",
+   "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "181008"
   },
   {
    "ean": "7891167831254",
@@ -55228,6 +55225,16 @@
    "plu": "497570"
   },
   {
+   "ean": "7791826000659",
+   "nombre": "Snacks Chalitas Sabor Pedrin Paq 50 Grm",
+   "precio": 1597,
+   "url": "https://www.coto.com.ar/productos/_/R-00510665-00510665-200",
+   "marca": "PEDRIN",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "510665"
+  },
+  {
    "ean": "7790070106131",
    "nombre": "Snacks Chips Crocantes y Horneados Sabor Pizza 60g",
    "precio": 2215,
@@ -55488,6 +55495,16 @@
    "plu": "15880"
   },
   {
+   "ean": "7791826000710",
+   "nombre": "Snacks Surtido PEDRIN Paq 120 Grm",
+   "precio": 3038,
+   "url": "https://www.coto.com.ar/productos/_/R-00503642-00503642-200",
+   "marca": "PEDRIN",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "503642"
+  },
+  {
    "ean": "7790310988473",
    "nombre": "Snacks Tostitos Hierbas y Limón 144g",
    "precio": 5350,
@@ -55572,7 +55589,7 @@
   {
    "ean": "7794000005891",
    "nombre": "Sopa Crema De Arvejas Con Chile Chipotle KNORR 64gr",
-   "precio": 2824,
+   "precio": 2996,
    "url": "https://www.coto.com.ar/productos/_/R-00531001-00531001-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -55592,7 +55609,7 @@
   {
    "ean": "7794000008687",
    "nombre": "Sopa Crema De Choclo Knorr 70g",
-   "precio": 2824,
+   "precio": 2996,
    "url": "https://www.coto.com.ar/productos/_/R-00582754-00582754-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -55612,7 +55629,7 @@
   {
    "ean": "7794000005884",
    "nombre": "Sopa Crema De Zapallo KNORR 70gr",
-   "precio": 2824,
+   "precio": 2996,
    "url": "https://www.coto.com.ar/productos/_/R-00531493-00531493-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -55622,7 +55639,7 @@
   {
    "ean": "7794000005877",
    "nombre": "Sopa Crema KNORR Verduras 60 Gr",
-   "precio": 2824,
+   "precio": 2996,
    "url": "https://www.coto.com.ar/productos/_/R-00531000-00531000-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -55702,7 +55719,7 @@
   {
    "ean": "7794000006881",
    "nombre": "Sopa Instantanea Balance De Vegetales Knorr 50 Grm",
-   "precio": 3918,
+   "precio": 4192,
    "url": "https://www.coto.com.ar/productos/_/R-00558262-00558262-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -55712,7 +55729,7 @@
   {
    "ean": "7794000006898",
    "nombre": "Sopa Instantanea Balance De Zapallo Knorr 46.5 Grm",
-   "precio": 3918,
+   "precio": 4192,
    "url": "https://www.coto.com.ar/productos/_/R-00558261-00558261-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -55722,7 +55739,7 @@
   {
    "ean": "7794000006928",
    "nombre": "Sopa Instantanea De Choclo Con Perejil Knorr 63 Grm",
-   "precio": 3918,
+   "precio": 4190,
    "url": "https://www.coto.com.ar/productos/_/R-00558258-00558258-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -55732,7 +55749,7 @@
   {
    "ean": "7794000006942",
    "nombre": "Sopa Instantanea De Vegetales Knorr 59.5 Grm",
-   "precio": 3918,
+   "precio": 4192,
    "url": "https://www.coto.com.ar/productos/_/R-00558257-00558257-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -55742,7 +55759,7 @@
   {
    "ean": "7794000006911",
    "nombre": "Sopa Instantanea De Zapallo Con Romero Knorr 63 Grm",
-   "precio": 3918,
+   "precio": 4192,
    "url": "https://www.coto.com.ar/productos/_/R-00558259-00558259-200",
    "marca": "KNORR",
    "categoria": "Almacén",
@@ -56462,25 +56479,14 @@
    "ean": "7798036733391",
    "nombre": "Tableta Crocante De Maní Eduli 90g",
    "precio": 1799,
+   "precioOferta": 1259.3,
+   "texto": "30%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00614769-00614769-200",
    "marca": "EDULI",
    "categoria": "Almacén",
-   "pesable": false,
-   "plu": "614769"
-  },
-  {
-   "ean": "7790380012078",
-   "nombre": "Tableta Crocante Mani Georgalos Fwp 150 Grm",
-   "precio": 3915.99,
-   "precioOferta": 2610.79,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00120482-00120482-200",
-   "marca": "GEORGALOS",
-   "categoria": "Almacén",
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
-   "plu": "120482"
+   "plu": "614769"
   },
   {
    "ean": "7790380012139",
@@ -56677,20 +56683,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "501489"
-  },
-  {
-   "ean": "7790606086562",
-   "nombre": "Taco de chocolate NOLY 300g",
-   "precio": 3876,
-   "precioOferta": 2519.4,
-   "texto": "Llevando 2 70% 2da",
-   "unidades": 2,
-   "url": "https://www.coto.com.ar/productos/_/R-00622882-00622882-200",
-   "marca": "NOLY",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "622882"
   },
   {
    "ean": "7790606086449",
@@ -60178,20 +60170,6 @@
    "plu": "638766"
   },
   {
-   "ean": "8410223605913",
-   "nombre": "Trufas Delaviuda Truffles Cacao 100g",
-   "precio": 11990,
-   "precioOferta": 7993.73,
-   "texto": "Llevando 3 3x2",
-   "unidades": 3,
-   "url": "https://www.coto.com.ar/productos/_/R-00638771-00638771-200",
-   "marca": "DELAVIUDA",
-   "categoria": "Almacén",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "638771"
-  },
-  {
    "ean": "7798132922354",
    "nombre": "Tuco ALCO Lista para Servir 340g",
    "precio": 1250,
@@ -61017,9 +60995,12 @@
    "ean": "7798036733353",
    "nombre": "Turrón Semi Blando De Maní Eduli 80g",
    "precio": 1799,
+   "precioOferta": 1259.3,
+   "texto": "30%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00614777-00614777-200",
    "marca": "EDULI",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "614777"
   },
@@ -61027,9 +61008,12 @@
    "ean": "7798036733407",
    "nombre": "Turrón Semi Blando Maní Con Cacao Eduli 80g",
    "precio": 1799,
+   "precioOferta": 1259.3,
+   "texto": "30%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00614768-00614768-200",
    "marca": "EDULI",
    "categoria": "Almacén",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "614768"
   },
@@ -61472,6 +61456,16 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "5935"
+  },
+  {
+   "ean": "7790139101565",
+   "nombre": "Vinagre Sabor Finas Hierbas Favinco 1 Ltr",
+   "precio": 2549,
+   "url": "https://www.coto.com.ar/productos/_/R-00545652-00545652-200",
+   "marca": "FAVINCO",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "545652"
   },
   {
    "ean": "7790130000720",
@@ -62125,16 +62119,6 @@
    "plu": "263022"
   },
   {
-   "ean": "7793704000041",
-   "nombre": "Yerba Mate Con Palo Playadito Paq 2 Kg",
-   "precio": 11053,
-   "url": "https://www.coto.com.ar/productos/_/R-00100341-00100341-200",
-   "marca": "PLAYADITO",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "100341"
-  },
-  {
    "ean": "7798028021581",
    "nombre": "Yerba mate con palo premium Pajaro Azul 500g",
    "precio": 2461,
@@ -62456,16 +62440,6 @@
    "plu": "465082"
   },
   {
-   "ean": "7790217000544",
-   "nombre": "Yerba Mate La Cumbrecita Hierbas Naturales Paquete 500 Gr",
-   "precio": 2771,
-   "url": "https://www.coto.com.ar/productos/_/R-00034428-00034428-200",
-   "marca": "LA CUMBRECITA",
-   "categoria": "Almacén",
-   "pesable": false,
-   "plu": "34428"
-  },
-  {
    "ean": "7790217000032",
    "nombre": "Yerba Mate La Cumbrecita Hierbas Naturales Paquete 500 Gr",
    "precio": 2391,
@@ -62474,6 +62448,16 @@
    "categoria": "Almacén",
    "pesable": false,
    "plu": "10783"
+  },
+  {
+   "ean": "7790217000544",
+   "nombre": "Yerba Mate La Cumbrecita Hierbas Naturales Paquete 500 Gr",
+   "precio": 2771,
+   "url": "https://www.coto.com.ar/productos/_/R-00034428-00034428-200",
+   "marca": "LA CUMBRECITA",
+   "categoria": "Almacén",
+   "pesable": false,
+   "plu": "34428"
   },
   {
    "ean": "7790217000087",
@@ -63780,8 +63764,8 @@
    "ean": "7792931000039",
    "nombre": "Agua Mineralizada Artificialmente Glaciar 2 L",
    "precio": 3495,
-   "precioOferta": 2621.25,
-   "texto": "25%Dto",
+   "precioOferta": 2446.5,
+   "texto": "30%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00011378-00011378-200",
    "marca": "GLACIAR",
    "categoria": "Bebidas",
@@ -65033,9 +65017,12 @@
    "ean": "7790950139273",
    "nombre": "Amargo Citrus Terma Bot 1750 Cmq",
    "precio": 3500,
+   "precioOferta": 2625,
+   "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00486131-00486131-200",
    "marca": "TERMA",
    "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "486131"
   },
@@ -65100,9 +65087,12 @@
    "ean": "7790950144093",
    "nombre": "Amargo Serrano Sin Azucar TERMA 1.75 Ltr",
    "precio": 3500,
+   "precioOferta": 2625,
+   "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00544046-00544046-200",
    "marca": "TERMA",
    "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "544046"
   },
@@ -65187,9 +65177,12 @@
    "ean": "7790950130805",
    "nombre": "Amargo TERMA LIGHT Limon Botella 1.75 L",
    "precio": 3500,
+   "precioOferta": 2625,
+   "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00282837-00282837-200",
    "marca": "TERMA",
    "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "282837"
   },
@@ -65311,9 +65304,12 @@
    "ean": "7790950128468",
    "nombre": "Amargo TERMA Pomelo Rosado Botella 1.75 L",
    "precio": 3500,
+   "precioOferta": 2625,
+   "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00257436-00257436-200",
    "marca": "TERMA",
    "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "257436"
   },
@@ -65340,9 +65336,12 @@
    "ean": "7790950128444",
    "nombre": "Amargo TERMA Serrano Botella 1.75 L",
    "precio": 3500,
+   "precioOferta": 2625,
+   "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00257435-00257435-200",
    "marca": "TERMA",
    "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "257435"
   },
@@ -67592,19 +67591,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "501337"
-  },
-  {
-   "ean": "656750817360",
-   "nombre": "Cerveza Dubbel Ortuzar 473cc",
-   "precio": 3629,
-   "precioOferta": 2177.4,
-   "texto": "40%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00590314-00590314-200",
-   "marca": "ORTUZAR",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "590314"
   },
   {
    "ean": "8412598007767",
@@ -70435,9 +70421,12 @@
    "ean": "7790070109095",
    "nombre": "Cocktail de Vino Emilia Nieto Senetiner Lima Menta & Jengibre 750ml",
    "precio": 12000,
+   "precioOferta": 6000,
+   "texto": "50%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00635705-00635705-200",
    "marca": "EMILIA",
    "categoria": "Bebidas",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "635705"
   },
@@ -76940,19 +76929,6 @@
    "plu": "616547"
   },
   {
-   "ean": "7791813434023",
-   "nombre": "Jugo energizante sabor Moras GATORADE 400ml",
-   "precio": 1600,
-   "precioOferta": 1280,
-   "texto": "20%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00622836-00622836-200",
-   "marca": "GATORADE",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "622836"
-  },
-  {
    "ean": "7798324540144",
    "nombre": "Jugo Exprimido Fruggina Naranja 500ml",
    "precio": 4050,
@@ -78910,19 +78886,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "594568"
-  },
-  {
-   "ean": "7798054013666",
-   "nombre": "Sidra Sin Alcohol Manzana Fiestita 1000cc",
-   "precio": 5699,
-   "precioOferta": 2849.5,
-   "texto": "50%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00595122-00595122-200",
-   "marca": "FIESTITA",
-   "categoria": "Bebidas",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "595122"
   },
   {
    "ean": "7798054013680",
@@ -100987,7 +100950,7 @@
   {
    "ean": "7790070036292",
    "nombre": "Acelga Congelada Granja Del Sol 500g",
-   "precio": 5075,
+   "precio": 5330,
    "url": "https://www.coto.com.ar/productos/_/R-00565168-00565168-200",
    "marca": "GRANJA DEL SOL",
    "categoria": "Congelados",
@@ -100997,8 +100960,8 @@
   {
    "ean": "7790070036346",
    "nombre": "Acelga Congelada Lucchetti 450g",
-   "precio": 4095,
-   "precioOferta": 3071.25,
+   "precio": 4300,
+   "precioOferta": 3225,
    "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00565184-00565184-200",
    "marca": "LUCCHETTI",
@@ -101050,8 +101013,8 @@
   {
    "ean": "7798342151964",
    "nombre": "Alimento A Base De Plantas Chicken Mila Not Chicken 220g",
-   "precio": 6625,
-   "precioOferta": 4306.25,
+   "precio": 6959,
+   "precioOferta": 4523.35,
    "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00613496-00613496-200",
    "marca": "NOT CHICKEN",
@@ -101063,8 +101026,8 @@
   {
    "ean": "7798342151971",
    "nombre": "Alimento A Base De Plantas Milanesas Con Semillas Not Mila 220g",
-   "precio": 5785,
-   "precioOferta": 3760.25,
+   "precio": 6075,
+   "precioOferta": 3948.75,
    "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00613495-00613495-200",
    "marca": "NOT MILA",
@@ -101152,7 +101115,7 @@
   {
    "ean": "7790070036384",
    "nombre": "Arvejas Congeladas Granja Del Sol 300g",
-   "precio": 3989,
+   "precio": 4190,
    "url": "https://www.coto.com.ar/productos/_/R-00565170-00565170-200",
    "marca": "GRANJA DEL SOL",
    "categoria": "Congelados",
@@ -101162,8 +101125,8 @@
   {
    "ean": "7790070036414",
    "nombre": "Arvejas Congeladas Lucchetti 300g",
-   "precio": 3675,
-   "precioOferta": 2756.25,
+   "precio": 3860,
+   "precioOferta": 2895,
    "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00565185-00565185-200",
    "marca": "LUCCHETTI",
@@ -101586,7 +101549,7 @@
   {
    "ean": "7790070036308",
    "nombre": "Brócoli Congelado Granja Del Sol 400g",
-   "precio": 5935,
+   "precio": 6230,
    "url": "https://www.coto.com.ar/productos/_/R-00565169-00565169-200",
    "marca": "GRANJA DEL SOL",
    "categoria": "Congelados",
@@ -101596,8 +101559,8 @@
   {
    "ean": "7790070036322",
    "nombre": "Brócoli Congelado Lucchetti 300g",
-   "precio": 4085,
-   "precioOferta": 3063.75,
+   "precio": 4290,
+   "precioOferta": 3217.5,
    "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00565183-00565183-200",
    "marca": "LUCCHETTI",
@@ -101738,7 +101701,7 @@
   {
    "ean": "7790060007967",
    "nombre": "Choclos GRANJA DEL SOL 300g",
-   "precio": 3885,
+   "precio": 4080,
    "url": "https://www.coto.com.ar/productos/_/R-00055050-00055050-200",
    "marca": "GRANJA DEL SOL",
    "categoria": "Congelados",
@@ -102058,7 +102021,7 @@
   {
    "ean": "7790070036285",
    "nombre": "Espinaca Congelada Granja Del Sol 1kg",
-   "precio": 10245,
+   "precio": 10755,
    "url": "https://www.coto.com.ar/productos/_/R-00565167-00565167-200",
    "marca": "GRANJA DEL SOL",
    "categoria": "Congelados",
@@ -102068,7 +102031,7 @@
   {
    "ean": "7790070036278",
    "nombre": "Espinaca Congelada Granja Del Sol 500g",
-   "precio": 5599,
+   "precio": 5885,
    "url": "https://www.coto.com.ar/productos/_/R-00565171-00565171-200",
    "marca": "GRANJA DEL SOL",
    "categoria": "Congelados",
@@ -102078,8 +102041,8 @@
   {
    "ean": "7790070036315",
    "nombre": "Espinaca Congelada Lucchetti 400g",
-   "precio": 3795,
-   "precioOferta": 2846.25,
+   "precio": 3985,
+   "precioOferta": 2988.75,
    "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00565182-00565182-200",
    "marca": "LUCCHETTI",
@@ -102860,8 +102823,8 @@
   {
    "ean": "7790670050780",
    "nombre": "Hamburguesas PATY 20 Uni X 80 Gr Clásicas",
-   "precio": 45035,
-   "precioOferta": 33776.25,
+   "precio": 46389,
+   "precioOferta": 34791.75,
    "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00295047-00295047-200",
    "marca": "PATY",
@@ -102883,8 +102846,8 @@
   {
    "ean": "7790670050650",
    "nombre": "Hamburguesas PATY 4 Uni X 80 Gr Clásicas",
-   "precio": 9990,
-   "precioOferta": 7492.5,
+   "precio": 10289,
+   "precioOferta": 7716.75,
    "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00288503-00288503-200",
    "marca": "PATY",
@@ -103511,9 +103474,12 @@
    "ean": "7790670052739",
    "nombre": "Medallón Arveja Y Brócoli Green Life 380g",
    "precio": 5940,
+   "precioOferta": 3861,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00590582-00590582-200",
    "marca": "GREEN LIFE",
    "categoria": "Congelados",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "590582"
   },
@@ -103540,8 +103506,8 @@
   {
    "ean": "7790670052371",
    "nombre": "Medallon Carne Vacuna Paty 276g",
-   "precio": 6379,
-   "precioOferta": 4784.25,
+   "precio": 6569,
+   "precioOferta": 4926.75,
    "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00578682-00578682-200",
    "marca": "PATY",
@@ -103553,8 +103519,8 @@
   {
    "ean": "7790670052869",
    "nombre": "Medallon Carne Vacuna/Soja Paty 110g",
-   "precio": 2619,
-   "precioOferta": 1964.25,
+   "precio": 2749,
+   "precioOferta": 2061.75,
    "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00583934-00583934-200",
    "marca": "PATY",
@@ -103674,8 +103640,8 @@
   {
    "ean": "7798342151384",
    "nombre": "Medallón Notburger Notco 320g (4u)",
-   "precio": 10720,
-   "precioOferta": 6968,
+   "precio": 11020,
+   "precioOferta": 7163,
    "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00565700-00565700-200",
    "marca": "NOT BURGER",
@@ -103713,8 +103679,8 @@
   {
    "ean": "7798342151544",
    "nombre": "Medallon Notchicken Burger 160g (2u)",
-   "precio": 5089,
-   "precioOferta": 3307.85,
+   "precio": 5345,
+   "precioOferta": 3474.25,
    "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00571049-00571049-200",
    "marca": "NOT CHICKEN",
@@ -103762,8 +103728,8 @@
   {
    "ean": "7798342151391",
    "nombre": "Medallón Xl Notburger Notco 240g (2u)",
-   "precio": 9035,
-   "precioOferta": 5872.75,
+   "precio": 9487,
+   "precioOferta": 6166.55,
    "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00565702-00565702-200",
    "marca": "NOT BURGER",
@@ -103860,9 +103826,12 @@
    "ean": "7790670052708",
    "nombre": "Medallones De Calabaza Y Choclo Green Life 380g",
    "precio": 5940,
+   "precioOferta": 3861,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00594705-00594705-200",
    "marca": "GREEN LIFE",
    "categoria": "Congelados",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "594705"
   },
@@ -103900,9 +103869,12 @@
    "ean": "7790670052715",
    "nombre": "Medallones De Espinaca Y Pimiento Green Life 380g",
    "precio": 5940,
+   "precioOferta": 3861,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00594704-00594704-200",
    "marca": "GREEN LIFE",
    "categoria": "Congelados",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "594704"
   },
@@ -104173,9 +104145,12 @@
    "ean": "7790670052722",
    "nombre": "Medallones Lenteja Y Zanahoria Green Life 380g",
    "precio": 5940,
+   "precioOferta": 3861,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00590581-00590581-200",
    "marca": "GREEN LIFE",
    "categoria": "Congelados",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "590581"
   },
@@ -104475,8 +104450,8 @@
   {
    "ean": "7790070035967",
    "nombre": "Milanesa Soja Tipo Casero Granja Del Sol 330 Grm",
-   "precio": 5499,
-   "precioOferta": 3574.35,
+   "precio": 5779,
+   "precioOferta": 3756.35,
    "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00559065-00559065-200",
    "marca": "GRANJA DEL SOL",
@@ -104720,7 +104695,7 @@
   {
    "ean": "7790670052999",
    "nombre": "Milanesas De Soja Good Mark 340g",
-   "precio": 3895,
+   "precio": 4049,
    "url": "https://www.coto.com.ar/productos/_/R-00605129-00605129-200",
    "marca": "GOOD MARK",
    "categoria": "Congelados",
@@ -104792,10 +104767,13 @@
   {
    "ean": "7790670053361",
    "nombre": "Milanesas de Soja Sadia Nuevas Mega Crunch 340g",
-   "precio": 4589,
+   "precio": 4779,
+   "precioOferta": 2867.4,
+   "texto": "40%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00635746-00635746-200",
    "marca": "SADIA",
    "categoria": "Congelados",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "635746"
   },
@@ -105818,10 +105796,13 @@
   {
    "ean": "7790670053385",
    "nombre": "Papas congeladas SADIA 400g",
-   "precio": 4100,
+   "precio": 4099,
+   "precioOferta": 2459.4,
+   "texto": "40%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00635743-00635743-200",
    "marca": "SADIA",
    "categoria": "Congelados",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "635743"
   },
@@ -105918,10 +105899,13 @@
   {
    "ean": "7790670053392",
    "nombre": "Papas Fritas Sadia Prefritas Supercongeladas 700g",
-   "precio": 6500,
+   "precio": 6499,
+   "precioOferta": 3899.4,
+   "texto": "40%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00635741-00635741-200",
    "marca": "SADIA",
    "categoria": "Congelados",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "635741"
   },
@@ -105988,10 +105972,13 @@
   {
    "ean": "7790670053408",
    "nombre": "Papas Prefritas Supercongeladas Sadia 1400g",
-   "precio": 12350,
+   "precio": 12349,
+   "precioOferta": 7409.4,
+   "texto": "40%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00635740-00635740-200",
    "marca": "SADIA",
    "categoria": "Congelados",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "635740"
   },
@@ -106038,8 +106025,8 @@
   {
    "ean": "7790070035950",
    "nombre": "Patitas De Pollo Granja Del Sol 1.1kg",
-   "precio": 26935,
-   "precioOferta": 17507.75,
+   "precio": 29360,
+   "precioOferta": 19084,
    "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00559083-00559083-200",
    "marca": "PATITAS",
@@ -106051,8 +106038,8 @@
   {
    "ean": "7790070035936",
    "nombre": "Patitas De Pollo Más Crocantes Granja Del Sol 400 Grm",
-   "precio": 10015,
-   "precioOferta": 6509.75,
+   "precio": 10915,
+   "precioOferta": 7094.75,
    "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00558245-00558245-200",
    "marca": "PATITAS",
@@ -106064,8 +106051,8 @@
   {
    "ean": "7790070036605",
    "nombre": "Patitas De Pollo Original Patitas 1100g",
-   "precio": 24415,
-   "precioOferta": 15869.75,
+   "precio": 26610,
+   "precioOferta": 17296.5,
    "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00591997-00591997-200",
    "marca": "PATITAS",
@@ -106077,8 +106064,8 @@
   {
    "ean": "7790070036599",
    "nombre": "Patitas De Pollo Original Patitas 400g",
-   "precio": 9065,
-   "precioOferta": 5892.25,
+   "precio": 9880,
+   "precioOferta": 6422,
    "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00591998-00591998-200",
    "marca": "PATITAS",
@@ -106090,7 +106077,7 @@
   {
    "ean": "7790070109712",
    "nombre": "Patitas de Pollo Patitas Sabor Barbacoa 400g",
-   "precio": 9069,
+   "precio": 9880,
    "url": "https://www.coto.com.ar/productos/_/R-00638953-00638953-200",
    "marca": "PATITAS",
    "categoria": "Congelados",
@@ -106520,9 +106507,12 @@
    "ean": "7790580142612",
    "nombre": "Postre Helado Chocotorta En Porciones Chocolinas 318g",
    "precio": 22659,
+   "precioOferta": 13998.73,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00594381-00594381-200",
    "marca": "CHOCOLINAS",
    "categoria": "Congelados",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "594381"
   },
@@ -106559,7 +106549,7 @@
   {
    "ean": "7790070036391",
    "nombre": "Primavera Mix Granja Del Sol 400g",
-   "precio": 4935,
+   "precio": 5180,
    "url": "https://www.coto.com.ar/productos/_/R-00565186-00565186-200",
    "marca": "GRANJA DEL SOL",
    "categoria": "Congelados",
@@ -107186,11 +107176,12 @@
    "ean": "7790947009992",
    "nombre": "Varitas De Surimi Kanikama 250 Gr",
    "precio": 6999,
-   "precioOferta": 5599,
-   "texto": "Oferta",
+   "precioOferta": 5599.2,
+   "texto": "20%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00492886-00492886-200",
    "marca": "KANIKAMA",
    "categoria": "Congelados",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "492886"
   },
@@ -107543,12 +107534,13 @@
    "ean": "8720689047494",
    "nombre": "Afeitadora PHILIPS S1881/00 Shaver 1000 Series",
    "precio": 81999,
-   "precioOferta": 61499.25,
-   "texto": "25%Dto",
+   "precioOferta": 69699.15,
+   "texto": "1 Pago 15%",
    "url": "https://www.coto.com.ar/productos/_/R-00624290-00624290-200",
    "marca": "PHILIPS",
    "categoria": "Electro",
    "condiciones": "No acumulable con otras promos",
+   "socios": true,
    "pesable": false,
    "plu": "624290"
   },
@@ -110323,6 +110315,20 @@
    "plu": "490959"
   },
   {
+   "ean": "2800004909525",
+   "nombre": "Balanzas De Baño TOP HOUSE Eb9370s844",
+   "precio": 25999,
+   "precioOferta": 20799.2,
+   "texto": "1 Pago 20%",
+   "url": "https://www.coto.com.ar/productos/_/R-00490952-00490952-200",
+   "marca": "TOP HOUSE",
+   "categoria": "Electro",
+   "condiciones": "No acumulable con otras promos",
+   "socios": true,
+   "pesable": false,
+   "plu": "490952"
+  },
+  {
    "ean": "2800004789950",
    "nombre": "Balanzas De Baño TOP HOUSE Eb9370s844",
    "precio": 25999,
@@ -110349,20 +110355,6 @@
    "socios": true,
    "pesable": false,
    "plu": "490954"
-  },
-  {
-   "ean": "2800004909525",
-   "nombre": "Balanzas De Baño TOP HOUSE Eb9370s844",
-   "precio": 25999,
-   "precioOferta": 20799.2,
-   "texto": "1 Pago 20%",
-   "url": "https://www.coto.com.ar/productos/_/R-00490952-00490952-200",
-   "marca": "TOP HOUSE",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "socios": true,
-   "pesable": false,
-   "plu": "490952"
   },
   {
    "ean": "2800004909563",
@@ -113024,20 +113016,6 @@
    "socios": true,
    "pesable": false,
    "plu": "635714"
-  },
-  {
-   "ean": "8806097055723",
-   "nombre": "Celular Libre SAMSUNG A56 5G 6.7\" 8 Gb Ram 256 Gb Gris",
-   "precio": 999999,
-   "precioOferta": 849999.15,
-   "texto": "1 Pago 15%",
-   "url": "https://www.coto.com.ar/productos/_/R-00604607-00604607-200",
-   "marca": "SAMSUNG",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "socios": true,
-   "pesable": false,
-   "plu": "604607"
   },
   {
    "ean": "8806099052577",
@@ -116770,6 +116748,19 @@
    "plu": "503815"
   },
   {
+   "ean": "4549292205121",
+   "nombre": "Impresora Multifunción Canon Pixma G2170 USB-A",
+   "precio": 436999,
+   "precioOferta": 305899.3,
+   "texto": "30%Dto",
+   "url": "https://www.coto.com.ar/productos/_/R-00610236-00610236-200",
+   "marca": "CANON",
+   "categoria": "Electro",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "610236"
+  },
+  {
    "ean": "4549292095449",
    "nombre": "Impresora Multifunción CANON Pixma G3110 Wi-Fi",
    "precio": 539999,
@@ -117140,6 +117131,20 @@
    "socios": true,
    "pesable": false,
    "plu": "624040"
+  },
+  {
+   "ean": "7795473037266",
+   "nombre": "Lavarropas Automático Drean Carga Superior 6.5 Kg Lpdr0680tg Gris",
+   "precio": 699999,
+   "precioOferta": 594999.15,
+   "texto": "1 Pago 15%",
+   "url": "https://www.coto.com.ar/productos/_/R-00635183-00635183-200",
+   "marca": "DREAN",
+   "categoria": "Electro",
+   "condiciones": "No acumulable con otras promos",
+   "socios": true,
+   "pesable": false,
+   "plu": "635183"
   },
   {
    "ean": "7861106353239",
@@ -118686,12 +118691,13 @@
    "ean": "7909569485330",
    "nombre": "Mixer ELECTROLUX 600 W Eib20 600 Ml Negro",
    "precio": 139999,
-   "precioOferta": 83999.4,
-   "texto": "40%Dto",
+   "precioOferta": 118999.15,
+   "texto": "1 Pago 15%",
    "url": "https://www.coto.com.ar/productos/_/R-00616932-00616932-200",
    "marca": "ELECTROLUX",
    "categoria": "Electro",
    "condiciones": "No acumulable con otras promos",
+   "socios": true,
    "pesable": false,
    "plu": "616932"
   },
@@ -121873,12 +121879,13 @@
    "ean": "7793862010074",
    "nombre": "Procesadora Liliana AM730 700 W 1.2L 2L",
    "precio": 149999,
-   "precioOferta": 104999.3,
-   "texto": "30%Dto",
+   "precioOferta": 127499.15,
+   "texto": "1 Pago 15%",
    "url": "https://www.coto.com.ar/productos/_/R-00600931-00600931-200",
    "marca": "LILIANA",
    "categoria": "Electro",
    "condiciones": "No acumulable con otras promos",
+   "socios": true,
    "pesable": false,
    "plu": "600931"
   },
@@ -123849,20 +123856,6 @@
    "socios": true,
    "pesable": false,
    "plu": "589904"
-  },
-  {
-   "ean": "7796962001898",
-   "nombre": "Smart Tv Oled LG 77\" 4K Oled77c5psa",
-   "precio": 6699999,
-   "precioOferta": 5359999.2,
-   "texto": "1 Pago 20%",
-   "url": "https://www.coto.com.ar/productos/_/R-00630032-00630032-200",
-   "marca": "LG",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "socios": true,
-   "pesable": false,
-   "plu": "630032"
   },
   {
    "ean": "8806095459301",
@@ -126438,8 +126431,8 @@
   {
    "ean": "7793862011088",
    "nombre": "Turboventilador LILIANA 32\" Metal Vti32",
-   "precio": 189999,
-   "precioOferta": 151999.2,
+   "precio": 159999,
+   "precioOferta": 127999.2,
    "texto": "20%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00540707-00540707-200",
    "marca": "LILIANA",
@@ -126691,8 +126684,8 @@
   {
    "ean": "7793862007760",
    "nombre": "Ventilador De Pared LILIANA 20\" Plastico Vwoc20",
-   "precio": 169999,
-   "precioOferta": 110499.35,
+   "precio": 99999,
+   "precioOferta": 64999.35,
    "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00287681-00287681-200",
    "marca": "LILIANA",
@@ -126756,8 +126749,8 @@
   {
    "ean": "7798091701878",
    "nombre": "Ventilador De Pie INDELPLAS 20\" Plastico Ivp20",
-   "precio": 139999,
-   "precioOferta": 104999.25,
+   "precio": 99999,
+   "precioOferta": 74999.25,
    "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00522222-00522222-200",
    "marca": "INDELPLAS",
@@ -126960,19 +126953,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "614163"
-  },
-  {
-   "ean": "7702073077806",
-   "nombre": "Ventilador De Pie ROWENTA 18\" Plastico Silence Force Ve7780a0",
-   "precio": 99990,
-   "precioOferta": 69993,
-   "texto": "30%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00614165-00614165-200",
-   "marca": "ROWENTA",
-   "categoria": "Electro",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "614165"
   },
   {
    "ean": "7702073348005",
@@ -127468,8 +127448,6 @@
    "ean": "7798015650381",
    "nombre": "Acelga Fresca Santa Maria Bol 300 Grm",
    "precio": 5399,
-   "precioOferta": 4849,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00532418-00532418-200",
    "marca": "SANTA MARIA",
    "categoria": "Frescos",
@@ -127479,7 +127457,7 @@
   {
    "ean": "7798096880387",
    "nombre": "Acelga Lavada Y Cortada SUEÑO VERDE X 400 Gr",
-   "precio": 4749,
+   "precio": 4999,
    "url": "https://www.coto.com.ar/productos/_/R-00186721-00186721-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -127549,7 +127527,7 @@
   {
    "ean": "7798096881131",
    "nombre": "Aderezo Coleslaw SUEÑO VERDE X 200 Ml",
-   "precio": 8549,
+   "precio": 8999,
    "url": "https://www.coto.com.ar/productos/_/R-00294506-00294506-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -127626,8 +127604,6 @@
    "ean": "7798404470132",
    "nombre": "Albahaca Hidropónica Compostela 1u",
    "precio": 3199,
-   "precioOferta": 2499,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00575407-00575407-200",
    "marca": "COMPOSTELA",
    "categoria": "Frescos",
@@ -127637,7 +127613,7 @@
   {
    "ean": "7798096880042",
    "nombre": "Albahaca SUEÑO VERDE X 35 Gr",
-   "precio": 4749,
+   "precio": 4999,
    "url": "https://www.coto.com.ar/productos/_/R-00186708-00186708-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -127659,7 +127635,7 @@
   {
    "ean": "7798438110059",
    "nombre": "Albahaca Ximabe 80g",
-   "precio": 2849,
+   "precio": 2999,
    "url": "https://www.coto.com.ar/productos/_/R-00618224-00618224-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -128080,8 +128056,6 @@
    "ean": "2000446000006",
    "nombre": "Banana Cavendish X Kg",
    "precio": 2999,
-   "precioOferta": 1999,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000446-00000446-200",
    "marca": null,
    "categoria": "Frescos",
@@ -128533,7 +128507,9 @@
   {
    "ean": "2000795000009",
    "nombre": "Berenjena Veteada x Kg",
-   "precio": 3299,
+   "precio": 3499,
+   "precioOferta": 2999,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000795-00000795-200",
    "marca": ".",
    "categoria": "Frescos",
@@ -128544,6 +128520,8 @@
    "ean": "2000593000003",
    "nombre": "Berenjena x kg",
    "precio": 3499,
+   "precioOferta": 2499,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000593-00000593-200",
    "marca": null,
    "categoria": "Frescos",
@@ -128553,7 +128531,7 @@
   {
    "ean": "7798436710022",
    "nombre": "Berro XIMABE 220g",
-   "precio": 2849,
+   "precio": 2999,
    "url": "https://www.coto.com.ar/productos/_/R-00618222-00618222-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -128604,7 +128582,7 @@
    "ean": "7798052363213",
    "nombre": "Bolitas Dulce Nikitos Paq 80 Grm",
    "precio": 1159,
-   "precioOferta": 749,
+   "precioOferta": 599,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00495891-00495891-200",
    "marca": "NIKITOS",
@@ -128710,9 +128688,12 @@
    "ean": "2000000479972",
    "nombre": "Bondiola mechada x Kg",
    "precio": 42899,
+   "precioOferta": 27884.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00047997-00047997-200",
    "marca": null,
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": true,
    "plu": "47997"
   },
@@ -128751,7 +128732,7 @@
   {
    "ean": "2000000127613",
    "nombre": "Brie LA SUERTE X Kg",
-   "precio": 53549,
+   "precio": 59999,
    "url": "https://www.coto.com.ar/productos/_/R-00012761-00012761-200",
    "marca": "LA SUERTE",
    "categoria": "Frescos",
@@ -128771,7 +128752,7 @@
   {
    "ean": "7798096880233",
    "nombre": "Brote Alfalfa SUEÑO VERDE X 100 Gr",
-   "precio": 5849,
+   "precio": 6149,
    "url": "https://www.coto.com.ar/productos/_/R-00244942-00244942-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -128781,7 +128762,7 @@
   {
    "ean": "7798096880318",
    "nombre": "Brotes Berro SUEÑO VERDE X 100 Gr",
-   "precio": 5849,
+   "precio": 6149,
    "url": "https://www.coto.com.ar/productos/_/R-00244944-00244944-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -128791,7 +128772,7 @@
   {
    "ean": "7798096880264",
    "nombre": "Brotes Rabanito SUEÑO VERDE X 100 Gr",
-   "precio": 5849,
+   "precio": 6149,
    "url": "https://www.coto.com.ar/productos/_/R-00244941-00244941-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -128822,7 +128803,7 @@
    "ean": "7798052363091",
    "nombre": "Burbuja De Queso Nikitos Paq 80 Grm",
    "precio": 1159,
-   "precioOferta": 899,
+   "precioOferta": 699,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00495916-00495916-200",
    "marca": "NIKITOS",
@@ -128855,7 +128836,7 @@
   {
    "ean": "7798096882688",
    "nombre": "Calabaza Cocida Al Vacío Sueño Verde 400g",
-   "precio": 7899,
+   "precio": 8299,
    "url": "https://www.coto.com.ar/productos/_/R-00590398-00590398-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -128866,8 +128847,6 @@
    "ean": "7798015650596",
    "nombre": "Caldo Concentrado De Verdura Santa Maria 250 Grm",
    "precio": 6999,
-   "precioOferta": 6299,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00544090-00544090-200",
    "marca": "SANTA MARIA",
    "categoria": "Frescos",
@@ -129056,7 +129035,7 @@
    "ean": "2000602000000",
    "nombre": "Cebolla A Granel X Kg",
    "precio": 3999,
-   "precioOferta": 1399,
+   "precioOferta": 1499,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000602-00000602-200",
    "marca": null,
@@ -129176,7 +129155,7 @@
    "ean": "2000450000009",
    "nombre": "Cereza X Kg",
    "precio": 12999,
-   "precioOferta": 6999,
+   "precioOferta": 7999,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000450-00000450-200",
    "marca": null,
@@ -129188,8 +129167,6 @@
    "ean": "7798010465577",
    "nombre": "Champignon Blanco Laminado PORTO X 200 Gr",
    "precio": 5699,
-   "precioOferta": 4999,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00013951-00013951-200",
    "marca": "PORTO",
    "categoria": "Frescos",
@@ -129200,8 +129177,6 @@
    "ean": "7798010462002",
    "nombre": "Champignon Blanco PORTO X 200 Gr",
    "precio": 6999,
-   "precioOferta": 5999,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00013937-00013937-200",
    "marca": "PORTO",
    "categoria": "Frescos",
@@ -129211,7 +129186,7 @@
   {
    "ean": "2069557000008",
    "nombre": "Champignon Blanco x Kg",
-   "precio": 25999,
+   "precio": 27999,
    "url": "https://www.coto.com.ar/productos/_/R-00069557-00069557-200",
    "marca": ".",
    "categoria": "Frescos",
@@ -129221,7 +129196,7 @@
   {
    "ean": "2000613000006",
    "nombre": "Chaucha Balina Xkg",
-   "precio": 4499,
+   "precio": 4699,
    "url": "https://www.coto.com.ar/productos/_/R-00000613-00000613-200",
    "marca": null,
    "categoria": "Frescos",
@@ -129231,7 +129206,7 @@
   {
    "ean": "2000862000000",
    "nombre": "Chaucha Rolliza X Kg",
-   "precio": 5999,
+   "precio": 6399,
    "url": "https://www.coto.com.ar/productos/_/R-00000862-00000862-200",
    "marca": null,
    "categoria": "Frescos",
@@ -129241,7 +129216,7 @@
   {
    "ean": "2000000127620",
    "nombre": "Cheddar LA SUERTE X Kg",
-   "precio": 73499,
+   "precio": 77199,
    "url": "https://www.coto.com.ar/productos/_/R-00012762-00012762-200",
    "marca": "LA SUERTE",
    "categoria": "Frescos",
@@ -129251,7 +129226,7 @@
   {
    "ean": "7798096880103",
    "nombre": "Cherry SUEÑO VERDE X 250 Gr",
-   "precio": 5889,
+   "precio": 6199,
    "url": "https://www.coto.com.ar/productos/_/R-00186710-00186710-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -129272,7 +129247,7 @@
    "ean": "7798052363053",
    "nombre": "Chis Buby Frutilla Nikitos Paq 80 Grm",
    "precio": 1159,
-   "precioOferta": 749,
+   "precioOferta": 599,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00495915-00495915-200",
    "marca": "NIKITOS",
@@ -129296,7 +129271,7 @@
    "ean": "2000614000005",
    "nombre": "Choclo Amarillo Xkg",
    "precio": 3299,
-   "precioOferta": 2999,
+   "precioOferta": 2699,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000614-00000614-200",
    "marca": null,
@@ -129307,7 +129282,7 @@
   {
    "ean": "7797942000924",
    "nombre": "Choclo Dulce Rocky Ban 500 Grm",
-   "precio": 6699,
+   "precio": 7099,
    "url": "https://www.coto.com.ar/productos/_/R-00040365-00040365-200",
    "marca": "ROCKY",
    "categoria": "Frescos",
@@ -129317,7 +129292,9 @@
   {
    "ean": "2003509000005",
    "nombre": "Choclo Especial X Kg Xkg",
-   "precio": 3999,
+   "precio": 4299,
+   "precioOferta": 3699,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00035090-00035090-200",
    "marca": "COSECHA CRIOLLA",
    "categoria": "Frescos",
@@ -129327,7 +129304,7 @@
   {
    "ean": "7798344080422",
    "nombre": "Choclo Rie La Huerta 600g",
-   "precio": 6999,
+   "precio": 7499,
    "url": "https://www.coto.com.ar/productos/_/R-00578920-00578920-200",
    "marca": "RIE LA HUERTA",
    "categoria": "Frescos",
@@ -129519,7 +129496,7 @@
   {
    "ean": "7798096880110",
    "nombre": "Ciboulette SUEÑO VERDE X 35 Gr",
-   "precio": 4449,
+   "precio": 4699,
    "url": "https://www.coto.com.ar/productos/_/R-00186709-00186709-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -129622,8 +129599,6 @@
    "ean": "7797942006315",
    "nombre": "Coleslaw ROCKY X 250 Grm",
    "precio": 3299,
-   "precioOferta": 2299,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00485761-00485761-200",
    "marca": "ROCKY",
    "categoria": "Frescos",
@@ -129634,8 +129609,6 @@
    "ean": "7798015650305",
    "nombre": "Coleslaw Santa Maria Bol 300 Grm",
    "precio": 4299,
-   "precioOferta": 3849,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00532422-00532422-200",
    "marca": "SANTA MARIA",
    "categoria": "Frescos",
@@ -129645,7 +129618,7 @@
   {
    "ean": "7798096880981",
    "nombre": "Coleslaw SUEÑO VERDE X 250 Grm",
-   "precio": 4149,
+   "precio": 4399,
    "url": "https://www.coto.com.ar/productos/_/R-00288738-00288738-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -129656,8 +129629,6 @@
    "ean": "2000619000000",
    "nombre": "Coliflor X Kg",
    "precio": 3999,
-   "precioOferta": 3499,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000619-00000619-200",
    "marca": null,
    "categoria": "Frescos",
@@ -129999,6 +129970,16 @@
    "plu": "465657"
   },
   {
+   "ean": "7730105011337",
+   "nombre": "Crema Leche Uht Conaprole Ttb 250 Ml",
+   "precio": 4299,
+   "url": "https://www.coto.com.ar/productos/_/R-00484335-00484335-200",
+   "marca": "CONAPROLE",
+   "categoria": "Frescos",
+   "pesable": false,
+   "plu": "484335"
+  },
+  {
    "ean": "7790742141903",
    "nombre": "Crema Liviana Para Cocinar LA SERENISIMA 200ml",
    "precio": 3015,
@@ -130116,12 +130097,9 @@
    "ean": "2000000422206",
    "nombre": "Cremoso Fraccionado TREGAR X Kg",
    "precio": 18299,
-   "precioOferta": 12809.3,
-   "texto": "30%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00042220-00042220-200",
    "marca": "TREGAR",
    "categoria": "Frescos",
-   "condiciones": "No acumulable con otras promos",
    "pesable": true,
    "plu": "42220"
   },
@@ -130178,6 +130156,16 @@
    "categoria": "Frescos",
    "pesable": false,
    "plu": "493127"
+  },
+  {
+   "ean": "2000455000004",
+   "nombre": "Damasco Boñar Xkg",
+   "precio": 3999,
+   "url": "https://www.coto.com.ar/productos/_/R-00000455-00000455-200",
+   "marca": "BOÑAR",
+   "categoria": "Frescos",
+   "pesable": true,
+   "plu": "455"
   },
   {
    "ean": "2065003000004",
@@ -130543,9 +130531,12 @@
    "ean": "7730124000916",
    "nombre": "Dulce De Leche Con Avellanas Los Nietitos 400g",
    "precio": 8999,
+   "precioOferta": 5849.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00604995-00604995-200",
    "marca": "LOS NIETITOS",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "604995"
   },
@@ -130553,9 +130544,12 @@
    "ean": "7730124002255",
    "nombre": "Dulce De Leche Con Café Los Nietitos 400g",
    "precio": 8099,
+   "precioOferta": 5264.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00604998-00604998-200",
    "marca": "LOS NIETITOS",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "604998"
   },
@@ -130563,9 +130557,12 @@
    "ean": "7730124002415",
    "nombre": "Dulce De Leche Con Coco Los Nietitos 400g",
    "precio": 8099,
+   "precioOferta": 5264.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00604996-00604996-200",
    "marca": "LOS NIETITOS",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "604996"
   },
@@ -130635,9 +130632,12 @@
    "ean": "7730124384511",
    "nombre": "Dulce De Leche Los Nietitos 400g",
    "precio": 7999,
+   "precioOferta": 5199.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00604997-00604997-200",
    "marca": "LOS NIETITOS",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "604997"
   },
@@ -131129,8 +131129,6 @@
    "ean": "2000494000003",
    "nombre": "Durazno Comercial Xkg",
    "precio": 6999,
-   "precioOferta": 5999,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000494-00000494-200",
    "marca": null,
    "categoria": "Frescos",
@@ -131151,9 +131149,13 @@
    "ean": "2001514200007",
    "nombre": "Empanada 4 quesos 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00015142-00015142-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15142"
   },
@@ -131161,9 +131163,13 @@
    "ean": "2001514900006",
    "nombre": "Empanada caprese 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00015149-00015149-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15149"
   },
@@ -131171,9 +131177,13 @@
    "ean": "2001515900005",
    "nombre": "Empanada Cebolla y Queso 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00015159-00015159-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15159"
   },
@@ -131181,9 +131191,13 @@
    "ean": "2001514800009",
    "nombre": "Empanada de Apio Roquefort y nuez 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00015148-00015148-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15148"
   },
@@ -131191,9 +131205,13 @@
    "ean": "2001515500007",
    "nombre": "Empanada de carne 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00015155-00015155-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15155"
   },
@@ -131201,9 +131219,13 @@
    "ean": "2001515700001",
    "nombre": "Empanada de carne dulce 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00015157-00015157-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15157"
   },
@@ -131211,9 +131233,13 @@
    "ean": "2001458400006",
    "nombre": "Empanada de carne frita 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00014584-00014584-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "14584"
   },
@@ -131221,9 +131247,13 @@
    "ean": "200151610008",
    "nombre": "Empanada de cerdo a la barbacoa 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00015161-00015161-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15161"
   },
@@ -131231,9 +131261,13 @@
    "ean": "2000000173108",
    "nombre": "Empanada de cerdo a la barbacoa 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00017310-00017310-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "17310"
   },
@@ -131241,9 +131275,13 @@
    "ean": "2000000173061",
    "nombre": "Empanada de Cheeseburger 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00017306-00017306-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "17306"
   },
@@ -131251,9 +131289,13 @@
    "ean": "2001516300002",
    "nombre": "Empanada de Cheeseburger 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00015163-00015163-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15163"
   },
@@ -131261,9 +131303,13 @@
    "ean": "2001516400009",
    "nombre": "Empanada de fiambre de cerdo y queso 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00015164-00015164-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15164"
   },
@@ -131271,9 +131317,13 @@
    "ean": "2001517300001",
    "nombre": "Empanada de pollo 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00015173-00015173-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15173"
   },
@@ -131281,9 +131331,13 @@
    "ean": "2001517400008",
    "nombre": "Empanada de vacío y provoleta 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00015174-00015174-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15174"
   },
@@ -131291,9 +131345,13 @@
    "ean": "2000000173092",
    "nombre": "Empanada de Vacío y Provoleta 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00017309-00017309-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "17309"
   },
@@ -131301,9 +131359,13 @@
    "ean": "2001517500005",
    "nombre": "Empanada de verdura 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00015175-00015175-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15175"
   },
@@ -131311,9 +131373,13 @@
    "ean": "2001517100007",
    "nombre": "Empanada humita 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00015171-00015171-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15171"
   },
@@ -131321,9 +131387,13 @@
    "ean": "2001517200004",
    "nombre": "Empanada napolitana 1u",
    "precio": 2499,
+   "precioOferta": 1249,
+   "texto": "Llevando 6 50%Dto",
+   "unidades": 6,
    "url": "https://www.coto.com.ar/productos/_/R-00015172-00015172-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "15172"
   },
@@ -131362,7 +131432,7 @@
   {
    "ean": "7798096881889",
    "nombre": "Ensalada Beetslaw Sueño Verde Bsa 250 Grm",
-   "precio": 5399,
+   "precio": 5699,
    "url": "https://www.coto.com.ar/productos/_/R-00513665-00513665-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -131372,7 +131442,7 @@
   {
    "ean": "7798096880554",
    "nombre": "Ensalada Blend SUEÑO VERDE X 250 Gr",
-   "precio": 7099,
+   "precio": 7499,
    "url": "https://www.coto.com.ar/productos/_/R-00224253-00224253-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -131382,7 +131452,7 @@
   {
    "ean": "7798096882299",
    "nombre": "Ensalada Cítrica Sueño Verde Bja 200 Grm",
-   "precio": 6849,
+   "precio": 7199,
    "url": "https://www.coto.com.ar/productos/_/R-00533435-00533435-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -131392,7 +131462,7 @@
   {
    "ean": "7797942001723",
    "nombre": "Ensalada Cuatro Colores ROCKY X 300 Gr",
-   "precio": 4699,
+   "precio": 4990,
    "url": "https://www.coto.com.ar/productos/_/R-00262250-00262250-200",
    "marca": "ROCKY",
    "categoria": "Frescos",
@@ -131412,7 +131482,7 @@
   {
    "ean": "7798096881520",
    "nombre": "Ensalada Gringa SUEÑO VERDE X 180 Gr",
-   "precio": 11499,
+   "precio": 12099,
    "url": "https://www.coto.com.ar/productos/_/R-00484632-00484632-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -131422,7 +131492,7 @@
   {
    "ean": "7798096880578",
    "nombre": "Ensalada Hojas Crujientes SUEÑO VERDE X 300 Gr",
-   "precio": 7299,
+   "precio": 7699,
    "url": "https://www.coto.com.ar/productos/_/R-00224254-00224254-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -131432,7 +131502,7 @@
   {
    "ean": "7798096881247",
    "nombre": "Ensalada Kale Super Vegetal Sueño Verde X 300 Gr",
-   "precio": 6449,
+   "precio": 6799,
    "url": "https://www.coto.com.ar/productos/_/R-00477202-00477202-200",
    "marca": "POWER GREENS",
    "categoria": "Frescos",
@@ -131442,7 +131512,7 @@
   {
    "ean": "7798096881216",
    "nombre": "Ensalada Kale Y Remolacha Sueño Verde X 200 Gr",
-   "precio": 5899,
+   "precio": 6299,
    "url": "https://www.coto.com.ar/productos/_/R-00477200-00477200-200",
    "marca": "POWER GREENS",
    "categoria": "Frescos",
@@ -131452,7 +131522,7 @@
   {
    "ean": "7798096880530",
    "nombre": "Ensalada Mix De Verdes SUEÑO VERDE X 300 Gr",
-   "precio": 7299,
+   "precio": 7699,
    "url": "https://www.coto.com.ar/productos/_/R-00224255-00224255-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -131462,7 +131532,7 @@
   {
    "ean": "7798096881537",
    "nombre": "Ensalada Sueño Verde Americana 180g",
-   "precio": 10499,
+   "precio": 11099,
    "url": "https://www.coto.com.ar/productos/_/R-00484629-00484629-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -131472,7 +131542,7 @@
   {
    "ean": "7798096881490",
    "nombre": "Ensalada Sueño Verde Del Cocinero 200g",
-   "precio": 14099,
+   "precio": 14799,
    "url": "https://www.coto.com.ar/productos/_/R-00484630-00484630-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -131482,7 +131552,7 @@
   {
    "ean": "7798096880257",
    "nombre": "Ensalada Sueño Verde Rúcula y Radicchio 110g",
-   "precio": 5449,
+   "precio": 5699,
    "url": "https://www.coto.com.ar/productos/_/R-00186727-00186727-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -131492,7 +131562,7 @@
   {
    "ean": "7798096881506",
    "nombre": "Ensalada Tana SUEÑO VERDE X 190 Gr",
-   "precio": 11499,
+   "precio": 12099,
    "url": "https://www.coto.com.ar/productos/_/R-00484631-00484631-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -131502,7 +131572,7 @@
   {
    "ean": "7798096880592",
    "nombre": "Ensalada Vegetariana SUEÑO VERDE X 180 Gr",
-   "precio": 7099,
+   "precio": 7299,
    "url": "https://www.coto.com.ar/productos/_/R-00224256-00224256-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -131512,7 +131582,7 @@
   {
    "ean": "7798344080057",
    "nombre": "Espinaca Baby Rie La Huerta 150g",
-   "precio": 6999,
+   "precio": 7449,
    "url": "https://www.coto.com.ar/productos/_/R-00590967-00590967-200",
    "marca": "RIE LA HUERTA",
    "categoria": "Frescos",
@@ -131522,7 +131592,7 @@
   {
    "ean": "7798096880332",
    "nombre": "Espinaca Baby SUEÑO VERDE X 300 Grm",
-   "precio": 6899,
+   "precio": 7299,
    "url": "https://www.coto.com.ar/productos/_/R-00186895-00186895-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -131533,8 +131603,6 @@
    "ean": "7798015650374",
    "nombre": "Espinaca Santa Maria Bol 200 Grm",
    "precio": 7599,
-   "precioOferta": 6849,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00527708-00527708-200",
    "marca": "SANTA MARIA",
    "categoria": "Frescos",
@@ -131554,7 +131622,7 @@
   {
    "ean": "7798436710015",
    "nombre": "Espinaca Ximabe 220g",
-   "precio": 3099,
+   "precio": 3299,
    "url": "https://www.coto.com.ar/productos/_/R-00618216-00618216-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -132143,8 +132211,6 @@
    "ean": "7798010465584",
    "nombre": "Hongo Portobello PORTO X 200 Gr",
    "precio": 7299,
-   "precioOferta": 6499,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00212528-00212528-200",
    "marca": "PORTO",
    "categoria": "Frescos",
@@ -132165,8 +132231,6 @@
    "ean": "7798010465799",
    "nombre": "Hongos Girgolas Porto bandeja 150 Grm",
    "precio": 7699,
-   "precioOferta": 6999,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00558612-00558612-200",
    "marca": "PORTO",
    "categoria": "Frescos",
@@ -132176,7 +132240,7 @@
   {
    "ean": "2069556000009",
    "nombre": "Hongos Portobelo x Kg",
-   "precio": 25999,
+   "precio": 27999,
    "url": "https://www.coto.com.ar/productos/_/R-00069556-00069556-200",
    "marca": ".",
    "categoria": "Frescos",
@@ -132227,6 +132291,8 @@
    "ean": "7798064180136",
    "nombre": "Huevo Blanco Grande 6u",
    "precio": 2190,
+   "precioOferta": 1650,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00022863-00022863-200",
    "marca": null,
    "categoria": "Frescos",
@@ -132447,8 +132513,6 @@
    "ean": "7798015650725",
    "nombre": "Hummus De Alcaucil Santa Maria 180g",
    "precio": 11399,
-   "precioOferta": 10249,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00600113-00600113-200",
    "marca": "SANTA MARIA",
    "categoria": "Frescos",
@@ -132549,8 +132613,6 @@
    "ean": "7798015650572",
    "nombre": "Hummus De Remolacha Santa Maria 250 Grm",
    "precio": 6499,
-   "precioOferta": 5849,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00544093-00544093-200",
    "marca": "SANTA MARIA",
    "categoria": "Frescos",
@@ -132673,6 +132735,8 @@
    "ean": "7798013103377",
    "nombre": "Jamon Cocido Feteado Cagnoli 200g",
    "precio": 8915,
+   "precioOferta": 6239,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00563919-00563919-200",
    "marca": "CAGNOLI",
    "categoria": "Frescos",
@@ -132706,9 +132770,12 @@
    "ean": "7790625001171",
    "nombre": "Jamon Cocido Feteado Lario X 150 Grm",
    "precio": 5289,
+   "precioOferta": 3158.59,
+   "texto": "40%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00013343-00013343-200",
    "marca": "LARIO",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "13343"
   },
@@ -132759,9 +132826,7 @@
   {
    "ean": "2000000152417",
    "nombre": "Jamon Cocido Feteado. Primera Mar . 1 Kgm",
-   "precio": 22905,
-   "precioOferta": 15699,
-   "texto": "Oferta",
+   "precio": 23665,
    "url": "https://www.coto.com.ar/productos/_/R-00015241-00015241-200",
    "marca": "CAMPO AUSTRAL",
    "categoria": "Frescos",
@@ -132792,6 +132857,8 @@
    "ean": "7798013102875",
    "nombre": "Jamon Cocido Genuino Fetead Cagnoli Bli 120 Grm",
    "precio": 6615,
+   "precioOferta": 4629,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00478466-00478466-200",
    "marca": "CAGNOLI",
    "categoria": "Frescos",
@@ -133168,6 +133235,8 @@
    "ean": "2000000110974",
    "nombre": "Jamon Crudo Serrano Artysan X 1 Kgm",
    "precio": 68999,
+   "precioOferta": 47999,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00011097-00011097-200",
    "marca": "ARTYSÁN",
    "categoria": "Frescos",
@@ -133178,6 +133247,8 @@
    "ean": "2000000112602",
    "nombre": "Jamon Crudo Serrano Fetead Artysan X Kg",
    "precio": 68999,
+   "precioOferta": 47999,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00011260-00011260-200",
    "marca": "ARTYSÁN",
    "categoria": "Frescos",
@@ -134029,8 +134100,6 @@
    "ean": "2800000798505",
    "nombre": "Leche Larga Vida Entera CIUDAD DEL LAGO Ttb 1 L",
    "precio": 2299,
-   "precioOferta": 1589,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00079850-00079850-200",
    "marca": "CIUDAD DEL LAGO",
    "categoria": "Frescos",
@@ -134106,8 +134175,6 @@
    "ean": "2800000798512",
    "nombre": "Leche Larga Vida Parcialmente Descremada CIUDAD DEL LAGO 1l",
    "precio": 2299,
-   "precioOferta": 1589,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00079851-00079851-200",
    "marca": "CIUDAD DEL LAGO",
    "categoria": "Frescos",
@@ -134345,6 +134412,8 @@
    "ean": "2065581000007",
    "nombre": "Lechón Arrollado Rotisería",
    "precio": 65999,
+   "precioOferta": 42890,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00065581-00065581-200",
    "marca": ".",
    "categoria": "Frescos",
@@ -134367,6 +134436,8 @@
    "ean": "2067521000009",
    "nombre": "Lechon entero en mitad congelado x Kg",
    "precio": 19700,
+   "precioOferta": 15599,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00067521-00067521-200",
    "marca": null,
    "categoria": "Frescos",
@@ -134396,7 +134467,7 @@
   {
    "ean": "7798436710107",
    "nombre": "Lechuga Crispy XIMABE 250g",
-   "precio": 2299,
+   "precio": 2499,
    "url": "https://www.coto.com.ar/productos/_/R-00618219-00618219-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -134426,7 +134497,7 @@
   {
    "ean": "7798438110035",
    "nombre": "Lechuga Hidropónica Crespa Ximabe 1u",
-   "precio": 2299,
+   "precio": 2499,
    "url": "https://www.coto.com.ar/productos/_/R-00600108-00600108-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -134446,7 +134517,7 @@
   {
    "ean": "7798438110011",
    "nombre": "Lechuga Hidropónica Manteca Ximabé 1u",
-   "precio": 2299,
+   "precio": 2499,
    "url": "https://www.coto.com.ar/productos/_/R-00600109-00600109-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -134457,8 +134528,6 @@
    "ean": "7798331180012",
    "nombre": "Lechuga Hidroponica Mantecosa VEQUA X Uni",
    "precio": 2699,
-   "precioOferta": 1999,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00485061-00485061-200",
    "marca": "VEQUA",
    "categoria": "Frescos",
@@ -134468,7 +134537,7 @@
   {
    "ean": "7798438110028",
    "nombre": "Lechuga Hidropónica Morada Ximabe 1u",
-   "precio": 2299,
+   "precio": 2499,
    "url": "https://www.coto.com.ar/productos/_/R-00600107-00600107-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -134478,7 +134547,7 @@
   {
    "ean": "7798096880127",
    "nombre": "Lechuga Mantecosa SUEÑO VERDE X Uni",
-   "precio": 6449,
+   "precio": 6799,
    "url": "https://www.coto.com.ar/productos/_/R-00267363-00267363-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -134500,7 +134569,7 @@
   {
    "ean": "7798438110042",
    "nombre": "Lechuga Mix Ximabe 250g",
-   "precio": 2299,
+   "precio": 2499,
    "url": "https://www.coto.com.ar/productos/_/R-00618223-00618223-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -134522,7 +134591,7 @@
   {
    "ean": "7798436710084",
    "nombre": "Lechuga Salanova Mantecosa Morada Ximabe 202g",
-   "precio": 2299,
+   "precio": 2499,
    "url": "https://www.coto.com.ar/productos/_/R-00618218-00618218-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -134532,7 +134601,7 @@
   {
    "ean": "7798436710091",
    "nombre": "Lechuga Salanova Mantecosa Ximabe 220g",
-   "precio": 2299,
+   "precio": 2499,
    "url": "https://www.coto.com.ar/productos/_/R-00618217-00618217-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -134542,7 +134611,7 @@
   {
    "ean": "7798436710077",
    "nombre": "Lechuga Salanova Morada Ximabe 220g",
-   "precio": 2299,
+   "precio": 2499,
    "url": "https://www.coto.com.ar/productos/_/R-00618220-00618220-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -134552,7 +134621,7 @@
   {
    "ean": "7797942008098",
    "nombre": "Lechugas Rocky Mix de Lechugas Baby con Rúcula 250g",
-   "precio": 6599,
+   "precio": 6999,
    "url": "https://www.coto.com.ar/productos/_/R-00632450-00632450-200",
    "marca": "ROCKY",
    "categoria": "Frescos",
@@ -134562,7 +134631,7 @@
   {
    "ean": "7798344080019",
    "nombre": "Lechugas Verde Roja Y Cherry Rie La Huerta 200g",
-   "precio": 5889,
+   "precio": 6199,
    "url": "https://www.coto.com.ar/productos/_/R-00580856-00580856-200",
    "marca": "RIE LA HUERTA",
    "categoria": "Frescos",
@@ -135446,9 +135515,12 @@
    "ean": "77306456",
    "nombre": "Manteca Salada CONAPROLE Paq 200 Grm",
    "precio": 4999,
+   "precioOferta": 3749.25,
+   "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00083574-00083574-200",
    "marca": "CONAPROLE",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "83574"
   },
@@ -135456,9 +135528,12 @@
    "ean": "77306197",
    "nombre": "Manteca Sin Sal Conaprole Paq 200 Grm",
    "precio": 4999,
+   "precioOferta": 3749.25,
+   "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00083573-00083573-200",
    "marca": "CONAPROLE",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "83573"
   },
@@ -135526,7 +135601,7 @@
    "ean": "2000321000008",
    "nombre": "MANTECOL X Kg",
    "precio": 31999,
-   "precioOferta": 21999,
+   "precioOferta": 18999,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000321-00000321-200",
    "marca": "MANTECOL",
@@ -135574,7 +135649,7 @@
    "ean": "2000529000008",
    "nombre": "Manzana Red . Xkg",
    "precio": 5499,
-   "precioOferta": 3499,
+   "precioOferta": 3999,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000529-00000529-200",
    "marca": null,
@@ -135586,7 +135661,7 @@
    "ean": "2003511400008",
    "nombre": "Manzana Red Cosecha Criolla x Kg",
    "precio": 5999,
-   "precioOferta": 3999,
+   "precioOferta": 4499,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00035114-00035114-200",
    "marca": "COSECHA CRIOLLA",
@@ -135778,9 +135853,12 @@
    "ean": "2000000103532",
    "nombre": "Matambre De Cerdo X Kg",
    "precio": 39599,
+   "precioOferta": 25739.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00010353-00010353-200",
    "marca": null,
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": true,
    "plu": "10353"
   },
@@ -136012,7 +136090,7 @@
   {
    "ean": "7798344080620",
    "nombre": "Mix Brocoli Y Coliflor Rie La Huerta 350g",
-   "precio": 7499,
+   "precio": 7899,
    "url": "https://www.coto.com.ar/productos/_/R-00578567-00578567-200",
    "marca": "RIE LA HUERTA",
    "categoria": "Frescos",
@@ -136035,8 +136113,6 @@
    "ean": "7798010460268",
    "nombre": "Mix Champigñones Y Portobellos Porto 180 Grm",
    "precio": 6699,
-   "precioOferta": 5999,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00534708-00534708-200",
    "marca": "PORTO",
    "categoria": "Frescos",
@@ -136058,7 +136134,7 @@
   {
    "ean": "7798096880301",
    "nombre": "Mix De Brotes SUEÑO VERDE X 100 Gr",
-   "precio": 5849,
+   "precio": 6149,
    "url": "https://www.coto.com.ar/productos/_/R-00243395-00243395-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -136090,7 +136166,7 @@
   {
    "ean": "7797942008104",
    "nombre": "Mix de Lechugas Baby con Cherry Rocky 250g",
-   "precio": 6599,
+   "precio": 6999,
    "url": "https://www.coto.com.ar/productos/_/R-00632451-00632451-200",
    "marca": "ROCKY",
    "categoria": "Frescos",
@@ -136100,7 +136176,7 @@
   {
    "ean": "7797942008111",
    "nombre": "Mix de Lechugas Baby con Espinaca Rocky Mezcla de Lechuga Salanova Hidropónica con Espinaca 250g",
-   "precio": 6599,
+   "precio": 6999,
    "url": "https://www.coto.com.ar/productos/_/R-00632449-00632449-200",
    "marca": "ROCKY",
    "categoria": "Frescos",
@@ -136132,9 +136208,7 @@
   {
    "ean": "7798143350863",
    "nombre": "Mix Energetico . Pot 135 Grm",
-   "precio": 5299,
-   "precioOferta": 4799,
-   "texto": "Oferta",
+   "precio": 4499,
    "url": "https://www.coto.com.ar/productos/_/R-00457553-00457553-200",
    "marca": "THE HAPPY SNACK",
    "categoria": "Frescos",
@@ -136294,16 +136368,6 @@
    "categoria": "Frescos",
    "pesable": false,
    "plu": "65364"
-  },
-  {
-   "ean": "2036504000008",
-   "nombre": "Morcilla Atada CIUDAD DEL LAGO X Kg",
-   "precio": 8400,
-   "url": "https://www.coto.com.ar/productos/_/R-00036504-00036504-200",
-   "marca": "CIUDAD DEL LAGO",
-   "categoria": "Frescos",
-   "pesable": true,
-   "plu": "36504"
   },
   {
    "ean": "2017380000009",
@@ -136668,7 +136732,7 @@
    "ean": "2000000130118",
    "nombre": "Mozzarella Noalsa X Kg",
    "precio": 17999,
-   "precioOferta": 12599,
+   "precioOferta": 9999,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00013011-00013011-200",
    "marca": "LAS TRES",
@@ -137313,6 +137377,8 @@
    "ean": "2000000139678",
    "nombre": "Palta Hass Especial X 1 Kg",
    "precio": 8999,
+   "precioOferta": 6999,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00013967-00013967-200",
    "marca": "COSECHA CRIOLLA",
    "categoria": "Frescos",
@@ -137323,7 +137389,7 @@
    "ean": "2000541000000",
    "nombre": "Palta Hass Xkg",
    "precio": 7999,
-   "precioOferta": 6999,
+   "precioOferta": 5999,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000541-00000541-200",
    "marca": null,
@@ -137455,7 +137521,7 @@
    "ean": "2000695000000",
    "nombre": "Papa Blanca . Xkg",
    "precio": 3999,
-   "precioOferta": 1699,
+   "precioOferta": 1999,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000695-00000695-200",
    "marca": null,
@@ -137467,7 +137533,7 @@
    "ean": "2012705000009",
    "nombre": "Papa Blanca (Bolsa Entre 1,5 Kg A 2 Kg)",
    "precio": 4399,
-   "precioOferta": 1999,
+   "precioOferta": 2399,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00012705-00012705-200",
    "marca": "COSECHA CRIOLLA",
@@ -137491,7 +137557,7 @@
    "ean": "7798052362308",
    "nombre": "Papas Pay NIKITOS Paq 100 Grm",
    "precio": 1999,
-   "precioOferta": 1399,
+   "precioOferta": 1199,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00495889-00495889-200",
    "marca": "NIKITOS",
@@ -137514,7 +137580,7 @@
   {
    "ean": "7798096882718",
    "nombre": "Papines Con Ajo Y Romero Cocidos Al Vacío Sueño Verde 400g",
-   "precio": 9149,
+   "precio": 9599,
    "url": "https://www.coto.com.ar/productos/_/R-00590399-00590399-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -137534,7 +137600,7 @@
   {
    "ean": "7798344080378",
    "nombre": "Papines Rie la Huerta 600g",
-   "precio": 6649,
+   "precio": 6999,
    "url": "https://www.coto.com.ar/productos/_/R-00638962-00638962-200",
    "marca": "RIE LA HUERTA",
    "categoria": "Frescos",
@@ -137833,9 +137899,12 @@
    "ean": "2000714000004",
    "nombre": "Patitas a la vinagreta x Kg",
    "precio": 18699,
+   "precioOferta": 12154.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00000714-00000714-200",
    "marca": "COMPLETAR",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": true,
    "plu": "714"
   },
@@ -137843,9 +137912,12 @@
    "ean": "2006420000000",
    "nombre": "Pavita cocida rotiseria x Kg",
    "precio": 43999,
+   "precioOferta": 28599.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00006420-00006420-200",
    "marca": "COMPLETAR",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": true,
    "plu": "6420"
   },
@@ -137853,6 +137925,8 @@
    "ean": "2000000474625",
    "nombre": "Pavita Congelada SADIA X Kg",
    "precio": 16999,
+   "precioOferta": 13599,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00047462-00047462-200",
    "marca": "SADIA",
    "categoria": "Frescos",
@@ -137863,9 +137937,12 @@
    "ean": "2000826000008",
    "nombre": "Peceto casero x Kg",
    "precio": 40999,
+   "precioOferta": 26649.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00000826-00000826-200",
    "marca": ".",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": true,
    "plu": "826"
   },
@@ -138046,7 +138123,7 @@
   {
    "ean": "7798436710114",
    "nombre": "Perejil XIMABE 200g",
-   "precio": 2299,
+   "precio": 2499,
    "url": "https://www.coto.com.ar/productos/_/R-00632218-00632218-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -138056,7 +138133,7 @@
   {
    "ean": "7798096881193",
    "nombre": "Pesto De Albahaca SUEÑO VERDE X 170 Gr",
-   "precio": 16149,
+   "precio": 16999,
    "url": "https://www.coto.com.ar/productos/_/R-00466750-00466750-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -138088,7 +138165,7 @@
   {
    "ean": "2000709000002",
    "nombre": "Pimiento Amarillo Xkg",
-   "precio": 8999,
+   "precio": 8699,
    "url": "https://www.coto.com.ar/productos/_/R-00000709-00000709-200",
    "marca": null,
    "categoria": "Frescos",
@@ -138098,9 +138175,7 @@
   {
    "ean": "2003507000007",
    "nombre": "Pimiento Rojo Cosecha Criolla x kg",
-   "precio": 9999,
-   "precioOferta": 8999,
-   "texto": "Oferta",
+   "precio": 9499,
    "url": "https://www.coto.com.ar/productos/_/R-00035070-00035070-200",
    "marca": "COSECHA CRIOLLA",
    "categoria": "Frescos",
@@ -138110,7 +138185,7 @@
   {
    "ean": "2000671000000",
    "nombre": "Pimiento Rojo Xkg",
-   "precio": 8699,
+   "precio": 8499,
    "url": "https://www.coto.com.ar/productos/_/R-00000671-00000671-200",
    "marca": null,
    "categoria": "Frescos",
@@ -138130,7 +138205,7 @@
   {
    "ean": "2000672000009",
    "nombre": "Pimiento Verde Xkg",
-   "precio": 6299,
+   "precio": 5999,
    "url": "https://www.coto.com.ar/productos/_/R-00000672-00000672-200",
    "marca": null,
    "categoria": "Frescos",
@@ -138213,6 +138288,8 @@
    "ean": "7798052363121",
    "nombre": "Pizzitos Jamón Y Queso Nikitos Paq 80 Grm",
    "precio": 1159,
+   "precioOferta": 799,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00495917-00495917-200",
    "marca": "NIKITOS",
    "categoria": "Frescos",
@@ -138263,9 +138340,12 @@
    "ean": "2000000101491",
    "nombre": "Pollo Arrollado X Kg",
    "precio": 18999,
+   "precioOferta": 12349.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00010149-00010149-200",
    "marca": null,
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": true,
    "plu": "10149"
   },
@@ -138729,8 +138809,9 @@
    "ean": "7790380026167",
    "nombre": "Postre De Maní NUCREM GEORGALOS 290 Gr",
    "precio": 6205,
-   "precioOferta": 4033.25,
-   "texto": "35%Dto",
+   "precioOferta": 3102.5,
+   "texto": "Llevando 2 2x1",
+   "unidades": 2,
    "url": "https://www.coto.com.ar/productos/_/R-00289917-00289917-200",
    "marca": "NUCREM GEORGALOS",
    "categoria": "Frescos",
@@ -138742,8 +138823,9 @@
    "ean": "7790380017035",
    "nombre": "Postre De Maní NUCREM GEORGALOS Chocolatado 170 Gr",
    "precio": 4319,
-   "precioOferta": 2807.35,
-   "texto": "35%Dto",
+   "precioOferta": 2159.5,
+   "texto": "Llevando 2 2x1",
+   "unidades": 2,
    "url": "https://www.coto.com.ar/productos/_/R-00208074-00208074-200",
    "marca": "NUCREM GEORGALOS",
    "categoria": "Frescos",
@@ -139139,7 +139221,7 @@
   {
    "ean": "7797942008036",
    "nombre": "Puerro Rocky Fresco Seleccionado 150g",
-   "precio": 2599,
+   "precio": 2799,
    "url": "https://www.coto.com.ar/productos/_/R-00632441-00632441-200",
    "marca": "ROCKY",
    "categoria": "Frescos",
@@ -139159,7 +139241,7 @@
   {
    "ean": "7798096882695",
    "nombre": "Pure De Calabaza Cocida Al Vacío Sueño Verde 500g",
-   "precio": 11649,
+   "precio": 12299,
    "url": "https://www.coto.com.ar/productos/_/R-00590397-00590397-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -139353,7 +139435,7 @@
   {
    "ean": "2000000127606",
    "nombre": "Queso Ahumado LA SUERTE X Kg",
-   "precio": 39375,
+   "precio": 41399,
    "url": "https://www.coto.com.ar/productos/_/R-00012760-00012760-200",
    "marca": "LA SUERTE",
    "categoria": "Frescos",
@@ -139782,7 +139864,7 @@
   {
    "ean": "7798139120036",
    "nombre": "Queso Brie . LA SUERTE Cja 100 Grm",
-   "precio": 9555,
+   "precio": 10699,
    "url": "https://www.coto.com.ar/productos/_/R-00495874-00495874-200",
    "marca": "LA SUERTE",
    "categoria": "Frescos",
@@ -139904,7 +139986,7 @@
   {
    "ean": "7798139120074",
    "nombre": "Queso Camembert . LA SUERTE Cja 220 Grm",
-   "precio": 14899,
+   "precio": 15999,
    "url": "https://www.coto.com.ar/productos/_/R-00495875-00495875-200",
    "marca": "LA SUERTE",
    "categoria": "Frescos",
@@ -140083,8 +140165,6 @@
    "ean": "7798060854956",
    "nombre": "Queso Cotampo para Sándwich en fetas 150g",
    "precio": 3999,
-   "precioOferta": 2599,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00639305-00639305-200",
    "marca": "COTAMPO",
    "categoria": "Frescos",
@@ -140095,6 +140175,8 @@
    "ean": "7798481890014",
    "nombre": "Queso cottage Irpino 200g",
    "precio": 9999,
+   "precioOferta": 7999,
+   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00641755-00641755-200",
    "marca": "IRPINO",
    "categoria": "Frescos",
@@ -140237,9 +140319,12 @@
    "ean": "8437020073127",
    "nombre": "Queso Crema Con Aceitunas Quescrem 200g",
    "precio": 7999,
+   "precioOferta": 5199.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00612899-00612899-200",
    "marca": "QUESCREM",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "612899"
   },
@@ -140247,9 +140332,12 @@
    "ean": "8437008383026",
    "nombre": "Queso Crema Con Ajo Y Finas Hierbas Quescrem 200g",
    "precio": 7999,
+   "precioOferta": 5199.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00612900-00612900-200",
    "marca": "QUESCREM",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "612900"
   },
@@ -140257,9 +140345,12 @@
    "ean": "8437008383767",
    "nombre": "Queso Crema Con Queso Azul Quescrem 200g",
    "precio": 7999,
+   "precioOferta": 5199.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00612902-00612902-200",
    "marca": "QUESCREM",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "612902"
   },
@@ -140396,9 +140487,12 @@
    "ean": "8437008383019",
    "nombre": "Queso Crema Light Quescrem 200g",
    "precio": 7999,
+   "precioOferta": 5199.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00612901-00612901-200",
    "marca": "QUESCREM",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "612901"
   },
@@ -140439,9 +140533,12 @@
    "ean": "8437008383002",
    "nombre": "Queso Crema Original Quescrem 200g",
    "precio": 7999,
+   "precioOferta": 5199.35,
+   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00612898-00612898-200",
    "marca": "QUESCREM",
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "612898"
   },
@@ -141466,7 +141563,7 @@
   {
    "ean": "2000000127644",
    "nombre": "Queso Lincoln LA SUERTE X Kg",
-   "precio": 66389,
+   "precio": 69699,
    "url": "https://www.coto.com.ar/productos/_/R-00012764-00012764-200",
    "marca": "LA SUERTE",
    "categoria": "Frescos",
@@ -141708,16 +141805,6 @@
    "plu": "502097"
   },
   {
-   "ean": "614143298486",
-   "nombre": "Queso Mozzarella Silvia X 250 Grm",
-   "precio": 5485,
-   "url": "https://www.coto.com.ar/productos/_/R-00527977-00527977-200",
-   "marca": "SILVIA",
-   "categoria": "Frescos",
-   "pesable": false,
-   "plu": "527977"
-  },
-  {
    "ean": "614143298509",
    "nombre": "Queso Mozzarella Silvia X 500 Grm",
    "precio": 10699,
@@ -141838,19 +141925,9 @@
    "plu": "15647"
   },
   {
-   "ean": "7898598750512",
-   "nombre": "Queso Parrillero Con Orégano Quata 300g",
-   "precio": 12799,
-   "url": "https://www.coto.com.ar/productos/_/R-00602231-00602231-200",
-   "marca": "QUATA",
-   "categoria": "Frescos",
-   "pesable": false,
-   "plu": "602231"
-  },
-  {
    "ean": "2000000127668",
    "nombre": "Queso Patagónico LA SUERTE X Kg",
-   "precio": 39375,
+   "precio": 41399,
    "url": "https://www.coto.com.ar/productos/_/R-00012766-00012766-200",
    "marca": "LA SUERTE",
    "categoria": "Frescos",
@@ -143164,16 +143241,6 @@
    "plu": "13471"
   },
   {
-   "ean": "2000000468495",
-   "nombre": "Queso.Cabra T/Feta Piedras Blancas X Kg",
-   "precio": 96179,
-   "url": "https://www.coto.com.ar/productos/_/R-00046849-00046849-200",
-   "marca": "CABAÑAS PIEDRAS BLANCAS",
-   "categoria": "Frescos",
-   "pesable": true,
-   "plu": "46849"
-  },
-  {
    "ean": "2000000135816",
    "nombre": "Queso.Cabra Trozado C/Oreg LA HUERTA T X 1 Kgm",
    "precio": 89999,
@@ -143208,7 +143275,7 @@
   {
    "ean": "7798096880035",
    "nombre": "Radicheta SUEÑO VERDE X 100 Gr",
-   "precio": 3999,
+   "precio": 4299,
    "url": "https://www.coto.com.ar/productos/_/R-00186711-00186711-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -143230,7 +143297,7 @@
   {
    "ean": "7798436710046",
    "nombre": "Radicheta Ximabe 220g",
-   "precio": 2299,
+   "precio": 2499,
    "url": "https://www.coto.com.ar/productos/_/R-00618225-00618225-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -143741,7 +143808,7 @@
   {
    "ean": "7798096882671",
    "nombre": "Remolacha Cocida Al Vacío Sueño Verde 500g",
-   "precio": 7599,
+   "precio": 7999,
    "url": "https://www.coto.com.ar/productos/_/R-00590401-00590401-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -143914,7 +143981,7 @@
   {
    "ean": "7798096880806",
    "nombre": "Romero SUEÑO VERDE X 35 Grm",
-   "precio": 4649,
+   "precio": 4899,
    "url": "https://www.coto.com.ar/productos/_/R-00283274-00283274-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -143946,7 +144013,7 @@
   {
    "ean": "7798344080972",
    "nombre": "Rucula Rie La Huerta 100g",
-   "precio": 4299,
+   "precio": 4549,
    "url": "https://www.coto.com.ar/productos/_/R-00576906-00576906-200",
    "marca": "RIE LA HUERTA",
    "categoria": "Frescos",
@@ -143957,8 +144024,6 @@
    "ean": "7797942000863",
    "nombre": "Rucula ROCKY X 100 Grm",
    "precio": 3999,
-   "precioOferta": 2699,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00098589-00098589-200",
    "marca": "ROCKY",
    "categoria": "Frescos",
@@ -143969,8 +144034,6 @@
    "ean": "7798015650794",
    "nombre": "Rúcula Selvática Santa Maria 100g",
    "precio": 5399,
-   "precioOferta": 4849,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00590969-00590969-200",
    "marca": "SANTA MARIA",
    "categoria": "Frescos",
@@ -143980,7 +144043,7 @@
   {
    "ean": "7798096880028",
    "nombre": "Rucula SUEÑO VERDE X 100 Gr",
-   "precio": 4749,
+   "precio": 4999,
    "url": "https://www.coto.com.ar/productos/_/R-00186707-00186707-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -144002,7 +144065,7 @@
   {
    "ean": "7798436710039",
    "nombre": "Rúcula Ximabe 220g",
-   "precio": 2299,
+   "precio": 2499,
    "url": "https://www.coto.com.ar/productos/_/R-00618226-00618226-200",
    "marca": "XIMABE",
    "categoria": "Frescos",
@@ -144243,16 +144306,6 @@
    "categoria": "Frescos",
    "pesable": true,
    "plu": "20281"
-  },
-  {
-   "ean": "2000000153186",
-   "nombre": "Salame Picado Grueso Familia Grion Colonia Caroya x Kg",
-   "precio": 21699,
-   "url": "https://www.coto.com.ar/productos/_/R-00015318-00015318-200",
-   "marca": "FAMILIA GRION",
-   "categoria": "Frescos",
-   "pesable": true,
-   "plu": "15318"
   },
   {
    "ean": "2003796400007",
@@ -144659,16 +144712,6 @@
    "plu": "14508"
   },
   {
-   "ean": "2036508000004",
-   "nombre": "Salchicha Parrillera De Cerdo CIUDAD DEL LAGO X Kg",
-   "precio": 15000,
-   "url": "https://www.coto.com.ar/productos/_/R-00036508-00036508-200",
-   "marca": "CIUDAD DEL LAGO",
-   "categoria": "Frescos",
-   "pesable": true,
-   "plu": "36508"
-  },
-  {
    "ean": "2017446000004",
    "nombre": "Salchicha Parrillera PALADINI Xkg",
    "precio": 22300,
@@ -144772,12 +144815,9 @@
    "ean": "7798260740134",
    "nombre": "Salchichas Cocidas Unión Ganadera 6 Salchichas Cortas 190g",
    "precio": 2925,
-   "precioOferta": 1901.25,
-   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00580671-00580671-200",
    "marca": "UNION GANADERA",
    "categoria": "Frescos",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "580671"
   },
@@ -144901,12 +144941,9 @@
    "ean": "7798260740622",
    "nombre": "Salchichas Unión Ganadera Clásicas 230g",
    "precio": 3109,
-   "precioOferta": 2020.85,
-   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00623342-00623342-200",
    "marca": "UNION GANADERA",
    "categoria": "Frescos",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "623342"
   },
@@ -144924,12 +144961,9 @@
    "ean": "7798260740141",
    "nombre": "Salchichas Union Ganadera Cortas 380g",
    "precio": 5819,
-   "precioOferta": 3782.35,
-   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00580669-00580669-200",
    "marca": "UNION GANADERA",
    "categoria": "Frescos",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "580669"
   },
@@ -144947,12 +144981,9 @@
    "ean": "7798260740158",
    "nombre": "Salchichas Union Ganadera Largas 445g",
    "precio": 8115,
-   "precioOferta": 5274.75,
-   "texto": "35%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00580670-00580670-200",
    "marca": "UNION GANADERA",
    "categoria": "Frescos",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "580670"
   },
@@ -145278,6 +145309,16 @@
    "plu": "245654"
   },
   {
+   "ean": "7794080001219",
+   "nombre": "Sorrentinos De Jamon Y Queso LA MOROCHA Bli 400 Grm",
+   "precio": 4199,
+   "url": "https://www.coto.com.ar/productos/_/R-00142388-00142388-200",
+   "marca": "LA MOROCHA",
+   "categoria": "Frescos",
+   "pesable": false,
+   "plu": "142388"
+  },
+  {
    "ean": "2800005680355",
    "nombre": "Sorrentinos Ricota Jamón Muzzarella Ciudad Del Lago 500g",
    "precio": 4589,
@@ -145453,7 +145494,7 @@
   {
    "ean": "7791869030828",
    "nombre": "Tap.Empanada X18 Uni Crioll Signo De Or Fwp 450 Grm",
-   "precio": 2529,
+   "precio": 2619,
    "url": "https://www.coto.com.ar/productos/_/R-00505628-00505628-200",
    "marca": "SIGNO DE ORO",
    "categoria": "Frescos",
@@ -145493,7 +145534,7 @@
   {
    "ean": "7791869030415",
    "nombre": "Tapa De Empanadas Horno/Freír Tia Ñata 300g",
-   "precio": 1940,
+   "precio": 2009,
    "url": "https://www.coto.com.ar/productos/_/R-00100417-00100417-200",
    "marca": "TÍA ÑATA",
    "categoria": "Frescos",
@@ -145513,7 +145554,7 @@
   {
    "ean": "7791869030422",
    "nombre": "Tapa De Pascualina Tia Ñata 360g",
-   "precio": 2289,
+   "precio": 2369,
    "url": "https://www.coto.com.ar/productos/_/R-00100418-00100418-200",
    "marca": "TÍA ÑATA",
    "categoria": "Frescos",
@@ -145523,7 +145564,7 @@
   {
    "ean": "7791869000029",
    "nombre": "Tapa P/Pascualina . Signo De Or Paq 400 Grm",
-   "precio": 2620,
+   "precio": 2719,
    "url": "https://www.coto.com.ar/productos/_/R-00027208-00027208-200",
    "marca": "SIGNO DE ORO",
    "categoria": "Frescos",
@@ -145563,7 +145604,7 @@
   {
    "ean": "7791890004874",
    "nombre": "Tapa P/Pascualina Criolla Signo De Or Paq 380 Grm",
-   "precio": 2219,
+   "precio": 2299,
    "url": "https://www.coto.com.ar/productos/_/R-00027212-00027212-200",
    "marca": "SIGNO DE ORO",
    "categoria": "Frescos",
@@ -145742,7 +145783,7 @@
   {
    "ean": "7791869030484",
    "nombre": "Tapa Para Empanadas X18u Hojaldre SIGNO DE ORO 480g",
-   "precio": 2529,
+   "precio": 2619,
    "url": "https://www.coto.com.ar/productos/_/R-00505626-00505626-200",
    "marca": "SIGNO DE ORO",
    "categoria": "Frescos",
@@ -145752,7 +145793,7 @@
   {
    "ean": "7791869000067",
    "nombre": "Tapa Para Empanadas Xl SIGNO DE ORO 500g",
-   "precio": 2839,
+   "precio": 2939,
    "url": "https://www.coto.com.ar/productos/_/R-00168073-00168073-200",
    "marca": "SIGNO DE ORO",
    "categoria": "Frescos",
@@ -145862,7 +145903,7 @@
   {
    "ean": "7791869000036",
    "nombre": "Tapa Para Pastel Signo De Oro Paq 24 Uni",
-   "precio": 1949,
+   "precio": 2019,
    "url": "https://www.coto.com.ar/productos/_/R-00027213-00027213-200",
    "marca": "SIGNO DE ORO",
    "categoria": "Frescos",
@@ -146074,9 +146115,12 @@
    "ean": "2000000479774",
    "nombre": "Tiramisu X Kg",
    "precio": 15799,
+   "precioOferta": 11059.3,
+   "texto": "30%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00047977-00047977-200",
    "marca": null,
    "categoria": "Frescos",
+   "condiciones": "No acumulable con otras promos",
    "pesable": true,
    "plu": "47977"
   },
@@ -146125,7 +146169,7 @@
   {
    "ean": "7798404470163",
    "nombre": "Tomate Cherry Amarillo Compostela 200g",
-   "precio": 4799,
+   "precio": 5199,
    "url": "https://www.coto.com.ar/productos/_/R-00603720-00603720-200",
    "marca": "COMPOSTELA",
    "categoria": "Frescos",
@@ -146135,7 +146179,7 @@
   {
    "ean": "7798404470309",
    "nombre": "TOMATE CHERRY COMP MIX X400GR",
-   "precio": 7399,
+   "precio": 7799,
    "url": "https://www.coto.com.ar/productos/_/R-00569957-00569957-200",
    "marca": "COMPOSTELA",
    "categoria": "Frescos",
@@ -146145,7 +146189,7 @@
   {
    "ean": "7798404470071",
    "nombre": "Tomate Cherry Compostela 500g",
-   "precio": 5699,
+   "precio": 5999,
    "url": "https://www.coto.com.ar/productos/_/R-00600111-00600111-200",
    "marca": "COMPOSTELA",
    "categoria": "Frescos",
@@ -146153,21 +146197,9 @@
    "plu": "600111"
   },
   {
-   "ean": "2000000134192",
-   "nombre": "Tomate Cherry En Rama Cosecha criolla X Kg",
-   "precio": 11499,
-   "precioOferta": 6999,
-   "texto": "Oferta",
-   "url": "https://www.coto.com.ar/productos/_/R-00013419-00013419-200",
-   "marca": "COSECHA CRIOLLA",
-   "categoria": "Frescos",
-   "pesable": true,
-   "plu": "13419"
-  },
-  {
    "ean": "7798404470156",
    "nombre": "Tomate Cherry Kumato Compostela 200g",
-   "precio": 4799,
+   "precio": 5199,
    "url": "https://www.coto.com.ar/productos/_/R-00603717-00603717-200",
    "marca": "COMPOSTELA",
    "categoria": "Frescos",
@@ -146177,7 +146209,7 @@
   {
    "ean": "7798404470095",
    "nombre": "Tomate Cherry Kumato Compostela 500g",
-   "precio": 7899,
+   "precio": 8299,
    "url": "https://www.coto.com.ar/productos/_/R-00600114-00600114-200",
    "marca": "COMPOSTELA",
    "categoria": "Frescos",
@@ -146187,7 +146219,7 @@
   {
    "ean": "7798404470101",
    "nombre": "Tomate Cherry Mixto Compostela 500g",
-   "precio": 6499,
+   "precio": 6799,
    "url": "https://www.coto.com.ar/productos/_/R-00600110-00600110-200",
    "marca": "COMPOSTELA",
    "categoria": "Frescos",
@@ -146198,7 +146230,7 @@
    "ean": "2000000139616",
    "nombre": "Tomate Cherry mixto x Kg",
    "precio": 12499,
-   "precioOferta": 6999,
+   "precioOferta": 6499,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00013961-00013961-200",
    "marca": null,
@@ -146221,7 +146253,7 @@
   {
    "ean": "7798344080286",
    "nombre": "Tomate Cherry Rie La Huerta 300g",
-   "precio": 5899,
+   "precio": 6299,
    "url": "https://www.coto.com.ar/productos/_/R-00580858-00580858-200",
    "marca": "RIE LA HUERTA",
    "categoria": "Frescos",
@@ -146231,7 +146263,7 @@
   {
    "ean": "2004036700000",
    "nombre": "Tomate Cherry ROCKY X 300 Gr",
-   "precio": 5899,
+   "precio": 6299,
    "url": "https://www.coto.com.ar/productos/_/R-00040367-00040367-200",
    "marca": "ROCKY",
    "categoria": "Frescos",
@@ -146241,7 +146273,7 @@
   {
    "ean": "7798404470170",
    "nombre": "Tomate Cherry Rojo Compostela 200g",
-   "precio": 4499,
+   "precio": 4699,
    "url": "https://www.coto.com.ar/productos/_/R-00603718-00603718-200",
    "marca": "COMPOSTELA",
    "categoria": "Frescos",
@@ -146251,7 +146283,7 @@
   {
    "ean": "7798404470194",
    "nombre": "Tomate Cherry Varios Colores Compostela 200g",
-   "precio": 4499,
+   "precio": 4699,
    "url": "https://www.coto.com.ar/productos/_/R-00603719-00603719-200",
    "marca": "COMPOSTELA",
    "categoria": "Frescos",
@@ -146286,7 +146318,7 @@
    "ean": "2072042000001",
    "nombre": "Tomate Larga Vida Racimo X Kg",
    "precio": 7999,
-   "precioOferta": 5499,
+   "precioOferta": 5299,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00072042-00072042-200",
    "marca": null,
@@ -146317,7 +146349,7 @@
   {
    "ean": "2003507200001",
    "nombre": "Tomate Red Cosecha Criolla x Kg",
-   "precio": 5699,
+   "precio": 5999,
    "url": "https://www.coto.com.ar/productos/_/R-00035072-00035072-200",
    "marca": "COSECHA CRIOLLA",
    "categoria": "Frescos",
@@ -146328,8 +146360,6 @@
    "ean": "2000684000004",
    "nombre": "Tomate Red X Kg",
    "precio": 5299,
-   "precioOferta": 4799,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000684-00000684-200",
    "marca": null,
    "categoria": "Frescos",
@@ -146349,7 +146379,7 @@
   {
    "ean": "7798096880813",
    "nombre": "Tomillo SUEÑO VERDE X 35 Gr",
-   "precio": 4649,
+   "precio": 4899,
    "url": "https://www.coto.com.ar/productos/_/R-00281972-00281972-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -149262,7 +149292,7 @@
   {
    "ean": "7798096882725",
    "nombre": "Zanahoria Cocida Al Vacío Sueño Verde 400g",
-   "precio": 5999,
+   "precio": 6299,
    "url": "https://www.coto.com.ar/productos/_/R-00590402-00590402-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -149273,8 +149303,6 @@
    "ean": "7798015650770",
    "nombre": "Zanahoria Cort/Pel Precocidos Santa Maria Paq 500 Grm",
    "precio": 5299,
-   "precioOferta": 4749,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00527701-00527701-200",
    "marca": "SANTA MARIA",
    "categoria": "Frescos",
@@ -149284,7 +149312,7 @@
   {
    "ean": "7797942001242",
    "nombre": "Zanahoria Rallada ROCKY X 200 Gr",
-   "precio": 2099,
+   "precio": 2299,
    "url": "https://www.coto.com.ar/productos/_/R-00094495-00094495-200",
    "marca": "ROCKY",
    "categoria": "Frescos",
@@ -149295,8 +149323,6 @@
    "ean": "7798015650084",
    "nombre": "Zanahoria Rallada Santa Maria Bol 300 Grm",
    "precio": 4299,
-   "precioOferta": 3849,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00527709-00527709-200",
    "marca": "SANTA MARIA",
    "categoria": "Frescos",
@@ -149306,7 +149332,7 @@
   {
    "ean": "7798096880974",
    "nombre": "Zanahoria Rallada SUEÑO VERDE X 250 Gr",
-   "precio": 4299,
+   "precio": 4599,
    "url": "https://www.coto.com.ar/productos/_/R-00294362-00294362-200",
    "marca": "SUEÑO VERDE",
    "categoria": "Frescos",
@@ -149329,8 +149355,6 @@
    "ean": "7798015650046",
    "nombre": "Zanahoria Tipo Baby Santa Maria Bol 350 Grm",
    "precio": 4399,
-   "precioOferta": 3949,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00527707-00527707-200",
    "marca": "SANTA MARIA",
    "categoria": "Frescos",
@@ -149341,7 +149365,7 @@
    "ean": "2000690000005",
    "nombre": "Zapallito Largo X Kg",
    "precio": 6299,
-   "precioOferta": 1199,
+   "precioOferta": 1099,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000690-00000690-200",
    "marca": null,
@@ -149353,7 +149377,7 @@
    "ean": "2000691000004",
    "nombre": "Zapallito Redondo Xkg",
    "precio": 6299,
-   "precioOferta": 799,
+   "precioOferta": 699,
    "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00000691-00000691-200",
    "marca": null,
@@ -149365,8 +149389,6 @@
    "ean": "7798015650800",
    "nombre": "Zapallo Anco En Rodajas Santa Maria 500g",
    "precio": 6699,
-   "precioOferta": 5999,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00590968-00590968-200",
    "marca": "SANTA MARIA",
    "categoria": "Frescos",
@@ -149399,8 +149421,6 @@
    "ean": "7798015650763",
    "nombre": "Zapallo Cort/Pel Precocida Santa Maria Paq 500 Grm",
    "precio": 7199,
-   "precioOferta": 6449,
-   "texto": "Oferta",
    "url": "https://www.coto.com.ar/productos/_/R-00527703-00527703-200",
    "marca": "SANTA MARIA",
    "categoria": "Frescos",
@@ -149523,12 +149543,9 @@
    "ean": "7798131250052",
    "nombre": "Agua Lavandina Comun Heroe 1l",
    "precio": 1167.99,
-   "precioOferta": 934.39,
-   "texto": "20%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00295513-00295513-200",
    "marca": "HEROE",
    "categoria": "Limpieza",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "295513"
   },
@@ -151806,19 +151823,6 @@
    "plu": "474454"
   },
   {
-   "ean": "7792459165012",
-   "nombre": "Bollito De Acero Inoxidable Go!",
-   "precio": 2541.99,
-   "precioOferta": 1906.49,
-   "texto": "25%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00470492-00470492-200",
-   "marca": "GO!",
-   "categoria": "Limpieza",
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "470492"
-  },
-  {
    "ean": "7792459165005",
    "nombre": "Bollito De Acero Inoxidable Go!",
    "precio": 1337.99,
@@ -151830,6 +151834,19 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "470485"
+  },
+  {
+   "ean": "7792459165012",
+   "nombre": "Bollito De Acero Inoxidable Go!",
+   "precio": 2541.99,
+   "precioOferta": 1906.49,
+   "texto": "25%Dto",
+   "url": "https://www.coto.com.ar/productos/_/R-00470492-00470492-200",
+   "marca": "GO!",
+   "categoria": "Limpieza",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "470492"
   },
   {
    "ean": "7792459165029",
@@ -155171,9 +155188,12 @@
    "ean": "2800006141039",
    "nombre": "Escobillón Con Pala Cristal Del Lago 1u",
    "precio": 24999.99,
+   "precioOferta": 18749.99,
+   "texto": "25%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00614103-00614103-200",
    "marca": "CRISTAL DEL LAGO",
    "categoria": "Limpieza",
+   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "614103"
   },
@@ -158442,12 +158462,9 @@
    "ean": "7798131250700",
    "nombre": "Lavandina En Gel Original Heroe 700ml",
    "precio": 2852.99,
-   "precioOferta": 2282.39,
-   "texto": "20%Dto",
    "url": "https://www.coto.com.ar/productos/_/R-00612418-00612418-200",
    "marca": "HEROE",
    "categoria": "Limpieza",
-   "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "612418"
   },
@@ -158782,16 +158799,6 @@
    "categoria": "Limpieza",
    "pesable": false,
    "plu": "591753"
-  },
-  {
-   "ean": "7891035070006",
-   "nombre": "Limpia Metal SILVO 200ml",
-   "precio": 10800.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00576378-00576378-200",
-   "marca": "SILVO",
-   "categoria": "Limpieza",
-   "pesable": false,
-   "plu": "576378"
   },
   {
    "ean": "7702425535497",
@@ -163926,16 +163933,6 @@
    "plu": "118276"
   },
   {
-   "ean": "7796064003547",
-   "nombre": "Rejilla CAPULLO Doble Tramado 1 Uni",
-   "precio": 3300.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00118278-00118278-200",
-   "marca": "CAPULLO",
-   "categoria": "Limpieza",
-   "pesable": false,
-   "plu": "118278"
-  },
-  {
    "ean": "7798024452570",
    "nombre": "Rejilla Microfibra Tod Mister Trap X 1 Uni",
    "precio": 7382.99,
@@ -166506,6 +166503,25 @@
    "plu": "616581"
   },
   {
+   "ean": "4023103073968",
+   "nombre": "Vileda Guantes Extra Sensación | Pack de 1 unidad",
+   "precio": 6258.99,
+   "precioOferta": 4694.24,
+   "texto": "25%Dto",
+   "url": "https://www.coto.com.ar/productos/_/R-00208084-00208084-200",
+   "marca": "VILEDA",
+   "categoria": "Limpieza",
+   "extra": [
+    {
+     "texto": "+5%",
+     "precio": 4381.29
+    }
+   ],
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "208084"
+  },
+  {
    "ean": "4023103073951",
    "nombre": "Vileda Guantes Extra Sensación | Pack de 1 unidad",
    "precio": 6258.99,
@@ -166542,25 +166558,6 @@
    "condiciones": "No acumulable con otras promos",
    "pesable": false,
    "plu": "208082"
-  },
-  {
-   "ean": "4023103073968",
-   "nombre": "Vileda Guantes Extra Sensación | Pack de 1 unidad",
-   "precio": 6258.99,
-   "precioOferta": 4694.24,
-   "texto": "25%Dto",
-   "url": "https://www.coto.com.ar/productos/_/R-00208084-00208084-200",
-   "marca": "VILEDA",
-   "categoria": "Limpieza",
-   "extra": [
-    {
-     "texto": "+5%",
-     "precio": 4381.29
-    }
-   ],
-   "condiciones": "No acumulable con otras promos",
-   "pesable": false,
-   "plu": "208084"
   },
   {
    "ean": "4023103199217",
@@ -170223,16 +170220,6 @@
    "plu": "602743"
   },
   {
-   "ean": "7500435247603",
-   "nombre": "Antitranspirante En Barra Aroma A Cedro Old Spice 50g",
-   "precio": 11418.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00616897-00616897-200",
-   "marca": "OLD SPICE",
-   "categoria": "Perfumería",
-   "pesable": false,
-   "plu": "616897"
-  },
-  {
    "ean": "7500435129411",
    "nombre": "Antitranspirante En Barra Fresh Response Secret 45g",
    "precio": 22674.99,
@@ -173438,16 +173425,6 @@
    "plu": "484034"
   },
   {
-   "ean": "70942003803",
-   "nombre": "Cr.Dental Trolls Gum Pom 100 Grm",
-   "precio": 5933.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00493708-00493708-200",
-   "marca": "GUM",
-   "categoria": "Perfumería",
-   "pesable": false,
-   "plu": "493708"
-  },
-  {
    "ean": "7794640173233",
    "nombre": "Crema Adhesiva Frescura Máxima Corega 46g",
    "precio": 11857.99,
@@ -174902,6 +174879,16 @@
    "categoria": "Perfumería",
    "pesable": false,
    "plu": "629628"
+  },
+  {
+   "ean": "7793742008740",
+   "nombre": "Crema Facial Hidr.Diaria Dermaglos Cja 50 Grm",
+   "precio": 22369.68,
+   "url": "https://www.coto.com.ar/productos/_/R-00618913-00618913-200",
+   "marca": "DERMAGLOS",
+   "categoria": "Perfumería",
+   "pesable": false,
+   "plu": "618913"
   },
   {
    "ean": "42277071",
@@ -176522,7 +176509,7 @@
   {
    "ean": "7798092840613",
    "nombre": "Desodorante Intimo Esencias Flor De Durazno Dermo Vagisil Aer 75 Ml",
-   "precio": 6049.99,
+   "precio": 6599.99,
    "url": "https://www.coto.com.ar/productos/_/R-00524534-00524534-200",
    "marca": "VAGISIL",
    "categoria": "Perfumería",
@@ -176532,7 +176519,7 @@
   {
    "ean": "7798092840606",
    "nombre": "Desodorante Intimo Esencias Jazmin Blanco Dermo Vagis Aer 75 Ml",
-   "precio": 6049.99,
+   "precio": 6599.99,
    "url": "https://www.coto.com.ar/productos/_/R-00524529-00524529-200",
    "marca": "VAGISIL",
    "categoria": "Perfumería",
@@ -177111,6 +177098,19 @@
    "categoria": "Perfumería",
    "pesable": false,
    "plu": "479478"
+  },
+  {
+   "ean": "7891024179420",
+   "nombre": "Enjuague Bucal COLGATE Luminous White Xd Shine 250ml",
+   "precio": 6465.99,
+   "precioOferta": 4202.89,
+   "texto": "35%Dto",
+   "url": "https://www.coto.com.ar/productos/_/R-00235506-00235506-200",
+   "marca": "COLGATE",
+   "categoria": "Perfumería",
+   "condiciones": "No acumulable con otras promos",
+   "pesable": false,
+   "plu": "235506"
   },
   {
    "ean": "7891024136300",
@@ -179341,7 +179341,7 @@
   {
    "ean": "7794218107004",
    "nombre": "Jabón de tocador Armonía para vos ST.TROPEZ 120g",
-   "precio": 1129.99,
+   "precio": 1213,
    "url": "https://www.coto.com.ar/productos/_/R-00625572-00625572-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -179364,7 +179364,7 @@
   {
    "ean": "7794218106977",
    "nombre": "Jabón de tocador brillo y luz ST.TROPEZ 120g",
-   "precio": 1129.99,
+   "precio": 1213,
    "url": "https://www.coto.com.ar/productos/_/R-00627959-00627959-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -179404,7 +179404,7 @@
   {
    "ean": "7794218106960",
    "nombre": "Jabón de tocador flores en tu piel ST.TROPEZ 120g",
-   "precio": 1129.99,
+   "precio": 1213,
    "url": "https://www.coto.com.ar/productos/_/R-00625573-00625573-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -179414,7 +179414,7 @@
   {
    "ean": "7794218106991",
    "nombre": "Jabón de tocador frescura marina ST:TROPEZ 120g",
-   "precio": 1129.99,
+   "precio": 1213,
    "url": "https://www.coto.com.ar/productos/_/R-00625576-00625576-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -179424,7 +179424,7 @@
   {
    "ean": "7794218107011",
    "nombre": "Jabón de tocador hidratación intensa ST.TROPEZ 120g",
-   "precio": 1129.99,
+   "precio": 1213,
    "url": "https://www.coto.com.ar/productos/_/R-00625577-00625577-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -179626,7 +179626,7 @@
   {
    "ean": "7794218106984",
    "nombre": "Jabón de Tocador St. Tropez Brisa de Primavera 120g",
-   "precio": 1129.99,
+   "precio": 1213,
    "url": "https://www.coto.com.ar/productos/_/R-00632213-00632213-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -179759,7 +179759,7 @@
   {
    "ean": "7794218106519",
    "nombre": "Jabón Glicerina Frutal X3 St.Tropez 270g",
-   "precio": 3079.99,
+   "precio": 3307,
    "url": "https://www.coto.com.ar/productos/_/R-00566589-00566589-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -179769,7 +179769,7 @@
   {
    "ean": "7794218106908",
    "nombre": "Jabón Glicerina Frutos Rojos St.Tropez 90g",
-   "precio": 1069.99,
+   "precio": 1144,
    "url": "https://www.coto.com.ar/productos/_/R-00584762-00584762-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -179779,7 +179779,7 @@
   {
    "ean": "7794218106892",
    "nombre": "Jabón Glicerina Frutos Rojos X3 U. St.Tropez 270g",
-   "precio": 3079.99,
+   "precio": 3307,
    "url": "https://www.coto.com.ar/productos/_/R-00566591-00566591-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -179859,7 +179859,7 @@
   {
    "ean": "7794218106915",
    "nombre": "Jabón Glicerina Neutro St.Tropez 90g",
-   "precio": 1069.99,
+   "precio": 1144,
    "url": "https://www.coto.com.ar/productos/_/R-00584769-00584769-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -179869,7 +179869,7 @@
   {
    "ean": "7794218106632",
    "nombre": "Jabón Glicerina Neutro X3 U. St.Tropez 270g",
-   "precio": 3079.99,
+   "precio": 3307,
    "url": "https://www.coto.com.ar/productos/_/R-00566596-00566596-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -180820,7 +180820,7 @@
   {
    "ean": "7794218106939",
    "nombre": "Jabón Líquido para Manos St. Tropez Aguacate y Karité 220ml",
-   "precio": 1765.99,
+   "precio": 1896,
    "url": "https://www.coto.com.ar/productos/_/R-00632995-00632995-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -180830,7 +180830,7 @@
   {
    "ean": "7794218106946",
    "nombre": "Jabón Líquido para Manos St. Tropez Coco y Miel 220ml",
-   "precio": 1765.99,
+   "precio": 1896,
    "url": "https://www.coto.com.ar/productos/_/R-00632996-00632996-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -181031,7 +181031,7 @@
   {
    "ean": "7794218106540",
    "nombre": "Jabón Tocador Armonía Para Vos X3 U. St.Tropez 375g",
-   "precio": 3072.99,
+   "precio": 3301,
    "url": "https://www.coto.com.ar/productos/_/R-00566592-00566592-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -181061,7 +181061,7 @@
   {
    "ean": "7794218000152",
    "nombre": "Jabón Tocador Brillo Y Luz X3 St.Tropez 375g",
-   "precio": 3072.99,
+   "precio": 3301,
    "url": "https://www.coto.com.ar/productos/_/R-00566588-00566588-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -181071,7 +181071,7 @@
   {
    "ean": "7794218000176",
    "nombre": "Jabón Tocador Brisa De Pimavera X3 U. St.Tropez 375g",
-   "precio": 3072.99,
+   "precio": 3301,
    "url": "https://www.coto.com.ar/productos/_/R-00566595-00566595-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -181111,7 +181111,7 @@
   {
    "ean": "7794218000190",
    "nombre": "Jabón Tocador Flores En Piel X3 St.Tropez 375g",
-   "precio": 3072.99,
+   "precio": 3301,
    "url": "https://www.coto.com.ar/productos/_/R-00566587-00566587-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -181134,7 +181134,7 @@
   {
    "ean": "7794218000046",
    "nombre": "Jabón Tocador Frescura Marina X3 U. St.Tropez 375g",
-   "precio": 3072.99,
+   "precio": 3301,
    "url": "https://www.coto.com.ar/productos/_/R-00566579-00566579-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -181144,7 +181144,7 @@
   {
    "ean": "7794218106564",
    "nombre": "Jabón Tocador Hidratación Intensa X3 St.Tropez 375g",
-   "precio": 3072.99,
+   "precio": 3301,
    "url": "https://www.coto.com.ar/productos/_/R-00566586-00566586-200",
    "marca": "ST.TROPEZ",
    "categoria": "Perfumería",
@@ -184912,16 +184912,6 @@
    "plu": "580735"
   },
   {
-   "ean": "7790250042051",
-   "nombre": "Pañales Babysec Ultrasoft M 48 Un",
-   "precio": 15749.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00580737-00580737-200",
-   "marca": "BABYSEC",
-   "categoria": "Perfumería",
-   "pesable": false,
-   "plu": "580737"
-  },
-  {
    "ean": "7790250040859",
    "nombre": "Pañales Babysec Ultrasoft M 68 Un",
    "precio": 24149.99,
@@ -186468,16 +186458,6 @@
    "categoria": "Perfumería",
    "pesable": false,
    "plu": "612487"
-  },
-  {
-   "ean": "7798311610553",
-   "nombre": "Perfume Blue AIRBORN 100ml",
-   "precio": 19800.99,
-   "url": "https://www.coto.com.ar/productos/_/R-00626219-00626219-200",
-   "marca": "AIRBORN",
-   "categoria": "Perfumería",
-   "pesable": false,
-   "plu": "626219"
   },
   {
    "ean": "7791274201981",
@@ -190518,7 +190498,7 @@
   {
    "ean": "7791080112006",
    "nombre": "Shampoo Color Castaño Claro Just For Me Cja 66 Ml",
-   "precio": 17899.99,
+   "precio": 18499.99,
    "url": "https://www.coto.com.ar/productos/_/R-00514386-00514386-200",
    "marca": "JUST FOR MEN",
    "categoria": "Perfumería",
@@ -190528,7 +190508,7 @@
   {
    "ean": "7501080111226",
    "nombre": "Shampoo Color Castaño Oscuro Just For Me Cja 66 Ml",
-   "precio": 17899.99,
+   "precio": 18499.99,
    "url": "https://www.coto.com.ar/productos/_/R-00514405-00514405-200",
    "marca": "JUST FOR MEN",
    "categoria": "Perfumería",
@@ -190538,7 +190518,7 @@
   {
    "ean": "7501080111325",
    "nombre": "Shampoo Color Negro Just For Me Cja 66 Ml",
-   "precio": 16999.99,
+   "precio": 18499.99,
    "url": "https://www.coto.com.ar/productos/_/R-00514407-00514407-200",
    "marca": "JUST FOR MEN",
    "categoria": "Perfumería",
@@ -190654,7 +190634,7 @@
   {
    "ean": "7501080130098",
    "nombre": "Shampoo Desvanecedor De Canas Just For Me 118ml",
-   "precio": 20999.99,
+   "precio": 21999.99,
    "url": "https://www.coto.com.ar/productos/_/R-00573963-00573963-200",
    "marca": "JUST FOR MEN",
    "categoria": "Perfumería",
@@ -193184,7 +193164,7 @@
   {
    "ean": "7501080111448",
    "nombre": "Tinte Colorante En Castaño Oscuro Just For Me Cja 28 Grm",
-   "precio": 18899.99,
+   "precio": 19499.99,
    "url": "https://www.coto.com.ar/productos/_/R-00514378-00514378-200",
    "marca": "JUST FOR MEN",
    "categoria": "Perfumería",
@@ -193194,7 +193174,7 @@
   {
    "ean": "7501080111455",
    "nombre": "Tinte Colorante En Negro Just For Me Cja 28 Grm",
-   "precio": 18899.99,
+   "precio": 19499.99,
    "url": "https://www.coto.com.ar/productos/_/R-00514381-00514381-200",
    "marca": "JUST FOR MEN",
    "categoria": "Perfumería",
