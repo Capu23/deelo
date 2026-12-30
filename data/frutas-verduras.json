@@ -32,7 +32,8 @@
      "url": "https://diaonline.supermercadosdia.com.ar/banana-x-kg-90110/p"
     },
     "coto": {
-     "precio": 2999,
+     "precio": 1999,
+     "lista": 2999,
      "nombre": "Banana Cavendish X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000446-00000446-200"
     }
@@ -429,10 +430,10 @@
      "url": "https://diaonline.supermercadosdia.com.ar/frutilla-en-cubeta-finca-pilar-500-gr-100819/p"
     },
     "coto": {
-     "precio": 6999,
-     "lista": 7999,
-     "nombre": "Frutillas Selección X Kg",
-     "url": "https://www.coto.com.ar/productos/_/R-00000497-00000497-200"
+     "precio": 7996,
+     "lista": 9996,
+     "nombre": "Frutillas x 250g",
+     "url": "https://www.coto.com.ar/productos/_/R-00072205-00072205-200"
     }
    }
   },
@@ -608,7 +609,8 @@
      "url": "https://diaonline.supermercadosdia.com.ar/tomate-perita-x-kg-90074/p"
     },
     "coto": {
-     "precio": 5499,
+     "precio": 4999,
+     "lista": 5899,
      "nombre": "Tomate Perit . Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000683-00000683-200"
     }
@@ -684,7 +686,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/batata-x-kg-90062/p"
     },
     "coto": {
-     "precio": 3499,
+     "precio": 2999,
      "lista": 3999,
      "nombre": "Batata X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00072041-00072041-200"
@@ -944,7 +946,7 @@
      "url": "https://diaonline.supermercadosdia.com.ar/berenjena-x-kg-90179/p"
     },
     "coto": {
-     "precio": 2499,
+     "precio": 2299,
      "lista": 3499,
      "nombre": "Berenjena x kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000593-00000593-200"
@@ -977,7 +979,8 @@
      "url": "https://diaonline.supermercadosdia.com.ar/morron-rojo-x-kg-90123/p"
     },
     "coto": {
-     "precio": 8499,
+     "precio": 6999,
+     "lista": 8999,
      "nombre": "Pimiento Rojo Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000671-00000671-200"
     }
@@ -1009,7 +1012,8 @@
      "url": "https://diaonline.supermercadosdia.com.ar/morron-verde-x-kg-90124/p"
     },
     "coto": {
-     "precio": 5999,
+     "precio": 4499,
+     "lista": 5999,
      "nombre": "Pimiento Verde Xkg",
      "url": "https://www.coto.com.ar/productos/_/R-00000672-00000672-200"
     }
@@ -1106,7 +1110,8 @@
      "url": "https://www.carrefour.com.ar/brocoli-x-kg/p"
     },
     "coto": {
-     "precio": 6999,
+     "precio": 6299,
+     "lista": 6999,
      "nombre": "Brocoli X Kg",
      "url": "https://www.coto.com.ar/productos/_/R-00000598-00000598-200"
     }
