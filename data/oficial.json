@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T09:12:27.584Z",
+ "generado": "2026-12-30T09:12:35.061Z",
  "fuentes": {
   "cencosud": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "cotoVigentes": {
    "ok": true,
-   "n": 33
+   "n": 34
   },
   "coto": {
    "ok": true,
@@ -2212,6 +2212,27 @@
    "min": null,
    "online": "solo-presencial",
    "texto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA. Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "733",
+   "icono": "logo_comafi2.png",
+   "descripcion": "Exclusivo en sucursales. Pagando con QR Mastercard desde la app de del banco o app MODO",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "Miercoles",
+   "titulo": "comafi2 30%",
+   "pct": 30,
+   "dias": [
+    3
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Pagando con QR Mastercard desde la app de del banco o app MODO Sin tope de reintegro. Aplican exclusiones. Ver legal.",
    "url": "https://www.coto.com.ar/descuentos"
   },
   {
