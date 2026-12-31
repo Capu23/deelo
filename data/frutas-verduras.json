@@ -181,6 +181,11 @@
      "nombre": "Limón X Kg",
      "url": "https://www.disco.com.ar/limon-x-kg/p"
     },
+    "vea": {
+     "precio": 3699,
+     "nombre": "Limón X Kg",
+     "url": "https://www.vea.com.ar/limon-x-kg/p"
+    },
     "carrefour": {
      "precio": 2999,
      "nombre": "Limón x kg.",
@@ -318,8 +323,8 @@
     },
     "vea": {
      "precio": 7990,
-     "nombre": "Uva Blanca X Kg",
-     "url": "https://www.vea.com.ar/uva-blanca-x-kg-3/p"
+     "nombre": "Uva Rosada Por Kg",
+     "url": "https://www.vea.com.ar/uva-rosada-por-kg-2/p"
     },
     "carrefour": {
      "precio": 7999,
@@ -585,11 +590,6 @@
      "nombre": "Tomate Perita Por Kg",
      "url": "https://www.jumbo.com.ar/tomate-perita-por-kg-4/p"
     },
-    "disco": {
-     "precio": 6299,
-     "nombre": "Tomate Perita Por Kg",
-     "url": "https://www.disco.com.ar/tomate-perita-por-kg-4/p"
-    },
     "carrefour": {
      "precio": 5490,
      "nombre": "Tomate perita x kg.",
@@ -739,6 +739,12 @@
      "nombre": "Cebolla Morada Por Kg",
      "url": "https://www.vea.com.ar/cebolla-morada-por-kg-2/p"
     },
+    "carrefour": {
+     "precio": 2999,
+     "lista": 3699,
+     "nombre": "Cebolla morada x kg.",
+     "url": "https://www.carrefour.com.ar/cebolla-morada-x-kg/p"
+    },
     "dia": {
      "precio": 3490,
      "nombre": "Cebolla Morada x 1 Kg.",
@@ -766,6 +772,16 @@
      "precio": 1699,
      "nombre": "Zanahoria Por Kg",
      "url": "https://www.disco.com.ar/zanahoria-por-kg-4/p"
+    },
+    "vea": {
+     "precio": 1499,
+     "nombre": "Zanahoria Por Kg",
+     "url": "https://www.vea.com.ar/zanahoria-por-kg-4/p"
+    },
+    "carrefour": {
+     "precio": 1489,
+     "nombre": "Zanahoria x kg.",
+     "url": "https://www.carrefour.com.ar/zanahoria-x-kg-630573/p"
     },
     "dia": {
      "precio": 1390,
@@ -950,6 +966,11 @@
      "nombre": "Pimiento Rojo Por Kg",
      "url": "https://www.vea.com.ar/pimiento-rojo-por-kg/p"
     },
+    "carrefour": {
+     "precio": 8490,
+     "nombre": "Pimiento rojo x kg",
+     "url": "https://www.carrefour.com.ar/pimiento-rojo-x-kg-2/p"
+    },
     "dia": {
      "precio": 8990,
      "nombre": "Morrón Rojo x Kg.",
@@ -1010,6 +1031,11 @@
      "precio": 1699,
      "nombre": "Pepino Por Kg",
      "url": "https://www.disco.com.ar/pepino-por-kg-2/p"
+    },
+    "vea": {
+     "precio": 1499,
+     "nombre": "Pepino Por Kg",
+     "url": "https://www.vea.com.ar/pepino-por-kg-2/p"
     },
     "carrefour": {
      "precio": 1699,

@@ -7010,12 +7010,6 @@
    "marca": "Dilema"
   },
   {
-   "ean": "7790314080500",
-   "nombre": "Vino blanco dulce Resero 1 lt",
-   "categoria": "Bebidas",
-   "marca": "Resero"
-  },
-  {
    "ean": "7797942007534",
    "nombre": "Vino blanco dulce Tardio de Putruele en botella 500 ml",
    "categoria": "Bebidas",
@@ -7200,12 +7194,6 @@
    "nombre": "Vino tinto Cabernet Malbec Rutini 750 ml",
    "categoria": "Bebidas",
    "marca": "Rutini"
-  },
-  {
-   "ean": "7790240107500",
-   "nombre": "Vino tinto Cabernet Sauvignon Alaris 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Alaris"
   },
   {
    "ean": "7790240042085",
@@ -31454,12 +31442,6 @@
    "marca": "Stella Artois"
   },
   {
-   "ean": "7792798013531",
-   "nombre": "cerveza BUDWEISER Rubia 710cc fourpack -",
-   "categoria": "Bebidas",
-   "marca": "BUDWEISER"
-  },
-  {
    "ean": "7792798014750",
    "nombre": "cerveza CORONA Rubia 473cc sixpack - LAT",
    "categoria": "Bebidas",
@@ -31602,6 +31584,12 @@
    "nombre": "Cerveza roja Torobayo Kunstmann 473 ml",
    "categoria": "Bebidas",
    "marca": "Kunstmann"
+  },
+  {
+   "ean": "7792798013531",
+   "nombre": "Cerveza Rubia 710ml X 4u Budweiser",
+   "categoria": "Bebidas",
+   "marca": "BUDWEISER"
   },
   {
    "ean": "8714800004114",
@@ -34178,6 +34166,12 @@
    "marca": "Pico De Oro"
   },
   {
+   "ean": "7790314080500",
+   "nombre": "Vino blanco dulce Resero 1 lt",
+   "categoria": "Bebidas",
+   "marca": "Resero"
+  },
+  {
    "ean": "7790314063954",
    "nombre": "Vino blanco dulce Simona State 750 ml",
    "categoria": "Bebidas",
@@ -35304,6 +35298,12 @@
    "nombre": "Vino tinto Cabernet Sauvignon Álamos Selección de Viñedos 750 ml",
    "categoria": "Bebidas",
    "marca": "Alamos"
+  },
+  {
+   "ean": "7790240107500",
+   "nombre": "Vino tinto Cabernet Sauvignon Alaris 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Alaris"
   },
   {
    "ean": "7791540048500",
@@ -50358,12 +50358,6 @@
    "nombre": "Máscara de Tratamiento Dove Humectación + Coco Antioxi 300 grs",
    "categoria": "Perfumería",
    "marca": "Dove"
-  },
-  {
-   "ean": "7791293050485",
-   "nombre": "Máscara de tratamiento Tresemmé hidratación Pro Activa 300 ml",
-   "categoria": "Perfumería",
-   "marca": "Tresemmé"
   },
   {
    "ean": "7500435261067",
