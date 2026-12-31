@@ -1028,12 +1028,6 @@
    "marca": "Halls"
   },
   {
-   "ean": "7790380258018",
-   "nombre": "Caramelos masticables Palitos de la selva 150 g.",
-   "categoria": "Almacén",
-   "marca": "Palitos De La Selva"
-  },
-  {
    "ean": "7790580060602",
    "nombre": "Caramelos masticables Sugus 150 g.",
    "categoria": "Almacén",
@@ -7208,6 +7202,12 @@
    "marca": "Rutini"
   },
   {
+   "ean": "7790240107500",
+   "nombre": "Vino tinto Cabernet Sauvignon Alaris 750 ml",
+   "categoria": "Bebidas",
+   "marca": "Alaris"
+  },
+  {
    "ean": "7790240042085",
    "nombre": "Vino tinto Cabernet Sauvignon Alma Mora 750 ml",
    "categoria": "Bebidas",
@@ -9306,12 +9306,6 @@
    "nombre": "Salchichas fiesta Union ganadera 6 uni",
    "categoria": "Lácteos y frescos",
    "marca": "Unión Ganadera"
-  },
-  {
-   "ean": "7790079010828",
-   "nombre": "Salchichas Paladini 6 u.",
-   "categoria": "Lácteos y frescos",
-   "marca": "Paladini"
   },
   {
    "ean": "7790360970053",
@@ -16658,12 +16652,6 @@
    "marca": "Alicante"
   },
   {
-   "ean": "7798224212530",
-   "nombre": "Bicarbonato de sodio La Parmesana 50 grs",
-   "categoria": "Almacén",
-   "marca": "La Parmesana"
-  },
-  {
    "ean": "7792184003399",
    "nombre": "biscotti con almendras Soriano 120 grs",
    "categoria": "Almacén",
@@ -17130,6 +17118,12 @@
    "nombre": "Bombones surtidos Aguila Chocolatier 57 grs",
    "categoria": "Almacén",
    "marca": "Aguila"
+  },
+  {
+   "ean": "3046920040150",
+   "nombre": "Bombones Tree Calendar Lindor caja 221 grs",
+   "categoria": "Almacén",
+   "marca": "Lindor"
   },
   {
    "ean": "7790580146924",
@@ -18132,12 +18126,6 @@
    "nombre": "Caramelos masticables Mogul Halloween palotes 80 grs",
    "categoria": "Almacén",
    "marca": "Mogul"
-  },
-  {
-   "ean": "7622201802592",
-   "nombre": "Caramelos masticables Palitos de la Selva 660 g.",
-   "categoria": "Almacén",
-   "marca": "Palitos De La Selva"
   },
   {
    "ean": "7790580060206",
@@ -30086,6 +30074,12 @@
    "marca": "Pampers"
   },
   {
+   "ean": "7790073034455",
+   "nombre": "Pañales Pampers Babydry talle XXXG 50 uni",
+   "categoria": "Bebés",
+   "marca": "Pampers"
+  },
+  {
    "ean": "7500435237659",
    "nombre": "Pañales Pampers deluxe protection talle RN+ 56 uni",
    "categoria": "Bebés",
@@ -30124,6 +30118,12 @@
   {
    "ean": "7500435145961",
    "nombre": "Pañales Pampers Premium Care Pants Talla XXG 24 uni",
+   "categoria": "Bebés",
+   "marca": "Pampers"
+  },
+  {
+   "ean": "7790073034479",
+   "nombre": "Pañales Pampers Premium Care talle XXXG 32 uni",
    "categoria": "Bebés",
    "marca": "Pampers"
   },
@@ -30842,8 +30842,8 @@
    "marca": "Levité"
   },
   {
-   "ean": "7798062540253",
-   "nombre": "Agua saborizada de pera Levité 1,5 lts",
+   "ean": "7799155000432",
+   "nombre": "Agua saborizada de pera Levité sin gas 1,5 lts",
    "categoria": "Bebidas",
    "marca": "Levité"
   },
@@ -30860,12 +30860,6 @@
    "marca": "Aquarius"
   },
   {
-   "ean": "7798062548679",
-   "nombre": "Agua saborizada de pomelo Levité 1,5 lts",
-   "categoria": "Bebidas",
-   "marca": "Levité"
-  },
-  {
    "ean": "7790315100177",
    "nombre": "Agua saborizada de pomelo Levité cero 500 ml",
    "categoria": "Bebidas",
@@ -30880,6 +30874,12 @@
   {
    "ean": "7799155000814",
    "nombre": "Agua saborizada de pomelo Levité cero sin gas 2,25 lts",
+   "categoria": "Bebidas",
+   "marca": "Levité"
+  },
+  {
+   "ean": "7799155000852",
+   "nombre": "Agua saborizada de pomelo Levité sin gas 1,5 lts",
    "categoria": "Bebidas",
    "marca": "Levité"
   },
@@ -31104,12 +31104,6 @@
    "nombre": "Aperitivo sin alcohol Serrano Terma sin azúcar 1,75 lts",
    "categoria": "Bebidas",
    "marca": "Terma"
-  },
-  {
-   "ean": "7791250801532",
-   "nombre": "Aperitivo Smirnoff ruby orang lime bc en lata 473 cc.",
-   "categoria": "Bebidas",
-   "marca": "Smirnoff"
   },
   {
    "ean": "7791250003103",
@@ -35312,12 +35306,6 @@
    "marca": "Alamos"
   },
   {
-   "ean": "7790240107500",
-   "nombre": "Vino tinto Cabernet Sauvignon Alaris 750 ml",
-   "categoria": "Bebidas",
-   "marca": "Alaris"
-  },
-  {
    "ean": "7791540048500",
    "nombre": "Vino tinto Cabernet Sauvignon Alma Mora 750 ml",
    "categoria": "Bebidas",
@@ -37832,6 +37820,12 @@
    "marca": "Oreo"
   },
   {
+   "ean": "7790070036650",
+   "nombre": "Bocaditos de pollo Lucchetti en bolsa 400 g",
+   "categoria": "Congelados",
+   "marca": "Lucchetti"
+  },
+  {
    "ean": "7790070036629",
    "nombre": "Bocaditos de pollo Lucchetti en bolsa 800 g",
    "categoria": "Congelados",
@@ -38544,6 +38538,12 @@
    "nombre": "Medallón sin tacc Wanna V simil carne en caja 240 g.",
    "categoria": "Congelados",
    "marca": "Wanna V"
+  },
+  {
+   "ean": "7790070036261",
+   "nombre": "Medallón veggies Granja del sol de cebolla y arroz 440 g.",
+   "categoria": "Congelados",
+   "marca": "Granja Del Sol"
   },
   {
    "ean": "7790070036247",
@@ -40460,8 +40460,20 @@
    "marca": "La Vaca Que Rie"
   },
   {
+   "ean": "7893333325109",
+   "nombre": "Queso fundido Philadelphia light 150 g.",
+   "categoria": "Lácteos y frescos",
+   "marca": "Philadelphia"
+  },
+  {
    "ean": "7622300801786",
    "nombre": "Queso fundido Philadelphia light 300 g.",
+   "categoria": "Lácteos y frescos",
+   "marca": "Philadelphia"
+  },
+  {
+   "ean": "7893333325000",
+   "nombre": "Queso fundido Philadelphia original 150 g.",
    "categoria": "Lácteos y frescos",
    "marca": "Philadelphia"
   },
@@ -40956,6 +40968,12 @@
    "nombre": "Salchichas largas Unión Ganadera 6 uni",
    "categoria": "Lácteos y frescos",
    "marca": "Unión Ganadera"
+  },
+  {
+   "ean": "7790079010828",
+   "nombre": "Salchichas Paladini Tipo Viena Sin Piel 225 Gr 6 U",
+   "categoria": "Lácteos y frescos",
+   "marca": "PALADINI"
   },
   {
    "ean": "7790670052364",
@@ -41624,6 +41642,12 @@
    "marca": "Ilolay"
   },
   {
+   "ean": "7791337007611",
+   "nombre": "Yogur firme frutilla Yogurisimo 190 g.",
+   "categoria": "Lácteos y frescos",
+   "marca": "Yogurísimo"
+  },
+  {
    "ean": "7791337010796",
    "nombre": "Yogur firme La Serenísima entero sabor frutilla pack x4 120 grs",
    "categoria": "Lácteos y frescos",
@@ -41634,6 +41658,12 @@
    "nombre": "Yogur firme La Serenísima entero sabor vainilla pack x4 120 grs",
    "categoria": "Lácteos y frescos",
    "marca": "La Serenísima"
+  },
+  {
+   "ean": "7791337007628",
+   "nombre": "Yogur firme vainilla Yogurisimo 190 g.",
+   "categoria": "Lácteos y frescos",
+   "marca": "Yogurísimo"
   },
   {
    "ean": "7791337010864",
@@ -42938,13 +42968,13 @@
    "marca": "Vileda"
   },
   {
-   "ean": "8001940003375",
+   "ean": "8001940003399",
    "nombre": "Guantes de goma Vileda robust resistentes |pack de 1 unidad",
    "categoria": "Limpieza",
    "marca": "Vileda"
   },
   {
-   "ean": "8001940003399",
+   "ean": "8001940003375",
    "nombre": "Guantes de goma Vileda robust resistentes |pack de 1 unidad",
    "categoria": "Limpieza",
    "marca": "Vileda"
@@ -46946,12 +46976,6 @@
    "marca": "Colgate"
   },
   {
-   "ean": "7798364400316",
-   "nombre": "Cepillo Dental de Bambú Limpieza Profunda Duro x 1 Un Meraki",
-   "categoria": "Perfumería",
-   "marca": "MERAKI"
-  },
-  {
    "ean": "7798364400422",
    "nombre": "Cepillo dental de bambú Meraki medio pack 2 uni",
    "categoria": "Perfumería",
@@ -50336,6 +50360,12 @@
    "marca": "Dove"
   },
   {
+   "ean": "7791293050485",
+   "nombre": "Máscara de tratamiento Tresemmé hidratación Pro Activa 300 ml",
+   "categoria": "Perfumería",
+   "marca": "Tresemmé"
+  },
+  {
    "ean": "7500435261067",
    "nombre": "Mascarilla capilar Molecular Pantene 270 ml",
    "categoria": "Perfumería",
@@ -51762,6 +51792,12 @@
    "nombre": "Sérum Collagen Lifter 100 ml",
    "categoria": "Perfumería",
    "marca": "Elvive"
+  },
+  {
+   "ean": "4006000067933",
+   "nombre": "Serúm doble acción Nivea antiedad Q10 30 ml",
+   "categoria": "Perfumería",
+   "marca": "Nivea"
   },
   {
    "ean": "7891010254933",
