@@ -22,7 +22,8 @@ const hoy = raw.generado.slice(0, 10);
 
 // Bancos que entran por MODO / Visa sin contacto (los súper no siempre publican la lista completa).
 const MODO = ['nacion', 'galicia', 'santander', 'bbva', 'macro', 'icbc', 'ciudad', 'supervielle', 'comafi', 'credicoop', 'hipotecario', 'columbia'];
-const VISA_NFC = ['galicia', 'macro', 'santander', 'supervielle', 'comafi', 'patagonia', 'naranjax', 'provincia'];
+// Visa sin contacto: según la placa oficial de Coto del 31/12/2026 (Galicia y Santander no figuran).
+const VISA_NFC = ['macro', 'supervielle', 'comafi', 'patagonia', 'naranjax', 'provincia'];
 
 // Reconocimiento de la entidad a partir del texto de cada fuente. El primer patrón que coincide gana.
 const REGLAS = [
@@ -196,7 +197,7 @@ if (prev && fallidas.length) {
   const ORIGEN = { cotoVigentes: 'coto-vigentes' }; // el nombre de la fuente no siempre es el que llevan sus promos
   const limite = new Date(Date.parse(hoy) - 14 * 864e5).toISOString().slice(0, 10);
   const sirve = p => p.vig ? p.vig.hasta >= hoy : (p.visto || prev.actualizado) >= limite;
-  for (const f of fallidas) promos.push(...prev.promos.filter(p => p.origen === (ORIGEN[f] || f) && sirve(p)).map(p => ({ ...p, visto: p.visto || prev.actualizado, viejo: true })));
+  for (const f of fallidas) promos.push(...prev.promos.filter(p => p.origen === (ORIGEN[f] || f) && sirve(p)).map(p => ({ ...p, visto: p.visto || prev.actualizado, viejo: true, ...(p.ent === 'visanfc' ? { bancos: VISA_NFC } : {}) })));
 }
 
 // Ids estables y orden
