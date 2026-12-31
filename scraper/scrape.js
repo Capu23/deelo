@@ -175,10 +175,12 @@ async function coto() {
   const { chromium } = require('playwright');
   const px = process.env.HTTPS_PROXY || process.env.https_proxy;
   const b = await chromium.launch(px ? { proxy: { server: px } } : {});
-  const p = await b.newPage({ userAgent: UA, locale: 'es-AR' });
-  await p.goto('https://www.coto.com.ar/terminos-descuentos', { waitUntil: 'networkidle', timeout: 90000 });
-  const txt = await p.evaluate(() => document.body.innerText);
-  await b.close();
+  let txt;
+  try {
+    const p = await b.newPage({ userAgent: UA, locale: 'es-AR' });
+    await p.goto('https://www.coto.com.ar/terminos-descuentos', { waitUntil: 'networkidle', timeout: 90000 });
+    txt = await p.evaluate(() => document.body.innerText);
+  } finally { await b.close(); } // si la web no responde, el navegador abierto dejaba el programa colgado
   const lines = txt.split('\n').map(clean).filter(Boolean);
   // El índice de legales está antes del primer cuerpo; cada cuerpo arranca repitiendo su título.
   const start = lines.indexOf('-- Mostrar Todos los Legales --');
@@ -252,4 +254,5 @@ async function cotoVigentes() {
   const f = outFile || path.join(outDir, `oficial-${res.generado.slice(0, 10)}.json`);
   fs.writeFileSync(f, JSON.stringify(res, null, 1));
   console.log('->', f, res.promos.length, 'promos');
+  if (_req) await _req.dispose();
 })();
