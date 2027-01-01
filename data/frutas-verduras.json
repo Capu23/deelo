@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "items": [
   {
    "id": "banana",
@@ -285,17 +285,17 @@
    "u": "kg",
    "p": {
     "jumbo": {
-     "precio": 9999,
+     "precio": 14999,
      "nombre": "Kiwi Elegido X Kg",
      "url": "https://www.jumbo.com.ar/kiwi-elegido-x-kg-2/p"
     },
     "disco": {
-     "precio": 9999,
+     "precio": 14999,
      "nombre": "Kiwi Elegido X Kg",
      "url": "https://www.disco.com.ar/kiwi-elegido-x-kg-2/p"
     },
     "vea": {
-     "precio": 8999,
+     "precio": 13999,
      "nombre": "Kiwi Elegido X Kg",
      "url": "https://www.vea.com.ar/kiwi-elegido-x-kg-2/p"
     },
@@ -323,8 +323,8 @@
     },
     "vea": {
      "precio": 7990,
-     "nombre": "Uva Rosada Por Kg",
-     "url": "https://www.vea.com.ar/uva-rosada-por-kg-2/p"
+     "nombre": "Uva Blanca X Kg",
+     "url": "https://www.vea.com.ar/uva-blanca-x-kg-3/p"
     },
     "carrefour": {
      "precio": 7999,
@@ -419,6 +419,16 @@
    "n": "Frutilla",
    "u": "kg",
    "p": {
+    "disco": {
+     "precio": 11996,
+     "nombre": "Frutilla Cubeta 250 Gr",
+     "url": "https://www.disco.com.ar/frutilla-cubeta-250-gr-2/p"
+    },
+    "vea": {
+     "precio": 10998,
+     "nombre": "Frutilla Tamara Cub 500 Gr.",
+     "url": "https://www.vea.com.ar/frutilla-tamara-cub-500-gr/p"
+    },
     "dia": {
      "precio": 11980,
      "nombre": "Frutilla En Cubeta Finca Pilar 500 Gr.",
@@ -536,8 +546,7 @@
      "url": "https://www.vea.com.ar/palta-hass-elegida-x-un/p"
     },
     "carrefour": {
-     "precio": 849,
-     "lista": 1199,
+     "precio": 1199,
      "nombre": "Palta x uni",
      "url": "https://www.carrefour.com.ar/palta-x-uni-698808/p"
     }
@@ -1031,11 +1040,6 @@
      "precio": 1699,
      "nombre": "Pepino Por Kg",
      "url": "https://www.disco.com.ar/pepino-por-kg-2/p"
-    },
-    "vea": {
-     "precio": 1499,
-     "nombre": "Pepino Por Kg",
-     "url": "https://www.vea.com.ar/pepino-por-kg-2/p"
     },
     "carrefour": {
      "precio": 1699,
