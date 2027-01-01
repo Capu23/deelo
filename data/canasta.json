@@ -5300,12 +5300,6 @@
    "marca": "Del Valle"
   },
   {
-   "ean": "7792316000036",
-   "nombre": "Ananá fizz La Victoria 720 cc.",
-   "categoria": "Bebidas",
-   "marca": "La Victoria"
-  },
-  {
    "ean": "7790119009942",
    "nombre": "Ananá fizz Real 750 cc.",
    "categoria": "Bebidas",
@@ -5400,12 +5394,6 @@
    "nombre": "Aperitivo con alcohol Pronto bitt 473 cc.",
    "categoria": "Bebidas",
    "marca": "Pronto"
-  },
-  {
-   "ean": "7790154008801",
-   "nombre": "Aperitivo con alcohol Shooter de vodka y lima en lata 355 cc.",
-   "categoria": "Bebidas",
-   "marca": "Shooter"
   },
   {
    "ean": "7790154009129",
@@ -5930,12 +5918,6 @@
    "marca": "Salta Cautiva"
   },
   {
-   "ean": "7792798015344",
-   "nombre": "Cerveza sin alcohol 0.0 Corona en lata 473 ml",
-   "categoria": "Bebidas",
-   "marca": "Corona"
-  },
-  {
    "ean": "7793147574093",
    "nombre": "Cerveza sin alcohol Heineken en lata 473 ml",
    "categoria": "Bebidas",
@@ -5982,12 +5964,6 @@
    "nombre": "Fernet Buhero negro botella 700 cc.",
    "categoria": "Bebidas",
    "marca": "Capri"
-  },
-  {
-   "ean": "7792316000845",
-   "nombre": "Fresa fizz La Victoria 720 cc.",
-   "categoria": "Bebidas",
-   "marca": "La Victoria"
   },
   {
    "ean": "7791540000515",
@@ -6870,12 +6846,6 @@
    "nombre": "Sidra etiqueta blanca La Victoria 720 cc.",
    "categoria": "Bebidas",
    "marca": "La Victoria"
-  },
-  {
-   "ean": "7790154008832",
-   "nombre": "Sidra gold Del valle en botella 750 cc.",
-   "categoria": "Bebidas",
-   "marca": "Del Valle"
   },
   {
    "ean": "7790119009881",
@@ -27104,6 +27074,12 @@
    "marca": "Dos Hermanos"
   },
   {
+   "ean": "7790310987933",
+   "nombre": "Snacks Doritos Dinamita extra Flamin Hot 45 grs",
+   "categoria": "Almacén",
+   "marca": "Doritos"
+  },
+  {
    "ean": "7790045826132",
    "nombre": "Snacks horneados Granix Veggie snacks barbacoa 45 g.",
    "categoria": "Almacén",
@@ -30896,6 +30872,12 @@
    "marca": "TRES TORRES"
   },
   {
+   "ean": "7792316000036",
+   "nombre": "Ananá fizz La Victoria 720 cc.",
+   "categoria": "Bebidas",
+   "marca": "La Victoria"
+  },
+  {
    "ean": "7798054011105",
    "nombre": "Ananá fizz sin alcohol Fiesta pet 1 lt.",
    "categoria": "Bebidas",
@@ -30954,6 +30936,12 @@
    "nombre": "Aperitivo con alcohol Pronto blue shake en botella  lt.",
    "categoria": "Bebidas",
    "marca": "Pronto"
+  },
+  {
+   "ean": "7790154008801",
+   "nombre": "Aperitivo con alcohol Shooter de vodka y lima en lata 355 cc.",
+   "categoria": "Bebidas",
+   "marca": "Shooter"
   },
   {
    "ean": "7790154008795",
@@ -31778,6 +31766,12 @@
    "marca": "Andes"
   },
   {
+   "ean": "7792798015344",
+   "nombre": "Cerveza sin alcohol 0.0 Corona en lata 473 ml",
+   "categoria": "Bebidas",
+   "marca": "Corona"
+  },
+  {
    "ean": "7792798013470",
    "nombre": "Cerveza sin alcohol Stella Artois 330 ml",
    "categoria": "Bebidas",
@@ -32064,6 +32058,12 @@
    "nombre": "Fernet Vittone 750 cc",
    "categoria": "Bebidas",
    "marca": "Vittone"
+  },
+  {
+   "ean": "7792316000845",
+   "nombre": "Fresa fizz La Victoria 720 cc.",
+   "categoria": "Bebidas",
+   "marca": "La Victoria"
   },
   {
    "ean": "7790154001338",
@@ -33514,6 +33514,12 @@
   {
    "ean": "7790154007781",
    "nombre": "Sidra Del Valle sin alcohol 720 cc.",
+   "categoria": "Bebidas",
+   "marca": "Del Valle"
+  },
+  {
+   "ean": "7790154008832",
+   "nombre": "Sidra gold Del valle en botella 750 cc.",
    "categoria": "Bebidas",
    "marca": "Del Valle"
   },
