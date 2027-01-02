@@ -1,9 +1,9 @@
 {
- "generado": "2027-01-01T17:00:21.722Z",
+ "generado": "2027-01-02T09:12:08.118Z",
  "fuentes": {
   "cencosud": {
    "ok": true,
-   "n": 18
+   "n": 16
   },
   "carrefour": {
    "ok": true,
@@ -86,68 +86,6 @@
    },
    "online": null,
    "texto": "Válido todos los días desde el 1 de Febrero de 2026 al 31 de Enero de 2027. Válido exclusivamente en productos seleccionados de electro. Excluye calefacción, Ventilación y pequeños electros. Beneficio válido para titulares y adicionales de tarjeta de crédito Naranja X de todo el país que compren en PLAN 12 Cuotas Cero interés: Costo Financiero Total (CFT) 0% Tasa Efectiva Anual (TEA) 0% Tasa Nominal Anual (TNA) 0%. Válido todos los días desde el 1 de Febrero de 2026 al 31 de Enero de 2027. Válido exclusivamente en productos seleccionados de electro, en todas las sucursales Disco Cruz del Eje (SM 842) y Todos los Vea del país. Aplica para venta online. Beneficio no válido para compras realizadas con Naranja Visa, Naranja MasterCard, Naranja Amex, ni para transacciones realizadas en agrupadores y billeteras virtuales-En caso de fuerza mayor y/o caso fortuito que genere alguna imposibilidad para llevar a cabo el beneficio o para continuar con el mismo, Naranja X podrá suspender definitivamente o transitoriamente el beneficio, como así también introducir las modificaciones pertinentes. La tarjeta de crédito es comercializada por Tarjeta Naranja S. A.U. CUIT 30685376349, La Tablada 451, Córdoba. En electros seleccionados. Excluye calefacción, Ventilación y pequeños electros.",
-   "url": "https://www.jumbo.com.ar/descuentos-del-dia"
-  },
-  {
-   "fuente": "cencosud",
-   "super": [
-    "jumbo",
-    "vea",
-    "disco"
-   ],
-   "titulo": "Tarjeta Naranja X 25.00%",
-   "bancos": [
-    "Tarjeta Naranja X"
-   ],
-   "pct": 25,
-   "dias": [
-    2
-   ],
-   "medios": [
-    "Crédito"
-   ],
-   "tope": {
-    "m": 9500,
-    "p": "semana"
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2025-02-01",
-    "hasta": "2027-01-01"
-   },
-   "online": null,
-   "texto": "Promoción válida los días martes del mes de Octubre a Enero de 2027 o hasta agotar un stock total de 80.000 reintegros, lo que ocurra primero. El beneficio consiste en un reintegro (cashback) del 25%, con tope de $9.500 por semana, para compras realizadas con Tarjeta de Crédito Naranja X y Tarjeta de Débito Visa Naranja X, en los comercios adheridos a la “Promo Supermercado NX”, para usuarios Plan Turbo. Promoción válida los días martes del mes de Octubre a Enero de 2027 o hasta agotar un stock total de 80.000 reintegros, lo que ocurra primero. El beneficio consiste en un reintegro (cashback) del 25%, con tope de $9.500 por semana, para compras realizadas con Tarjeta de Crédito Naranja X y Tarjeta de Débito Visa Naranja X, en los comercios adheridos a la “Promo Supermercado NX”, para usuarios Plan Turbo. El monto del reintegro se acreditará exclusivamente en la cuenta Naranja X dentro de los 10 días posteriores a la fecha de la compra. Promoción válida únicamente en comercios adheridos. No aplica a compras realizadas con Naranja Visa, Naranja MasterCard, Naranja Amex, ni a transacciones efectuadas mediante agrupadores o billeteras virtuales distintas de Naranja X. Naranja X se reserva el derecho de suspender o modificar la promoción por causas de fuerza mayor, notificándolo a través de la app Naranja X. La Cuenta Naranja X es administrada por Naranja Digital Compañía Financiera S.A.U., CUIT 30-71663964-5, Tte. Gral. Juan D. Perón 430, Piso 19, CABA. La Tarjeta de Crédito Nara",
-   "url": "https://www.jumbo.com.ar/descuentos-del-dia"
-  },
-  {
-   "fuente": "cencosud",
-   "super": [
-    "vea",
-    "disco",
-    "jumbo"
-   ],
-   "titulo": "supervielle 25.00%",
-   "bancos": [
-    "supervielle"
-   ],
-   "pct": 25,
-   "dias": [
-    2
-   ],
-   "medios": [
-    "Débito"
-   ],
-   "tope": {
-    "m": 25000,
-    "p": "mes"
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2027-01-01",
-    "hasta": "2027-01-01"
-   },
-   "online": null,
-   "texto": "MARTES JUBILADOS Válido para compras presenciales 25% de ahorro con tope mensual por cuenta de $25.000 para pagos con TD de jubilados. JUBILADO: CARTERA CONSUMO. Banco Supervielle S.A., Reconquista 330, C.A.B.A., CUIT 33-50000517-9, Inscrip. I.G.J. N° 23, F° 502, L. 45, T° A de Estatutos Nac. (“el Banco”). Vigente en la República Argentina los días martes de Enero de 2027 para clientes que perciban su jubilación en el Banco y que realicen compras presenciales en locales con la tarjeta de débito Visa (“la TD”) que forme parte de un paquete de productos Active Previsional, Liberté Previsional, Liberté Gold Previsional e Identité Previsional del Banco. Tope de reintegro mensual por cuenta (considerando la suma de los consumos realizados por el cliente, durante el mes, en cualquiera de los supermercados adheridos): $25.000. Ej.: para una compra de $40.000, se reintegrará el 20% del precio, es decir, $8.000. El consumo y el reintegro se verán reflejados en la cuenta asociada a la TD en los 30 días posteriores a la compra. No aplica a pagos realizados a través de billeteras virtuales o 'proveedores de servicios de pago', excepto MODO. No acumulable con otros descuentos, excepto los promovidos por el Banco o MODO para pagos con QR. La marca “MODO” es propiedad de Play Digital S.A., CUIT 30-71682943-6, domicilio en Av. del Libertador 7208, Torre principal, Piso 3, C.A.B.A. El Banco no es responsable por los productos y/o servicios comercializados por las marcas y locales participante",
    "url": "https://www.jumbo.com.ar/descuentos-del-dia"
   },
   {
